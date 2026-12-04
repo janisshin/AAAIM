@@ -1,0 +1,26 @@
+{
+  "scripts": [
+    {
+      "path": "run_experiment.py",
+      "sha256": "d83c00f83d0f4debbdc479b6c2c78b1f127e618bdc500d33c52015835922cc86"
+    },
+    {
+      "path": "report_results.py",
+      "sha256": "4bba77c0b16cdb4a42bb9aafaa06f982cf574f0da408d40982a5104bf72f3813"
+    },
+    {
+      "path": "plot_results.py",
+      "sha256": "06426edbf3eb2378d2d40acb009e349caf2529dd3d9d88c766df3a71ab308225"
+    },
+    {
+      "path": "render_figures.ps1",
+      "sha256": "379312c7d30b63dd437bf026daef33d920572202505edc89b51cfc9863c93856"
+    },
+    {
+      "path": "test_experiment.py",
+      "sha256": "38b7dfb6df48cf9ccd09dccd5f5d3dbea8af72123f4def8a1c7c275505b5fb90"
+    }
+  ],
+  "post_retrieval_chemistry_review": true,
+  "reaction_references_never_used_to_construct_queries": true
+}

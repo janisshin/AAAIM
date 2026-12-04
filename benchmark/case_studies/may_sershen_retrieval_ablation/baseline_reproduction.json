@@ -1,0 +1,690 @@
+{
+  "checks": [
+    {
+      "reaction_id": "v1",
+      "query_exact": true,
+      "fused_top10_exact": true,
+      "bm25_component_ranks_exact": true,
+      "biencoder_component_ranks_exact": true,
+      "archived_top10": [
+        "R07899",
+        "R00351",
+        "R10747",
+        "R10700",
+        "R01172",
+        "R01625",
+        "R02899",
+        "R13397",
+        "R00238",
+        "R01318"
+      ],
+      "reproduced_top10": [
+        "R07899",
+        "R00351",
+        "R10747",
+        "R10700",
+        "R01172",
+        "R01625",
+        "R02899",
+        "R13397",
+        "R00238",
+        "R01318"
+      ]
+    },
+    {
+      "reaction_id": "v10",
+      "query_exact": true,
+      "fused_top10_exact": true,
+      "bm25_component_ranks_exact": true,
+      "biencoder_component_ranks_exact": true,
+      "archived_top10": [
+        "R06066",
+        "R13206",
+        "R12527",
+        "R13207",
+        "R00374",
+        "R05537",
+        "R05704",
+        "R13210",
+        "R12349",
+        "R13208"
+      ],
+      "reproduced_top10": [
+        "R06066",
+        "R13206",
+        "R12527",
+        "R13207",
+        "R00374",
+        "R05537",
+        "R05704",
+        "R13210",
+        "R12349",
+        "R13208"
+      ]
+    },
+    {
+      "reaction_id": "v11",
+      "query_exact": true,
+      "fused_top10_exact": true,
+      "bm25_component_ranks_exact": true,
+      "biencoder_component_ranks_exact": true,
+      "archived_top10": [
+        "R06066",
+        "R13206",
+        "R12527",
+        "R13207",
+        "R00374",
+        "R05537",
+        "R05704",
+        "R13210",
+        "R12349",
+        "R13208"
+      ],
+      "reproduced_top10": [
+        "R06066",
+        "R13206",
+        "R12527",
+        "R13207",
+        "R00374",
+        "R05537",
+        "R05704",
+        "R13210",
+        "R12349",
+        "R13208"
+      ]
+    },
+    {
+      "reaction_id": "v12",
+      "query_exact": true,
+      "fused_top10_exact": true,
+      "bm25_component_ranks_exact": true,
+      "biencoder_component_ranks_exact": true,
+      "archived_top10": [
+        "R07899",
+        "R10700",
+        "R05918",
+        "R07815",
+        "R00577",
+        "R01274",
+        "R00259",
+        "R00395",
+        "R06251",
+        "R12932"
+      ],
+      "reproduced_top10": [
+        "R07899",
+        "R10700",
+        "R05918",
+        "R07815",
+        "R00577",
+        "R01274",
+        "R00259",
+        "R00395",
+        "R06251",
+        "R12932"
+      ]
+    },
+    {
+      "reaction_id": "v13",
+      "query_exact": true,
+      "fused_top10_exact": true,
+      "bm25_component_ranks_exact": true,
+      "biencoder_component_ranks_exact": true,
+      "archived_top10": [
+        "R00112",
+        "R00700",
+        "R00842",
+        "R02462",
+        "R10221",
+        "R01781",
+        "R00717",
+        "R01896",
+        "R05705",
+        "R02476"
+      ],
+      "reproduced_top10": [
+        "R00112",
+        "R00700",
+        "R00842",
+        "R02462",
+        "R10221",
+        "R01781",
+        "R00717",
+        "R01896",
+        "R05705",
+        "R02476"
+      ]
+    },
+    {
+      "reaction_id": "v14",
+      "query_exact": true,
+      "fused_top10_exact": true,
+      "bm25_component_ranks_exact": true,
+      "biencoder_component_ranks_exact": true,
+      "archived_top10": [
+        "R05724",
+        "R10517",
+        "R11007",
+        "R09375",
+        "R07171",
+        "R10467",
+        "R05422",
+        "R10593",
+        "R10635",
+        "R12428"
+      ],
+      "reproduced_top10": [
+        "R05724",
+        "R10517",
+        "R11007",
+        "R09375",
+        "R07171",
+        "R10467",
+        "R05422",
+        "R10593",
+        "R10635",
+        "R12428"
+      ]
+    },
+    {
+      "reaction_id": "v15",
+      "query_exact": true,
+      "fused_top10_exact": true,
+      "bm25_component_ranks_exact": true,
+      "biencoder_component_ranks_exact": true,
+      "archived_top10": [
+        "R00145",
+        "R00700",
+        "R05705",
+        "R07171",
+        "R10517",
+        "R00112",
+        "R02476",
+        "R02229",
+        "R09375",
+        "R00143"
+      ],
+      "reproduced_top10": [
+        "R00145",
+        "R00700",
+        "R05705",
+        "R07171",
+        "R10517",
+        "R00112",
+        "R02476",
+        "R02229",
+        "R09375",
+        "R00143"
+      ]
+    },
+    {
+      "reaction_id": "v16",
+      "query_exact": true,
+      "fused_top10_exact": true,
+      "bm25_component_ranks_exact": true,
+      "biencoder_component_ranks_exact": true,
+      "archived_top10": [
+        "R05724",
+        "R11007",
+        "R07171",
+        "R10517",
+        "R00100",
+        "R00145",
+        "R05705",
+        "R00700",
+        "R05422",
+        "R12673"
+      ],
+      "reproduced_top10": [
+        "R05724",
+        "R11007",
+        "R07171",
+        "R10517",
+        "R00100",
+        "R00145",
+        "R05705",
+        "R00700",
+        "R05422",
+        "R12673"
+      ]
+    },
+    {
+      "reaction_id": "v17",
+      "query_exact": true,
+      "fused_top10_exact": true,
+      "bm25_component_ranks_exact": true,
+      "biencoder_component_ranks_exact": true,
+      "archived_top10": [
+        "R00112",
+        "R00145",
+        "R00700",
+        "R05705",
+        "R02476",
+        "R10517",
+        "R00100",
+        "R00842",
+        "R10221",
+        "R07171"
+      ],
+      "reproduced_top10": [
+        "R00112",
+        "R00145",
+        "R00700",
+        "R05705",
+        "R02476",
+        "R10517",
+        "R00100",
+        "R00842",
+        "R10221",
+        "R07171"
+      ]
+    },
+    {
+      "reaction_id": "v18",
+      "query_exact": true,
+      "fused_top10_exact": true,
+      "bm25_component_ranks_exact": true,
+      "biencoder_component_ranks_exact": true,
+      "archived_top10": [
+        "R12031",
+        "R12028",
+        "R12033",
+        "R12032",
+        "R12027",
+        "R12021",
+        "R12029",
+        "R12023",
+        "R12034",
+        "R12022"
+      ],
+      "reproduced_top10": [
+        "R12031",
+        "R12028",
+        "R12033",
+        "R12032",
+        "R12027",
+        "R12021",
+        "R12029",
+        "R12023",
+        "R12034",
+        "R12022"
+      ]
+    },
+    {
+      "reaction_id": "v19",
+      "query_exact": true,
+      "fused_top10_exact": true,
+      "bm25_component_ranks_exact": true,
+      "biencoder_component_ranks_exact": true,
+      "archived_top10": [
+        "R00086",
+        "R00124",
+        "R00162",
+        "R00076",
+        "R04545",
+        "R02184",
+        "R03469",
+        "R02971",
+        "R05800",
+        "R05803"
+      ],
+      "reproduced_top10": [
+        "R00086",
+        "R00124",
+        "R00162",
+        "R00076",
+        "R04545",
+        "R02184",
+        "R03469",
+        "R02971",
+        "R05800",
+        "R05803"
+      ]
+    },
+    {
+      "reaction_id": "v2",
+      "query_exact": true,
+      "fused_top10_exact": true,
+      "bm25_component_ranks_exact": true,
+      "biencoder_component_ranks_exact": true,
+      "archived_top10": [
+        "R00165",
+        "R10677",
+        "R00166",
+        "R01322",
+        "R00263",
+        "R06502",
+        "R00313",
+        "R01324",
+        "R00314",
+        "R05220"
+      ],
+      "reproduced_top10": [
+        "R00165",
+        "R10677",
+        "R00166",
+        "R01322",
+        "R00263",
+        "R06502",
+        "R00313",
+        "R01324",
+        "R00314",
+        "R05220"
+      ]
+    },
+    {
+      "reaction_id": "v20",
+      "query_exact": true,
+      "fused_top10_exact": true,
+      "bm25_component_ranks_exact": true,
+      "biencoder_component_ranks_exact": true,
+      "archived_top10": [
+        "R01071",
+        "R00086",
+        "R00089",
+        "R00137",
+        "R00087",
+        "R03005",
+        "R01074",
+        "R01492",
+        "R00085",
+        "R00948"
+      ],
+      "reproduced_top10": [
+        "R01071",
+        "R00086",
+        "R00089",
+        "R00137",
+        "R00087",
+        "R03005",
+        "R01074",
+        "R01492",
+        "R00085",
+        "R00948"
+      ]
+    },
+    {
+      "reaction_id": "v21",
+      "query_exact": true,
+      "fused_top10_exact": true,
+      "bm25_component_ranks_exact": true,
+      "biencoder_component_ranks_exact": true,
+      "archived_top10": [
+        "R07182",
+        "R12428",
+        "R05979",
+        "R12425",
+        "R02102",
+        "R10593",
+        "R09374",
+        "R13398",
+        "R01283",
+        "R04602"
+      ],
+      "reproduced_top10": [
+        "R07182",
+        "R12428",
+        "R05979",
+        "R12425",
+        "R02102",
+        "R10593",
+        "R09374",
+        "R13398",
+        "R01283",
+        "R04602"
+      ]
+    },
+    {
+      "reaction_id": "v22",
+      "query_exact": true,
+      "fused_top10_exact": true,
+      "bm25_component_ranks_exact": true,
+      "biencoder_component_ranks_exact": true,
+      "archived_top10": [
+        "R00086",
+        "R00087",
+        "R00089",
+        "R00124",
+        "R01071",
+        "R00085",
+        "R00137",
+        "R00184",
+        "R03005",
+        "R01492"
+      ],
+      "reproduced_top10": [
+        "R00086",
+        "R00087",
+        "R00089",
+        "R00124",
+        "R01071",
+        "R00085",
+        "R00137",
+        "R00184",
+        "R03005",
+        "R01492"
+      ]
+    },
+    {
+      "reaction_id": "v3",
+      "query_exact": true,
+      "fused_top10_exact": true,
+      "bm25_component_ranks_exact": true,
+      "biencoder_component_ranks_exact": true,
+      "archived_top10": [
+        "R00165",
+        "R06502",
+        "R00166",
+        "R01057",
+        "R00263",
+        "R00959",
+        "R00313",
+        "R01492",
+        "R00314",
+        "R10325"
+      ],
+      "reproduced_top10": [
+        "R00165",
+        "R06502",
+        "R00166",
+        "R01057",
+        "R00263",
+        "R00959",
+        "R00313",
+        "R01492",
+        "R00314",
+        "R10325"
+      ]
+    },
+    {
+      "reaction_id": "v4",
+      "query_exact": true,
+      "fused_top10_exact": true,
+      "bm25_component_ranks_exact": true,
+      "biencoder_component_ranks_exact": true,
+      "archived_top10": [
+        "R00165",
+        "R06502",
+        "R00166",
+        "R01057",
+        "R00263",
+        "R00959",
+        "R00313",
+        "R01492",
+        "R00314",
+        "R10325"
+      ],
+      "reproduced_top10": [
+        "R00165",
+        "R06502",
+        "R00166",
+        "R01057",
+        "R00263",
+        "R00959",
+        "R00313",
+        "R01492",
+        "R00314",
+        "R10325"
+      ]
+    },
+    {
+      "reaction_id": "v5",
+      "query_exact": true,
+      "fused_top10_exact": true,
+      "bm25_component_ranks_exact": true,
+      "biencoder_component_ranks_exact": true,
+      "archived_top10": [
+        "R00165",
+        "R00802",
+        "R00166",
+        "R09769",
+        "R00263",
+        "R00801",
+        "R00313",
+        "R06066",
+        "R00314",
+        "R12527"
+      ],
+      "reproduced_top10": [
+        "R00165",
+        "R00802",
+        "R00166",
+        "R09769",
+        "R00263",
+        "R00801",
+        "R00313",
+        "R06066",
+        "R00314",
+        "R12527"
+      ]
+    },
+    {
+      "reaction_id": "v6",
+      "query_exact": true,
+      "fused_top10_exact": true,
+      "bm25_component_ranks_exact": true,
+      "biencoder_component_ranks_exact": true,
+      "archived_top10": [
+        "R00165",
+        "R00802",
+        "R00166",
+        "R00801",
+        "R00263",
+        "R00811",
+        "R00313",
+        "R04194",
+        "R00314",
+        "R06059"
+      ],
+      "reproduced_top10": [
+        "R00165",
+        "R00802",
+        "R00166",
+        "R00801",
+        "R00263",
+        "R00811",
+        "R00313",
+        "R04194",
+        "R00314",
+        "R06059"
+      ]
+    },
+    {
+      "reaction_id": "v7",
+      "query_exact": true,
+      "fused_top10_exact": true,
+      "bm25_component_ranks_exact": true,
+      "biencoder_component_ranks_exact": true,
+      "archived_top10": [
+        "R09748",
+        "R01279",
+        "R06233",
+        "R03777",
+        "R00807",
+        "R03857",
+        "R04754",
+        "R09520",
+        "R03990",
+        "R01175"
+      ],
+      "reproduced_top10": [
+        "R09748",
+        "R01279",
+        "R06233",
+        "R03777",
+        "R00807",
+        "R03857",
+        "R04754",
+        "R09520",
+        "R03990",
+        "R01175"
+      ]
+    },
+    {
+      "reaction_id": "v8",
+      "query_exact": true,
+      "fused_top10_exact": true,
+      "bm25_component_ranks_exact": true,
+      "biencoder_component_ranks_exact": true,
+      "archived_top10": [
+        "R00165",
+        "R10660",
+        "R00166",
+        "R01082",
+        "R00263",
+        "R12720",
+        "R00313",
+        "R00490",
+        "R00314",
+        "R04111"
+      ],
+      "reproduced_top10": [
+        "R00165",
+        "R10660",
+        "R00166",
+        "R01082",
+        "R00263",
+        "R12720",
+        "R00313",
+        "R00490",
+        "R00314",
+        "R04111"
+      ]
+    },
+    {
+      "reaction_id": "v9",
+      "query_exact": true,
+      "fused_top10_exact": true,
+      "bm25_component_ranks_exact": true,
+      "biencoder_component_ranks_exact": true,
+      "archived_top10": [
+        "R00145",
+        "R00112",
+        "R00700",
+        "R05705",
+        "R00342",
+        "R02476",
+        "R03397",
+        "R00868",
+        "R04862",
+        "R00842"
+      ],
+      "reproduced_top10": [
+        "R00145",
+        "R00112",
+        "R00700",
+        "R05705",
+        "R00342",
+        "R02476",
+        "R03397",
+        "R00868",
+        "R04862",
+        "R00842"
+      ]
+    }
+  ],
+  "queries_exact": true,
+  "fused_top10_all_exact": true,
+  "archived_component_ranks_all_exact": true,
+  "baseline_rrf_recall_at_10": 0.4
+}

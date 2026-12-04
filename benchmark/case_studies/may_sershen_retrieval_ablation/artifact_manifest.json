@@ -1,0 +1,169 @@
+{
+  "files": [
+    {
+      "path": "baseline_reproduction.json",
+      "sha256": "f2866426e9cfd37dea3a8d85e81376a469b097c5acd24442db6c18acf29108ba",
+      "bytes": 14460
+    },
+    {
+      "path": "config.json",
+      "sha256": "e81d96c87888076a22ce23b5d36c3485245797e398c9bb5eab520a9762722e4d",
+      "bytes": 1434
+    },
+    {
+      "path": "error_analysis.md",
+      "sha256": "7d9ec15fa56cc31a7fe89bcfa07ad9a8a1633b7bbdcc36708f9d863ba51e773a",
+      "bytes": 15101
+    },
+    {
+      "path": "figures/recall_at_10.png",
+      "sha256": "acdda93a6d40d03b5e808688ab3b0bd9d13a8145de2ce71cea5a179f69da5b92",
+      "bytes": 145592
+    },
+    {
+      "path": "figures/recall_at_10.scene.json",
+      "sha256": "d294fe79c4d22415f839e01d05ba07d092c22a365becb1c740f1cc6f1626d6c8",
+      "bytes": 10192
+    },
+    {
+      "path": "figures/recall_at_10.svg",
+      "sha256": "7b6e2cea2e3fad41bda623aed127342b6b34842382df1fdc8f644eac7cf5245f",
+      "bytes": 9467
+    },
+    {
+      "path": "figures/reference_rank_heatmap.png",
+      "sha256": "86c3382772958eb17ef8a70ce369cf67dd4c57bb4eb0a5904135c8aa57942f80",
+      "bytes": 390352
+    },
+    {
+      "path": "figures/reference_rank_heatmap.scene.json",
+      "sha256": "10488fc7c050c051c8248d7166d80e808b2b5dbf5ce6a14a3c79969e208ee960",
+      "bytes": 95342
+    },
+    {
+      "path": "figures/reference_rank_heatmap.svg",
+      "sha256": "9604c3d4ecc90eb6601ba19825158fe55d00d3ce76cb41daad8b3414dd05edaf",
+      "bytes": 90205
+    },
+    {
+      "path": "historical_sources/retrieval.py",
+      "sha256": "0319d1a2d53dc06a31fe28b075a178e3e40870b41002be2bbe332b6c948d6fd1",
+      "bytes": 10416
+    },
+    {
+      "path": "historical_sources/species_evidence.py",
+      "sha256": "f6140d7795bcc7540a1e33b8d8d285392a2004007dcea56602eb0adc69a2dd46",
+      "bytes": 6831
+    },
+    {
+      "path": "inputs/final_grounded_reaction_evidence.jsonl",
+      "sha256": "f39f587d3814848ae784b801502d6198e059727bfd624b1aa8f6ea4cc795773e",
+      "bytes": 566904
+    },
+    {
+      "path": "inputs/final_grounded_reactions.csv",
+      "sha256": "477b15b6394a7c9f2c62215a097dd1cb794c48b6a5afc6542abfccb531b95b2f",
+      "bytes": 8646
+    },
+    {
+      "path": "inputs/final_species.csv",
+      "sha256": "5162a13931b6275b83d34d435a390585d248bf8a0417e916cc6bdacf02400309",
+      "bytes": 9669
+    },
+    {
+      "path": "inputs/MaySershenTBME2016.xml",
+      "sha256": "af6d605c2c4e03a67b3257fdb35a466e1439414ec6b0478233a7bb5826e3b242",
+      "bytes": 2112214
+    },
+    {
+      "path": "inputs/MaySershenTBME2016_final.md",
+      "sha256": "e39113f20f0ec848d9f3038616446550e969d2ecee1d2f46034f4e33141c463b",
+      "bytes": 11985
+    },
+    {
+      "path": "inputs/MaySershenTBME2016_reaction_assessment.xml",
+      "sha256": "75f0e189668d343e22b695977f7ecd3c0bb0aab317b93d61496024f5def3301a",
+      "bytes": 2112754
+    },
+    {
+      "path": "metrics.csv",
+      "sha256": "f7965b0229cca4e7d60234c74159687af0c0954ddb3b6da59fe9cb152082199d",
+      "bytes": 2910
+    },
+    {
+      "path": "plot_results.py",
+      "sha256": "06426edbf3eb2378d2d40acb009e349caf2529dd3d9d88c766df3a71ab308225",
+      "bytes": 7355
+    },
+    {
+      "path": "provenance.json",
+      "sha256": "d0fd95408b5e074c4bd5c3301082cb959dcefb9e14573db429b70b3ddffeb1c4",
+      "bytes": 10411
+    },
+    {
+      "path": "queries.jsonl",
+      "sha256": "fc168306ec809b8987ff266d232a4d492df954f642d00d18334465bc59bfe1ed",
+      "bytes": 229722
+    },
+    {
+      "path": "rankings.jsonl",
+      "sha256": "7e6be23dad3b543475c11c185e2e991b60f3085bc1ab8968dc79b72cb20f160a",
+      "bytes": 925593
+    },
+    {
+      "path": "reaction_level_results.csv",
+      "sha256": "5ad90922838c8e6552eb661a58f6b3e52846a2a91685b2e5b1c2bb8f5e8b79cd",
+      "bytes": 605336
+    },
+    {
+      "path": "README.md",
+      "sha256": "5978b182e702f7f0ab3db73d0e63c9adf11e1b36c6119d46a9eb9e2b3096e3e1",
+      "bytes": 13357
+    },
+    {
+      "path": "reference_chemistry_review.csv",
+      "sha256": "5a36fb23b6e15fb19abc60e63a7e48d4171b8f4e878a9d511dea40a7926d3475",
+      "bytes": 3758
+    },
+    {
+      "path": "reference_rank_matrix.csv",
+      "sha256": "1fc244ff30cf5fb6115fb9b0f8a262cf8b07f7a1d9cf76ce25486c91779ae323",
+      "bytes": 1848
+    },
+    {
+      "path": "render_figures.ps1",
+      "sha256": "379312c7d30b63dd437bf026daef33d920572202505edc89b51cfc9863c93856",
+      "bytes": 2960
+    },
+    {
+      "path": "report_provenance.json",
+      "sha256": "c1e1d1eab9ea7249cf6f6c04033f0abfc3ff6a9b7fdef5e147c26c464dd69d11",
+      "bytes": 809
+    },
+    {
+      "path": "report_results.py",
+      "sha256": "4bba77c0b16cdb4a42bb9aafaa06f982cf574f0da408d40982a5104bf72f3813",
+      "bytes": 24949
+    },
+    {
+      "path": "run_experiment.py",
+      "sha256": "d83c00f83d0f4debbdc479b6c2c78b1f127e618bdc500d33c52015835922cc86",
+      "bytes": 23680
+    },
+    {
+      "path": "species_enrichment.csv",
+      "sha256": "492ce933c456279b43cdd80c5d2e26e956926539fa4280e5089e70a2d9956aee",
+      "bytes": 5107
+    },
+    {
+      "path": "test_experiment.py",
+      "sha256": "38b7dfb6df48cf9ccd09dccd5f5d3dbea8af72123f4def8a1c7c275505b5fb90",
+      "bytes": 5801
+    },
+    {
+      "path": "truncation_summary.json",
+      "sha256": "d90a8638955fb656eb53349b4300351af76bcd5faecaa5d4d0981512466653ce",
+      "bytes": 916
+    }
+  ]
+}

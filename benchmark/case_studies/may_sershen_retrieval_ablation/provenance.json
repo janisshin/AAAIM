@@ -1,0 +1,256 @@
+{
+  "repository_head": "7478d4eee1511d5ede75bd41b80a065b48ef37f9",
+  "historical_adapter_commit": "509ec09c120570c231de93374d59085b36ee1468",
+  "historical_adapter_original_run_commit": "not recorded in supplied archive; this matching adapter is pinned for reproduction",
+  "historical_phase3c_introduction": "a45158ca0759183ac08350c5b4459be448b1511f",
+  "historical_retrieval_introduction": "0b73760b98920da7f2d2064ccdc26ebdd587e228",
+  "archived_retrieval_provenance": {
+    "archive_sha256": "3412a3fa546347d8209ab62ca7ef55fb490e148b5f90c25cf33616328a0d0f53",
+    "bm25_b": 0.75,
+    "bm25_k1": 1.2,
+    "catalog_sha256": "00acb4de1bbfb1ddae0298a09d218f93eb22241844179439ff34a2912fba046c",
+    "component_depth": 100,
+    "device": "cpu",
+    "document_template": "phase3-retrieval-document-v1",
+    "dtype": "float32",
+    "encoder_manifest_sha256": "cad31482d31112d9ad403c00cb832209f9bf5d2556675dfd1bc6007b11d904b5",
+    "max_length": 256,
+    "method": "bm25-trained-epoch1-rrf-v1",
+    "normalization": "l2",
+    "pooling": "cls",
+    "query_template": "phase3-retrieval-query-v1",
+    "rrf_k": 60,
+    "tie_break": "KEGG identifier ascending",
+    "tokenizer": "biochemical-regex-v1",
+    "top_k": 10
+  },
+  "archived_source_provenance": {
+    "sbml_sha256": "75f0e189668d343e22b695977f7ecd3c0bb0aab317b93d61496024f5def3301a",
+    "species_contract": "reaction-species-evidence-v1",
+    "species_table_sha256": "db6b6422fb0d3ca616017e6bc3b3046c4b79b1b5a06cd78e83e0b543aa45c2d3"
+  },
+  "assets": [
+    {
+      "path": "benchmark/dist/aaaim-phase3b-selected-epoch1-inference.zip",
+      "sha256": "3412a3fa546347d8209ab62ca7ef55fb490e148b5f90c25cf33616328a0d0f53",
+      "bytes": 111163286
+    },
+    {
+      "path": "data/kegg/kegg_reaction_features.lzma",
+      "sha256": "00acb4de1bbfb1ddae0298a09d218f93eb22241844179439ff34a2912fba046c",
+      "bytes": 869916
+    },
+    {
+      "path": "data/chebi/chebi2label.lzma",
+      "sha256": "e02021b71a0a4b58aedc22c1432a412e1d0f2e44deb82a791b7115d4eed9c4d0",
+      "bytes": 1931868
+    },
+    {
+      "path": "data/kegg/chebi_to_kegg_map.lzma",
+      "sha256": "5fad31bca2b45cdb6017836ac8c313d35f3d83e36db177a7b0b2b9ad2cb4528f",
+      "bytes": 56892
+    },
+    {
+      "path": "benchmark/case_studies/may_sershen_retrieval_ablation/inputs/final_grounded_reactions.csv",
+      "sha256": "477b15b6394a7c9f2c62215a097dd1cb794c48b6a5afc6542abfccb531b95b2f",
+      "bytes": 8646
+    },
+    {
+      "path": "benchmark/case_studies/may_sershen_retrieval_ablation/inputs/final_grounded_reaction_evidence.jsonl",
+      "sha256": "f39f587d3814848ae784b801502d6198e059727bfd624b1aa8f6ea4cc795773e",
+      "bytes": 566904
+    },
+    {
+      "path": "benchmark/case_studies/may_sershen_retrieval_ablation/inputs/final_species.csv",
+      "sha256": "5162a13931b6275b83d34d435a390585d248bf8a0417e916cc6bdacf02400309",
+      "bytes": 9669
+    },
+    {
+      "path": "benchmark/case_studies/may_sershen_retrieval_ablation/inputs/MaySershenTBME2016.xml",
+      "sha256": "af6d605c2c4e03a67b3257fdb35a466e1439414ec6b0478233a7bb5826e3b242",
+      "bytes": 2112214
+    },
+    {
+      "path": "benchmark/case_studies/may_sershen_retrieval_ablation/inputs/MaySershenTBME2016_final.md",
+      "sha256": "e39113f20f0ec848d9f3038616446550e969d2ecee1d2f46034f4e33141c463b",
+      "bytes": 11985
+    },
+    {
+      "path": "benchmark/case_studies/may_sershen_retrieval_ablation/inputs/MaySershenTBME2016_reaction_assessment.xml",
+      "sha256": "75f0e189668d343e22b695977f7ecd3c0bb0aab317b93d61496024f5def3301a",
+      "bytes": 2112754
+    },
+    {
+      "path": "benchmark/case_studies/may_sershen_retrieval_ablation/run_experiment.py",
+      "sha256": "d83c00f83d0f4debbdc479b6c2c78b1f127e618bdc500d33c52015835922cc86",
+      "bytes": 23680
+    },
+    {
+      "path": "benchmark/case_studies/may_sershen_retrieval_ablation/historical_sources/retrieval.py",
+      "sha256": "0319d1a2d53dc06a31fe28b075a178e3e40870b41002be2bbe332b6c948d6fd1",
+      "bytes": 10416
+    },
+    {
+      "path": "benchmark/case_studies/may_sershen_retrieval_ablation/historical_sources/species_evidence.py",
+      "sha256": "f6140d7795bcc7540a1e33b8d8d285392a2004007dcea56602eb0adc69a2dd46",
+      "bytes": 6831
+    },
+    {
+      "path": "benchmark/scripts/phase3_retrieval.py",
+      "sha256": "bc0256d72329190784d49bc69989c18a7860635d3fe2720e51c69f5afee3ff16",
+      "bytes": 32836
+    },
+    {
+      "path": "benchmark/scripts/phase3b_release.py",
+      "sha256": "7c7c981103bf39aeede056c307ae36b64ed403d834cee463f638f877bfb7c28c",
+      "bytes": 52960
+    },
+    {
+      "path": "benchmark/scripts/phase3c_grounded.py",
+      "sha256": "5d4a24a41a1948514c249a23085c4f7e5ef477215d39084ccf90da610c15095d",
+      "bytes": 37011
+    }
+  ],
+  "encoder_inference_config": {
+    "architecture": "BertModel; 12 layers; hidden size 384; 12 heads",
+    "catalog": {
+      "count": 12312,
+      "path": "data/kegg/kegg_reaction_features.lzma",
+      "sha256": "00acb4de1bbfb1ddae0298a09d218f93eb22241844179439ff34a2912fba046c"
+    },
+    "document_template": {
+      "document_id_searchable": false,
+      "fields": [
+        "DEFINITION",
+        "NAME",
+        "EQUATION",
+        "ENZYME",
+        "RCLASS",
+        "BRITE"
+      ],
+      "version": "phase3-retrieval-document-v1"
+    },
+    "excluded_training_state": [
+      "optimizer",
+      "scheduler",
+      "gradient scaler",
+      "training cursor",
+      "RNG state",
+      "original Hugging Face cache"
+    ],
+    "initializer_revision": "5e62ea33e012fda8c02802b906664c915ebd1bb1",
+    "max_sequence_length": 256,
+    "model": "BAAI/bge-small-en-v1.5",
+    "normalization": "l2",
+    "pooling": "cls",
+    "query_template": {
+      "format": "Equation: {normalized SBML reaction equation}\\nParticipants: {name} [species={SBML species id}; ChEBI={ids}; KEGG-compound={ids}]; ...",
+      "version": "phase3-retrieval-query-v1"
+    },
+    "relevant_input_digests": {
+      "benchmark/data/reaction_text.csv": "5874f54cd2420eaa57cdb3a3b487ff006b0d9a711bd9ddc727b29456715d4af9",
+      "benchmark/data/reactions.csv": "f11ebc6f4d0734deb14c054caf277b81695b22668017d70af9c43cd6146004f1",
+      "benchmark/data/species_evidence.csv": "10712febb6b46eb5625a0d944aac64e94ad7a040985c8c2e4d4f8dd2a8803933",
+      "benchmark/phase3/kegg_catalog_ids.json": "1e65d51729adaa0c48bd7dfe51cc0ed709801ae88c939cfa62b1ee821035d127",
+      "benchmark/phase3/phase3b_full/full_training_config.json": "a942dd64356ce04b58ac12af4f49bb0aa6728acf817cb524fbf6365e0f7a930b",
+      "benchmark/phase3/phase3b_full/rankings_epoch_1.jsonl": "660c7ff55d787928050ba963cf4236788de21f661a523a5ebc1c47abbfc2f304",
+      "benchmark/phase3/species_names.csv": "6d3fc948d8c8b993aaffdda5ebe4b3dbba60715104072e4e2a87b7a268e6f708",
+      "benchmark/phase3/splits.csv": "7df9566693ea1f2c170fe9d442fde47d8927ee6668a9d5c1c2e762d52cf55a4b",
+      "data/kegg/kegg_reaction_features.lzma": "00acb4de1bbfb1ddae0298a09d218f93eb22241844179439ff34a2912fba046c"
+    },
+    "schema": "phase3b-selected-inference-v1",
+    "selected_epoch": 1,
+    "similarity": "inner product over L2-normalized embeddings",
+    "source_checkpoint": {
+      "bytes": 399385639,
+      "config_hash": "0b808b72948311a44ebfd5869168751297df47a6afcfd1484a3b6907c9cabe88",
+      "dataset_hash": "142c9f0d404531cf2a8c59ddfabdc80a2858dddd4656a1becc1fb5c0ff292a05",
+      "sha256": "8773b04f09916889b74c956e708044fe2c653fa764fe73c422ecc376ecae81c1"
+    },
+    "validation_metrics": {
+      "brite_orthology": {
+        "mrr_at_10": {
+          "cluster_macro": 0.633861,
+          "model_macro": 0.691495,
+          "n_reactions": 969,
+          "reaction_micro": 0.900451
+        },
+        "recall_at_1": {
+          "cluster_macro": 0.595199,
+          "model_macro": 0.649541,
+          "n_reactions": 969,
+          "reaction_micro": 0.883385
+        },
+        "recall_at_10": {
+          "cluster_macro": 0.753455,
+          "model_macro": 0.809046,
+          "n_reactions": 969,
+          "reaction_micro": 0.932921
+        },
+        "recall_at_3": {
+          "cluster_macro": 0.635971,
+          "model_macro": 0.708578,
+          "n_reactions": 969,
+          "reaction_micro": 0.914345
+        },
+        "recall_at_5": {
+          "cluster_macro": 0.702914,
+          "model_macro": 0.757546,
+          "n_reactions": 969,
+          "reaction_micro": 0.923633
+        }
+      },
+      "exact": {
+        "mrr_at_10": {
+          "cluster_macro": 0.564659,
+          "model_macro": 0.61282,
+          "n_reactions": 969,
+          "reaction_micro": 0.871584
+        },
+        "recall_at_1": {
+          "cluster_macro": 0.517825,
+          "model_macro": 0.546565,
+          "n_reactions": 969,
+          "reaction_micro": 0.840041
+        },
+        "recall_at_10": {
+          "cluster_macro": 0.677518,
+          "model_macro": 0.740615,
+          "n_reactions": 969,
+          "reaction_micro": 0.921569
+        },
+        "recall_at_3": {
+          "cluster_macro": 0.57081,
+          "model_macro": 0.649878,
+          "n_reactions": 969,
+          "reaction_micro": 0.897833
+        },
+        "recall_at_5": {
+          "cluster_macro": 0.630921,
+          "model_macro": 0.704089,
+          "n_reactions": 969,
+          "reaction_micro": 0.911249
+        }
+      }
+    }
+  },
+  "encoder_fixture_rankings_exact": true,
+  "queries_frozen_before_references": true,
+  "queries_sha256": "fc168306ec809b8987ff266d232a4d492df954f642d00d18334465bc59bfe1ed",
+  "label_free_rankings_sha256": "7c5f2c9ff4d999d280637c289e21134d738e15978391eed049fa4c7014c249aa",
+  "document_embeddings_sha256": "cf569e7ddd0c77bdf0c4ad0900cf2cb1cec85f13b4131d216136fdc1778d2135",
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "executable": "C:\\Users\\janis\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "torch": "2.13.0",
+    "transformers": "5.16.1",
+    "numpy": "2.2.2",
+    "pandas": "2.2.3",
+    "python-libsbml": "5.20.5"
+  },
+  "elapsed_seconds": 449.57,
+  "network_access": false,
+  "llm_calls": 0,
+  "frozen_benchmarks_modified": false,
+  "production_defaults_modified": false
+}

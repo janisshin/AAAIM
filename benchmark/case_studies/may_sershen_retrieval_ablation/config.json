@@ -1,0 +1,43 @@
+{
+  "method": "bm25-trained-epoch1-rrf-v1",
+  "component_depth": 100,
+  "rrf_k": 60,
+  "top_k": 10,
+  "bm25_k1": 1.2,
+  "bm25_b": 0.75,
+  "query_template": "phase3-retrieval-query-v1",
+  "document_template": "phase3-retrieval-document-v1",
+  "tokenizer": "biochemical-regex-v1",
+  "max_length": 256,
+  "pooling": "cls",
+  "normalization": "l2",
+  "tie_break": "KEGG identifier ascending",
+  "conditions": {
+    "Baseline": "",
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "AB": "AB",
+    "AC": "AC",
+    "BC": "BC",
+    "ABC": "ABC"
+  },
+  "methods": [
+    "bm25",
+    "biencoder",
+    "rrf"
+  ],
+  "device": "cpu",
+  "dtype": "float32",
+  "threads": 8,
+  "batch_size": 32,
+  "catalog_documents_unchanged": true,
+  "enrichment_policy": "append A canonical names, B exact supported compound mappings, C original reaction-local ECs; preserve baseline prefix",
+  "mapping_policy": "exact resource keys only; retain all alternatives; no ancestor or protonation expansion",
+  "reference_policy": "original reviewed KEGG IDs; exact accession matching; 15 positive rows and 7 no-accepted-match rows",
+  "ranking_storage": "top 100 IDs per method plus full-catalog reference ranks; RRF only uses component top 100",
+  "mrr_policy": "full-catalog rank; RRF zero-score tail sorted by KEGG ID as historically specified; tail explicitly flagged",
+  "llm_calls": 0,
+  "retraining": false,
+  "seed": 0
+}

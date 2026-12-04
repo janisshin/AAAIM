@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1450" height="610" viewBox="0 0 1450 610" role="img">
+<title>May–Sershen: recall 1</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<text x="60" y="45" font-size="29" fill="#253440" font-weight="bold" text-anchor="start" dominant-baseline="central">Shared queries · Recall by rank cutoff</text>
+<text x="60" y="82" font-size="20" fill="#253440" font-weight="normal" text-anchor="start" dominant-baseline="central">15 reference-positive reaction rows · RRF · May–Sershen</text>
+<line x1="125" y1="485.0" x2="1370" y2="485.0" stroke="#dce1e5" stroke-width="1"/>
+<text x="105" y="485.0" font-size="16" fill="#253440" font-weight="normal" text-anchor="end" dominant-baseline="central">0%</text>
+<line x1="125" y1="419.0" x2="1370" y2="419.0" stroke="#dce1e5" stroke-width="1"/>
+<text x="105" y="419.0" font-size="16" fill="#253440" font-weight="normal" text-anchor="end" dominant-baseline="central">20%</text>
+<line x1="125" y1="353.0" x2="1370" y2="353.0" stroke="#dce1e5" stroke-width="1"/>
+<text x="105" y="353.0" font-size="16" fill="#253440" font-weight="normal" text-anchor="end" dominant-baseline="central">40%</text>
+<line x1="125" y1="287.0" x2="1370" y2="287.0" stroke="#dce1e5" stroke-width="1"/>
+<text x="105" y="287.0" font-size="16" fill="#253440" font-weight="normal" text-anchor="end" dominant-baseline="central">60%</text>
+<line x1="125" y1="221.0" x2="1370" y2="221.0" stroke="#dce1e5" stroke-width="1"/>
+<text x="105" y="221.0" font-size="16" fill="#253440" font-weight="normal" text-anchor="end" dominant-baseline="central">80%</text>
+<line x1="125" y1="155.0" x2="1370" y2="155.0" stroke="#dce1e5" stroke-width="1"/>
+<text x="105" y="155.0" font-size="16" fill="#253440" font-weight="normal" text-anchor="end" dominant-baseline="central">100%</text>
+<rect x="810" y="105" width="20" height="20" fill="#4175a4"/>
+<text x="840" y="115" font-size="17" fill="#253440" font-weight="normal" text-anchor="start" dominant-baseline="central">Recall@1</text>
+<rect x="980" y="105" width="20" height="20" fill="#267553"/>
+<text x="1010" y="115" font-size="17" fill="#253440" font-weight="normal" text-anchor="start" dominant-baseline="central">Recall@5</text>
+<rect x="1150" y="105" width="20" height="20" fill="#a96020"/>
+<text x="1180" y="115" font-size="17" fill="#253440" font-weight="normal" text-anchor="start" dominant-baseline="central">Recall@10</text>
+<rect x="133.0" y="463.0" width="22" height="22.0" fill="#4175a4"/>
+<text x="144.0" y="453.0" font-size="14" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">1</text>
+<rect x="159.0" y="375.0" width="22" height="110.0" fill="#267553"/>
+<text x="170.0" y="365.0" font-size="14" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">5</text>
+<rect x="185.0" y="353.0" width="22" height="132.0" fill="#a96020"/>
+<text x="196.0" y="343.0" font-size="14" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">6</text>
+<text x="170.0" y="510" font-size="15" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">Baseline</text>
+<rect x="275.5" y="221.0" width="22" height="264.0" fill="#4175a4"/>
+<text x="286.5" y="211.0" font-size="14" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">12</text>
+<rect x="301.5" y="199.0" width="22" height="286.0" fill="#267553"/>
+<text x="312.5" y="189.0" font-size="14" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">13</text>
+<rect x="327.5" y="199.0" width="22" height="286.0" fill="#a96020"/>
+<text x="338.5" y="189.0" font-size="14" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">13</text>
+<text x="312.5" y="510" font-size="15" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">A</text>
+<rect x="418.0" y="199.0" width="22" height="286.0" fill="#4175a4"/>
+<text x="429.0" y="189.0" font-size="14" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">13</text>
+<rect x="444.0" y="155.0" width="22" height="330.0" fill="#267553"/>
+<text x="455.0" y="145.0" font-size="14" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">15</text>
+<rect x="470.0" y="155.0" width="22" height="330.0" fill="#a96020"/>
+<text x="481.0" y="145.0" font-size="14" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">15</text>
+<text x="455.0" y="510" font-size="15" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">AC</text>
+<rect x="560.5" y="463.0" width="22" height="22.0" fill="#4175a4"/>
+<text x="571.5" y="453.0" font-size="14" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">1</text>
+<rect x="586.5" y="375.0" width="22" height="110.0" fill="#267553"/>
+<text x="597.5" y="365.0" font-size="14" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">5</text>
+<rect x="612.5" y="353.0" width="22" height="132.0" fill="#a96020"/>
+<text x="623.5" y="343.0" font-size="14" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">6</text>
+<text x="597.5" y="510" font-size="15" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">D</text>
+<rect x="703.0" y="353.0" width="22" height="132.0" fill="#4175a4"/>
+<text x="714.0" y="343.0" font-size="14" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">6</text>
+<rect x="729.0" y="221.0" width="22" height="264.0" fill="#267553"/>
+<text x="740.0" y="211.0" font-size="14" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">12</text>
+<rect x="755.0" y="199.0" width="22" height="286.0" fill="#a96020"/>
+<text x="766.0" y="189.0" font-size="14" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">13</text>
+<text x="740.0" y="510" font-size="15" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">E</text>
+<rect x="845.5" y="353.0" width="22" height="132.0" fill="#4175a4"/>
+<text x="856.5" y="343.0" font-size="14" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">6</text>
+<rect x="871.5" y="221.0" width="22" height="264.0" fill="#267553"/>
+<text x="882.5" y="211.0" font-size="14" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">12</text>
+<rect x="897.5" y="199.0" width="22" height="286.0" fill="#a96020"/>
+<text x="908.5" y="189.0" font-size="14" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">13</text>
+<text x="882.5" y="510" font-size="15" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">DE</text>
+<rect x="988.0" y="199.0" width="22" height="286.0" fill="#4175a4"/>
+<text x="999.0" y="189.0" font-size="14" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">13</text>
+<rect x="1014.0" y="155.0" width="22" height="330.0" fill="#267553"/>
+<text x="1025.0" y="145.0" font-size="14" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">15</text>
+<rect x="1040.0" y="155.0" width="22" height="330.0" fill="#a96020"/>
+<text x="1051.0" y="145.0" font-size="14" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">15</text>
+<text x="1025.0" y="510" font-size="15" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">ACD</text>
+<rect x="1130.5" y="155.0" width="22" height="330.0" fill="#4175a4"/>
+<text x="1141.5" y="145.0" font-size="14" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">15</text>
+<rect x="1156.5" y="155.0" width="22" height="330.0" fill="#267553"/>
+<text x="1167.5" y="145.0" font-size="14" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">15</text>
+<rect x="1182.5" y="155.0" width="22" height="330.0" fill="#a96020"/>
+<text x="1193.5" y="145.0" font-size="14" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">15</text>
+<text x="1167.5" y="510" font-size="15" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">ACE</text>
+<rect x="1273.0" y="155.0" width="22" height="330.0" fill="#4175a4"/>
+<text x="1284.0" y="145.0" font-size="14" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">15</text>
+<rect x="1299.0" y="155.0" width="22" height="330.0" fill="#267553"/>
+<text x="1310.0" y="145.0" font-size="14" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">15</text>
+<rect x="1325.0" y="155.0" width="22" height="330.0" fill="#a96020"/>
+<text x="1336.0" y="145.0" font-size="14" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">15</text>
+<text x="1310.0" y="510" font-size="15" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">ACDE</text>
+<text x="60" y="560" font-size="17" fill="#253440" font-weight="normal" text-anchor="start" dominant-baseline="central">Bar labels count retrieved references. Full metrics cover all three shared-query retrievers.</text>
+</g></svg>

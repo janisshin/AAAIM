@@ -1,0 +1,4 @@
+_cache/
+__pycache__/
+.pytest_cache/
+_plot_libs/

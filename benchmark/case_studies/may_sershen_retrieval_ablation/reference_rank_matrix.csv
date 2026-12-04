@@ -1,0 +1,16 @@
+reaction_id,reaction_name,equation,expected_kegg_id,original_rrf_top10_hit,bm25_Baseline_rank,bm25_A_rank,bm25_B_rank,bm25_C_rank,bm25_AB_rank,bm25_AC_rank,bm25_BC_rank,bm25_ABC_rank,biencoder_Baseline_rank,biencoder_A_rank,biencoder_B_rank,biencoder_C_rank,biencoder_AB_rank,biencoder_AC_rank,biencoder_BC_rank,biencoder_ABC_rank,rrf_Baseline_rank,rrf_A_rank,rrf_B_rank,rrf_C_rank,rrf_AB_rank,rrf_AC_rank,rrf_BC_rank,rrf_ABC_rank
+v1,,OA + ACCOA <=> CIT + COA,R00351,True,7,1,1,1,1,1,1,1,7,2,5,23,2,2,13,2,2,1,2,2,1,1,2,1
+v2,,CIT <=> ICIT,R01324,True,1342,6,1,3,1,2,1,1,4,1,2,4,1,1,1,1,8,1,1,1,1,1,1,1
+v3,,ICIT <=> AKG,R00267,False,9146,568,1,1,2,4,1,1,849,2,1411,893,3,2,1478,6,404,30,1,2,2,2,2,2
+v4,,ICIT <=> AKG,R00267,False,9146,568,1,1,2,4,1,1,849,2,1411,601,3,2,1301,6,404,30,1,1,2,2,2,2
+v5,,AKG <=> SUCCSAL,R00272,False,1732,2,1,1,1,1,1,1,205,1,212,193,1,1,220,1,410,1,1,4,1,1,5,1
+v6,,SUCCSAL <=> SUCC,R00713,False,10254,2,13,2,8,1,1,1,36,1,194,123,1,1,395,1,71,1,27,4,2,1,2,1
+v7,,SUCC + FAD <=> FUM + FADH2,R00408,False,36,9,1,44,1,12,9,4,4,1,4,5,1,1,4,1,14,1,2,15,1,1,4,1
+v8,,FUM <=> MAL,R01082,True,3670,2,1,1,1,1,1,1,2,1,3,2,1,1,3,1,4,1,1,1,1,1,1,1
+v9,,MAL + NAD <=> OA + NADH,R00342,True,98,3,2,2,2,2,2,2,1,1,1,1,1,1,1,1,5,1,1,1,1,1,1,1
+v10,,ICIT <=> GLX + SUCC,R00479,False,9839,3,3,1,1,1,1,1,4937,1,3867,2409,1,1,3383,1,588,1,8,5,1,1,2,1
+v11,,ICIT <=> GLX + SUCC,R00479,False,9839,3,3,1,1,1,1,1,4937,1,3867,3099,1,1,3773,1,588,1,8,4,1,1,2,1
+v12,,GLX + ACCOA <=> MAL + COA,R00472,False,474,1,1,1,1,1,1,1,22,1,7,35,1,2,17,1,50,1,1,3,1,1,1,1
+v13,,GLX + NADH <=> GLY + NAD,R00365,False,170,7,7,6,6,6,6,6,6,1,4,8,1,1,7,1,25,1,1,1,1,1,1,1
+v16,,NADH + 0.5 O2 => NAD,R10517,True,55,17,8,10,8,11,6,7,1,1,1,1,6,2,1,4,4,2,2,2,2,1,1,2
+v19,,ADP + PI_ + 4 H => ATP,R00086,True,4,3,10,1,8,1,1,2,2,10,9,29,32,17,17,53,1,1,4,3,8,1,2,7

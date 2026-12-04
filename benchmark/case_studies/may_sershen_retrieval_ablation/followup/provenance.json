@@ -1,0 +1,132 @@
+{
+  "head": "ae8ccc3672d3d0efaba253c17797d91e60b5c01b",
+  "parent_manifest_verified_files": 33,
+  "parent_manifest_sha256": "53b1793e881710c49ee14a7a44c82b0f2e4280d1ee479495df9cfceb3f551264",
+  "parent_assets": [
+    {
+      "path": "benchmark/dist/aaaim-phase3b-selected-epoch1-inference.zip",
+      "sha256": "3412a3fa546347d8209ab62ca7ef55fb490e148b5f90c25cf33616328a0d0f53",
+      "bytes": 111163286
+    },
+    {
+      "path": "data/kegg/kegg_reaction_features.lzma",
+      "sha256": "00acb4de1bbfb1ddae0298a09d218f93eb22241844179439ff34a2912fba046c",
+      "bytes": 869916
+    },
+    {
+      "path": "data/chebi/chebi2label.lzma",
+      "sha256": "e02021b71a0a4b58aedc22c1432a412e1d0f2e44deb82a791b7115d4eed9c4d0",
+      "bytes": 1931868
+    },
+    {
+      "path": "data/kegg/chebi_to_kegg_map.lzma",
+      "sha256": "5fad31bca2b45cdb6017836ac8c313d35f3d83e36db177a7b0b2b9ad2cb4528f",
+      "bytes": 56892
+    },
+    {
+      "path": "benchmark/case_studies/may_sershen_retrieval_ablation/inputs/final_grounded_reactions.csv",
+      "sha256": "477b15b6394a7c9f2c62215a097dd1cb794c48b6a5afc6542abfccb531b95b2f",
+      "bytes": 8646
+    },
+    {
+      "path": "benchmark/case_studies/may_sershen_retrieval_ablation/inputs/final_grounded_reaction_evidence.jsonl",
+      "sha256": "f39f587d3814848ae784b801502d6198e059727bfd624b1aa8f6ea4cc795773e",
+      "bytes": 566904
+    },
+    {
+      "path": "benchmark/case_studies/may_sershen_retrieval_ablation/inputs/final_species.csv",
+      "sha256": "5162a13931b6275b83d34d435a390585d248bf8a0417e916cc6bdacf02400309",
+      "bytes": 9669
+    },
+    {
+      "path": "benchmark/case_studies/may_sershen_retrieval_ablation/inputs/MaySershenTBME2016.xml",
+      "sha256": "af6d605c2c4e03a67b3257fdb35a466e1439414ec6b0478233a7bb5826e3b242",
+      "bytes": 2112214
+    },
+    {
+      "path": "benchmark/case_studies/may_sershen_retrieval_ablation/inputs/MaySershenTBME2016_final.md",
+      "sha256": "e39113f20f0ec848d9f3038616446550e969d2ecee1d2f46034f4e33141c463b",
+      "bytes": 11985
+    },
+    {
+      "path": "benchmark/case_studies/may_sershen_retrieval_ablation/inputs/MaySershenTBME2016_reaction_assessment.xml",
+      "sha256": "75f0e189668d343e22b695977f7ecd3c0bb0aab317b93d61496024f5def3301a",
+      "bytes": 2112754
+    },
+    {
+      "path": "benchmark/case_studies/may_sershen_retrieval_ablation/run_experiment.py",
+      "sha256": "d83c00f83d0f4debbdc479b6c2c78b1f127e618bdc500d33c52015835922cc86",
+      "bytes": 23680
+    },
+    {
+      "path": "benchmark/case_studies/may_sershen_retrieval_ablation/historical_sources/retrieval.py",
+      "sha256": "0319d1a2d53dc06a31fe28b075a178e3e40870b41002be2bbe332b6c948d6fd1",
+      "bytes": 10416
+    },
+    {
+      "path": "benchmark/case_studies/may_sershen_retrieval_ablation/historical_sources/species_evidence.py",
+      "sha256": "f6140d7795bcc7540a1e33b8d8d285392a2004007dcea56602eb0adc69a2dd46",
+      "bytes": 6831
+    },
+    {
+      "path": "benchmark/scripts/phase3_retrieval.py",
+      "sha256": "bc0256d72329190784d49bc69989c18a7860635d3fe2720e51c69f5afee3ff16",
+      "bytes": 32836
+    },
+    {
+      "path": "benchmark/scripts/phase3b_release.py",
+      "sha256": "7c7c981103bf39aeede056c307ae36b64ed403d834cee463f638f877bfb7c28c",
+      "bytes": 52960
+    },
+    {
+      "path": "benchmark/scripts/phase3c_grounded.py",
+      "sha256": "5d4a24a41a1948514c249a23085c4f7e5ef477215d39084ccf90da610c15095d",
+      "bytes": 37011
+    }
+  ],
+  "parent_retrieval": {
+    "archive_sha256": "3412a3fa546347d8209ab62ca7ef55fb490e148b5f90c25cf33616328a0d0f53",
+    "bm25_b": 0.75,
+    "bm25_k1": 1.2,
+    "catalog_sha256": "00acb4de1bbfb1ddae0298a09d218f93eb22241844179439ff34a2912fba046c",
+    "component_depth": 100,
+    "device": "cpu",
+    "document_template": "phase3-retrieval-document-v1",
+    "dtype": "float32",
+    "encoder_manifest_sha256": "cad31482d31112d9ad403c00cb832209f9bf5d2556675dfd1bc6007b11d904b5",
+    "max_length": 256,
+    "method": "bm25-trained-epoch1-rrf-v1",
+    "normalization": "l2",
+    "pooling": "cls",
+    "query_template": "phase3-retrieval-query-v1",
+    "rrf_k": 60,
+    "tie_break": "KEGG identifier ascending",
+    "tokenizer": "biochemical-regex-v1",
+    "top_k": 10
+  },
+  "enzyme_names_sha256": "b6956844e5f0c5c1654f7c6457eb717836ddf82e2983e3bd903786c7f703b13c",
+  "queries_sha256": "edb46f4ddecbf0beb5e2c1d7834b972e4cc50f7dfba76b671c408a46dc8fee28",
+  "rankings_frozen_before_evaluation_sha256": "ecfc7585fe479dfbbc6409e7654c0edaa624f6c22c6134ff2e8c624bf079c889",
+  "encoder_ac_top10_exact": 22,
+  "encoder_ac_top100_exact": 21,
+  "encoder_ac_top100_differences": [
+    {
+      "reaction_id": "v1",
+      "changed_positions": [
+        31,
+        32
+      ]
+    }
+  ],
+  "document_embeddings_source": "digest-verified initial experiment cache",
+  "new_unique_queries": 34,
+  "bm25_setup_seconds": 0.5024783999979263,
+  "archived_retrieval_timing": "not measured comparably",
+  "python": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\aaaim\\Scripts\\python.exe",
+  "versions": {
+    "torch": "2.13.0",
+    "transformers": "5.16.1",
+    "numpy": "2.5.2",
+    "tokenizers": "0.23.1"
+  }
+}

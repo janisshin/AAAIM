@@ -1,0 +1,56 @@
+{
+  "Baseline": {
+    "n_truncated": 0,
+    "reaction_ids": [],
+    "maximum_tokens": 94
+  },
+  "A": {
+    "n_truncated": 0,
+    "reaction_ids": [],
+    "maximum_tokens": 188
+  },
+  "B": {
+    "n_truncated": 0,
+    "reaction_ids": [],
+    "maximum_tokens": 196
+  },
+  "C": {
+    "n_truncated": 0,
+    "reaction_ids": [],
+    "maximum_tokens": 120
+  },
+  "AB": {
+    "n_truncated": 5,
+    "reaction_ids": [
+      "v1",
+      "v14",
+      "v18",
+      "v7",
+      "v9"
+    ],
+    "maximum_tokens": 283
+  },
+  "AC": {
+    "n_truncated": 0,
+    "reaction_ids": [],
+    "maximum_tokens": 214
+  },
+  "BC": {
+    "n_truncated": 0,
+    "reaction_ids": [],
+    "maximum_tokens": 222
+  },
+  "ABC": {
+    "n_truncated": 7,
+    "reaction_ids": [
+      "v1",
+      "v12",
+      "v13",
+      "v14",
+      "v18",
+      "v7",
+      "v9"
+    ],
+    "maximum_tokens": 308
+  }
+}

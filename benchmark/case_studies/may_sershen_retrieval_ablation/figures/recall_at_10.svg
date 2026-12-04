@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="790" viewBox="0 0 1600 790" role="img">
+<title>May–Sershen: recall at 10</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<text x="70" y="48" font-size="30" fill="#253440" font-weight="bold" text-anchor="start" dominant-baseline="central">May–Sershen: reaction retrieval after query enrichment</text>
+<text x="70" y="90" font-size="20" fill="#54616b" font-weight="normal" text-anchor="start" dominant-baseline="central">15 reference-positive reaction rows · Values above bars are counts out of 15</text>
+<rect x="850" y="130" width="22" height="22" fill="#4477AA"/>
+<text x="882" y="141" font-size="18" fill="#253440" font-weight="normal" text-anchor="start" dominant-baseline="central">BM25</text>
+<rect x="1040" y="130" width="22" height="22" fill="#EE6677"/>
+<text x="1072" y="141" font-size="18" fill="#253440" font-weight="normal" text-anchor="start" dominant-baseline="central">Fine-tuned bi-encoder</text>
+<rect x="1370" y="130" width="22" height="22" fill="#228833"/>
+<text x="1402" y="141" font-size="18" fill="#253440" font-weight="normal" text-anchor="start" dominant-baseline="central">RRF</text>
+<text x="70" y="147" font-size="19" fill="#253440" font-weight="bold" text-anchor="start" dominant-baseline="central">Recall@10 (%)</text>
+<line x1="120" y1="620.0" x2="1530" y2="620.0" stroke="#dce1e5" stroke-width="1"/>
+<text x="100" y="620.0" font-size="18" fill="#54616b" font-weight="normal" text-anchor="end" dominant-baseline="central">0</text>
+<line x1="120" y1="538.0" x2="1530" y2="538.0" stroke="#dce1e5" stroke-width="1"/>
+<text x="100" y="538.0" font-size="18" fill="#54616b" font-weight="normal" text-anchor="end" dominant-baseline="central">20</text>
+<line x1="120" y1="456.0" x2="1530" y2="456.0" stroke="#dce1e5" stroke-width="1"/>
+<text x="100" y="456.0" font-size="18" fill="#54616b" font-weight="normal" text-anchor="end" dominant-baseline="central">40</text>
+<line x1="120" y1="374.0" x2="1530" y2="374.0" stroke="#dce1e5" stroke-width="1"/>
+<text x="100" y="374.0" font-size="18" fill="#54616b" font-weight="normal" text-anchor="end" dominant-baseline="central">60</text>
+<line x1="120" y1="292.0" x2="1530" y2="292.0" stroke="#dce1e5" stroke-width="1"/>
+<text x="100" y="292.0" font-size="18" fill="#54616b" font-weight="normal" text-anchor="end" dominant-baseline="central">80</text>
+<line x1="120" y1="210.0" x2="1530" y2="210.0" stroke="#dce1e5" stroke-width="1"/>
+<text x="100" y="210.0" font-size="18" fill="#54616b" font-weight="normal" text-anchor="end" dominant-baseline="central">100</text>
+<rect x="150" y="565.3333333333334" width="34" height="54.666666666666664" fill="#4477AA"/>
+<text x="167" y="547.3333333333334" font-size="18" fill="#253440" font-weight="bold" text-anchor="middle" dominant-baseline="central">2</text>
+<rect x="188" y="401.33333333333337" width="34" height="218.66666666666666" fill="#EE6677"/>
+<text x="205" y="383.33333333333337" font-size="18" fill="#253440" font-weight="bold" text-anchor="middle" dominant-baseline="central">8</text>
+<rect x="226" y="456.0" width="34" height="164.0" fill="#228833"/>
+<text x="243" y="438.0" font-size="18" fill="#253440" font-weight="bold" text-anchor="middle" dominant-baseline="central">6</text>
+<text x="205" y="650" font-size="20" fill="#253440" font-weight="bold" text-anchor="middle" dominant-baseline="central">Baseline</text>
+<rect x="325" y="292.0" width="34" height="328.0" fill="#4477AA"/>
+<text x="342" y="274.0" font-size="18" fill="#253440" font-weight="bold" text-anchor="middle" dominant-baseline="central">12</text>
+<rect x="363" y="210.0" width="34" height="410.0" fill="#EE6677"/>
+<text x="380" y="192.0" font-size="18" fill="#253440" font-weight="bold" text-anchor="middle" dominant-baseline="central">15</text>
+<rect x="401" y="264.66666666666663" width="34" height="355.33333333333337" fill="#228833"/>
+<text x="418" y="246.66666666666663" font-size="18" fill="#253440" font-weight="bold" text-anchor="middle" dominant-baseline="central">13</text>
+<text x="380" y="650" font-size="20" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">A</text>
+<rect x="500" y="237.33333333333331" width="34" height="382.6666666666667" fill="#4477AA"/>
+<text x="517" y="219.33333333333331" font-size="18" fill="#253440" font-weight="bold" text-anchor="middle" dominant-baseline="central">14</text>
+<rect x="538" y="374.0" width="34" height="246.0" fill="#EE6677"/>
+<text x="555" y="356.0" font-size="18" fill="#253440" font-weight="bold" text-anchor="middle" dominant-baseline="central">9</text>
+<rect x="576" y="237.33333333333331" width="34" height="382.6666666666667" fill="#228833"/>
+<text x="593" y="219.33333333333331" font-size="18" fill="#253440" font-weight="bold" text-anchor="middle" dominant-baseline="central">14</text>
+<text x="555" y="650" font-size="20" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">B</text>
+<rect x="675" y="237.33333333333331" width="34" height="382.6666666666667" fill="#4477AA"/>
+<text x="692" y="219.33333333333331" font-size="18" fill="#253440" font-weight="bold" text-anchor="middle" dominant-baseline="central">14</text>
+<rect x="713" y="456.0" width="34" height="164.0" fill="#EE6677"/>
+<text x="730" y="438.0" font-size="18" fill="#253440" font-weight="bold" text-anchor="middle" dominant-baseline="central">6</text>
+<rect x="751" y="237.33333333333331" width="34" height="382.6666666666667" fill="#228833"/>
+<text x="768" y="219.33333333333331" font-size="18" fill="#253440" font-weight="bold" text-anchor="middle" dominant-baseline="central">14</text>
+<text x="730" y="650" font-size="20" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">C</text>
+<rect x="850" y="210.0" width="34" height="410.0" fill="#4477AA"/>
+<text x="867" y="192.0" font-size="18" fill="#253440" font-weight="bold" text-anchor="middle" dominant-baseline="central">15</text>
+<rect x="888" y="237.33333333333331" width="34" height="382.6666666666667" fill="#EE6677"/>
+<text x="905" y="219.33333333333331" font-size="18" fill="#253440" font-weight="bold" text-anchor="middle" dominant-baseline="central">14</text>
+<rect x="926" y="210.0" width="34" height="410.0" fill="#228833"/>
+<text x="943" y="192.0" font-size="18" fill="#253440" font-weight="bold" text-anchor="middle" dominant-baseline="central">15</text>
+<text x="905" y="650" font-size="20" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">AB</text>
+<rect x="1025" y="264.66666666666663" width="34" height="355.33333333333337" fill="#4477AA"/>
+<text x="1042" y="246.66666666666663" font-size="18" fill="#253440" font-weight="bold" text-anchor="middle" dominant-baseline="central">13</text>
+<rect x="1063" y="237.33333333333331" width="34" height="382.6666666666667" fill="#EE6677"/>
+<text x="1080" y="219.33333333333331" font-size="18" fill="#253440" font-weight="bold" text-anchor="middle" dominant-baseline="central">14</text>
+<rect x="1101" y="210.0" width="34" height="410.0" fill="#228833"/>
+<text x="1118" y="192.0" font-size="18" fill="#253440" font-weight="bold" text-anchor="middle" dominant-baseline="central">15</text>
+<text x="1080" y="650" font-size="20" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">AC</text>
+<rect x="1200" y="210.0" width="34" height="410.0" fill="#4477AA"/>
+<text x="1217" y="192.0" font-size="18" fill="#253440" font-weight="bold" text-anchor="middle" dominant-baseline="central">15</text>
+<rect x="1238" y="456.0" width="34" height="164.0" fill="#EE6677"/>
+<text x="1255" y="438.0" font-size="18" fill="#253440" font-weight="bold" text-anchor="middle" dominant-baseline="central">6</text>
+<rect x="1276" y="210.0" width="34" height="410.0" fill="#228833"/>
+<text x="1293" y="192.0" font-size="18" fill="#253440" font-weight="bold" text-anchor="middle" dominant-baseline="central">15</text>
+<text x="1255" y="650" font-size="20" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">BC</text>
+<rect x="1375" y="210.0" width="34" height="410.0" fill="#4477AA"/>
+<text x="1392" y="192.0" font-size="18" fill="#253440" font-weight="bold" text-anchor="middle" dominant-baseline="central">15</text>
+<rect x="1413" y="237.33333333333331" width="34" height="382.6666666666667" fill="#EE6677"/>
+<text x="1430" y="219.33333333333331" font-size="18" fill="#253440" font-weight="bold" text-anchor="middle" dominant-baseline="central">14</text>
+<rect x="1451" y="210.0" width="34" height="410.0" fill="#228833"/>
+<text x="1468" y="192.0" font-size="18" fill="#253440" font-weight="bold" text-anchor="middle" dominant-baseline="central">15</text>
+<text x="1430" y="650" font-size="20" fill="#253440" font-weight="normal" text-anchor="middle" dominant-baseline="central">ABC</text>
+<text x="70" y="703" font-size="19" fill="#253440" font-weight="normal" text-anchor="start" dominant-baseline="central">A: canonical ChEBI names     B: mapped KEGG compound IDs     C: original reaction-local EC numbers</text>
+<text x="70" y="744" font-size="18" fill="#54616b" font-weight="normal" text-anchor="start" dominant-baseline="central">Frozen catalog, documents and encoder. No LLM selection. Exploratory single-model case study.</text>
+</g></svg>

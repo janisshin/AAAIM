@@ -1,0 +1,23 @@
+reaction_id,original_reaction_name,assessment_reaction_name,descriptive_id,original_reaction_annotation,assessment_reaction_annotation,original_enzyme_species_ids,original_modifier_ids,assessment_modifier_ids,original_enzyme_species_names,assessment_enzyme_species_names,original_enzyme_species_annotation,assessment_enzyme_species_annotation,sbml_ec,resolved_ec,resolution_status,derived_enzyme_name,name_sources,D_adds_text,E_adds_text
+v1,,,False,False,False,EC2p3p3p1,,EC2p3p3p1,,,False,False,2.3.3.1,2.3.3.1,active,citrate (Si)-synthase,https://enzyme.expasy.org/EC/2.3.3.1,False,True
+v2,,,False,False,False,EC4p2p1p3,,EC4p2p1p3,,,False,False,4.2.1.3,4.2.1.3,active,aconitate hydratase,https://enzyme.expasy.org/EC/4.2.1.3,False,True
+v3,,,False,False,False,EC1p1p1p42_1,,EC1p1p1p42_1,,,False,False,1.1.1.42,1.1.1.42,active,isocitrate dehydrogenase (NADP(+)),https://enzyme.expasy.org/EC/1.1.1.42,False,True
+v4,,,False,False,False,EC1p1p1p42_2,,EC1p1p1p42_2,,,False,False,1.1.1.42,1.1.1.42,active,isocitrate dehydrogenase (NADP(+)),https://enzyme.expasy.org/EC/1.1.1.42,False,True
+v5,,,False,False,False,EC4p1p1p71,,EC4p1p1p71,,,False,False,4.1.1.71,4.1.1.71,active,2-oxoglutarate decarboxylase,https://enzyme.expasy.org/EC/4.1.1.71,False,True
+v6,,,False,False,False,EC1p2p1p16,,EC1p2p1p16,,,False,False,1.2.1.16,1.2.1.16,active,succinate-semialdehyde dehydrogenase [NAD(P)(+)],https://enzyme.expasy.org/EC/1.2.1.16,False,True
+v7,,,False,False,False,EC1p3p99p1,,EC1p3p99p1,,,False,False,1.3.99.1,,deleted,,https://enzyme.expasy.org/EC/1.3.99.1,False,False
+v8,,,False,False,False,EC4p2p1p2,,EC4p2p1p2,,,False,False,4.2.1.2,4.2.1.2,active,fumarate hydratase,https://enzyme.expasy.org/EC/4.2.1.2,False,True
+v9,,,False,False,False,EC1p1p1p37,,EC1p1p1p37,,,False,False,1.1.1.37,1.1.1.37,active,"(S)-malate dehydrogenase (NAD(+), oxaloacetate-forming)",https://enzyme.expasy.org/EC/1.1.1.37,False,True
+v10,,,False,False,False,EC4p1p3p1_1,,EC4p1p3p1_1,,,False,False,4.1.3.1,4.1.3.1,active,isocitrate lyase,https://enzyme.expasy.org/EC/4.1.3.1,False,True
+v11,,,False,False,False,EC4p1p3p1_2,,EC4p1p3p1_2,,,False,False,4.1.3.1,4.1.3.1,active,isocitrate lyase,https://enzyme.expasy.org/EC/4.1.3.1,False,True
+v12,,,False,False,False,EC2p3p3p9,,EC2p3p3p9,,,False,False,2.3.3.9,2.3.3.9,active,malate synthase,https://enzyme.expasy.org/EC/2.3.3.9,False,True
+v13,,,False,False,False,EC1p4p1p10,,EC1p4p1p10,,,False,False,1.4.1.10,1.4.1.10,active,glycine dehydrogenase,https://enzyme.expasy.org/EC/1.4.1.10,False,True
+v14,,,False,False,False,EC1p6p5p3etc,,EC1p6p5p3etc,,,False,False,1.6.5.3,7.1.1.2,transferred,NADH:ubiquinone reductase (H(+)-translocating),https://enzyme.expasy.org/EC/1.6.5.3 | https://enzyme.expasy.org/EC/7.1.1.2,False,True
+v15,,,False,False,False,EC1p6p5p3etc,,EC1p6p5p3etc,,,False,False,1.6.5.3,7.1.1.2,transferred,NADH:ubiquinone reductase (H(+)-translocating),https://enzyme.expasy.org/EC/1.6.5.3 | https://enzyme.expasy.org/EC/7.1.1.2,False,True
+v16,,,False,False,False,EC1p6p5p3etc_2,,EC1p6p5p3etc_2,,,False,False,1.6.5.3,7.1.1.2,transferred,NADH:ubiquinone reductase (H(+)-translocating),https://enzyme.expasy.org/EC/1.6.5.3 | https://enzyme.expasy.org/EC/7.1.1.2,False,True
+v17,,,False,False,False,EC1p6p5p3etc_2,,EC1p6p5p3etc_2,,,False,False,1.6.5.3,7.1.1.2,transferred,NADH:ubiquinone reductase (H(+)-translocating),https://enzyme.expasy.org/EC/1.6.5.3 | https://enzyme.expasy.org/EC/7.1.1.2,False,True
+v18,,,False,False,False,EC1p3p99p1,,EC1p3p99p1,,,False,False,1.3.99.1,,deleted,,https://enzyme.expasy.org/EC/1.3.99.1,False,False
+v19,,,False,False,False,EC3p6p3p14etc,,EC3p6p3p14etc,,,False,False,3.6.3.14,7.1.2.2,transferred,H(+)-transporting two-sector ATPase,https://enzyme.expasy.org/EC/3.6.3.14 | https://enzyme.expasy.org/EC/7.1.2.2,False,True
+v20,,,False,False,False,EC3p6p3p14etc,,EC3p6p3p14etc,,,False,False,3.6.3.14,7.1.2.2,transferred,H(+)-transporting two-sector ATPase,https://enzyme.expasy.org/EC/3.6.3.14 | https://enzyme.expasy.org/EC/7.1.2.2,False,True
+v21,,,False,False,False,,,,,,False,False,,,no_local_ec,,,False,False
+v22,,,False,False,False,,,,,,False,False,,,no_local_ec,,,False,False
