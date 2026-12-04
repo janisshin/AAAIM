@@ -1,0 +1,16 @@
+{
+  "candidate_freeze_sha256": "fd8e5a59dcf057961f7159c3e6d1486dab44abfc631ed12d284ed610478b6371",
+  "fusion_sha256": "fff0f5513a790482888c59ad69ae3d227ff19b8552871a8cf9297527f051a016",
+  "fused_prefix_path": "_rankings/fused_top100.npz",
+  "historical_may_candidate_sha256": "acb52f559279c65ab4b43cf73199b50545d02cbd1566fb9392eed93f4c2b09bd",
+  "historical_validation_rankings_sha256": {
+    "benchmark/phase3/retrieval_baselines/rankings_bm25.jsonl": "f0b700248e388bd75fb7bca9c05a46ecbb6b5802861a8631eadb944e0b1572f0",
+    "benchmark/phase3/phase3b_full/rankings_epoch_1.jsonl": "660c7ff55d787928050ba963cf4236788de21f661a523a5ebc1c47abbfc2f304",
+    "benchmark/phase3/phase3b_fusion/rankings_bm25_trained_epoch1_rrf.jsonl.xz": "9601149e0297831ebfbfb4fde24b725a9b00287cf1b4d74270bf2921be138b31"
+  },
+  "rrf_k": 60,
+  "component_depth": 100,
+  "full_order_tail": "ascending catalog ID for zero-score ties",
+  "historical_dense_mrr_depth": 100,
+  "matched_dense_and_fused_mrr_depth": 12312
+}

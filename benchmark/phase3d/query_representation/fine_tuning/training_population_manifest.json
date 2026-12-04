@@ -1,0 +1,205 @@
+{
+  "assigned": 3497,
+  "usable": 3466,
+  "clusters": [
+    "CLU_BIOMD0000000013",
+    "CLU_BIOMD0000000015",
+    "CLU_BIOMD0000000018",
+    "CLU_BIOMD0000000051",
+    "CLU_BIOMD0000000067",
+    "CLU_BIOMD0000000070",
+    "CLU_BIOMD0000000108",
+    "CLU_BIOMD0000000172",
+    "CLU_BIOMD0000000206",
+    "CLU_BIOMD0000000212",
+    "CLU_BIOMD0000000232",
+    "CLU_BIOMD0000000268",
+    "CLU_BIOMD0000000281",
+    "CLU_BIOMD0000000471",
+    "CLU_BIOMD0000000590",
+    "CLU_BIOMD0000000627",
+    "CLU_BIOMD0000000633",
+    "CLU_BIOMD0000000691",
+    "CLU_BIOMD0000001062",
+    "CLU_BIOMD0000001091",
+    "CLU_BIOMD0000001093"
+  ],
+  "cluster_assigned_counts": {
+    "CLU_BIOMD0000000013": 17,
+    "CLU_BIOMD0000000015": 27,
+    "CLU_BIOMD0000000018": 23,
+    "CLU_BIOMD0000000051": 17,
+    "CLU_BIOMD0000000067": 2,
+    "CLU_BIOMD0000000070": 24,
+    "CLU_BIOMD0000000108": 1,
+    "CLU_BIOMD0000000172": 58,
+    "CLU_BIOMD0000000206": 6,
+    "CLU_BIOMD0000000212": 15,
+    "CLU_BIOMD0000000232": 9,
+    "CLU_BIOMD0000000268": 63,
+    "CLU_BIOMD0000000281": 14,
+    "CLU_BIOMD0000000471": 606,
+    "CLU_BIOMD0000000590": 8,
+    "CLU_BIOMD0000000627": 32,
+    "CLU_BIOMD0000000633": 27,
+    "CLU_BIOMD0000000691": 6,
+    "CLU_BIOMD0000001062": 793,
+    "CLU_BIOMD0000001091": 1047,
+    "CLU_BIOMD0000001093": 702
+  },
+  "cluster_usable_counts": {
+    "CLU_BIOMD0000000013": 17,
+    "CLU_BIOMD0000000015": 27,
+    "CLU_BIOMD0000000018": 23,
+    "CLU_BIOMD0000000051": 17,
+    "CLU_BIOMD0000000067": 2,
+    "CLU_BIOMD0000000070": 24,
+    "CLU_BIOMD0000000108": 1,
+    "CLU_BIOMD0000000172": 58,
+    "CLU_BIOMD0000000206": 6,
+    "CLU_BIOMD0000000212": 15,
+    "CLU_BIOMD0000000232": 9,
+    "CLU_BIOMD0000000268": 63,
+    "CLU_BIOMD0000000281": 14,
+    "CLU_BIOMD0000000471": 606,
+    "CLU_BIOMD0000000590": 8,
+    "CLU_BIOMD0000000627": 32,
+    "CLU_BIOMD0000000633": 27,
+    "CLU_BIOMD0000000691": 6,
+    "CLU_BIOMD0000001062": 791,
+    "CLU_BIOMD0000001091": 1019,
+    "CLU_BIOMD0000001093": 701
+  },
+  "excluded_no_catalog_positive": [
+    [
+      "BIOMD0000001062",
+      "R_MCPST"
+    ],
+    [
+      "BIOMD0000001062",
+      "R_URFGTT"
+    ],
+    [
+      "BIOMD0000001091",
+      "R_CYSTLr"
+    ],
+    [
+      "BIOMD0000001091",
+      "R_CYTDK3"
+    ],
+    [
+      "BIOMD0000001091",
+      "R_DHDPS"
+    ],
+    [
+      "BIOMD0000001091",
+      "R_IPDPS"
+    ],
+    [
+      "BIOMD0000001091",
+      "R_MCPSTr"
+    ],
+    [
+      "BIOMD0000001091",
+      "R_R00241"
+    ],
+    [
+      "BIOMD0000001091",
+      "R_R00516"
+    ],
+    [
+      "BIOMD0000001091",
+      "R_R00967"
+    ],
+    [
+      "BIOMD0000001091",
+      "R_R01548"
+    ],
+    [
+      "BIOMD0000001091",
+      "R_R01549"
+    ],
+    [
+      "BIOMD0000001091",
+      "R_R01880"
+    ],
+    [
+      "BIOMD0000001091",
+      "R_R02091"
+    ],
+    [
+      "BIOMD0000001091",
+      "R_R02096"
+    ],
+    [
+      "BIOMD0000001091",
+      "R_R02097"
+    ],
+    [
+      "BIOMD0000001091",
+      "R_R02327"
+    ],
+    [
+      "BIOMD0000001091",
+      "R_R02332"
+    ],
+    [
+      "BIOMD0000001091",
+      "R_R02371"
+    ],
+    [
+      "BIOMD0000001091",
+      "R_R02372"
+    ],
+    [
+      "BIOMD0000001091",
+      "R_R04936"
+    ],
+    [
+      "BIOMD0000001091",
+      "R_R05562"
+    ],
+    [
+      "BIOMD0000001091",
+      "R_R05614"
+    ],
+    [
+      "BIOMD0000001091",
+      "R_R06146"
+    ],
+    [
+      "BIOMD0000001091",
+      "R_R06843"
+    ],
+    [
+      "BIOMD0000001091",
+      "R_R06858"
+    ],
+    [
+      "BIOMD0000001091",
+      "R_R07180"
+    ],
+    [
+      "BIOMD0000001091",
+      "R_R07219"
+    ],
+    [
+      "BIOMD0000001091",
+      "R_URFGTT"
+    ],
+    [
+      "BIOMD0000001091",
+      "R_URIK3"
+    ],
+    [
+      "BIOMD0000001093",
+      "R_DCTPD2"
+    ]
+  ],
+  "split_manifest_portable_sha256": "7df9566693ea1f2c170fe9d442fde47d8927ee6668a9d5c1c2e762d52cf55a4b",
+  "ordered_keys_sha256": "3e0415613f78e6b67c5302a6519dd082e5c8aff8c01c3f8311c376d24a155b16",
+  "ordered_example_sha256_by_arm": {
+    "Q1": "e9324a65832281611092b2e45edecaaa68a889e983dc9533b1f1002f347c7849",
+    "Q2": "2bdc02ac99f3ecde9b7482651cd34c32e8305d0bbc28d15dce8030039d588fb9"
+  }
+}

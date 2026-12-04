@@ -1,0 +1,63 @@
+{
+  "historical_hyperparameters": {
+    "model_name": "BAAI/bge-small-en-v1.5",
+    "model_revision": "5e62ea33e012fda8c02802b906664c915ebd1bb1",
+    "query_template": "phase3-retrieval-query-v1",
+    "document_template": "phase3-retrieval-document-v1",
+    "max_length": 256,
+    "physical_batch_size": 4,
+    "gradient_accumulation_steps": 2,
+    "learning_rate": 2e-05,
+    "warmup_steps": 131,
+    "max_optimizer_steps": 1302,
+    "epochs": 3,
+    "temperature": 0.02,
+    "max_grad_norm": 1.0,
+    "seed": 20260909,
+    "bm25_hard_negatives": 2,
+    "random_negatives": 1,
+    "mixed_precision": true
+  },
+  "arm_query_templates": [
+    "Q1",
+    "Q2"
+  ],
+  "initialization": {
+    "model": "BAAI/bge-small-en-v1.5",
+    "revision": "5e62ea33e012fda8c02802b906664c915ebd1bb1",
+    "local_directory": "benchmark/phase3/phase3b_smoke/_model_cache/models--BAAI--bge-small-en-v1.5/snapshots/5e62ea33e012fda8c02802b906664c915ebd1bb1",
+    "files": {
+      "config.json": "094f8e891b932f2000c92cfc663bac4c62069f5d8af5b5278c4306aef3084750",
+      "model.safetensors": "3c9f31665447c8911517620762200d2245a2518d6e7208acc78cd9db317e21ad",
+      "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+      "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+      "tokenizer_config.json": "9261e7d79b44c8195c1cada2b453e55b00aeb81e907a6664974b4d7776172ab3",
+      "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+    },
+    "full_run_cache_matches": true,
+    "verification": "Verified all previously cached file bytes against the duplicate local snapshot; no model instantiated."
+  },
+  "optimizer_updates_per_epoch": [
+    434,
+    434,
+    434
+  ],
+  "total_optimizer_groups": 1302,
+  "order_sha256": "0798c1d4a2c7aa30b45180a5789585753df816a4b9548aee2af8b38ca3188dfe",
+  "selection_hierarchy": [
+    "p1_fused_cluster_macro_recall_at_10",
+    "fewest_p1_fused_top10_losses_vs_epoch_0",
+    "p1_fused_reaction_micro_recall_at_10",
+    "dense_mrr",
+    "earlier_epoch"
+  ],
+  "selection_scope": "969 frozen validation reactions",
+  "epoch_zero_eligible": true,
+  "training_protocol_sha256": "c5be0990e92b37a12182f9d5917f0bf8116ac36fc1a69c2581926039ad9bcef6",
+  "query_archive_sha256": "d70072e5bf072e175b74058c07ae4576e00cff00227f9f27480f4d81a63deb99",
+  "evaluation_device": "cuda",
+  "evaluation_precision": "float32, TF32 off",
+  "evaluation_batch": 64,
+  "no_internal_split": true,
+  "no_held_out_payload_access": true
+}

@@ -1,0 +1,22 @@
+{
+  "base_commit": "6f7e453ba1e71cefcf92948fb1f3341901b5a820",
+  "roadmap_commit": "1a270c7a3e4c79555786d87970231633bca3cf2e",
+  "training_config_sha256": "745d56b105120684e2130633f714c82ab5d591077c51ff1cf86f1f5ab9c77023",
+  "historical_training_script_sha256": "d910fe0424df992dee23edbc8ad5c67a1480362184c2b18e24aa1105678f8060",
+  "training_population_manifest_sha256": "b7a9739bd06bb6f5008f5dd4e1fda0f53f3908a34c78581db858477e0554d831",
+  "negative_sampling_verification_sha256": "4a76d226841136ff21258eeaa56e00f9edf6e73b95697209d41589954b7d6b5b",
+  "candidate_freeze_sha256": "fd8e5a59dcf057961f7159c3e6d1486dab44abfc631ed12d284ed610478b6371",
+  "fusion_freeze_sha256": "909d96eadbe0de026791005f52db0eaf4506456f42c98855a6f22e0604321680",
+  "validation_n": 969,
+  "catalog_positive_validation_n": 959,
+  "may_positives": 15,
+  "may_no_match": 7,
+  "held_out_payload_decoded": false,
+  "validation_labels_read_after_candidate_freeze": true,
+  "bootstrap_unit": "frozen validation cluster",
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 37,
+  "live_llm_calls": 0,
+  "evaluation_seconds": 10.971988600002078,
+  "evaluation_peak_cpu_working_set_bytes": 1651712000
+}

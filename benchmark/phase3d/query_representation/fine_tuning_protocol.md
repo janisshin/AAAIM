@@ -1,5 +1,10 @@
 # Proposed Phase 3D.7c training protocol
 
+**Superseded for execution.** The user subsequently chose the original
+3,497-reaction training and 969-reaction validation partitions.
+See the [frozen execution protocol](fine_tuning/training_protocol.md).
+The preliminary split proposal below is retained for traceability.
+
 Revised after the [split and checkpoint audit](training_split_audit/README.md).
 The original Phase 3D.7b protocol is preserved at commit `9543c3e`, and its
 original 732-row development assignment remains in

@@ -1,0 +1,100 @@
+{
+  "hierarchy": [
+    "p1_fused_cluster_macro_recall_at_10",
+    "fewest_p1_fused_top10_losses_vs_epoch_0",
+    "p1_fused_reaction_micro_recall_at_10",
+    "dense_mrr",
+    "earlier_epoch"
+  ],
+  "selection": {
+    "Q1": {
+      "selected": {
+        "configuration": "Q1_epoch1",
+        "epoch": 1,
+        "cluster_macro": 0.8398487944607423,
+        "lost_vs_epoch0": 4,
+        "reaction_micro": 0.9793601651186791,
+        "dense_mrr": 0.8925236490689552
+      },
+      "epochs": [
+        {
+          "configuration": "Q1_epoch0",
+          "epoch": 0,
+          "cluster_macro": 0.7804101546751286,
+          "lost_vs_epoch0": 0,
+          "reaction_micro": 0.9411764705882353,
+          "dense_mrr": 0.1207944657361482
+        },
+        {
+          "configuration": "Q1_epoch1",
+          "epoch": 1,
+          "cluster_macro": 0.8398487944607423,
+          "lost_vs_epoch0": 4,
+          "reaction_micro": 0.9793601651186791,
+          "dense_mrr": 0.8925236490689552
+        },
+        {
+          "configuration": "Q1_epoch2",
+          "epoch": 2,
+          "cluster_macro": 0.8003188799308277,
+          "lost_vs_epoch0": 4,
+          "reaction_micro": 0.977296181630547,
+          "dense_mrr": 0.8939425565655817
+        },
+        {
+          "configuration": "Q1_epoch3",
+          "epoch": 3,
+          "cluster_macro": 0.8003188799308277,
+          "lost_vs_epoch0": 4,
+          "reaction_micro": 0.977296181630547,
+          "dense_mrr": 0.8871440544590575
+        }
+      ]
+    },
+    "Q2": {
+      "selected": {
+        "configuration": "Q2_epoch2",
+        "epoch": 2,
+        "cluster_macro": 0.8638872559992037,
+        "lost_vs_epoch0": 1,
+        "reaction_micro": 0.9814241486068112,
+        "dense_mrr": 0.8906086306605634
+      },
+      "epochs": [
+        {
+          "configuration": "Q2_epoch0",
+          "epoch": 0,
+          "cluster_macro": 0.7791382784032524,
+          "lost_vs_epoch0": 0,
+          "reaction_micro": 0.9473684210526315,
+          "dense_mrr": 0.11857193692309789
+        },
+        {
+          "configuration": "Q2_epoch1",
+          "epoch": 1,
+          "cluster_macro": 0.8220217030954647,
+          "lost_vs_epoch0": 4,
+          "reaction_micro": 0.978328173374613,
+          "dense_mrr": 0.8806075160879785
+        },
+        {
+          "configuration": "Q2_epoch2",
+          "epoch": 2,
+          "cluster_macro": 0.8638872559992037,
+          "lost_vs_epoch0": 1,
+          "reaction_micro": 0.9814241486068112,
+          "dense_mrr": 0.8906086306605634
+        },
+        {
+          "configuration": "Q2_epoch3",
+          "epoch": 3,
+          "cluster_macro": 0.8626199936937554,
+          "lost_vs_epoch0": 3,
+          "reaction_micro": 0.9793601651186791,
+          "dense_mrr": 0.8871911443360418
+        }
+      ]
+    }
+  },
+  "data_scope": "969 frozen validation reactions"
+}

@@ -1,0 +1,13 @@
+{
+  "count": 10398,
+  "by_source": {
+    "bm25": 6932,
+    "random": 3466
+  },
+  "historical_example_sha256": "142c9f0d404531cf2a8c59ddfabdc80a2858dddd4656a1becc1fb5c0ff292a05",
+  "verified_training_pairs_sha256": "ba57445fc9a393c55f6980a7e2b1f12daad6f8195093b36c501164dc1e17add7",
+  "accepted_positives_preserved": true,
+  "pairwise_positive_and_EC_KO_overlap_rechecked": true,
+  "validation_used_for_mining": false,
+  "regenerated": false
+}
