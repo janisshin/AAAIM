@@ -1,0 +1,61 @@
+﻿# Cook–Antotate evaluation case study
+
+Phases 0 and 1 are complete. No retrieval, selection or model inference has
+run. **No selection model is approved**, including free/local models. The
+current [roadmap](roadmap.md) implements the user's Prompt 2 amendment with
+separate retrieval, candidate-freeze and selection-approval checkpoints.
+
+Correct input roles:
+
+- `pcbi.1014227.s001.txt`: sole source of model-specific prediction information.
+- `pcbi.1014227.s004.txt`: primary annotated evaluation reference only.
+- `pcbi.1014227.s005.sbml`: secondary annotated evaluation reference only.
+
+All originals remain untracked and unchanged in the primary checkout at
+`benchmark/case_studies/cook_antotate/`. S005 was incorrectly called the
+annotation input in Phase 0; the manifest and current protocol correct that
+error. Derived S001 SBML is kept separately under ignored `prediction_inputs/`.
+Its checksum and reproducible conversion command are in the inventory.
+
+The model contains 101 species and 94 reactions. All three versions have
+matching audited structure. S001 has no CV annotations; S004/S005 have 63
+species reference links (KEGG compound/drug/glycan) and no reaction reference
+links. Species eligibility, namespace/mapping limitations and unavailable
+reaction performance denominators are explicit in the Phase 1 report.
+
+- [Phase 1 report](metadata_audit/phase1_report.md)
+- [Model inventory](metadata_audit/model_inventory.json) and [version comparison](metadata_audit/model_version_comparison.md)
+- [Species inventory](metadata_audit/species_inventory.csv), [reaction inventory](metadata_audit/reaction_inventory.csv), [eligibility](metadata_audit/evaluation_eligibility.csv)
+- [Reference annotations — evaluation only](metadata_audit/reference_annotations.csv)
+- [Evaluation denominators](metadata_audit/evaluation_protocol.md), [leakage audit](metadata_audit/leakage_audit.md)
+- [Retrieval/selection separation and handoff](metadata_audit/species_reaction_handoff.md)
+- [Selection model inventory](metadata_audit/selection_model_inventory.md)
+- [Manifest](manifest.json), [corrected Phase 0 report](setup_report.md), [original roadmap](roadmap_phase0.md)
+
+Dedicated branch: `benchmark/cook-antotate-case-study`; base:
+`eccd71efb1987700d98da22069df7c86125db63f`. The worktree is
+`benchmark/integration_worktrees/cook_antotate` under the primary repository.
+Artifacts use the requested `benchmark/cook_antotate/` path. Final Phase 3D
+P1/Q2 retrieval is already integrated; annotation algorithms are unchanged.
+The primary condition uses S001 context and actual automated selected species
+identities, without May–Sershen's manual species corrections.
+
+Only lower-level species search is independently callable. The high-level
+workflow normalizes through an LLM and has no retrieval-only stop; its ranker
+can use top-rank fallback on invalid output. Guarded staged orchestration
+needs approval before execution. GPT defaults are historical behavior, never
+an approved Cook selector. Qwen/MetaboLLM reaction experiments and cached
+weights exist outside this case base; species suitability is unverified.
+
+All Python work must use the primary repository's existing
+`aaaim/Scripts/python.exe`. Rebuild audit/conversion evidence from its root:
+
+```powershell
+& .\aaaim\Scripts\python.exe benchmark/integration_worktrees/cook_antotate/benchmark/cook_antotate/metadata_audit/inventory.py
+```
+
+This compiles/inventories S001, extracts reference data separately and refreshes
+metadata only. The old `phase0_audit.py` is historical and refuses to overwrite
+the corrected manifest. Missing runtime dependencies and reference limitations
+must be resolved before relevant future phases. Original/derived models,
+weights, credentials and unrelated experiments are excluded from publication.

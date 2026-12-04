@@ -1,0 +1,19 @@
+{
+  "checks": {
+    "S001_original_unchanged": true,
+    "S004_original_unchanged": true,
+    "S005_original_unchanged": true,
+    "original_roadmap_preserved": true,
+    "manifest_roles_and_approval_gates": true,
+    "entity_counts_and_reference_line_provenance": true,
+    "version_mapping_and_structural_invariants": true,
+    "derived_input_has_no_reference_annotations": true,
+    "derived_model_ignored_and_pipeline_unchanged": true,
+    "primary_working_copy_status_preserved": true,
+    "required_artifacts_present_and_no_large_publishable_files": true
+  },
+  "all_passed": true,
+  "interpreter": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\aaaim\\Scripts\\python.exe",
+  "annotation_retrieval_selection_inference_runs": 0,
+  "scope": "Structural/provenance/publication checks only; no biological validity or runtime inference claimed"
+}

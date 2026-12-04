@@ -1,0 +1,130 @@
+{
+  "schema": "cook-antotate-inventory-v1",
+  "prediction_source": "S001 only",
+  "model_id": "__main",
+  "model_name": "",
+  "description": "No explicit model name/description in S001",
+  "organism": "unspecified; eEC/hEC prefixes are not a documented taxon assignment",
+  "taxonomy_ids": [],
+  "versions": {
+    "S001": {
+      "species": 101,
+      "reactions": 94,
+      "compartments": 1,
+      "parameters": 893,
+      "rules": 287,
+      "initial_assignments": 100,
+      "events": 0,
+      "species_with_names": 0,
+      "reaction_names": 0,
+      "cv_resources_all_elements": 0,
+      "parse_errors": 0
+    },
+    "S004": {
+      "species": 101,
+      "reactions": 94,
+      "compartments": 1,
+      "parameters": 893,
+      "rules": 287,
+      "initial_assignments": 100,
+      "events": 0,
+      "species_with_names": 54,
+      "reaction_names": 0,
+      "cv_resources_all_elements": 63,
+      "parse_errors": 0
+    },
+    "S005": {
+      "species": 101,
+      "reactions": 94,
+      "compartments": 1,
+      "parameters": 893,
+      "rules": 287,
+      "initial_assignments": 100,
+      "events": 0,
+      "species_with_names": 54,
+      "reaction_names": 0,
+      "cv_resources_all_elements": 63,
+      "parse_errors": 0
+    }
+  },
+  "species_categories": {
+    "chemical": 60,
+    "protein_bound_chemical": 3,
+    "enzyme_or_complex": 38
+  },
+  "species_eligibility": {
+    "eligible": 60,
+    "ambiguous": 41
+  },
+  "reaction_categories": {
+    "biochemical_transformation": 57,
+    "enzyme_degradation_sink": 37
+  },
+  "reaction_eligibility": {
+    "eligible": 57,
+    "ineligible_exact_kegg_identity": 37
+  },
+  "reversible_sbml": 94,
+  "species_instance_count": 101,
+  "distinct_species_ids": 101,
+  "biological_identity_deduplication": "No cross-compartment duplicates; EC-code-like aliases not merged into molecular identities",
+  "reference_namespaces": {
+    "kegg.compound": 51,
+    "kegg.drug": 11,
+    "kegg.glycan": 1
+  },
+  "reference_mapping_candidate_counts": {
+    "multiple": 15,
+    "one": 35,
+    "zero": 13
+  },
+  "eligible_chemicals_with_compound_refs": 48,
+  "eligible_chemicals_with_mapping_candidates": 47,
+  "direct_chebi_reference_entities": 0,
+  "uniprot_reference_entities": 0,
+  "reaction_reference_entities": 0,
+  "conversion": {
+    "tool": "antimony",
+    "version": "3.1.3",
+    "api": "clearPreviousLoads(); freeAll(); loadAntimonyFile(S001); getSBMLString(getMainModuleName())",
+    "command": "& .\\aaaim\\Scripts\\python.exe benchmark/integration_worktrees/cook_antotate/benchmark/cook_antotate/metadata_audit/inventory.py",
+    "libsbml_version": "5.21.1",
+    "output_path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\integration_worktrees\\cook_antotate\\benchmark\\cook_antotate\\prediction_inputs\\S001_unannotated.sbml",
+    "sha256": "9d2369c316b64721f40579e0a3bf068a63d64376fc0653bb99e1778c6c25b5ff",
+    "bytes": 646808,
+    "source_species_ids_preserved": true,
+    "explicit_species_declarations": 100,
+    "implicit_reaction_species": 1,
+    "declared_reaction_ids_preserved": true,
+    "roundtrip_structural_signature_equal": true,
+    "cv_annotations": 0,
+    "reference_files_opened_before_output": false,
+    "scope": "Compilation and structural verification, not simulation or numerical trajectory validation",
+    "redistribution": "Derived model remains ignored locally; source redistribution rights unverified"
+  },
+  "source_files": {
+    "S001": {
+      "path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\case_studies\\cook_antotate\\pcbi.1014227.s001.txt",
+      "bytes": 70979,
+      "sha256": "b32e7e8cfe755aea356dad5df5b8c812c0c04856ddcfb8ef906c6d5c7f5d01e5",
+      "tracked": false,
+      "role": "sole prediction source"
+    },
+    "S004": {
+      "path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\case_studies\\cook_antotate\\pcbi.1014227.s004.txt",
+      "bytes": 77883,
+      "sha256": "f18bcbdab6ca5bed00361e7f82c7335732696ebc37da9674f266d7813cb7df8f",
+      "tracked": false,
+      "role": "primary reference only"
+    },
+    "S005": {
+      "path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\case_studies\\cook_antotate\\pcbi.1014227.s005.sbml",
+      "bytes": 674086,
+      "sha256": "cd0452afe48678c67bf8a51777399bf9011406d061225ff36ceefcad947a76eb",
+      "tracked": false,
+      "role": "secondary reference only"
+    }
+  },
+  "roadmap_source_equal_phase0_copy": true,
+  "performance_metrics": "not calculated; no predictions exist"
+}

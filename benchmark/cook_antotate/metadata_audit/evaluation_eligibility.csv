@@ -1,0 +1,196 @@
+entity_type,entity_id,category,prediction_eligibility,eligibility_source,reason,published_reference_count,direct_target_reference_count,reference_namespace,local_crossreference_candidates,reference_status,manual_review_required
+species,cAcon,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,2,published_unverified,True
+species,_510CH2THF,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,1,published_unverified,True
+species,_3AMP,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,1,published_unverified,True
+species,H2O,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,1,published_unverified,True
+species,SDLactoylglutathione,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,1,published_unverified,True
+species,Acetylphosphate,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,1,published_unverified,True
+species,Propanoylphosphate,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,1,published_unverified,True
+species,Itaconate,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,2,published_unverified,True
+species,QH2,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,1,published_unverified,True
+species,NH3,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,1,published_unverified,True
+species,Ethanol,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.drug,0,published_unverified,True
+species,Dihydrolipoylprotein,protein_bound_chemical,ambiguous,S001 only,Protein-bound chemical state; whole-protein identity versus modified group needs review,1,0,kegg.compound,1,published_unverified,True
+species,aKG,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,2,published_unverified,True
+species,AMP,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.drug,0,published_unverified,True
+species,Isocitrate,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,2,published_unverified,True
+species,THF,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,2,published_unverified,True
+species,NADP,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,1,published_unverified,True
+species,Acetate,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.drug,0,published_unverified,True
+species,Ubiquinone,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,1,published_unverified,True
+species,Glycine,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.drug,0,published_unverified,True
+species,THMPT,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,1,published_unverified,True
+species,_2Oxoadipate,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,1,published_unverified,True
+species,_2A3OxoBAc,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,1,published_unverified,True
+species,SucCoA,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,1,published_unverified,True
+species,NADPH,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,1,published_unverified,True
+species,Propanoate,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.drug,0,published_unverified,True
+species,NAD,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.drug,0,published_unverified,True
+species,CoA,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,1,published_unverified,True
+species,Oxa,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,2,published_unverified,True
+species,S2Aceto2hydroxybutanoate,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,1,published_unverified,True
+species,Pyr,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,2,published_unverified,True
+species,_5GlutCys,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,1,published_unverified,True
+species,Citrate,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.drug,0,published_unverified,True
+species,MaloCoA,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,1,published_unverified,True
+species,Serine,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,1,published_unverified,True
+species,PEP,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,2,published_unverified,True
+species,Formate,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,2,published_unverified,True
+species,AcCoA,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,1,published_unverified,True
+species,ItaconylCoA,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,1,published_unverified,True
+species,CO2,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.drug,0,published_unverified,True
+species,PO4,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,2,published_unverified,True
+species,S2Acetolactate,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,1,published_unverified,True
+species,GcvHSaminomethylN6dihydrolipoylLlysine,protein_bound_chemical,ambiguous,S001 only,Protein-bound chemical state; whole-protein identity versus modified group needs review,1,0,kegg.compound,1,published_unverified,True
+species,_510MTHMPT,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,1,published_unverified,True
+species,Succinate,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,1,published_unverified,True
+species,GSH,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.drug,0,published_unverified,True
+species,Mal,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,2,published_unverified,True
+species,ADP,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.glycan,0,published_unverified,True
+species,PropaCoA,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,1,published_unverified,True
+species,GlutarylCoA,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,1,published_unverified,True
+species,NADH,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,1,published_unverified,True
+species,H,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,2,published_unverified,True
+species,LipoylP,protein_bound_chemical,ambiguous,S001 only,Protein-bound chemical state; whole-protein identity versus modified group needs review,1,0,kegg.compound,1,published_unverified,True
+species,PPi,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,2,published_unverified,True
+species,Glyox,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,1,published_unverified,True
+species,DLactate,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,2,published_unverified,True
+species,_2Oxobutanoate,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,2,published_unverified,True
+species,Acetaldehyde,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,1,published_unverified,True
+species,ATP,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.drug,0,published_unverified,True
+species,Acetyladenylate,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,1,published_unverified,True
+species,Fum,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.drug,0,published_unverified,True
+species,CitrateHCT,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,0,published_unverified,True
+species,Oxalosuccinicacid,chemical,eligible,S001 only,"Chemical-like S001 identifier and metabolic participant; class-level identity allowed, no reference used",1,0,kegg.compound,1,published_unverified,True
+species,eEC6215,enzyme_or_complex,ambiguous,S001 only,"EC-coded catalytic pool; molecular identity, subunit composition and taxon unspecified",0,0,,0,unknown_not_negative,True
+species,eEC4213,enzyme_or_complex,ambiguous,S001 only,"EC-coded catalytic pool; molecular identity, subunit composition and taxon unspecified",0,0,,0,unknown_not_negative,True
+species,eEC1242,enzyme_or_complex,ambiguous,S001 only,"EC-coded catalytic pool; molecular identity, subunit composition and taxon unspecified",0,0,,0,unknown_not_negative,True
+species,eEC11137,enzyme_or_complex,ambiguous,S001 only,"EC-coded catalytic pool; molecular identity, subunit composition and taxon unspecified",0,0,,0,unknown_not_negative,True
+species,eEC1814,enzyme_or_complex,ambiguous,S001 only,"EC-coded catalytic pool; molecular identity, subunit composition and taxon unspecified",0,0,,0,unknown_not_negative,True
+species,eEC1241,enzyme_or_complex,ambiguous,S001 only,"EC-coded catalytic pool; molecular identity, subunit composition and taxon unspecified",0,0,,0,unknown_not_negative,True
+species,eEC23316,enzyme_or_complex,ambiguous,S001 only,"EC-coded catalytic pool; molecular identity, subunit composition and taxon unspecified",0,0,,0,unknown_not_negative,True
+species,eEC27140,enzyme_or_complex,ambiguous,S001 only,"EC-coded catalytic pool; molecular identity, subunit composition and taxon unspecified",0,0,,0,unknown_not_negative,True
+species,eEC11142,enzyme_or_complex,ambiguous,S001 only,"EC-coded catalytic pool; molecular identity, subunit composition and taxon unspecified",0,0,,0,unknown_not_negative,True
+species,eEC23112,enzyme_or_complex,ambiguous,S001 only,"EC-coded catalytic pool; molecular identity, subunit composition and taxon unspecified",0,0,,0,unknown_not_negative,True
+species,eEC23161,enzyme_or_complex,ambiguous,S001 only,"EC-coded catalytic pool; molecular identity, subunit composition and taxon unspecified",0,0,,0,unknown_not_negative,True
+species,eEC41149,enzyme_or_complex,ambiguous,S001 only,"EC-coded catalytic pool; molecular identity, subunit composition and taxon unspecified",0,0,,0,unknown_not_negative,True
+species,eEC2792,enzyme_or_complex,ambiguous,S001 only,"EC-coded catalytic pool; molecular identity, subunit composition and taxon unspecified",0,0,,0,unknown_not_negative,True
+species,eEC4212,enzyme_or_complex,ambiguous,S001 only,"EC-coded catalytic pool; molecular identity, subunit composition and taxon unspecified",0,0,,0,unknown_not_negative,True
+species,eEC2121,enzyme_or_complex,ambiguous,S001 only,"EC-coded catalytic pool; molecular identity, subunit composition and taxon unspecified",0,0,,0,unknown_not_negative,True
+species,eEC11140,enzyme_or_complex,ambiguous,S001 only,"EC-coded catalytic pool; molecular identity, subunit composition and taxon unspecified",0,0,,0,unknown_not_negative,True
+species,eEC2318,enzyme_or_complex,ambiguous,S001 only,"EC-coded catalytic pool; molecular identity, subunit composition and taxon unspecified",0,0,,0,unknown_not_negative,True
+species,eEC1442,enzyme_or_complex,ambiguous,S001 only,"EC-coded catalytic pool; molecular identity, subunit composition and taxon unspecified",0,0,,0,unknown_not_negative,True
+species,eEC6211,enzyme_or_complex,ambiguous,S001 only,"EC-coded catalytic pool; molecular identity, subunit composition and taxon unspecified",0,0,,0,unknown_not_negative,True
+species,eEC23129,enzyme_or_complex,ambiguous,S001 only,"EC-coded catalytic pool; molecular identity, subunit composition and taxon unspecified",0,0,,0,unknown_not_negative,True
+species,eEC6412,enzyme_or_complex,ambiguous,S001 only,"EC-coded catalytic pool; molecular identity, subunit composition and taxon unspecified",0,0,,0,unknown_not_negative,True
+species,eEC41131,enzyme_or_complex,ambiguous,S001 only,"EC-coded catalytic pool; molecular identity, subunit composition and taxon unspecified",0,0,,0,unknown_not_negative,True
+species,eEC2721,enzyme_or_complex,ambiguous,S001 only,"EC-coded catalytic pool; molecular identity, subunit composition and taxon unspecified",0,0,,0,unknown_not_negative,True
+species,eEC4131,enzyme_or_complex,ambiguous,S001 only,"EC-coded catalytic pool; molecular identity, subunit composition and taxon unspecified",0,0,,0,unknown_not_negative,True
+species,eEC1351,enzyme_or_complex,ambiguous,S001 only,"EC-coded catalytic pool; molecular identity, subunit composition and taxon unspecified",0,0,,0,unknown_not_negative,True
+species,eEC2216,enzyme_or_complex,ambiguous,S001 only,"EC-coded catalytic pool; molecular identity, subunit composition and taxon unspecified",0,0,,0,unknown_not_negative,True
+species,eEC6323,enzyme_or_complex,ambiguous,S001 only,"EC-coded catalytic pool; molecular identity, subunit composition and taxon unspecified",0,0,,0,unknown_not_negative,True
+species,eEC11138,enzyme_or_complex,ambiguous,S001 only,"EC-coded catalytic pool; molecular identity, subunit composition and taxon unspecified",0,0,,0,unknown_not_negative,True
+species,eEC43117,enzyme_or_complex,ambiguous,S001 only,"EC-coded catalytic pool; molecular identity, subunit composition and taxon unspecified",0,0,,0,unknown_not_negative,True
+species,eEC3126,enzyme_or_complex,ambiguous,S001 only,"EC-coded catalytic pool; molecular identity, subunit composition and taxon unspecified",0,0,,0,unknown_not_negative,True
+species,eEC1111,enzyme_or_complex,ambiguous,S001 only,"EC-coded catalytic pool; molecular identity, subunit composition and taxon unspecified",0,0,,0,unknown_not_negative,True
+species,eEC11128,enzyme_or_complex,ambiguous,S001 only,"EC-coded catalytic pool; molecular identity, subunit composition and taxon unspecified",0,0,,0,unknown_not_negative,True
+species,eEC1112,enzyme_or_complex,ambiguous,S001 only,"EC-coded catalytic pool; molecular identity, subunit composition and taxon unspecified",0,0,,0,unknown_not_negative,True
+species,hEC11137,enzyme_or_complex,ambiguous,S001 only,"EC-coded catalytic pool; molecular identity, subunit composition and taxon unspecified",0,0,,0,unknown_not_negative,True
+species,hEC43117,enzyme_or_complex,ambiguous,S001 only,"EC-coded catalytic pool; molecular identity, subunit composition and taxon unspecified",0,0,,0,unknown_not_negative,True
+species,hEC6411,enzyme_or_complex,ambiguous,S001 only,"EC-coded catalytic pool; molecular identity, subunit composition and taxon unspecified",0,0,,0,unknown_not_negative,True
+species,hEC11719,enzyme_or_complex,ambiguous,S001 only,"EC-coded catalytic pool; molecular identity, subunit composition and taxon unspecified",0,0,,0,unknown_not_negative,True
+species,eEC2338,enzyme_or_complex,ambiguous,S001 only,"EC-coded catalytic pool; molecular identity, subunit composition and taxon unspecified",0,0,,0,unknown_not_negative,True
+reaction,R56,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R57,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R58,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R59,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R60,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R61,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R64,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R69,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R70,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R71,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R83,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R90,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R123,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R157,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R169,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R171,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R172,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R173,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R174,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R175,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R176,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R177,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R181,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R204,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R245,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R255,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R256,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R257,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R268,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R270,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R271,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R272,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R273,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R299,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R300,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R304,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R305,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R307,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R308,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R346,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R347,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R351,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R371,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R372,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R373,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R406,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R197,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R269,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R345,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R62,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R63,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R227,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R228,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R219,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R224,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R225,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,R258,biochemical_transformation,eligible,S001 only,Nonempty chemical substrate and product sides; explicit catalytic pool on both sides,0,0,,0,unknown_not_negative,True
+reaction,D_eEC2721,enzyme_degradation_sink,ineligible_exact_kegg_identity,S001 only,Single catalytic pool disappears with kdeg rate; no biochemical degradation products specified,0,0,,0,unknown_not_negative,True
+reaction,D_eEC6211,enzyme_degradation_sink,ineligible_exact_kegg_identity,S001 only,Single catalytic pool disappears with kdeg rate; no biochemical degradation products specified,0,0,,0,unknown_not_negative,True
+reaction,D_eEC6412,enzyme_degradation_sink,ineligible_exact_kegg_identity,S001 only,Single catalytic pool disappears with kdeg rate; no biochemical degradation products specified,0,0,,0,unknown_not_negative,True
+reaction,D_eEC4213,enzyme_degradation_sink,ineligible_exact_kegg_identity,S001 only,Single catalytic pool disappears with kdeg rate; no biochemical degradation products specified,0,0,,0,unknown_not_negative,True
+reaction,D_eEC1111,enzyme_degradation_sink,ineligible_exact_kegg_identity,S001 only,Single catalytic pool disappears with kdeg rate; no biochemical degradation products specified,0,0,,0,unknown_not_negative,True
+reaction,D_eEC1112,enzyme_degradation_sink,ineligible_exact_kegg_identity,S001 only,Single catalytic pool disappears with kdeg rate; no biochemical degradation products specified,0,0,,0,unknown_not_negative,True
+reaction,D_eEC2338,enzyme_degradation_sink,ineligible_exact_kegg_identity,S001 only,Single catalytic pool disappears with kdeg rate; no biochemical degradation products specified,0,0,,0,unknown_not_negative,True
+reaction,D_eEC23316,enzyme_degradation_sink,ineligible_exact_kegg_identity,S001 only,Single catalytic pool disappears with kdeg rate; no biochemical degradation products specified,0,0,,0,unknown_not_negative,True
+reaction,D_eEC1814,enzyme_degradation_sink,ineligible_exact_kegg_identity,S001 only,Single catalytic pool disappears with kdeg rate; no biochemical degradation products specified,0,0,,0,unknown_not_negative,True
+reaction,D_eEC23112,enzyme_degradation_sink,ineligible_exact_kegg_identity,S001 only,Single catalytic pool disappears with kdeg rate; no biochemical degradation products specified,0,0,,0,unknown_not_negative,True
+reaction,D_eEC23161,enzyme_degradation_sink,ineligible_exact_kegg_identity,S001 only,Single catalytic pool disappears with kdeg rate; no biochemical degradation products specified,0,0,,0,unknown_not_negative,True
+reaction,D_eEC11128,enzyme_degradation_sink,ineligible_exact_kegg_identity,S001 only,Single catalytic pool disappears with kdeg rate; no biochemical degradation products specified,0,0,,0,unknown_not_negative,True
+reaction,D_eEC4212,enzyme_degradation_sink,ineligible_exact_kegg_identity,S001 only,Single catalytic pool disappears with kdeg rate; no biochemical degradation products specified,0,0,,0,unknown_not_negative,True
+reaction,D_eEC3126,enzyme_degradation_sink,ineligible_exact_kegg_identity,S001 only,Single catalytic pool disappears with kdeg rate; no biochemical degradation products specified,0,0,,0,unknown_not_negative,True
+reaction,D_eEC11142,enzyme_degradation_sink,ineligible_exact_kegg_identity,S001 only,Single catalytic pool disappears with kdeg rate; no biochemical degradation products specified,0,0,,0,unknown_not_negative,True
+reaction,D_eEC11137,enzyme_degradation_sink,ineligible_exact_kegg_identity,S001 only,Single catalytic pool disappears with kdeg rate; no biochemical degradation products specified,0,0,,0,unknown_not_negative,True
+reaction,D_eEC11138,enzyme_degradation_sink,ineligible_exact_kegg_identity,S001 only,Single catalytic pool disappears with kdeg rate; no biochemical degradation products specified,0,0,,0,unknown_not_negative,True
+reaction,D_eEC11140,enzyme_degradation_sink,ineligible_exact_kegg_identity,S001 only,Single catalytic pool disappears with kdeg rate; no biochemical degradation products specified,0,0,,0,unknown_not_negative,True
+reaction,D_eEC1242,enzyme_degradation_sink,ineligible_exact_kegg_identity,S001 only,Single catalytic pool disappears with kdeg rate; no biochemical degradation products specified,0,0,,0,unknown_not_negative,True
+reaction,D_eEC2318,enzyme_degradation_sink,ineligible_exact_kegg_identity,S001 only,Single catalytic pool disappears with kdeg rate; no biochemical degradation products specified,0,0,,0,unknown_not_negative,True
+reaction,D_eEC41149,enzyme_degradation_sink,ineligible_exact_kegg_identity,S001 only,Single catalytic pool disappears with kdeg rate; no biochemical degradation products specified,0,0,,0,unknown_not_negative,True
+reaction,D_eEC41131,enzyme_degradation_sink,ineligible_exact_kegg_identity,S001 only,Single catalytic pool disappears with kdeg rate; no biochemical degradation products specified,0,0,,0,unknown_not_negative,True
+reaction,D_eEC1241,enzyme_degradation_sink,ineligible_exact_kegg_identity,S001 only,Single catalytic pool disappears with kdeg rate; no biochemical degradation products specified,0,0,,0,unknown_not_negative,True
+reaction,D_eEC27140,enzyme_degradation_sink,ineligible_exact_kegg_identity,S001 only,Single catalytic pool disappears with kdeg rate; no biochemical degradation products specified,0,0,,0,unknown_not_negative,True
+reaction,D_eEC2792,enzyme_degradation_sink,ineligible_exact_kegg_identity,S001 only,Single catalytic pool disappears with kdeg rate; no biochemical degradation products specified,0,0,,0,unknown_not_negative,True
+reaction,D_eEC1351,enzyme_degradation_sink,ineligible_exact_kegg_identity,S001 only,Single catalytic pool disappears with kdeg rate; no biochemical degradation products specified,0,0,,0,unknown_not_negative,True
+reaction,D_eEC6215,enzyme_degradation_sink,ineligible_exact_kegg_identity,S001 only,Single catalytic pool disappears with kdeg rate; no biochemical degradation products specified,0,0,,0,unknown_not_negative,True
+reaction,D_hEC43117,enzyme_degradation_sink,ineligible_exact_kegg_identity,S001 only,Single catalytic pool disappears with kdeg rate; no biochemical degradation products specified,0,0,,0,unknown_not_negative,True
+reaction,D_hEC11719,enzyme_degradation_sink,ineligible_exact_kegg_identity,S001 only,Single catalytic pool disappears with kdeg rate; no biochemical degradation products specified,0,0,,0,unknown_not_negative,True
+reaction,D_hEC11137,enzyme_degradation_sink,ineligible_exact_kegg_identity,S001 only,Single catalytic pool disappears with kdeg rate; no biochemical degradation products specified,0,0,,0,unknown_not_negative,True
+reaction,D_hEC6411,enzyme_degradation_sink,ineligible_exact_kegg_identity,S001 only,Single catalytic pool disappears with kdeg rate; no biochemical degradation products specified,0,0,,0,unknown_not_negative,True
+reaction,D_eEC2216,enzyme_degradation_sink,ineligible_exact_kegg_identity,S001 only,Single catalytic pool disappears with kdeg rate; no biochemical degradation products specified,0,0,,0,unknown_not_negative,True
+reaction,D_eEC2121,enzyme_degradation_sink,ineligible_exact_kegg_identity,S001 only,Single catalytic pool disappears with kdeg rate; no biochemical degradation products specified,0,0,,0,unknown_not_negative,True
+reaction,D_eEC6323,enzyme_degradation_sink,ineligible_exact_kegg_identity,S001 only,Single catalytic pool disappears with kdeg rate; no biochemical degradation products specified,0,0,,0,unknown_not_negative,True
+reaction,D_eEC23129,enzyme_degradation_sink,ineligible_exact_kegg_identity,S001 only,Single catalytic pool disappears with kdeg rate; no biochemical degradation products specified,0,0,,0,unknown_not_negative,True
+reaction,D_eEC1442,enzyme_degradation_sink,ineligible_exact_kegg_identity,S001 only,Single catalytic pool disappears with kdeg rate; no biochemical degradation products specified,0,0,,0,unknown_not_negative,True
+reaction,D_eEC4131,enzyme_degradation_sink,ineligible_exact_kegg_identity,S001 only,Single catalytic pool disappears with kdeg rate; no biochemical degradation products specified,0,0,,0,unknown_not_negative,True

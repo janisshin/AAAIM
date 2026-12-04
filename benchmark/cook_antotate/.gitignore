@@ -1,0 +1,5 @@
+# Supplied model rights are not yet verified. Rebuild locally from S001.
+prediction_inputs/
+__pycache__/
+metadata_audit/__pycache__/
+publication_receipt.json

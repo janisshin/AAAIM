@@ -1,0 +1,213 @@
+{
+  "schema": "cook-antotate-phase1-v1",
+  "phase": 1,
+  "date_local": "2026-12-04",
+  "original_model": {
+    "path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\case_studies\\cook_antotate\\pcbi.1014227.s001.txt",
+    "bytes": 70979,
+    "sha256": "b32e7e8cfe755aea356dad5df5b8c812c0c04856ddcfb8ef906c6d5c7f5d01e5",
+    "tracked": false,
+    "role": "sole prediction source",
+    "filename": "pcbi.1014227.s001.txt",
+    "relative_path": "benchmark/case_studies/cook_antotate/pcbi.1014227.s001.txt",
+    "source_commit": null,
+    "observed_at_commit": "05118d35e4ea26eaa5acba064a3f0172a4aac617",
+    "source_commit_note": "Untracked local input; checkout observation is not source provenance",
+    "preserved_in_place": true
+  },
+  "local_source_files": [
+    {
+      "path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\case_studies\\cook_antotate\\cook_antotate_roadmap.md",
+      "exists": true,
+      "bytes": 5452,
+      "sha256": "1234d81be19f640ab740d660ad3ae77c7fe8fedafa68d03bd5bde109eb2d63f7"
+    },
+    {
+      "path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\case_studies\\cook_antotate\\pcbi.1014227.s001.txt",
+      "exists": true,
+      "bytes": 70979,
+      "sha256": "b32e7e8cfe755aea356dad5df5b8c812c0c04856ddcfb8ef906c6d5c7f5d01e5"
+    },
+    {
+      "path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\case_studies\\cook_antotate\\pcbi.1014227.s004.txt",
+      "exists": true,
+      "bytes": 77883,
+      "sha256": "f18bcbdab6ca5bed00361e7f82c7335732696ebc37da9674f266d7813cb7df8f"
+    },
+    {
+      "path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\case_studies\\cook_antotate\\pcbi.1014227.s005.sbml",
+      "exists": true,
+      "bytes": 674086,
+      "sha256": "cd0452afe48678c67bf8a51777399bf9011406d061225ff36ceefcad947a76eb"
+    }
+  ],
+  "case_study_branch": "benchmark/cook-antotate-case-study",
+  "worktree": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\integration_worktrees\\cook_antotate",
+  "artifact_directory": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\integration_worktrees\\cook_antotate\\benchmark\\cook_antotate",
+  "base_commit": "eccd71efb1987700d98da22069df7c86125db63f",
+  "base_ref_at_setup": "origin/main (local remote-tracking ref; no fetch)",
+  "pipeline_archive": {
+    "tag": "archive/phase3d-final-implementation",
+    "commit": "e0afcf2eddf570f367c95d1f77a5a6a0cbf30d71"
+  },
+  "pipeline_code_diff_archive_to_base": "",
+  "retrieval": {
+    "bm25_query_version": "phase3d-p1-v1",
+    "dense_query_version": "phase3d-q2-v1",
+    "ec_policy": "P1",
+    "dense_representation": "Q2",
+    "method": "bm25-trained-epoch1-rrf-v1",
+    "component_depth": 100,
+    "rrf_k": 60,
+    "top_k": 10,
+    "bm25_k1": 1.2,
+    "bm25_b": 0.75,
+    "query_template": "phase3-retrieval-query-v1",
+    "document_template": "phase3-retrieval-document-v1",
+    "tokenizer": "biochemical-regex-v1",
+    "max_length": 256,
+    "pooling": "cls",
+    "normalization": "l2",
+    "tie_break": "KEGG identifier ascending"
+  },
+  "resource_identity": {
+    "identity": {
+      "archive_sha256": "3412a3fa546347d8209ab62ca7ef55fb490e148b5f90c25cf33616328a0d0f53",
+      "manifest_sha256": "cad31482d31112d9ad403c00cb832209f9bf5d2556675dfd1bc6007b11d904b5",
+      "checkpoint_sha256": "292b479edd62b5a4c4ee82a38c2c7b8630c0c37ebb64de53a3315107d715ea74",
+      "tokenizer_sha256": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+      "tokenizer_config_sha256": "b5764072fe964f1c36e78ae54e3ce4f5c70e21461c0cbd13b3b64ff0d8c056ad",
+      "catalog_sha256": "00acb4de1bbfb1ddae0298a09d218f93eb22241844179439ff34a2912fba046c",
+      "document_template": "phase3-retrieval-document-v1",
+      "device": "cpu",
+      "dtype": "float32",
+      "batch_size": 64,
+      "cpu_threads": 8,
+      "blas_threads": 4,
+      "max_length": 256,
+      "pooling": "cls",
+      "normalization": "l2",
+      "torch": "2.13.0+cpu",
+      "transformers": "5.16.1",
+      "numpy": "2.5.2"
+    },
+    "matrix_sha256": "1f1f9f1f85b26b682c809d33776fdcdf9a4ad1fde11c701c347390a0df57e7ec",
+    "shape": [
+      12312,
+      384
+    ],
+    "seconds": 292.44231690000015,
+    "peak_working_set": 1263919104,
+    "chemical_resources": {
+      "chebi_labels": {
+        "sha256": "e02021b71a0a4b58aedc22c1432a412e1d0f2e44deb82a791b7115d4eed9c4d0"
+      },
+      "chebi_to_kegg": {
+        "sha256": "5fad31bca2b45cdb6017836ac8c313d35f3d83e36db177a7b0b2b9ad2cb4528f"
+      }
+    },
+    "archive_relative_path": "benchmark/dist/aaaim-phase3b-selected-epoch1-inference.zip",
+    "matrix": "_cache/production_documents.npy"
+  },
+  "runtime_interpreter": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\aaaim\\Scripts\\python.exe",
+  "encoder_existing_path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\case_studies\\may_sershen_retrieval_ablation\\_cache\\encoder",
+  "roadmap": {
+    "source": "User Amendment to Prompt 2, December 4, 2026",
+    "copy": "roadmap.md",
+    "sha256": "756882f60b4d305de8e9cb457430c11b6dc758e3e29113c02a1be899340dd0b4",
+    "original_source_roadmap": {
+      "path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\case_studies\\cook_antotate\\cook_antotate_roadmap.md",
+      "exists": true,
+      "bytes": 5452,
+      "sha256": "1234d81be19f640ab740d660ad3ae77c7fe8fedafa68d03bd5bde109eb2d63f7"
+    },
+    "original_preserved_copy": "roadmap_phase0.md",
+    "original_copy_sha256": "1234d81be19f640ab740d660ad3ae77c7fe8fedafa68d03bd5bde109eb2d63f7",
+    "source_vs_original_copy_byte_identical": true,
+    "substantive_changes": "Correct S001 input role; split retrieval/selection phases; require explicit selection approval for all models"
+  },
+  "state": "Phase 1 complete; no annotation, retrieval, selection, inference, installation or download",
+  "readiness_evidence": "readiness.json",
+  "repository_evidence": "repository_setup.json",
+  "phase0_input_role_correction": "S005 was incorrectly identified as prediction input in Phase 0; S001 alone is prediction source",
+  "prediction_inputs": {
+    "sole_original": {
+      "path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\case_studies\\cook_antotate\\pcbi.1014227.s001.txt",
+      "bytes": 70979,
+      "sha256": "b32e7e8cfe755aea356dad5df5b8c812c0c04856ddcfb8ef906c6d5c7f5d01e5",
+      "tracked": false,
+      "role": "sole prediction source"
+    },
+    "derived_sbml": {
+      "tool": "antimony",
+      "version": "3.1.3",
+      "api": "clearPreviousLoads(); freeAll(); loadAntimonyFile(S001); getSBMLString(getMainModuleName())",
+      "command": "& .\\aaaim\\Scripts\\python.exe benchmark/integration_worktrees/cook_antotate/benchmark/cook_antotate/metadata_audit/inventory.py",
+      "libsbml_version": "5.21.1",
+      "output_path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\integration_worktrees\\cook_antotate\\benchmark\\cook_antotate\\prediction_inputs\\S001_unannotated.sbml",
+      "sha256": "9d2369c316b64721f40579e0a3bf068a63d64376fc0653bb99e1778c6c25b5ff",
+      "bytes": 646808,
+      "source_species_ids_preserved": true,
+      "explicit_species_declarations": 100,
+      "implicit_reaction_species": 1,
+      "declared_reaction_ids_preserved": true,
+      "roundtrip_structural_signature_equal": true,
+      "cv_annotations": 0,
+      "reference_files_opened_before_output": false,
+      "scope": "Compilation and structural verification, not simulation or numerical trajectory validation",
+      "redistribution": "Derived model remains ignored locally; source redistribution rights unverified"
+    },
+    "allowed_model_specific_information": "S001 only"
+  },
+  "reference_inputs": {
+    "S004": {
+      "path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\case_studies\\cook_antotate\\pcbi.1014227.s004.txt",
+      "bytes": 77883,
+      "sha256": "f18bcbdab6ca5bed00361e7f82c7335732696ebc37da9674f266d7813cb7df8f",
+      "tracked": false,
+      "role": "primary reference only"
+    },
+    "S005": {
+      "path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\case_studies\\cook_antotate\\pcbi.1014227.s005.sbml",
+      "bytes": 674086,
+      "sha256": "cd0452afe48678c67bf8a51777399bf9011406d061225ff36ceefcad947a76eb",
+      "tracked": false,
+      "role": "secondary reference only"
+    }
+  },
+  "execution_plan": "roadmap.md",
+  "primary_condition": "S001 -> species retrieval/freeze -> explicitly approved species selection -> final Phase 3D retrieval/freeze -> explicitly approved reaction selection",
+  "approved_species_selection_model": null,
+  "approved_reaction_selection_model": null,
+  "selection_approval_required_for": [
+    "paid API",
+    "free API",
+    "local models"
+  ],
+  "manual_reference_corrections_in_primary_condition": false,
+  "inventory": "metadata_audit/model_inventory.json",
+  "handoff_audit": "metadata_audit/species_reaction_handoff.md",
+  "selector_inventory": "metadata_audit/selection_model_inventory.md",
+  "phase1_report": "metadata_audit/phase1_report.md",
+  "publication": {
+    "authorized_remote": "origin",
+    "remote_url": "https://github.com/janisshin/AAAIM.git",
+    "branch_url": "https://github.com/janisshin/AAAIM/tree/benchmark/cook-antotate-case-study",
+    "scope": "Case-study documentation, scripts and scrubbed metadata only; original and derived model files excluded",
+    "commit_identity": "Resolve branch HEAD; actual published SHA reported in final response and local ignored publication_receipt.json"
+  },
+  "historical_selection_defaults_unapproved": {
+    "entry_point": "core.reaction.grounded.annotate_grounded",
+    "public_entry_point": "core.annotate_model",
+    "reaction_method": "rrf_grounded",
+    "model": "gpt-6.1-terra",
+    "reasoning_effort": "low",
+    "max_output_tokens": 2048,
+    "service_tier": "default",
+    "store": false,
+    "tools": [],
+    "sdk_max_retries": 0,
+    "temperature": "not supplied",
+    "model_live_availability_verified": false
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "date_local": "2026-12-04",
+  "timezone": "America/Los_Angeles",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "executable": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\aaaim\\Scripts\\python.exe",
+  "versions": {
+    "python-libsbml": "5.21.1",
+    "pandas": "3.0.5",
+    "numpy": "2.5.2",
+    "rapidfuzz": "3.14.6",
+    "python-dotenv": "1.2.3",
+    "rdflib": null,
+    "antimony": "3.1.3",
+    "openai": "3.7.0",
+    "requests": "2.34.2",
+    "compress-pickle": null,
+    "chromadb": "1.5.9",
+    "sentence-transformers": null,
+    "transformers": null,
+    "torch": null,
+    "pydantic": "2.13.5",
+    "pytest": "9.2.0",
+    "tokenizers": "0.23.1",
+    "huggingface-hub": "1.29.0",
+    "safetensors": null
+  },
+  "torch_importable": false,
+  "api_environment_present": {
+    "OPENAI_API_KEY": false,
+    "OPENAI_BASE_URL": false
+  },
+  "primary_dotenv_nonempty": {
+    "OPENAI_API_KEY": true,
+    "OPENAI_BASE_URL": false
+  },
+  "worktree_dotenv_present": false,
+  "gpu": "NVIDIA GeForce RTX 3070, 8192 MiB, 610.88",
+  "assets": [
+    {
+      "path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\dist\\aaaim-phase3b-selected-epoch1-inference.zip",
+      "exists": true,
+      "bytes": 111163286,
+      "sha256": "3412a3fa546347d8209ab62ca7ef55fb490e148b5f90c25cf33616328a0d0f53",
+      "expected_sha256": "3412a3fa546347d8209ab62ca7ef55fb490e148b5f90c25cf33616328a0d0f53",
+      "verified": true
+    },
+    {
+      "path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\integration_worktrees\\cook_antotate\\benchmark\\dist\\aaaim-phase3b-selected-epoch1-inference.zip",
+      "exists": false,
+      "expected_sha256": "3412a3fa546347d8209ab62ca7ef55fb490e148b5f90c25cf33616328a0d0f53",
+      "verified": false
+    },
+    {
+      "path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\data\\kegg\\kegg_reaction_features.lzma",
+      "exists": true,
+      "bytes": 869916,
+      "sha256": "00acb4de1bbfb1ddae0298a09d218f93eb22241844179439ff34a2912fba046c",
+      "expected_sha256": "00acb4de1bbfb1ddae0298a09d218f93eb22241844179439ff34a2912fba046c",
+      "verified": true
+    },
+    {
+      "path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\integration_worktrees\\cook_antotate\\data\\kegg\\kegg_reaction_features.lzma",
+      "exists": true,
+      "bytes": 869916,
+      "sha256": "00acb4de1bbfb1ddae0298a09d218f93eb22241844179439ff34a2912fba046c",
+      "expected_sha256": "00acb4de1bbfb1ddae0298a09d218f93eb22241844179439ff34a2912fba046c",
+      "verified": true
+    },
+    {
+      "path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\data\\chebi\\chebi2label.lzma",
+      "exists": true,
+      "bytes": 1931868,
+      "sha256": "e02021b71a0a4b58aedc22c1432a412e1d0f2e44deb82a791b7115d4eed9c4d0",
+      "expected_sha256": "e02021b71a0a4b58aedc22c1432a412e1d0f2e44deb82a791b7115d4eed9c4d0",
+      "verified": true
+    },
+    {
+      "path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\integration_worktrees\\cook_antotate\\data\\chebi\\chebi2label.lzma",
+      "exists": true,
+      "bytes": 1931868,
+      "sha256": "e02021b71a0a4b58aedc22c1432a412e1d0f2e44deb82a791b7115d4eed9c4d0",
+      "expected_sha256": "e02021b71a0a4b58aedc22c1432a412e1d0f2e44deb82a791b7115d4eed9c4d0",
+      "verified": true
+    },
+    {
+      "path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\data\\kegg\\chebi_to_kegg_map.lzma",
+      "exists": true,
+      "bytes": 56892,
+      "sha256": "5fad31bca2b45cdb6017836ac8c313d35f3d83e36db177a7b0b2b9ad2cb4528f",
+      "expected_sha256": "5fad31bca2b45cdb6017836ac8c313d35f3d83e36db177a7b0b2b9ad2cb4528f",
+      "verified": true
+    },
+    {
+      "path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\integration_worktrees\\cook_antotate\\data\\kegg\\chebi_to_kegg_map.lzma",
+      "exists": true,
+      "bytes": 56892,
+      "sha256": "5fad31bca2b45cdb6017836ac8c313d35f3d83e36db177a7b0b2b9ad2cb4528f",
+      "expected_sha256": "5fad31bca2b45cdb6017836ac8c313d35f3d83e36db177a7b0b2b9ad2cb4528f",
+      "verified": true
+    }
+  ],
+  "encoder_manifest_verified": true,
+  "encoder_files": [
+    {
+      "path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\case_studies\\may_sershen_retrieval_ablation\\_cache\\encoder\\README.md",
+      "exists": true,
+      "bytes": 1572,
+      "sha256": "b173166a0f2e30170067a74f68995f3d9d797f2971e1412589534e7de170e671",
+      "verified": true
+    },
+    {
+      "path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\case_studies\\may_sershen_retrieval_ablation\\_cache\\encoder\\config.json",
+      "exists": true,
+      "bytes": 768,
+      "sha256": "dd1522c7e28f18c11edc185addc3049155243cabb4913ca72b73a19d2a1e9282",
+      "verified": true
+    },
+    {
+      "path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\case_studies\\may_sershen_retrieval_ablation\\_cache\\encoder\\environment.json",
+      "exists": true,
+      "bytes": 1363,
+      "sha256": "95421af5b3cc66caa3c7cc03e0dcf5323a95bc2633245e954ad62e828f541339",
+      "verified": true
+    },
+    {
+      "path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\case_studies\\may_sershen_retrieval_ablation\\_cache\\encoder\\inference_config.json",
+      "exists": true,
+      "bytes": 4257,
+      "sha256": "00500db37c3a317dbe2a47d335f89f8967beed8190872186c939550b7fd87dde",
+      "verified": true
+    },
+    {
+      "path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\case_studies\\may_sershen_retrieval_ablation\\_cache\\encoder\\inference_fixture.json",
+      "exists": true,
+      "bytes": 1369,
+      "sha256": "059bb2b111ff0f116067f28c40a0525e13c47d609a8d976186812780ab9f7930",
+      "verified": true
+    },
+    {
+      "path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\case_studies\\may_sershen_retrieval_ablation\\_cache\\encoder\\model.safetensors",
+      "exists": true,
+      "bytes": 133462128,
+      "sha256": "292b479edd62b5a4c4ee82a38c2c7b8630c0c37ebb64de53a3315107d715ea74",
+      "verified": true
+    },
+    {
+      "path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\case_studies\\may_sershen_retrieval_ablation\\_cache\\encoder\\requirements-inference.txt",
+      "exists": true,
+      "bytes": 96,
+      "sha256": "052f3eab486d0dbc4b8b8b561004c09802215e4cbcd2081e3d3fcaec09357d4a",
+      "verified": true
+    },
+    {
+      "path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\case_studies\\may_sershen_retrieval_ablation\\_cache\\encoder\\special_tokens_map.json",
+      "exists": true,
+      "bytes": 125,
+      "sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+      "verified": true
+    },
+    {
+      "path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\case_studies\\may_sershen_retrieval_ablation\\_cache\\encoder\\tokenizer.json",
+      "exists": true,
+      "bytes": 711396,
+      "sha256": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+      "verified": true
+    },
+    {
+      "path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\case_studies\\may_sershen_retrieval_ablation\\_cache\\encoder\\tokenizer_config.json",
+      "exists": true,
+      "bytes": 366,
+      "sha256": "b5764072fe964f1c36e78ae54e3ce4f5c70e21461c0cbd13b3b64ff0d8c056ad",
+      "verified": true
+    },
+    {
+      "path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\case_studies\\may_sershen_retrieval_ablation\\_cache\\encoder\\vocab.txt",
+      "exists": true,
+      "bytes": 231508,
+      "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+      "verified": true
+    }
+  ],
+  "pipeline_imported": false,
+  "inference_runs": 0,
+  "api_calls": 0,
+  "limitations": [
+    "Metadata presence is not a successful runtime import or inference check",
+    "API credential validity and model availability were not contacted",
+    "No model inventory or reference labels opened"
+  ]
+}

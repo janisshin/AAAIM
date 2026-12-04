@@ -1,0 +1,50 @@
+{
+  "S001_S004": {
+    "structural_sections_equal": {
+      "compartments": true,
+      "species": true,
+      "reactions": true,
+      "parameters": true,
+      "initial_assignments": true,
+      "rules": true,
+      "events": true,
+      "functions": true,
+      "units": true
+    },
+    "species_names_changed": 54,
+    "reaction_names_changed": 0,
+    "reference_annotations_equal": false
+  },
+  "S004_S005": {
+    "structural_sections_equal": {
+      "compartments": true,
+      "species": true,
+      "reactions": true,
+      "parameters": true,
+      "initial_assignments": true,
+      "rules": true,
+      "events": true,
+      "functions": true,
+      "units": true
+    },
+    "species_names_changed": 0,
+    "reaction_names_changed": 0,
+    "reference_annotations_equal": true
+  },
+  "S001_S005": {
+    "structural_sections_equal": {
+      "compartments": true,
+      "species": true,
+      "reactions": true,
+      "parameters": true,
+      "initial_assignments": true,
+      "rules": true,
+      "events": true,
+      "functions": true,
+      "units": true
+    },
+    "species_names_changed": 54,
+    "reaction_names_changed": 0,
+    "reference_annotations_equal": false
+  }
+}

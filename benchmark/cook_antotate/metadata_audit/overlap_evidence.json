@@ -1,0 +1,27 @@
+{
+  "registry_models": 75,
+  "registry_keyword_hits": [],
+  "registry_exact_checksum_hits": [],
+  "keywords": [
+    "cook",
+    "antotate",
+    "1014227"
+  ],
+  "assignment_model_counts": {
+    "train": 29,
+    "validation": 18,
+    "test": 27
+  },
+  "case_alias_in_assignments": false,
+  "case_alias_in_clusters": false,
+  "cluster_membership": "unresolved: no verified accession or alias for unnamed S001 model",
+  "independent_held_out_claim_supported": false,
+  "limits": "Registry name/checksum absence does not exclude differently serialized aliases, related models or database-derived encoder training overlap",
+  "inspected_manifest_paths": [
+    "benchmark/manifest/model_registry.json",
+    "benchmark/phase3/splits.csv",
+    "benchmark/data/model_clusters.csv",
+    "benchmark/phase3/phase3b_full/dataset_manifest.json"
+  ],
+  "held_out_entity_inputs_or_answers_opened": false
+}
