@@ -2,6 +2,10 @@
 
 December 4, 2026 · starting commit `56d439971d4f903fab0b68fb64023468f16370dc`
 
+This is the historical Prompt 5 integration and hardware assessment. See the
+[Prompt 6 normalization report](qwen_normalization_report.md) for the later
+approved NF4 profile and formal run disposition.
+
 Prompt 5 initially authorized case-study-local integration, isolated dependency
 provisioning and S001 normalization/classification. The amendment paused formal
 execution pending a pipeline-wide quantization decision and authorized separate
@@ -12,10 +16,11 @@ approval or silently restart. No separate synthetic biological inference
 benchmark was constructed, and no retrieval, downstream inference or evaluation
 was run. GPT-6 Luna remains suspended.
 
-**Recommendation: keep NF4 for the entire formal condition.** It retained
+**Prompt 5 recommendation: keep NF4 for the entire formal condition.** It retained
 2,330 MiB free at 8,192 combined tokens, versus 501 MiB with INT8, and reached
 12,288 in the hardware probe. Neither profile is guaranteed to fit the eventual
-unbatched species selection request. Formal normalization remains paused.
+unbatched species selection request. Formal normalization was paused at this
+review gate.
 
 ## Checkpoint verification
 

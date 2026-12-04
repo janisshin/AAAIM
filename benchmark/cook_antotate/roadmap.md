@@ -1,17 +1,18 @@
 ﻿# Cook–Antotate roadmap — revised execution gates
 
-Prompt 5 and its amendment (December 4, 2026): integrate the pinned plain-Qwen
-transport for all five generative call sites. **Formal execution is paused
-until the user explicitly approves the final quantization configuration.**
-The first NF4 formal attempt was interrupted without a completed batch or
-frozen artifact; retain its private journal. See the [execution and hardware
-report](staged/qwen_execution_report.md). The recommendation is one consistent
-NF4 profile, based on the measured INT8 context/headroom penalty. When
-separately approved, S001 normalization must use unchanged AUTO prompts,
-chunks of 25, 4,096 generated
-tokens, at most ten attempts including semantic repairs, and no backend retries.
-Stop for review before species retrieval. No later stage is authorized and
-the previous GPT-6 Luna execution plan remains suspended.
+Prompt 6 (December 4, 2026): the user approved one final plain-Qwen **NF4**
+configuration for the formal pipeline and authorized a fresh run of
+**S001 normalization and classification only**. See its
+[formal run report](staged/qwen_normalization_report.md): all 101 rows were
+sealed, with 51 accepted and 50 retained as failed/unknown. Stop for review
+before species retrieval; no downstream stage is authorized. The GPT-6 Luna
+execution plan remains suspended.
+
+Prompt 5 and its amendment are historical: the plain-Qwen transport was
+integrated, and the original NF4 attempt was interrupted without a completed
+batch or frozen artifact. Its private journal is retained separately; the
+[hardware comparison](staged/qwen_execution_report.md) motivated the NF4
+decision on measured GPU headroom, not annotation quality.
 
 Prompt 4 assessment (December 4, 2026): **suspended the GPT-6 Luna execution plan**.
 Assess plain `Qwen/Qwen3-4B-Instruct-2507` at
@@ -64,8 +65,8 @@ are not annotations and must not be promoted by top-rank fallback.
 | 0 — complete | Repository setup and protocol recovery | S005 input-role error corrected in Phase 1 |
 | 1 — complete | Inventory, reference preparation, mappings, conversion, eligibility, leakage, handoff and selector inventory | Stop for review; execution blockers recorded |
 | Preparation — complete | Staged runner, all-101 AUTO normalization plan, taxonomy/selection guards, isolated evaluation and synthetic tests | No actual inference/retrieval; no models approved |
-| Local feasibility and integration | Verify checkpoint and isolated runtime; implement and software-test strict local Qwen interfaces; compare NF4 and INT8 on hardware only | Report and stop for final quantization approval |
-| 2A normalization | Established species normalization/classification of all 101 with sealed output | Paused by Prompt 5 amendment; explicit final-config approval required; stop again before retrieval |
+| Local feasibility and integration — complete | Verified checkpoint and isolated runtime; implemented and software-tested strict local Qwen interfaces; compared NF4 and INT8 on hardware only | Prompt 6 approved final NF4, not downstream execution |
+| 2A normalization — complete | Prompt 6 sealed all 101 S001 rows: 51 accepted, 50 failed/unknown | Review semantic failure coverage before authorizing retrieval |
 | 2A retrieval | Independent species top-10 retrieval and lossless candidate freeze | Separate execution authorization required; no selection |
 | 2B | Review frozen species retrieval, exact downstream prompt sizes and local configuration | STOP for retrieval review and explicit species selection model/configuration approval |
 | 2C | Approved species selection and associated identity support/qualifiers on frozen candidates; preserve abstentions, invalid/fallback cases and evidence | No top-rank substitution; STOP for species annotation and automated handoff review |

@@ -6,11 +6,13 @@ is **all 101 S001 species**, using established AAAIM AUTO normalization and
 classification before retrieval. The Phase 1 categories below are inventory,
 not an allowlist.
 
-**Current state:** the [local Qwen integration and INT8/NF4 hardware report](staged/qwen_execution_report.md)
-follows the [feasibility assessment](local_qwen_feasibility/report.md).
-The first formal NF4 attempt was paused before any batch completed; no
-normalization artifact exists. The GPT-6 Luna plan remains suspended.
-No formal model run is authorized pending final quantization approval.
+**Current state:** the [formal S001 normalization report](staged/qwen_normalization_report.md)
+records Prompt 6's exact NF4 profile and sealed result: all 101 rows retained,
+51 normalized and 50 failed/unknown. The previous
+interrupted attempt and INT8/NF4 comparison are historical
+[hardware evidence](staged/qwen_execution_report.md), not part of this run.
+The GPT-6 Luna plan remains suspended. Species retrieval and all later
+execution require separate authorization.
 
 Phases 0 and 1 are complete. No species or reaction retrieval or selection
 has run. **No selection model is approved**, including free/local models.

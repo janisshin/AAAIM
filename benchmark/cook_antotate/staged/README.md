@@ -1,11 +1,11 @@
 # Staged Cook–Antotate runner
 
-Prompt 5 and its amendment approve the plain-Qwen integration and hardware
-assessment. **Formal S001 normalization is paused pending explicit final
-quantization approval.** No downstream stage has execution approval. All 101
-S001 species are in scope; Phase 1 categories are descriptive, not an execution
-allowlist. See the [integration and hardware report](qwen_execution_report.md)
-for the interrupted run disposition and the INT8/NF4 comparison.
+Prompt 6 approved the final plain-Qwen NF4 profile and the fresh formal S001
+normalization/classification run only. **No downstream stage has execution
+approval.** All 101 S001 species are in scope; Phase 1 categories are
+descriptive, not an execution allowlist. See the [formal normalization
+report](qwen_normalization_report.md) for the outcome and the [historical
+hardware report](qwen_execution_report.md) for the INT8/NF4 comparison.
 
 `runner.py` defines stage boundaries; `production_adapter.py` calls unchanged
 AAAIM functions. The adapter never calls `annotate_model` or `annotate='both'`.
