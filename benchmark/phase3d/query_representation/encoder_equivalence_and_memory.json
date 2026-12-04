@@ -1,0 +1,62 @@
+{
+  "May-Sershen": {
+    "n": 22,
+    "Q2_Q3_same_effective_tensors": 22,
+    "Q0": {
+      "mean_unpadded_input_tensor_bytes": 1555.6363636363637,
+      "max_unpadded_input_tensor_bytes": 2256
+    },
+    "Q1": {
+      "mean_unpadded_input_tensor_bytes": 2781.818181818182,
+      "max_unpadded_input_tensor_bytes": 4416
+    },
+    "Q2": {
+      "mean_unpadded_input_tensor_bytes": 1600.3636363636363,
+      "max_unpadded_input_tensor_bytes": 2400
+    },
+    "Q3": {
+      "mean_unpadded_input_tensor_bytes": 1600.3636363636363,
+      "max_unpadded_input_tensor_bytes": 2400
+    }
+  },
+  "train": {
+    "n": 3497,
+    "Q2_Q3_same_effective_tensors": 3354,
+    "Q0": {
+      "mean_unpadded_input_tensor_bytes": 4822.078352873892,
+      "max_unpadded_input_tensor_bytes": 6144
+    },
+    "Q1": {
+      "mean_unpadded_input_tensor_bytes": 5175.798684586789,
+      "max_unpadded_input_tensor_bytes": 6144
+    },
+    "Q2": {
+      "mean_unpadded_input_tensor_bytes": 4978.383757506434,
+      "max_unpadded_input_tensor_bytes": 6144
+    },
+    "Q3": {
+      "mean_unpadded_input_tensor_bytes": 4949.078638833285,
+      "max_unpadded_input_tensor_bytes": 6144
+    }
+  },
+  "validation": {
+    "n": 969,
+    "Q2_Q3_same_effective_tensors": 934,
+    "Q0": {
+      "mean_unpadded_input_tensor_bytes": 4798.712074303406,
+      "max_unpadded_input_tensor_bytes": 6144
+    },
+    "Q1": {
+      "mean_unpadded_input_tensor_bytes": 5000.024767801858,
+      "max_unpadded_input_tensor_bytes": 6144
+    },
+    "Q2": {
+      "mean_unpadded_input_tensor_bytes": 4862.56346749226,
+      "max_unpadded_input_tensor_bytes": 6144
+    },
+    "Q3": {
+      "mean_unpadded_input_tensor_bytes": 4836.482972136223,
+      "max_unpadded_input_tensor_bytes": 6144
+    }
+  }
+}

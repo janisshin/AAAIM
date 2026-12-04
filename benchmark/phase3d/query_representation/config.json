@@ -1,0 +1,54 @@
+{
+  "base_commit": "bdbcacef1eedc3c4ab58169921b2f362a3d2d503",
+  "ec_commit": "88cb4a0a674a4a02ad72d810fe53ff5e81dc5fbf",
+  "case_study_branch_commit": "dc4c529a451a651485d9b57ac2ae5ba197cca93d",
+  "representations": [
+    "Q0",
+    "Q1",
+    "Q2",
+    "Q3"
+  ],
+  "lexical_policies": [
+    "P0",
+    "P1"
+  ],
+  "max_length": 256,
+  "effective_content_limit": 254,
+  "special_tokens": [
+    "[CLS]",
+    "[SEP]"
+  ],
+  "retrieval": {
+    "method": "bm25-trained-epoch1-rrf-v1",
+    "component_depth": 100,
+    "rrf_k": 60,
+    "top_k": 10,
+    "bm25_k1": 1.2,
+    "bm25_b": 0.75,
+    "query_template": "phase3-retrieval-query-v1",
+    "document_template": "phase3-retrieval-document-v1",
+    "tokenizer": "biochemical-regex-v1",
+    "max_length": 256,
+    "pooling": "cls",
+    "normalization": "l2",
+    "tie_break": "KEGG identifier ascending"
+  },
+  "dtype": "float32",
+  "device": "cpu",
+  "cpu_threads": 8,
+  "batch_size": 32,
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 37,
+  "scope": {
+    "train": 3497,
+    "validation": 969,
+    "May-Sershen": 22
+  },
+  "frozen_inputs": {
+    "representation.py": "fe30493188067322417d5ed424e8cd76c3f845d85bb5e866641a8c96e47ed958",
+    "representation_specification.md": "08a2da1385af7078389d1d55fe2cdc8e10b545659affea253855cc5f45c3fcc1",
+    "truncation_audit.csv": "6e756fd5a1e8eea35f356b01459316ef878a92c29ccb51d7ef705f8723613cfa",
+    "queries.jsonl.gz": "d70072e5bf072e175b74058c07ae4576e00cff00227f9f27480f4d81a63deb99",
+    "encoder_inputs.jsonl.gz": "5da0c02fa8164ba85b444781c16d7037198e11d081f3c05fac0fd0e920097292"
+  }
+}
