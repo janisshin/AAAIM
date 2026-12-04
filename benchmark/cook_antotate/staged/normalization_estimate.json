@@ -1,0 +1,72 @@
+{
+  "normalization_executed": false,
+  "prompt_rendering_only": true,
+  "model_sha256": "9d2369c316b64721f40579e0a3bf068a63d64376fc0653bb99e1778c6c25b5ff",
+  "species_count": 101,
+  "chunks": [
+    {
+      "species_count": 25,
+      "request_text_characters": 6270,
+      "estimated_input_tokens_low": 1254,
+      "estimated_input_tokens_high": 2090
+    },
+    {
+      "species_count": 25,
+      "request_text_characters": 6967,
+      "estimated_input_tokens_low": 1393,
+      "estimated_input_tokens_high": 2322
+    },
+    {
+      "species_count": 25,
+      "request_text_characters": 6819,
+      "estimated_input_tokens_low": 1364,
+      "estimated_input_tokens_high": 2273
+    },
+    {
+      "species_count": 25,
+      "request_text_characters": 5999,
+      "estimated_input_tokens_low": 1200,
+      "estimated_input_tokens_high": 2000
+    },
+    {
+      "species_count": 1,
+      "request_text_characters": 3658,
+      "estimated_input_tokens_low": 732,
+      "estimated_input_tokens_high": 1219
+    }
+  ],
+  "ordinary_requests": 5,
+  "max_logical_requests_including_repairs": 10,
+  "max_http_attempts_with_retries": 90,
+  "sdk_max_retries": 2,
+  "application_max_retries": 2,
+  "input_tokens_estimated": [
+    5943,
+    9904
+  ],
+  "output_tokens_planning_range": [
+    4000,
+    10000
+  ],
+  "max_output_tokens_per_request": 4096,
+  "standard_prices_usd_per_million": {
+    "input": 0.15,
+    "output": 0.6
+  },
+  "ordinary_cost_planning_usd": [
+    0.003291,
+    0.007486
+  ],
+  "token_method": "Characters/5 to characters/3 including system/schema; not exact tokenizer counts or provider usage",
+  "upper_retry_scenario_usd": 0.247925,
+  "budget_caveat": "Planning estimate only, not an enforced dollar cap; input lengths, repair overhead and retry billing may differ",
+  "source_urls": [
+    "https://developers.openai.com/api/docs/models/gpt-4o-mini",
+    "https://developers.openai.com/api/docs/guides/structured-outputs",
+    "https://developers.openai.com/api/docs/deprecations"
+  ],
+  "price_checked_local_date": "2026-12-04",
+  "model_shutdown_date": "2027-01-14",
+  "api_account_availability_tested": false,
+  "approved": false
+}

@@ -1,5 +1,12 @@
 # Proposed evaluation denominators
 
+Prompt 3 scope update: all 101 species are attempted via established AUTO
+normalization/classification. The historical eligibility categories below are
+descriptive, not an annotation allowlist or a reason to skip ambiguous species.
+Use all-101 attempt/operational coverage alongside explicitly accepted reference
+subsets. Independent reaction reference curation is deferred and does not block
+reaction annotation. Active staging/evaluation controls are in `../staged/`.
+
 No annotation performance has been calculated. All candidate, selection and
 end-to-end metrics remain pending. Selection requires explicit model and
 configuration approval even for free/local models.

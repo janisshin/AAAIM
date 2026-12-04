@@ -1,0 +1,12 @@
+{
+  "method": "direct",
+  "top_k": 10,
+  "databases": [
+    "chebi",
+    "uniprot",
+    "ncbigene"
+  ],
+  "tax_id": null,
+  "validation": true,
+  "source_fidelity": true
+}

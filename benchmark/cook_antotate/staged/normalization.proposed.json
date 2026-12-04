@@ -1,0 +1,12 @@
+{
+  "model": "gpt-4o-mini-2024-07-18",
+  "max_completion_tokens": 4096,
+  "max_logical_requests": 10,
+  "provider_max_retries": 2,
+  "sdk_max_retries": 2,
+  "entity_type": "auto",
+  "validation": true,
+  "context": true,
+  "source_fidelity": true,
+  "chunk_size": 25
+}

@@ -114,7 +114,7 @@
   "roadmap": {
     "source": "User Amendment to Prompt 2, December 4, 2026",
     "copy": "roadmap.md",
-    "sha256": "756882f60b4d305de8e9cb457430c11b6dc758e3e29113c02a1be899340dd0b4",
+    "sha256": "511a29afba0edca8e9787016dc239c10e0a3c88654dcf1197e5f64f9384792f8",
     "original_source_roadmap": {
       "path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\case_studies\\cook_antotate\\cook_antotate_roadmap.md",
       "exists": true,
@@ -124,9 +124,11 @@
     "original_preserved_copy": "roadmap_phase0.md",
     "original_copy_sha256": "1234d81be19f640ab740d660ad3ae77c7fe8fedafa68d03bd5bde109eb2d63f7",
     "source_vs_original_copy_byte_identical": true,
-    "substantive_changes": "Correct S001 input role; split retrieval/selection phases; require explicit selection approval for all models"
+    "substantive_changes": "All 101 attempted via established AUTO normalization; staged runner authorized, models remain unapproved",
+    "current_authority": "User Prompt 3: staged preparation and all-101-species scope",
+    "historical_phase1_copy": "roadmap_phase1.md"
   },
-  "state": "Phase 1 complete; no annotation, retrieval, selection, inference, installation or download",
+  "state": "Staged preparation complete; actual normalization, retrieval and selection not executed",
   "readiness_evidence": "readiness.json",
   "repository_evidence": "repository_setup.json",
   "phase0_input_role_correction": "S005 was incorrectly identified as prediction input in Phase 0; S001 alone is prediction source",
@@ -209,5 +211,43 @@
     "sdk_max_retries": 0,
     "temperature": "not supplied",
     "model_live_availability_verified": false
-  }
+  },
+  "annotation_population": {
+    "count": 101,
+    "source": "All S001 species; Phase 1 categories are descriptive only"
+  },
+  "raw_identifier_only_condition": false,
+  "normalization_and_classification_method": "Established AAAIM AUTO structured workflow with source context",
+  "approved_normalization_model": null,
+  "staged_runner": {
+    "entry": "staged/runner.py",
+    "adapter": "staged/production_adapter.py",
+    "documentation": "staged/README.md",
+    "report": "staged/preparation_report.md",
+    "algorithm_manifest": "staged/algorithm_manifest.json",
+    "algorithm_manifest_sha256": "b8bbd4daf0356b479b1a39f26388b05107d54533278815c2dc7f39ed456ce432",
+    "normalization_proposal": "staged/normalization.proposed.json",
+    "approval_proposal": "staged/normalization.approval.proposed.json",
+    "any_llm_approved": false,
+    "species_retrieval": "staged/species_retrieval.json",
+    "candidate_depth": 10,
+    "taxonomy_policy": "No default human/mouse assumption; blocked taxon-dependent queries remain unannotated",
+    "evaluation": "staged/evaluate.py",
+    "evaluation_catalog_preparer": "staged/prepare_evaluation.py",
+    "test_results": "staged/test_results.xml",
+    "runtime": "staged/runtime_assessment.json",
+    "tests": {
+      "tests": 32,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "execution_gates": [
+    "normalization/classification model approval",
+    "species selection and associated stages approval",
+    "reaction selection model approval"
+  ],
+  "independent_reaction_reference_curation": "deferred; missing reaction references do not block annotation",
+  "historical_phase1_manifest": "manifest_phase1.json"
 }

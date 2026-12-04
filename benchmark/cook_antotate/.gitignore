@@ -3,3 +3,7 @@ prediction_inputs/
 __pycache__/
 metadata_audit/__pycache__/
 publication_receipt.json
+staged/__pycache__/
+staged/_test_tmp/
+staged/_runs/
+staged/_approvals/

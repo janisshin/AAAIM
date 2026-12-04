@@ -1,5 +1,11 @@
 ﻿# Cook–Antotate evaluation case study
 
+**Staged preparation is complete:** [runner and execution gates](staged/README.md),
+[preparation report](staged/preparation_report.md). The approved attempt population
+is **all 101 S001 species**, using established AAAIM AUTO normalization and
+classification before retrieval. The Phase 1 categories below are inventory,
+not an allowlist. No normalization or selection LLM is approved.
+
 Phases 0 and 1 are complete. No retrieval, selection or model inference has
 run. **No selection model is approved**, including free/local models. The
 current [roadmap](roadmap.md) implements the user's Prompt 2 amendment with
@@ -40,12 +46,16 @@ P1/Q2 retrieval is already integrated; annotation algorithms are unchanged.
 The primary condition uses S001 context and actual automated selected species
 identities, without May–Sershen's manual species corrections.
 
-Only lower-level species search is independently callable. The high-level
-workflow normalizes through an LLM and has no retrieval-only stop; its ranker
-can use top-rank fallback on invalid output. Guarded staged orchestration
-needs approval before execution. GPT defaults are historical behavior, never
-an approved Cook selector. Qwen/MetaboLLM reaction experiments and cached
-weights exist outside this case base; species suitability is unverified.
+The authorized case-study staged runner now separates the existing lower-level
+functions, candidate freezes and model approvals. The high-level API remains
+unchanged. Invalid/fallback selections cannot enter accepted primary handoff;
+valid deterministic bypasses require explicit configuration and retain their
+origin labels. Unknown taxonomy never silently invokes human/mouse searches.
+GPT defaults remain historical behavior, not approved Cook models. Qwen and
+MetaboLLM species suitability remains unverified. Missing published reaction
+references do not prevent subsequent reaction annotation; independent curation
+is deferred. The current environment imports core for early API/direct stages;
+later dense/local-model dependencies still need separately approved preparation.
 
 All Python work must use the primary repository's existing
 `aaaim/Scripts/python.exe`. Rebuild audit/conversion evidence from its root:

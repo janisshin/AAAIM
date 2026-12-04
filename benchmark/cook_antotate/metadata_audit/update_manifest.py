@@ -10,6 +10,8 @@ CASE = HERE.parent
 def main():
     path = CASE / 'manifest.json'
     manifest = json.loads(path.read_text(encoding='utf-8-sig'))
+    if 'staged_runner' in manifest:
+        raise SystemExit('Phase 1 manifest updater is historical; use staged/record_preparation.py for preparation metadata')
     inventory = json.loads((HERE/'model_inventory.json').read_text())
     original = inventory['source_files']['S001']
     manifest.update(schema='cook-antotate-phase1-v1', phase=1,

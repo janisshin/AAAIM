@@ -1,6 +1,14 @@
 ﻿# Cook–Antotate roadmap — revised execution gates
 
-Authority: the user's Amendment to Prompt 2, December 4, 2026. No
+Prompt 3 update (December 4, 2026): case-study-only staged orchestration and
+established AUTO normalization/classification are approved methods. Attempt
+all 101 S001 species wherever supported; Phase 1 categories are descriptive,
+not an allowlist. Raw-identifier-only retrieval is not approved or implemented.
+No normalization or selection LLM is approved. `roadmap_phase1.md` preserves
+the pre-preparation roadmap. Preparation/testing is complete; actual execution
+remains pending explicit normalization-model approval. See `staged/README.md`.
+
+Historical authority: the user's Amendment to Prompt 2, December 4, 2026. No
 `cook_antotate_roadmap_v2.md` was found in the supplied model or case-study
 directory. This revision implements that amendment. `roadmap_phase0.md`
 preserves the original approved roadmap byte for byte; the original
@@ -33,7 +41,8 @@ are not annotations and must not be promoted by top-rank fallback.
 | --- | --- | --- |
 | 0 — complete | Repository setup and protocol recovery | S005 input-role error corrected in Phase 1 |
 | 1 — complete | Inventory, reference preparation, mappings, conversion, eligibility, leakage, handoff and selector inventory | Stop for review; execution blockers recorded |
-| 2A | Species retrieval/evaluation; preserve queries, candidates, ranks, scores, configuration and provenance; freeze outputs | Resolve retrieval-only orchestration and any normalization-model authorization first; no selection |
+| Preparation — complete | Staged runner, all-101 AUTO normalization plan, taxonomy/selection guards, isolated evaluation and synthetic tests | No actual inference/retrieval; no models approved |
+| 2A | Established species normalization/classification of all 101, then independent top-10 retrieval/evaluation and candidate freeze | Explicit exact normalization-model/config approval before LLM calls; no selection |
 | 2B | Species selection model assessment, exact versions, compatibility, hardware and cost | STOP for explicit model/configuration approval |
 | 2C | Approved species selection on frozen candidates; preserve abstentions, invalid/fallback cases and evidence | Approval required; no top-rank substitution |
 | 3A | Final Phase 3D P1/Q2 reaction retrieval/evaluation using S001 and automated species selections; freeze candidates | No reference corrections or curated-species arm; no selection |
@@ -53,4 +62,6 @@ unknown, not a negative reference; published references require review.
 Execute one phase at a time, report findings and stop at its review gate.
 Do not install dependencies or download models without approval. Any needed
 pipeline modification requires a concrete proposal and approval first.
-Phase 1 does not authorize retrieval, normalization inference or selection.
+Independent reaction ground-truth curation is deferred; absence of published
+reaction annotations does not prevent later annotation/operational reporting.
+Preparation does not authorize retrieval, normalization inference or selection.
