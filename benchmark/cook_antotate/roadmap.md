@@ -1,5 +1,15 @@
 ﻿# Cook–Antotate roadmap — revised execution gates
 
+Prompt 4 update (December 4, 2026): **suspend the GPT-6 Luna execution plan**.
+Assess plain `Qwen/Qwen3-4B-Instruct-2507` at
+`cdbee75f17c01a7cc42f958dc650907174af0554` as the sole generative model for
+normalization/classification, species selection, identity support, qualifiers
+and reaction selection. The prior GPT-4o-mini proposal is historical and was
+never approved. The [local feasibility report](local_qwen_feasibility/report.md)
+records the proposed exact-prompt, strict-schema transport and open checkpoint,
+context, runtime and validation questions. No Qwen, adapter, dependency change,
+weight load, inference or retrieval is approved by this update.
+
 Prompt 3 update (December 4, 2026): case-study-only staged orchestration and
 established AUTO normalization/classification are approved methods. Attempt
 all 101 S001 species wherever supported; Phase 1 categories are descriptive,
@@ -42,11 +52,12 @@ are not annotations and must not be promoted by top-rank fallback.
 | 0 — complete | Repository setup and protocol recovery | S005 input-role error corrected in Phase 1 |
 | 1 — complete | Inventory, reference preparation, mappings, conversion, eligibility, leakage, handoff and selector inventory | Stop for review; execution blockers recorded |
 | Preparation — complete | Staged runner, all-101 AUTO normalization plan, taxonomy/selection guards, isolated evaluation and synthetic tests | No actual inference/retrieval; no models approved |
-| 2A | Established species normalization/classification of all 101, then independent top-10 retrieval/evaluation and candidate freeze | Explicit exact normalization-model/config approval before LLM calls; no selection |
-| 2B | Species selection model assessment, exact versions, compatibility, hardware and cost | STOP for explicit model/configuration approval |
-| 2C | Approved species selection on frozen candidates; preserve abstentions, invalid/fallback cases and evidence | Approval required; no top-rank substitution |
-| 3A | Final Phase 3D P1/Q2 reaction retrieval/evaluation using S001 and automated species selections; freeze candidates | No reference corrections or curated-species arm; no selection |
-| 3B | Reaction selection model assessment, frozen-payload compatibility, versions, hardware and cost | STOP for explicit model/configuration approval |
+| Local feasibility — complete | Document checkpoint, five call sites, strict schema, offline resources and RTX 3070 limits | STOP for review; implementation, dependency provisioning and synthetic smoke require separate authorization |
+| 2A | Established species normalization/classification of all 101, then independent top-10 retrieval and candidate freeze | Explicit exact normalization-model/config approval before LLM calls; no selection |
+| 2B | Review frozen species retrieval, exact downstream prompt sizes and local configuration | STOP for retrieval review and explicit species selection model/configuration approval |
+| 2C | Approved species selection and associated identity support/qualifiers on frozen candidates; preserve abstentions, invalid/fallback cases and evidence | No top-rank substitution; STOP for species annotation and automated handoff review |
+| 3A | Final Phase 3D P1/Q2 reaction retrieval using S001 and automated species selections; freeze candidates | Preserve the frozen fine-tuned bi-encoder; no reference corrections or curated-species arm; no selection |
+| 3B | Review frozen reaction retrieval and strict selector payload/context compatibility | STOP for retrieval review and explicit reaction selection model/configuration approval |
 | 3C | Approved reaction selection on frozen candidates | Approval required for local and API models |
 | 4 | End-to-end performance evaluation with explicit denominators | Predictions required; report unavailable metrics for missing references |
 | 5 | Error analysis: retrieval, conditional selection, unknown references and legitimate no-match | Biological review; no pipeline optimization |

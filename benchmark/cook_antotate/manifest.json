@@ -114,7 +114,7 @@
   "roadmap": {
     "source": "User Amendment to Prompt 2, December 4, 2026",
     "copy": "roadmap.md",
-    "sha256": "511a29afba0edca8e9787016dc239c10e0a3c88654dcf1197e5f64f9384792f8",
+    "sha256": "84377b01d8ba24d093380565f98c356e77b63dc7babce99c14647e44a8ca4901",
     "original_source_roadmap": {
       "path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\case_studies\\cook_antotate\\cook_antotate_roadmap.md",
       "exists": true,
@@ -124,11 +124,12 @@
     "original_preserved_copy": "roadmap_phase0.md",
     "original_copy_sha256": "1234d81be19f640ab740d660ad3ae77c7fe8fedafa68d03bd5bde109eb2d63f7",
     "source_vs_original_copy_byte_identical": true,
-    "substantive_changes": "All 101 attempted via established AUTO normalization; staged runner authorized, models remain unapproved",
-    "current_authority": "User Prompt 3: staged preparation and all-101-species scope",
+    "substantive_changes": "Assess plain local Qwen as the sole generative model, suspend GPT-6 Luna execution, retain staged approvals and all-101-species scope",
+    "current_authority": "User Prompt 4: local Qwen feasibility assessment only; no execution approval",
     "historical_phase1_copy": "roadmap_phase1.md"
   },
-  "state": "Staged preparation complete; actual normalization, retrieval and selection not executed",
+  "state": "Staged preparation and local Qwen feasibility assessment complete; stop for review. No execution or local adapter authorized",
+  "local_qwen_feasibility_report": "local_qwen_feasibility/report.md",
   "readiness_evidence": "readiness.json",
   "repository_evidence": "repository_setup.json",
   "phase0_input_role_correction": "S005 was incorrectly identified as prediction input in Phase 0; S001 alone is prediction source",

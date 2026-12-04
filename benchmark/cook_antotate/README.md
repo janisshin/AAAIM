@@ -6,6 +6,11 @@ is **all 101 S001 species**, using established AAAIM AUTO normalization and
 classification before retrieval. The Phase 1 categories below are inventory,
 not an allowlist. No normalization or selection LLM is approved.
 
+**Proposed local direction:** the [Qwen feasibility assessment](local_qwen_feasibility/report.md)
+evaluates plain Qwen3-4B-Instruct-2507 as the only generative model.
+The GPT-6 Luna execution plan is suspended. Stop for review; this assessment
+does not authorize adapter implementation, weight loading or execution.
+
 Phases 0 and 1 are complete. No retrieval, selection or model inference has
 run. **No selection model is approved**, including free/local models. The
 current [roadmap](roadmap.md) implements the user's Prompt 2 amendment with
