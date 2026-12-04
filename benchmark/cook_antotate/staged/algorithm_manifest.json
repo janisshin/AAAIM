@@ -37,8 +37,12 @@
     "utils/__init__.py": "1b7f0fdf486414a089773a01bcffd08949b072f3d525bcae9dc374632085dc03",
     "utils/constants.py": "d700916c53b3c40be346e60341435c7d2a2c347d07cf384086355cb881d0e795",
     "utils/evaluation.py": "15d6326a47aff768174b15577ac835080f98b0863417451bcd846d2d77732f43",
-    "benchmark/cook_antotate/staged/runner.py": "974ea1da4b7a6fca92495fe5e61e547b5074cd3f091b45e914dd3473866ac639",
-    "benchmark/cook_antotate/staged/production_adapter.py": "8735bd7e9a4c5d33617bd711da04569c855016998b2340434963fb6b36e46bfb"
+    "benchmark/cook_antotate/staged/runner.py": "733353c8f4cb57e60bc0a7a0e61dc0c286b48c5c627a752fc63bf61c75f86f3b",
+    "benchmark/cook_antotate/staged/production_adapter.py": "824b2c31bd4177501da24fea11778cba023894f0548909ba3059b593daecf8e8",
+    "benchmark/cook_antotate/staged/local_qwen.py": "951de5c776657562f44dd6daa75df2f3dc01b38e710e0e8a112f9b0052b37dbf",
+    "benchmark/cook_antotate/staged/qwen_checkpoint.json": "c2065f5fd21ca061ed495563acae9613e9b3d60322558a825b9f6b6501ef9790",
+    "benchmark/cook_antotate/staged/qwen_runtime.json": "d24099b9f9c5ca2509e982bbd0ff34d179bccdc6ce1259179d23390982a7ba5e",
+    "benchmark/cook_antotate/staged/requirements-local-qwen.txt": "318d383a2d9dea4cc9f783c24bcb9da636022594c0afdd1af3ba704634e6f853"
   },
   "scope": "Production source plus case-study execution adapter; byte hashes require a new approval on drift"
 }

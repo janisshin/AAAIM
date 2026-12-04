@@ -1,0 +1,18 @@
+{
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "max_completion_tokens": 4096,
+  "max_logical_requests": 10,
+  "provider_max_retries": 0,
+  "sdk_max_retries": 0,
+  "entity_type": "auto",
+  "validation": true,
+  "context": true,
+  "source_fidelity": true,
+  "chunk_size": 25,
+  "local_qwen": {
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "checkpoint_sha256": "f81e0fda08ea6fe21f2016c7df3bbc8ecb1626c8939df8f13ce9772521f7132f",
+    "runtime_sha256": "c3e1ba9cb22c1084771a770b0a0a7097f2f14f9e6f9974047616ca9d095167d5",
+    "max_semantic_repairs": 1
+  }
+}

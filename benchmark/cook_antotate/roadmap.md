@@ -1,22 +1,34 @@
 ﻿# Cook–Antotate roadmap — revised execution gates
 
-Prompt 4 update (December 4, 2026): **suspend the GPT-6 Luna execution plan**.
+Prompt 5 and its amendment (December 4, 2026): integrate the pinned plain-Qwen
+transport for all five generative call sites. **Formal execution is paused
+until the user explicitly approves the final quantization configuration.**
+The first NF4 formal attempt was interrupted without a completed batch or
+frozen artifact; retain its private journal. See the [execution and hardware
+report](staged/qwen_execution_report.md). The recommendation is one consistent
+NF4 profile, based on the measured INT8 context/headroom penalty. When
+separately approved, S001 normalization must use unchanged AUTO prompts,
+chunks of 25, 4,096 generated
+tokens, at most ten attempts including semantic repairs, and no backend retries.
+Stop for review before species retrieval. No later stage is authorized and
+the previous GPT-6 Luna execution plan remains suspended.
+
+Prompt 4 assessment (December 4, 2026): **suspended the GPT-6 Luna execution plan**.
 Assess plain `Qwen/Qwen3-4B-Instruct-2507` at
 `cdbee75f17c01a7cc42f958dc650907174af0554` as the sole generative model for
 normalization/classification, species selection, identity support, qualifiers
 and reaction selection. The prior GPT-4o-mini proposal is historical and was
 never approved. The [local feasibility report](local_qwen_feasibility/report.md)
 records the proposed exact-prompt, strict-schema transport and open checkpoint,
-context, runtime and validation questions. No Qwen, adapter, dependency change,
-weight load, inference or retrieval is approved by this update.
+context, runtime and validation questions. That assessment alone did not
+authorize implementation or execution.
 
 Prompt 3 update (December 4, 2026): case-study-only staged orchestration and
 established AUTO normalization/classification are approved methods. Attempt
 all 101 S001 species wherever supported; Phase 1 categories are descriptive,
 not an allowlist. Raw-identifier-only retrieval is not approved or implemented.
-No normalization or selection LLM is approved. `roadmap_phase1.md` preserves
-the pre-preparation roadmap. Preparation/testing is complete; actual execution
-remains pending explicit normalization-model approval. See `staged/README.md`.
+No normalization or selection LLM was approved at that point.
+`roadmap_phase1.md` preserves the pre-preparation roadmap. See `staged/README.md`.
 
 Historical authority: the user's Amendment to Prompt 2, December 4, 2026. No
 `cook_antotate_roadmap_v2.md` was found in the supplied model or case-study
@@ -40,7 +52,7 @@ Established external databases/catalogs remain permitted. Primary reaction
 evaluation uses actual AAAIM-selected species identities, with no manually
 corrected or ground-truth species substitutions.
 
-No species or reaction selection model is approved. Explicit user approval
+No species or reaction selection model is approved for execution. Explicit user approval
 of the exact model/configuration is required for paid/API and free/local
 models. Defaults and historical runs are not approval. Retrieval candidates
 are not annotations and must not be promoted by top-rank fallback.
@@ -52,8 +64,9 @@ are not annotations and must not be promoted by top-rank fallback.
 | 0 — complete | Repository setup and protocol recovery | S005 input-role error corrected in Phase 1 |
 | 1 — complete | Inventory, reference preparation, mappings, conversion, eligibility, leakage, handoff and selector inventory | Stop for review; execution blockers recorded |
 | Preparation — complete | Staged runner, all-101 AUTO normalization plan, taxonomy/selection guards, isolated evaluation and synthetic tests | No actual inference/retrieval; no models approved |
-| Local feasibility — complete | Document checkpoint, five call sites, strict schema, offline resources and RTX 3070 limits | STOP for review; implementation, dependency provisioning and synthetic smoke require separate authorization |
-| 2A | Established species normalization/classification of all 101, then independent top-10 retrieval and candidate freeze | Explicit exact normalization-model/config approval before LLM calls; no selection |
+| Local feasibility and integration | Verify checkpoint and isolated runtime; implement and software-test strict local Qwen interfaces; compare NF4 and INT8 on hardware only | Report and stop for final quantization approval |
+| 2A normalization | Established species normalization/classification of all 101 with sealed output | Paused by Prompt 5 amendment; explicit final-config approval required; stop again before retrieval |
+| 2A retrieval | Independent species top-10 retrieval and lossless candidate freeze | Separate execution authorization required; no selection |
 | 2B | Review frozen species retrieval, exact downstream prompt sizes and local configuration | STOP for retrieval review and explicit species selection model/configuration approval |
 | 2C | Approved species selection and associated identity support/qualifiers on frozen candidates; preserve abstentions, invalid/fallback cases and evidence | No top-rank substitution; STOP for species annotation and automated handoff review |
 | 3A | Final Phase 3D P1/Q2 reaction retrieval using S001 and automated species selections; freeze candidates | Preserve the frozen fine-tuned bi-encoder; no reference corrections or curated-species arm; no selection |

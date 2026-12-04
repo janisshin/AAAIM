@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+from contextlib import ExitStack
 import hashlib
 import json
 from pathlib import Path
@@ -77,6 +78,17 @@ class Runner:
         options = {'normalization':{'entity_type','validation','context','source_fidelity','chunk_size'},
                    'species_selection':{'n_return','predict_qualifiers','accept_deterministic_bypass','effort'},
                    'reaction_selection':{'reasoning_effort'}}
+        if 'local_qwen' in config:
+            from local_qwen import MODEL, contract_options
+            required.add('local_qwen')
+            if (config.get('model') != MODEL or config['local_qwen'] != contract_options(stage)
+                    or config.get('provider_max_retries') != 0 or config.get('sdk_max_retries') != 0):
+                raise ValueError('Require exact local Qwen contract and zero backend retries')
+            if stage == 'normalization' and (config.get('chunk_size'), config.get('max_completion_tokens'),
+                                             config.get('max_logical_requests')) != (25, 4096, 10):
+                raise ValueError('Require the approved local normalization batching, tokens and attempt limit')
+            if stage == 'reaction_selection' and config.get('reasoning_effort') != 'none':
+                raise ValueError('Cloud reasoning effort is not supported by local Qwen')
         if set(config) != required | options[stage]:
             raise ValueError('Missing or unsupported exact-stage configuration fields')
         if not required <= set(config) or type(config['model']) is not str or not config['model'] or any(
@@ -215,21 +227,49 @@ def main():
     # All LLM approvals are checked before importing production modules.
     stages = {'normalize':'normalization','select-species':'species_selection','select-reactions':'reaction_selection'}
     if args.stage in stages:
-        runner.approval(stages[args.stage],config,artifact,approval)
+        stage = stages[args.stage]
+        if stage != 'normalization':
+            validate(artifact, 'species_frozen' if stage == 'species_selection' else 'reactions_frozen',
+                     MODEL_SHA256, digest(algorithm))
+        runner.approval(stage,config,artifact,approval)
     if args.stage.startswith('freeze-'):
         output = runner.freeze(artifact,args.stage.removeprefix('freeze-'))
     else:
         if file_sha(args.model) != MODEL_SHA256:
             raise SystemExit('Prediction input must be the verified S001 conversion')
         sys.path.insert(0,str(REPO))
-        from production_adapter import ProductionAPI
-        runner.api = ProductionAPI(REPO)
-        if args.stage=='normalize': output = runner.normalize(config,approval)
-        elif args.stage=='retrieve-species': output = runner.retrieve_species(artifact,config)
-        elif args.stage=='select-species': output = runner.select_species(artifact,config,approval)
-        elif args.stage=='retrieve-reactions': output = runner.retrieve_reactions(artifact,config)
-        else: output = runner.select_reactions(artifact,config,approval)
-    write_new(args.out,output)
+        with ExitStack() as stack:
+            local = None
+            if args.stage in stages and 'local_qwen' in config:
+                from local_qwen import Journal, QwenSession, normalization_summary, offline
+                stack.enter_context(offline())
+                out = Path(args.out).resolve()
+                summary = out.with_suffix('.species.csv')
+                if args.stage == 'normalize' and summary.exists():
+                    raise SystemExit('Refusing to overwrite the normalization summary')
+                journal = Journal(out.with_suffix('.journal.jsonl'))
+                local = QwenSession(REPO,config,journal,stage)
+                journal('run_start', approval_contract_sha256=approval['contract_sha256'],
+                        model_sha256=MODEL_SHA256, algorithm_sha256=digest(algorithm))
+                try:
+                    local.prepare()
+                except Exception as exc:
+                    journal('preflight_failed', error=f'{type(exc).__name__}: {exc}')
+                    raise
+            from production_adapter import ProductionAPI
+            runner.api = ProductionAPI(REPO,local_qwen=local)
+            if args.stage=='normalize': output = runner.normalize(config,approval)
+            elif args.stage=='retrieve-species': output = runner.retrieve_species(artifact,config)
+            elif args.stage=='select-species': output = runner.select_species(artifact,config,approval)
+            elif args.stage=='retrieve-reactions': output = runner.retrieve_reactions(artifact,config)
+            else: output = runner.select_reactions(artifact,config,approval)
+            write_new(args.out,output)
+            if local is not None:
+                if args.stage == 'normalize':
+                    normalization_summary(output,summary)
+                journal('frozen', kind=output['kind'], sha256=output['sha256'])
+    if args.stage.startswith('freeze-'):
+        write_new(args.out,output)
     print(json.dumps({'kind':output['kind'],'sha256':output['sha256'],'output':args.out}))
 
 

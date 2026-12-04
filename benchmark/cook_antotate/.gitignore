@@ -7,3 +7,4 @@ staged/__pycache__/
 staged/_test_tmp/
 staged/_runs/
 staged/_approvals/
+staged/_local_deps/

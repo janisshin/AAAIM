@@ -27,8 +27,9 @@ def rows(frame):
 
 
 class ProductionAPI:
-    def __init__(self, repo):
+    def __init__(self, repo, *, local_qwen=None):
         self.repo = Path(repo)
+        self.local_qwen = local_qwen
         # Lazy: even package imports wait until an explicitly invoked stage.
         self.w = importlib.import_module('core.annotation_workflow')
         self.info = importlib.import_module('core.model_info')
@@ -50,13 +51,14 @@ class ProductionAPI:
     @contextmanager
     def boundaries(self, config=None):
         audit = {'requests':[], 'parsed_units':{}, 'fallback_units':[], 'parse_errors':[]}
-        if config is not None:
+        local = getattr(self, 'local_qwen', None) if config is not None else None
+        if config is not None and local is None:
             from openai import DEFAULT_MAX_RETRIES
             default = 0 if config['model'].startswith(('meta-llama','openrouter/')) else DEFAULT_MAX_RETRIES
             if config['sdk_max_retries'] != default:
                 raise ValueError('Approval must match the existing species transport SDK retry default')
 
-        def provider(original):
+        def provider(original, logical_stage, as_message=False):
             def call(*args, **kwargs):
                 if config is None:
                     raise PermissionError('LLM invocation from a non-LLM stage is forbidden')
@@ -72,7 +74,16 @@ class ProductionAPI:
                     'response_format':kwargs.get('response_format')}
                 audit['requests'].append(record)
                 try:
-                    result = original(*args, **kwargs)
+                    if local is None:
+                        result = original(*args, **kwargs)
+                    else:
+                        result = local.species(as_message=as_message, logical_stage=logical_stage,
+                            system_prompt=self.llm.get_system_prompt, prompt=record['prompt'],
+                            developer_prompt=record['developer_prompt'], model=kwargs['model'],
+                            entity_type=kwargs.get('entity_type','chemical'),
+                            max_completion_tokens=kwargs['max_completion_tokens'],
+                            response_format=kwargs['response_format'], usage_callback=kwargs.get('usage_callback'),
+                            max_retries=kwargs['max_retries'])
                     record['response'] = result
                     record['status'] = 'returned' if result else 'provider_or_empty_response'
                     return result
@@ -97,9 +108,12 @@ class ProductionAPI:
             return original_fallback(frame,n_return)
 
         with LOCK, ExitStack() as stack:
-            for module,name in [(self.w,'query_llm_message'),(self.w,'query_llm'),
-                                (self.identity,'query_llm'),(self.qualifier,'query_llm')]:
-                stack.enter_context(patch.object(module,name,provider(getattr(module,name))))
+            for module,name,stage in [(self.w,'query_llm_message','normalization'),
+                                      (self.w,'query_llm','species_selection'),
+                                      (self.identity,'query_llm','identity_support'),
+                                      (self.qualifier,'query_llm','qualifier_prediction')]:
+                stack.enter_context(patch.object(module,name,provider(getattr(module,name),stage,
+                                                                      name=='query_llm_message')))
             stack.enter_context(patch.object(self.w,'_parse_structured_ranking',parse))
             stack.enter_context(patch.object(self.w,'_fallback_identity_rows',fallback))
             yield audit
@@ -111,18 +125,33 @@ class ProductionAPI:
         if size < 1:
             raise ValueError('Positive chunk size required')
         entities, chunks, usage, events = {}, [], [], []
+        local = getattr(self, 'local_qwen', None)
+        system = self.llm.get_system_prompt(entity_type)
+        source_names = self.info.get_species_display_names(model)
+        requests = []
+        for start in range(0,len(ids),size):
+            chunk = ids[start:start+size]
+            prompt = self.info.format_prompt(model,chunk,entity_type,structured_output=True,context=True)
+            if not prompt:
+                raise ValueError('No normalization prompt')
+            requests.append((chunk,prompt))
+        if local is not None:
+            from local_qwen import species_messages
+            counts = [local.encode(species_messages(prompt,system,entity_type,self.llm.get_system_prompt),
+                                   config['max_completion_tokens'])[2] for _,prompt in requests]
+            local.matcher(self.w._normalization_response_format(entity_type)['json_schema']['schema'])
+            local.journal('normalization_prompt_budgets', input_tokens=counts,
+                          output_limit=config['max_completion_tokens'])
         with self.boundaries(config) as audit:
-            for start in range(0,len(ids),size):
-                chunk = ids[start:start+size]
-                prompt = self.info.format_prompt(model,chunk,entity_type,structured_output=True,context=True)
-                if not prompt:
-                    raise ValueError('No normalization prompt')
+            for index,(chunk,prompt) in enumerate(requests,1):
+                attempts_start = len(local.attempts) if local is not None else 0
+                events_start = len(events)
                 try:
                     message, parsed = self.w._query_structured_normalization(prompt,
-                        self.llm.get_system_prompt(entity_type),chunk,entity_type,
+                        system,chunk,entity_type,
                         config['model'],config['max_completion_tokens'],usage.append,events)
                     synonyms, types, reason, components = parsed
-                    self.w._preserve_source_names(synonyms,self.info.get_species_display_names(model),
+                    self.w._preserve_source_names(synonyms,source_names,
                         [sid for sid in chunk if types.get(sid)=='chemical' and not components.get(sid)],events)
                     for sid in chunk:
                         entities[sid] = {'names':synonyms[sid],'entity_type':types.get(sid,'unknown'),
@@ -130,12 +159,30 @@ class ProductionAPI:
                             'reason':reason}
                     chunks.append({'ids':chunk,'status':'normalized','response':message})
                 except Exception as exc:
+                    if local is not None:
+                        from local_qwen import OperationalFailure
+                        calls = local.attempts[attempts_start:]
+                        if isinstance(exc, OperationalFailure) or not calls or not any(c['stop']=='eos' for c in calls):
+                            local.journal('normalization_stopped', batch=index, status=getattr(exc,'status','failed'),
+                                          error_type=type(exc).__name__, validation_events=events[events_start:])
+                            raise
                     # Keep every species; never invent raw-ID-only lookup after failure.
                     for sid in chunk:
                         entities[sid] = {'names':['UNK'],'entity_type':'unknown','components':[],
                             'normalization_status':'failed','reason':type(exc).__name__}
                     chunks.append({'ids':chunk,'status':'failed','error':type(exc).__name__})
-        return {'entities':entities,'chunks':chunks,'usage':usage,'events':events,'audit':audit}
+                if local is not None:
+                    repaired = len(local.attempts) - attempts_start > 1
+                    for sid in chunk:
+                        entities[sid].update(source_name=source_names.get(sid,''),
+                            repair_status=('repaired' if chunks[-1]['status']=='normalized' else 'repair_failed')
+                                if repaired else 'not_needed')
+                    local.journal('normalization_batch', batch=index, status=chunks[-1]['status'],
+                                  attempts=[r['attempt'] for r in local.attempts[attempts_start:]],
+                                  validation_events=events[events_start:],
+                                  entities={sid:entities[sid] for sid in chunk})
+        return {'entities':entities,'chunks':chunks,'usage':usage,'events':events,'audit':audit,
+                **({'local_attempts':local.attempts} if local is not None else {})}
 
     def species_resources(self):
         resources = {}
@@ -266,8 +313,12 @@ class ProductionAPI:
             if config['provider_max_retries'] != 0 or config['sdk_max_retries'] != 0:
                 raise ValueError('Production reaction transport has zero automatic retries')
             try:
-                raw = execute_payload(body)
+                local = getattr(self, 'local_qwen', None)
+                raw = local.reaction(body) if local is not None else execute_payload(body)
                 status,answer,errors = classify_response(raw,evidence,config['model'])
+                if local is not None:
+                    local.journal('reaction_validation', status=status, errors=errors,
+                                  attempt=local.attempts[-1]['attempt'])
                 results.append({'id':item['query']['reaction_id'],'status':status,'answer':answer,
                                 'errors':errors,'provider_payload':body,'raw_response':raw})
             except Exception as exc:

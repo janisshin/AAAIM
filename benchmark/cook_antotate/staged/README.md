@@ -1,8 +1,11 @@
 # Staged Cook–Antotate runner
 
-Preparation only. No Cook normalization/classification inference, retrieval or
-selection has run. **No LLM is approved.** All 101 S001 species are in scope;
-Phase 1 categories are descriptive, not an execution allowlist.
+Prompt 5 and its amendment approve the plain-Qwen integration and hardware
+assessment. **Formal S001 normalization is paused pending explicit final
+quantization approval.** No downstream stage has execution approval. All 101
+S001 species are in scope; Phase 1 categories are descriptive, not an execution
+allowlist. See the [integration and hardware report](qwen_execution_report.md)
+for the interrupted run disposition and the INT8/NF4 comparison.
 
 `runner.py` defines stage boundaries; `production_adapter.py` calls unchanged
 AAAIM functions. The adapter never calls `annotate_model` or `annotate='both'`.
@@ -37,28 +40,64 @@ permission. Actual authorization files belong in ignored `_approvals/`, after
 explicit user approval in conversation. No selection approval is transferable
 to normalization, another model, changed input or changed code.
 
-From this worktree, a plan-only command (no model execution) is:
+From this worktree, the plan-only command (no model execution) for the tested
+NF4 configuration is:
 
 ```powershell
 $py = 'C:\Users\janis\Documents\software_projects\janisshin\AAAIM\aaaim\Scripts\python.exe'
 $stage = 'benchmark/cook_antotate/staged'
-& $py "$stage/runner.py" plan --config "$stage/normalization.proposed.json"
+& $py -B "$stage/runner.py" plan --config "$stage/normalization.qwen.json"
 ```
 
-The actual entry syntax, **only after a separate approval**, is:
+The actual entry syntax, **only after new explicit authorization with a
+matching private approval and a fresh run path**, is:
 
 ```powershell
-& $py "$stage/runner.py" normalize --config "$stage/normalization.proposed.json" --approval "$stage/_approvals/normalization.json" --execute --out "$stage/_runs/normalization.json"
+& $py -B "$stage/runner.py" normalize --config "$stage/normalization.qwen.json" --approval "$stage/_approvals/approved-normalization.json" --execute --out "$stage/_runs/approved-normalization.json"
 ```
 
-This command has not been run with an approved configuration. `--execute`
-alone is insufficient. All stage outputs must remain in ignored `_runs/`;
+This command documents the gate, not authorization to run it.
+`--execute` alone is insufficient. All stage outputs must remain in ignored `_runs/`;
 existing outputs are never overwritten. A later stage uses `--input` pointing
 to the exact prior artifact and its own `--config`. For selection planning,
 use `plan --plan-stage species_selection` (or `reaction_selection`) with the
 exact frozen artifact; no model has yet been selected for those plans.
 
-Normalization proposed fields are in `normalization.proposed.json`. Species
+The Prompt 3 remote files `normalization.proposed.json` and
+`normalization.approval.proposed.json` are historical, unapproved and not used.
+The local configuration binds the revision and the canonical digests of
+[`qwen_checkpoint.json`](qwen_checkpoint.json) and [`qwen_runtime.json`](qwen_runtime.json),
+including tokenizer/template identity, package versions, backend wheel, device,
+quantization and no-truncation policy. Actual execution verifies the original
+cache bytes, package identities, runtime and code. The algorithm manifest pins
+the dedicated worktree's actual bytes, including line endings: if a new
+checkout fails a source hash, check Git's LF/CRLF conversion before changing
+any fingerprint or regenerating any approval. The older `prepare.py` is the
+Prompt 3 recipe and should not be used to replace the current manifests.
+To provision the one
+additional dependency into the ignored worktree target, only if not already
+present:
+
+```powershell
+& $py -B -m pip --disable-pip-version-check install --no-deps --require-hashes --no-index --no-cache-dir --no-compile --target "$stage/_local_deps" -r "$stage/requirements-local-qwen.txt"
+```
+
+The [hardware probe](qwen_hardware_probe.py) is separate from the formal
+runner. It accepts `int8` or `nf4` and `--out` pointing to a fresh ignored
+JSONL under `_runs/`; run the profiles sequentially. It only uses non-biological
+token streams and the original normalization schema, and stops before a
+forecasted shortfall. Its logs are not stage artifacts.
+
+Once provisioned, the local backend uses explicit cached paths and the runner
+denies Python socket egress. LLGuidance constrains next-token choices using
+the unchanged provider schema; a separate whole-document validator and the
+existing application parsers still run. The two species return interfaces
+preserve message vs. text behavior; the reaction bridge uses the unchanged
+grounded payload and response classifier. A local reaction approval must use
+`reasoning_effort=none` and zero semantic and automatic retries. Species
+context `effort` is distinct and remains part of its stage approval.
+
+Species
 retrieval configuration is `species_retrieval.json`. Selection config must
 explicitly specify model, output-token limit, application/SDK retry budgets, n_return,
 whether to run identity support/qualifiers, effort, and whether to accept valid
@@ -80,11 +119,16 @@ single semantic repair. Failed chunks remain represented as failed/unknown
 without inventing synonyms, rather than dropping their species.
 
 Normalizing all 101 with chunks of 25 means five ordinary requests, at most ten
-semantic attempts, and at most 90 HTTP attempts under two application retries
-and the existing two SDK retries. The approval checks the SDK default rather
-than silently ignoring its nested retries. Requests, responses, repair events
-and available usage are preserved locally; individual SDK retry usage may be
-unavailable on failed calls.
+semantic attempts, and **zero** automatic backend retries or HTTP calls with
+local Qwen. The nested SDK retry bound in the earlier preparation report
+applies to the historical cloud plan only. The runner tokenizes all initial
+prompts before loading weights and rechecks the full budget for each repair.
+The sealed normalization JSON itself is the frozen input to species retrieval;
+there is no separate normalization-freeze command. A private append-only
+journal records load/attempt/validation status, raw continuations and repairs
+even if the run aborts, and a private CSV describes all species if the run
+completes. Neither may be published. New stage outputs and journals use
+exclusive creation to avoid accidental restart on an existing run path.
 The stage cannot invoke retrieval, ranking or qualifiers.
 
 ## Species retrieval and taxonomy guard

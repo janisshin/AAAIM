@@ -1,0 +1,49 @@
+{
+  "python": "3.12.10",
+  "platform": "win32",
+  "packages": {
+    "torch": "2.7.1+cu128",
+    "transformers": "5.17.0",
+    "bitsandbytes": "0.48.1",
+    "accelerate": "1.10.1",
+    "safetensors": "0.8.0",
+    "tokenizers": "0.23.1",
+    "huggingface-hub": "1.29.0",
+    "jinja2": "3.1.6",
+    "jsonschema": "4.26.0",
+    "pydantic": "2.13.5",
+    "openai": "3.7.0",
+    "numpy": "2.5.2",
+    "pandas": "3.0.5",
+    "antimony": "3.1.3",
+    "python-libsbml": "5.21.1"
+  },
+  "decoding": {
+    "backend": "llguidance",
+    "version": "1.9.1",
+    "wheel_sha256": "8aaa55958adb4871016700e9140543ccbd9d6b5136d0a1756a114af706cc50c1",
+    "schema_mode": "exact_schema_token_mask_then_independent_validation"
+  },
+  "inference": {
+    "quantization": "nf4",
+    "load_in_4bit": true,
+    "double_quantization": true,
+    "compute_dtype": "bfloat16",
+    "kv_dtype": "bfloat16",
+    "device": "cuda:0",
+    "gpu": "NVIDIA GeForce RTX 3070",
+    "driver_observed": "610.88",
+    "batch_size": 1,
+    "attention": "sdpa",
+    "prefill_chunk_size": 512,
+    "do_sample": false,
+    "use_cache": true,
+    "eos_token_ids": [151645, 151643],
+    "pad_token_id": 151643,
+    "truncate": false,
+    "offload": false,
+    "context_policy": "fail_closed_full_input_plus_output",
+    "max_total_tokens": 8192,
+    "minimum_free_before_load_mib": 6144
+  }
+}

@@ -114,7 +114,7 @@
   "roadmap": {
     "source": "User Amendment to Prompt 2, December 4, 2026",
     "copy": "roadmap.md",
-    "sha256": "84377b01d8ba24d093380565f98c356e77b63dc7babce99c14647e44a8ca4901",
+    "sha256": "f277134b6914b3913451d10f8445d1efd07dccda68436e6807fe2907cb235b05",
     "original_source_roadmap": {
       "path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\case_studies\\cook_antotate\\cook_antotate_roadmap.md",
       "exists": true,
@@ -124,12 +124,26 @@
     "original_preserved_copy": "roadmap_phase0.md",
     "original_copy_sha256": "1234d81be19f640ab740d660ad3ae77c7fe8fedafa68d03bd5bde109eb2d63f7",
     "source_vs_original_copy_byte_identical": true,
-    "substantive_changes": "Assess plain local Qwen as the sole generative model, suspend GPT-6 Luna execution, retain staged approvals and all-101-species scope",
-    "current_authority": "User Prompt 4: local Qwen feasibility assessment only; no execution approval",
+    "substantive_changes": "Integrate plain local Qwen, compare INT8 and NF4, retain staged approvals and all-101-species scope; no formal execution pending quantization approval",
+    "current_authority": "User Prompt 5 amendment: hardware-only verification; pause formal normalization until final quantization approval",
     "historical_phase1_copy": "roadmap_phase1.md"
   },
-  "state": "Staged preparation and local Qwen feasibility assessment complete; stop for review. No execution or local adapter authorized",
+  "state": "Local Qwen integration and INT8/NF4 hardware assessment complete; formal normalization paused before any batch completed",
   "local_qwen_feasibility_report": "local_qwen_feasibility/report.md",
+  "local_qwen_integration": {
+    "report": "staged/qwen_execution_report.md",
+    "checkpoint": "staged/qwen_checkpoint.json",
+    "runtime": "staged/qwen_runtime.json",
+    "proposed_nf4_normalization_config": "staged/normalization.qwen.json",
+    "decoder_requirements": "staged/requirements-local-qwen.txt",
+    "hardware_probe": "staged/qwen_hardware_probe.py",
+    "recommended_quantization": "nf4",
+    "final_quantization_approved": false,
+    "formal_attempts_started": 1,
+    "formal_batches_completed": 0,
+    "frozen_normalization_sha256": null,
+    "software_tests": {"passed": 44, "failed": 0}
+  },
   "readiness_evidence": "readiness.json",
   "repository_evidence": "repository_setup.json",
   "phase0_input_role_correction": "S005 was incorrectly identified as prediction input in Phase 0; S001 alone is prediction source",
@@ -179,7 +193,7 @@
     }
   },
   "execution_plan": "roadmap.md",
-  "primary_condition": "S001 -> species retrieval/freeze -> explicitly approved species selection -> final Phase 3D retrieval/freeze -> explicitly approved reaction selection",
+  "primary_condition": "S001 -> explicitly approved normalization/classification -> authorized species retrieval/freeze -> explicitly approved species selection -> final Phase 3D retrieval/freeze -> explicitly approved reaction selection",
   "approved_species_selection_model": null,
   "approved_reaction_selection_model": null,
   "selection_approval_required_for": [
@@ -226,7 +240,7 @@
     "documentation": "staged/README.md",
     "report": "staged/preparation_report.md",
     "algorithm_manifest": "staged/algorithm_manifest.json",
-    "algorithm_manifest_sha256": "b8bbd4daf0356b479b1a39f26388b05107d54533278815c2dc7f39ed456ce432",
+    "algorithm_manifest_sha256": "07acd05a70529e3fc4e30ca5dd5c4be28b09436533d454dcf66d73466edf97c8",
     "normalization_proposal": "staged/normalization.proposed.json",
     "approval_proposal": "staged/normalization.approval.proposed.json",
     "any_llm_approved": false,
@@ -245,7 +259,8 @@
     }
   },
   "execution_gates": [
-    "normalization/classification model approval",
+    "final quantization and exact normalization/classification model/configuration approval",
+    "species retrieval execution authorization",
     "species selection and associated stages approval",
     "reaction selection model approval"
   ],

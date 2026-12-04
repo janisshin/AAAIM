@@ -1,20 +1,21 @@
 ﻿# Cook–Antotate evaluation case study
 
 **Staged preparation is complete:** [runner and execution gates](staged/README.md),
-[preparation report](staged/preparation_report.md). The approved attempt population
+[preparation report](staged/preparation_report.md). The planned attempt population
 is **all 101 S001 species**, using established AAAIM AUTO normalization and
 classification before retrieval. The Phase 1 categories below are inventory,
-not an allowlist. No normalization or selection LLM is approved.
+not an allowlist.
 
-**Proposed local direction:** the [Qwen feasibility assessment](local_qwen_feasibility/report.md)
-evaluates plain Qwen3-4B-Instruct-2507 as the only generative model.
-The GPT-6 Luna execution plan is suspended. Stop for review; this assessment
-does not authorize adapter implementation, weight loading or execution.
+**Current state:** the [local Qwen integration and INT8/NF4 hardware report](staged/qwen_execution_report.md)
+follows the [feasibility assessment](local_qwen_feasibility/report.md).
+The first formal NF4 attempt was paused before any batch completed; no
+normalization artifact exists. The GPT-6 Luna plan remains suspended.
+No formal model run is authorized pending final quantization approval.
 
-Phases 0 and 1 are complete. No retrieval, selection or model inference has
-run. **No selection model is approved**, including free/local models. The
-current [roadmap](roadmap.md) implements the user's Prompt 2 amendment with
-separate retrieval, candidate-freeze and selection-approval checkpoints.
+Phases 0 and 1 are complete. No species or reaction retrieval or selection
+has run. **No selection model is approved**, including free/local models.
+The [roadmap](roadmap.md) preserves separate retrieval, candidate-freeze and
+selection-approval checkpoints.
 
 Correct input roles:
 
@@ -56,11 +57,11 @@ functions, candidate freezes and model approvals. The high-level API remains
 unchanged. Invalid/fallback selections cannot enter accepted primary handoff;
 valid deterministic bypasses require explicit configuration and retain their
 origin labels. Unknown taxonomy never silently invokes human/mouse searches.
-GPT defaults remain historical behavior, not approved Cook models. Qwen and
-MetaboLLM species suitability remains unverified. Missing published reaction
+GPT defaults remain historical behavior, not approved Cook models. Plain Qwen's
+species task quality remains unverified. Missing published reaction
 references do not prevent subsequent reaction annotation; independent curation
-is deferred. The current environment imports core for early API/direct stages;
-later dense/local-model dependencies still need separately approved preparation.
+is deferred. Direct species assets are local; CPU encoder fixture/ranking
+parity with the current environment remains to be verified before Phase 3D.
 
 All Python work must use the primary repository's existing
 `aaaim/Scripts/python.exe`. Rebuild audit/conversion evidence from its root:

@@ -1,0 +1,2 @@
+# Windows amd64 / CPython 3.12. Install --no-deps --require-hashes into staged/_local_deps only.
+llguidance @ https://files.pythonhosted.org/packages/4a/e7/650aa5e6615399255cc0342bccba16c6f636ca57c5d15df0e59bb65a1302/llguidance-1.9.1-cp39-abi3-win_amd64.whl --hash=sha256:8aaa55958adb4871016700e9140543ccbd9d6b5136d0a1756a114af706cc50c1
