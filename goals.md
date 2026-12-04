@@ -15,7 +15,7 @@ This update preserves historical benchmark results and revises the roadmap using
 | Phase 3B learned full-catalog retrieval | Bi-encoder trained; lexical, dense, and fusion comparisons performed; verify exact experiment coverage in repository reports |
 | Phase 3C grounded-fusion validation pilot | Complete under its implemented scope |
 | Phase 3C human audit | Complete as a scoped single-reviewer, two-pass descriptive audit |
-| Phase 3D biological context enrichment | 3D.1–5 experiments complete; 3D.6 implemented; 3D.7a complete (reported); 3D.7b complete; 3D.7c preliminary audit complete, full-training comparison next; 3D.8 default integration pending |
+| Phase 3D biological context enrichment | 3D.1–5 experiments complete; 3D.6 implemented; 3D.7a complete (reported); 3D.7b complete; 3D.7c complete; existing Phase 3B checkpoint + Q2 selected; 3D.8 default integration next |
 | Phase 4 routing, uncertainty, and abstention | Bounded cached study complete; grounded method retained |
 | Final method and evaluation freeze | Draft; finalize after Phase 5 and operational gates |
 | Held-out test evaluation | Remains sealed; later one-time evaluation after the final freeze and run authorization |
@@ -422,18 +422,18 @@ Artifacts on `benchmark/phase3d/query_representation`. Q0 original, Q1 appended 
 - [x] Compare actual tokenizer retention and retrieval on 969 validation reactions. Q1/Q2 truncation 447/421; fully visible canonical names 261/361 of 376; dense Top-10 hits 907/911; P1 fused hits both 950; P0 fused hits 940/936. Q2 selected as compact candidate, Q1 comparator/fallback; Q3 deferred because it sacrifices more original fields. May–Sershen Q2 retrieves all 15 reviewed references in Top-10.
 - [x] Preserve frozen representations and historical results. No training in 3D.7b.
 
-#### 3D.7c — Bi-encoder fine-tuning and checkpoint comparison — next
+#### 3D.7c — Bi-encoder fine-tuning and checkpoint comparison — complete
 
-Preliminary audit complete at commit `6f7e453ba1e71cefcf92948fb1f3341901b5a820` on `benchmark/phase3d/query_representation`. Historical training rebuild verifies 3,466 usable queries and 10,398 negatives. Phase 3B epoch 1 saw all catalog-positive rows of the proposed internal development set. The proposed 1,743/1,723 usable fit/dev partition leaves only 136 of 1,539 Q2-truncated training reactions in fit. Preserve audit but supersede its internal split recommendation by user decision.
+Preliminary audit at `6f7e453ba1e71cefcf92948fb1f3341901b5a820`; internal split superseded by user decision. Completed matched experiment on `benchmark/phase3d/query_representation`, artifacts under `benchmark/phase3d/query_representation/fine_tuning/`. Remote reports reviewed; local binary checksums and tests not independently rerun.
 
-- [ ] Train Q1 and Q2 independently from the same verified original pretrained BGE snapshot, using all 3,466 catalog-positive examples from the original 3,497-reaction, 21-cluster training population. No new internal fit/dev split. Same negatives, seed, objective, hyperparameters and maximum three epochs; fresh optimizer per arm.
-- [ ] Use the original 969-reaction validation population for checkpoint selection and comparison; retain all rows in primary retrieval denominator. Freeze selection hierarchy before training: cluster-macro fused Recall@10 under P1, fewer losses versus same-arm epoch 0, reaction-micro fused Recall@10, dense MRR, earlier epoch. Report P0 sensitivity. Validation was previously used for checkpoint and representation selection; treat results as development evidence, not independent test performance. Held-out payloads remain sealed.
-- [ ] Compare Q1/Q2 epoch 0 and selected checkpoints, and frozen Phase 3B checkpoint under Q0/Q1/Q2 with appropriate historical and matched lexical controls. Report dense/fused recall, MRR, paired recoveries/losses, cluster-aware uncertainty, truncation and resource costs. Re-encode catalog for changed weights; pin checkpoint/tokenizer/query/catalog/matrix hashes. Adopt new checkpoint only if supported; no automatic promotion or extra final retraining required.
-- [ ] Preserve historical outputs, splits and audit; no paid inference, new database, held-out access or production changes in this phase. Manuscript may organize experiments by scientific question, but must accurately disclose validation use and training representations.
+- [x] Train both Q1 and Q2 from the verified original pretrained BGE snapshot on all 3,466 catalog-positive training examples across 21 clusters, shared negatives and historical settings. Each arm completed 1,302 updates, zero skips; 15 tests reported passed. Original 969 validation rows used for checkpoint selection; held-out remains sealed.
+- [x] Prespecified P1 cluster-macro hierarchy selected Q1 epoch 1 and Q2 epoch 2. Dense Top-10 hits: pretrained Q1 238, trained Q1 908, pretrained Q2 242, trained Q2 914, frozen Phase 3B/Q2 911. Matched P1 fused hits respectively 912, 949, 918, 951, 950 of 969; cluster-macro respectively 78.04%, 83.98%, 77.91%, 86.39%, 84.54%.
+- [x] Select existing Phase 3B epoch-1 checkpoint with compact Q2 dense serialization for final integration. Newly trained Q2 versus frozen Q2 recovers five and loses four fused Top-10 references, paired cluster-bootstrap interval −1.15 to +3.11 pp; two clusters improve, four worsen, four recoveries in one cluster. May–Sershen both 15/15 Top-10, rank-one 11/15 versus frozen Q2 14/15. Frozen Q2 versus frozen Q1 maintains P1 950/969, loses four net P0 hits (936 versus 940), and loses one May rank-one hit. Retain these limitations and comparators. No additional training or retrieval optimization required.
+- [x] Preserve historical results, training artifacts, query serializers and audit. Validation is reused development evidence, not independent test performance. Single training seed; no between-run uncertainty. No paid inference or production change.
 
-#### 3D.8 — Final integration, regression and default adoption — pending
+#### 3D.8 — Final integration, regression and default adoption — next
 
-- [ ] Make biological enrichment unconditional in the public grounded reaction workflow: BM25 original evidence plus supported KEGG compound IDs and eligible local ECs; dense canonical-name enrichment using the selected representation/checkpoint. Missing evidence naturally falls back to available context. Remove transitional public query_enrichment opt-in/out controls; retain historical configurations in benchmark/reproducibility code only.
+- [ ] Make biological enrichment unconditional in the public grounded reaction workflow: BM25 original evidence plus supported KEGG compound IDs and eligible local ECs; dense compact integrated canonical-name representation Q2 using the existing Phase 3B epoch-1 checkpoint. Missing evidence naturally falls back to available context. Remove transitional public query_enrichment opt-in/out controls; retain historical configurations in benchmark/reproducibility code only.
 - [ ] Keep RRF and grounded selection/abstention interface, prompt and schema unchanged. Verify public reaction-only, combined and species-only behavior, resource and cache identity, no-enrichment fallback, qualifier handling, token diagnostics, mocked selection, full-catalog CPU dry run and permitted validation/May–Sershen regression.
 - [ ] Document uncertain EC provenance and distinguish retrieval improvement from annotation accuracy. User decision: a new paid downstream selection evaluation is not a merge prerequisite for this modular retrieval upgrade. Do not transfer historical end-to-end claims to changed candidate sets without evidence. Preserve Phase 4/5 and Luna plans; reassess method-dependent claims and request identities before any later authorized execution.
 - [ ] Review final implementation on `feature/phase3d-retrieval-enrichment`, then open independent PR to fork main and merge after approval. No stacked PR required unless dependencies change. Pin selected resources and method for the final evaluation freeze. KEGG ENZYME/E remains deferred.
@@ -706,7 +706,7 @@ This is feasible for an October **writing start**, not necessarily an October su
 1. Review the consolidated canonical phase branches and the separate Luna task branch using `benchmark/BRANCHES.md`.
 2. Keep Luna's 541-request GPT-6.1 Terra plan at 2,048 total output tokens; its proposed USD 16 cap requires separate authorization before any paid execution.
 3. Keep Phase 5 paid execution paused and preserve every model-specific plan and completed result.
-4. Complete Phase 3D.7c on the research branch and 3D.8 on the independent implementation branch, then review default integration; resolve broader scope/ownership and final freeze before later authorized held-out evaluation and Phase 6.
+4. Complete Phase 3D.8 on the independent implementation branch, then review default integration; resolve broader scope/ownership and final freeze before later authorized held-out evaluation and Phase 6.
 5. Keep the held-out benchmark sealed and the collaborator handoff unsent unless separately authorized.
 
 ### LunaStarr MODEL2507280001 request — local status, updated 2026-11-07
@@ -719,6 +719,8 @@ This is feasible for an October **writing start**, not necessarily an October su
 - The historical human-review summary remains descriptive rubric evidence (e.g. 182/264 strict Top-1 support for selected fusion), not independent gold-standard accuracy. Do not describe mocked output as a biological prediction or alter frozen artifacts.
 
 ## Revision record
+
+- 2026-12-03: Closed Phase 3D.7c after remote report review; selected existing Phase 3B epoch-1 checkpoint with Q2 and P1 lexical evidence. Phase 3D.8 next; no further retrieval optimization, paid calls or held-out access. Roadmap-only edit.
 
 - 2026-12-03: Recorded completed 3D.7b and 3D.7c preliminary audit; user chose original full training/validation split over additional internal development partition. Q1/Q2 fresh matched training, existing validation checkpoint selection, held-out sealed. Roadmap only.
 
