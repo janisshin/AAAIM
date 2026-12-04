@@ -28,7 +28,7 @@ visible canonical entry while retaining fewer original fields. [Recommendation](
 - [Per-query truncation audit](truncation_audit.csv), [retention summaries](information_retention_summary.csv) and [actual effective encoder inputs](encoder_inputs.jsonl.gz)
 - [Full representation texts](queries.jsonl.gz), [dense ranks](dense_rankings.npz) and [ranking index](ranking_index.jsonl.gz). The index gives the Phase 3D.7a BM25 array position and the current dense array position. Rebuild RRF over the two frozen Top-100 lists. Full order stores integer positions into the ordered frozen catalog.
 - [Metrics](metrics.csv), [paired comparisons](paired_comparisons.csv), [per-reaction results](reaction_level_results.csv), [error analysis](error_analysis.md) and [May no-match candidates](may_no_match_candidates.csv)
-- [Tokenizer and runtime report](runtime_report.md) and [Phase 3D.7c proposal](fine_tuning_protocol.md)
+- [Tokenizer and runtime report](runtime_report.md), [Phase 3D.7c proposal](fine_tuning_protocol.md) and [training split and checkpoint audit](training_split_audit/README.md)
 - PNG and editable SVG figures for [token lengths](figures/token_lengths.svg), [truncation](figures/truncation_frequency.svg), [canonical retention](figures/canonical_retention.svg), [Recall@10](figures/recall_at_10.svg) and [paired gains and losses](figures/recoveries_and_losses.svg)
 
 From the reviewed repository root, using the AAAIM environment:

@@ -1,0 +1,9 @@
+partition,side,rows,historical_query_exposure,distinct_accepted_ids,distinct_ids_historical_positive,distinct_ids_positive_on_another_query,distinct_ids_historical_negative,distinct_ids_positive_outside_partition_side,distinct_ids_negative_outside_partition_side,rows_any_historical_positive_doc,rows_any_historical_negative_doc,rows_positive_doc_seen_on_another_query,rows_positive_doc_seen_outside_partition_side,rows_negative_doc_seen_outside_partition_side
+original,fit,2765,2735,1491,1463,750,820,575,384,2735,1754,2049,1580,900
+original,development,732,731,680,679,575,425,575,388,731,469,629,629,428
+size_band,fit,2631,2600,1529,1500,706,843,215,280,2600,1603,1833,576,603
+size_band,development,866,866,282,282,259,194,215,164,866,620,845,717,525
+balanced_smaller,fit,3217,3186,1578,1549,741,872,79,95,3186,2000,2407,326,253
+balanced_smaller,development,280,280,97,97,88,74,79,70,280,223,271,245,214
+two_long_clusters,fit,1771,1743,1170,1142,588,641,535,410,1743,1091,1208,1046,702
+two_long_clusters,development,1726,1723,963,960,697,599,535,407,1723,1132,1470,1134,797

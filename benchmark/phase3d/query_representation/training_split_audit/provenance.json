@@ -1,0 +1,201 @@
+{
+  "start_commit": "9543c3e6245e8ceca2bf1368ab709368e5d72987",
+  "historical_script_sha256": "d910fe0424df992dee23edbc8ad5c67a1480362184c2b18e24aa1105678f8060",
+  "historical_script_git_commit": "904236d1b5c6cd0f4b116fcfb3e072dd067aa980",
+  "historical_report_sha256": {
+    "dataset_manifest.json": "041069e52944be07acb88285389439abbc9b1a5aec355df49c6c5e1ed893d9aa",
+    "dataset_summary.json": "37b535aa5030a47bb13c20e4340081d9520daa4e5dc4cb5a4c4f370e44dafc24",
+    "full_training_config.json": "a942dd64356ce04b58ac12af4f49bb0aa6728acf817cb524fbf6365e0f7a930b",
+    "negative_summary.json": "aa20b9f0958839803179bf791a830e5273f959fabc287538d5faae0617354ba3",
+    "initialization.json": "be72fc00fbe773ac1f98fcb6e9e00f341126385406ae213366833307d4193915",
+    "selected_checkpoint.json": "fb15fa7f6a0a31d252a2c397b03a47da3f6239c0bf060bf9a19dd27487c87f03",
+    "training_metrics_epoch_1.json": "3bcc368995a4dec89da507fb7ed1d87577a1c58cd52768e51061e0b9a5ec60b7",
+    "metrics_epoch_1.json": "18a2133c783ac010d91b9f3250cae13fd2cdce31bb1b0f801a24deda02229511"
+  },
+  "split_manifest_sha256_portable": "7df9566693ea1f2c170fe9d442fde47d8927ee6668a9d5c1c2e762d52cf55a4b",
+  "original_proposed_split_sha256": "b4d573860d3a5c4eb7dda7e25ea12bd45adc513534bf0f94dc3baafac4cd7c8c",
+  "frozen_phase3d7b_inputs": {
+    "representation.py": "fe30493188067322417d5ed424e8cd76c3f845d85bb5e866641a8c96e47ed958",
+    "representation_specification.md": "08a2da1385af7078389d1d55fe2cdc8e10b545659affea253855cc5f45c3fcc1",
+    "truncation_audit.csv": "6e756fd5a1e8eea35f356b01459316ef878a92c29ccb51d7ef705f8723613cfa",
+    "queries.jsonl.gz": "d70072e5bf072e175b74058c07ae4576e00cff00227f9f27480f4d81a63deb99",
+    "encoder_inputs.jsonl.gz": "5da0c02fa8164ba85b444781c16d7037198e11d081f3c05fac0fd0e920097292"
+  },
+  "training_metadata_sha256": "8e0d260fa92d2b67498fca161fa017fed42f8af7de6abc163048bd6fbfca87b4",
+  "historical_rebuild": {
+    "dataset_sha256": "142c9f0d404531cf2a8c59ddfabdc80a2858dddd4656a1becc1fb5c0ff292a05",
+    "n_examples": 3466,
+    "ordered_example_keys_sha256": "3e0415613f78e6b67c5302a6519dd082e5c8aff8c01c3f8311c376d24a155b16",
+    "historical_training_pairs_sha256": "ba57445fc9a393c55f6980a7e2b1f12daad6f8195093b36c501164dc1e17add7",
+    "checkpoint_sha256": "8773b04f09916889b74c956e708044fe2c653fa764fe73c422ecc376ecae81c1",
+    "epoch_updates": 434,
+    "skipped_updates": 0,
+    "excluded_keys": [
+      [
+        "BIOMD0000001062",
+        "R_MCPST"
+      ],
+      [
+        "BIOMD0000001062",
+        "R_URFGTT"
+      ],
+      [
+        "BIOMD0000001091",
+        "R_CYSTLr"
+      ],
+      [
+        "BIOMD0000001091",
+        "R_CYTDK3"
+      ],
+      [
+        "BIOMD0000001091",
+        "R_DHDPS"
+      ],
+      [
+        "BIOMD0000001091",
+        "R_IPDPS"
+      ],
+      [
+        "BIOMD0000001091",
+        "R_MCPSTr"
+      ],
+      [
+        "BIOMD0000001091",
+        "R_R00241"
+      ],
+      [
+        "BIOMD0000001091",
+        "R_R00516"
+      ],
+      [
+        "BIOMD0000001091",
+        "R_R00967"
+      ],
+      [
+        "BIOMD0000001091",
+        "R_R01548"
+      ],
+      [
+        "BIOMD0000001091",
+        "R_R01549"
+      ],
+      [
+        "BIOMD0000001091",
+        "R_R01880"
+      ],
+      [
+        "BIOMD0000001091",
+        "R_R02091"
+      ],
+      [
+        "BIOMD0000001091",
+        "R_R02096"
+      ],
+      [
+        "BIOMD0000001091",
+        "R_R02097"
+      ],
+      [
+        "BIOMD0000001091",
+        "R_R02327"
+      ],
+      [
+        "BIOMD0000001091",
+        "R_R02332"
+      ],
+      [
+        "BIOMD0000001091",
+        "R_R02371"
+      ],
+      [
+        "BIOMD0000001091",
+        "R_R02372"
+      ],
+      [
+        "BIOMD0000001091",
+        "R_R04936"
+      ],
+      [
+        "BIOMD0000001091",
+        "R_R05562"
+      ],
+      [
+        "BIOMD0000001091",
+        "R_R05614"
+      ],
+      [
+        "BIOMD0000001091",
+        "R_R06146"
+      ],
+      [
+        "BIOMD0000001091",
+        "R_R06843"
+      ],
+      [
+        "BIOMD0000001091",
+        "R_R06858"
+      ],
+      [
+        "BIOMD0000001091",
+        "R_R07180"
+      ],
+      [
+        "BIOMD0000001091",
+        "R_R07219"
+      ],
+      [
+        "BIOMD0000001091",
+        "R_URFGTT"
+      ],
+      [
+        "BIOMD0000001091",
+        "R_URIK3"
+      ],
+      [
+        "BIOMD0000001093",
+        "R_DCTPD2"
+      ]
+    ]
+  },
+  "selected_training_checkpoint": {
+    "bytes": 399385639,
+    "config_hash": "0b808b72948311a44ebfd5869168751297df47a6afcfd1484a3b6907c9cabe88",
+    "contains": [
+      "model",
+      "optimizer",
+      "scheduler",
+      "grad_scaler",
+      "epoch",
+      "cursor",
+      "rng-compatible deterministic ordering"
+    ],
+    "dataset_hash": "142c9f0d404531cf2a8c59ddfabdc80a2858dddd4656a1becc1fb5c0ff292a05",
+    "epoch": 1,
+    "path": "benchmark/phase3/phase3b_full/_checkpoints/best.pt",
+    "role": "validation_selected_best",
+    "sha256": "8773b04f09916889b74c956e708044fe2c653fa764fe73c422ecc376ecae81c1"
+  },
+  "original_pretrained_snapshot": {
+    "model": "BAAI/bge-small-en-v1.5",
+    "revision": "5e62ea33e012fda8c02802b906664c915ebd1bb1",
+    "local_directory": "benchmark/phase3/phase3b_smoke/_model_cache/models--BAAI--bge-small-en-v1.5/snapshots/5e62ea33e012fda8c02802b906664c915ebd1bb1",
+    "files": {
+      "config.json": "094f8e891b932f2000c92cfc663bac4c62069f5d8af5b5278c4306aef3084750",
+      "model.safetensors": "3c9f31665447c8911517620762200d2245a2518d6e7208acc78cd9db317e21ad",
+      "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+      "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+      "tokenizer_config.json": "9261e7d79b44c8195c1cada2b453e55b00aeb81e907a6664974b4d7776172ab3",
+      "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+    },
+    "full_run_cache_matches": true,
+    "verification": "Verified all previously cached file bytes against the duplicate local snapshot; no model instantiated."
+  },
+  "assigned_train_reactions": 3497,
+  "train_clusters": 21,
+  "historical_external_validation_checkpoint_selection": 969,
+  "external_validation_payload_decoded_this_audit": false,
+  "held_out_payload_decoded": false,
+  "new_downloads": false,
+  "training_executed": false,
+  "live_llm_calls": 0
+}
