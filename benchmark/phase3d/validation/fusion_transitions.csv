@@ -1,0 +1,64 @@
+regime,configuration,control,pattern,count
+conservative,Shared A,Baseline,recovered_both_components,4
+conservative,Shared A,Baseline,recovered_bm25_supported,2
+conservative,Shared A,Baseline,recovered_dense_supported,11
+conservative,Shared A,Baseline,recovered_fusion_only,0
+conservative,Shared A,Baseline,lost_fusion_suppressed,2
+conservative,Shared A,Baseline,lost_neither_component,0
+conservative,Shared A,Baseline,all_fusion_suppressed,12
+conservative,Shared B,Baseline,recovered_both_components,1
+conservative,Shared B,Baseline,recovered_bm25_supported,4
+conservative,Shared B,Baseline,recovered_dense_supported,0
+conservative,Shared B,Baseline,recovered_fusion_only,3
+conservative,Shared B,Baseline,lost_fusion_suppressed,0
+conservative,Shared B,Baseline,lost_neither_component,0
+conservative,Shared B,Baseline,all_fusion_suppressed,13
+conservative,Shared AB,Shared A,recovered_both_components,0
+conservative,Shared AB,Shared A,recovered_bm25_supported,0
+conservative,Shared AB,Shared A,recovered_dense_supported,0
+conservative,Shared AB,Shared A,recovered_fusion_only,0
+conservative,Shared AB,Shared A,lost_fusion_suppressed,0
+conservative,Shared AB,Shared A,lost_neither_component,0
+conservative,Shared AB,Shared A,all_fusion_suppressed,12
+conservative,Shared AB,Shared B,recovered_both_components,3
+conservative,Shared AB,Shared B,recovered_bm25_supported,2
+conservative,Shared AB,Shared B,recovered_dense_supported,4
+conservative,Shared AB,Shared B,recovered_fusion_only,0
+conservative,Shared AB,Shared B,lost_fusion_suppressed,2
+conservative,Shared AB,Shared B,lost_neither_component,0
+conservative,Shared AB,Shared B,all_fusion_suppressed,12
+conservative,Hybrid B/A,Shared AB,recovered_both_components,0
+conservative,Hybrid B/A,Shared AB,recovered_bm25_supported,0
+conservative,Hybrid B/A,Shared AB,recovered_dense_supported,4
+conservative,Hybrid B/A,Shared AB,recovered_fusion_only,0
+conservative,Hybrid B/A,Shared AB,lost_fusion_suppressed,2
+conservative,Hybrid B/A,Shared AB,lost_neither_component,0
+conservative,Hybrid B/A,Shared AB,all_fusion_suppressed,8
+metadata_assisted,Shared C,Baseline,recovered_both_components,9
+metadata_assisted,Shared C,Baseline,recovered_bm25_supported,15
+metadata_assisted,Shared C,Baseline,recovered_dense_supported,3
+metadata_assisted,Shared C,Baseline,recovered_fusion_only,0
+metadata_assisted,Shared C,Baseline,lost_fusion_suppressed,1
+metadata_assisted,Shared C,Baseline,lost_neither_component,0
+metadata_assisted,Shared C,Baseline,all_fusion_suppressed,4
+metadata_assisted,Shared AC,Shared A,recovered_both_components,4
+metadata_assisted,Shared AC,Shared A,recovered_bm25_supported,4
+metadata_assisted,Shared AC,Shared A,recovered_dense_supported,6
+metadata_assisted,Shared AC,Shared A,recovered_fusion_only,0
+metadata_assisted,Shared AC,Shared A,lost_fusion_suppressed,2
+metadata_assisted,Shared AC,Shared A,lost_neither_component,0
+metadata_assisted,Shared AC,Shared A,all_fusion_suppressed,4
+metadata_assisted,Hybrid BC/A,Hybrid B/A,recovered_both_components,7
+metadata_assisted,Hybrid BC/A,Hybrid B/A,recovered_bm25_supported,5
+metadata_assisted,Hybrid BC/A,Hybrid B/A,recovered_dense_supported,1
+metadata_assisted,Hybrid BC/A,Hybrid B/A,recovered_fusion_only,0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,lost_fusion_suppressed,3
+metadata_assisted,Hybrid BC/A,Hybrid B/A,lost_neither_component,0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,all_fusion_suppressed,4
+metadata_assisted,Hybrid BC/A,Shared AC,recovered_both_components,0
+metadata_assisted,Hybrid BC/A,Shared AC,recovered_bm25_supported,1
+metadata_assisted,Hybrid BC/A,Shared AC,recovered_dense_supported,0
+metadata_assisted,Hybrid BC/A,Shared AC,recovered_fusion_only,0
+metadata_assisted,Hybrid BC/A,Shared AC,lost_fusion_suppressed,1
+metadata_assisted,Hybrid BC/A,Shared AC,lost_neither_component,0
+metadata_assisted,Hybrid BC/A,Shared AC,all_fusion_suppressed,4

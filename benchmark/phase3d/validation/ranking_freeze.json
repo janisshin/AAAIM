@@ -1,0 +1,16 @@
+{
+  "files": {
+    "rankings.npz": "6cd9ab336e1795e17943f9fd23759e3d2340025a42833f426a00eb5f2ef766e3",
+    "ranking_index.jsonl.gz": "15012574fa86c19a62b83cef1552f22030f9793aa6840c5d586bc290e398ff19",
+    "queries.jsonl.gz": "8994960a972148080451e410f7794d5fdd56659262bf50dd3a44d42663a9ec52",
+    "ec_provenance_ledger.csv": "7787e7130e03deb6e76d07a706d8d52472ac326fe1802f7c75846247ccacf402",
+    "config.json": "3b080488d912af0016a8ea1dbb118cd8572c3fea5e269d79148478b0735b2955"
+  },
+  "rows": 10659,
+  "unique_full_rankings": {
+    "bm25": 2286,
+    "biencoder": 2254,
+    "rrf": 3334
+  },
+  "component_tail_policy": "Exact archived top 100 for identical historical reaction queries, followed by remaining fresh CPU ranks. Enriched inputs use complete fresh ranks."
+}

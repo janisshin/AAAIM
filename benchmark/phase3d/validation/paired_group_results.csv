@@ -1,0 +1,864 @@
+regime,configuration,control,method,level,group,n,recovered,lost,net,delta_pp
+conservative,Shared A,Baseline,bm25,model_id,BIOMD0000000017,9,1,0,1,11.11111111111111
+conservative,Shared A,Baseline,bm25,model_id,BIOMD0000000023,7,0,0,0,0.0
+conservative,Shared A,Baseline,bm25,model_id,BIOMD0000000042,9,0,0,0,0.0
+conservative,Shared A,Baseline,bm25,model_id,BIOMD0000000061,11,0,0,0,0.0
+conservative,Shared A,Baseline,bm25,model_id,BIOMD0000000063,3,0,1,-1,-33.333333333333336
+conservative,Shared A,Baseline,bm25,model_id,BIOMD0000000064,11,1,0,1,9.090909090909092
+conservative,Shared A,Baseline,bm25,model_id,BIOMD0000000068,2,0,0,0,0.0
+conservative,Shared A,Baseline,bm25,model_id,BIOMD0000000071,10,1,0,1,10.0
+conservative,Shared A,Baseline,bm25,model_id,BIOMD0000000088,26,2,0,2,7.6923076923076925
+conservative,Shared A,Baseline,bm25,model_id,BIOMD0000000171,4,0,0,0,0.0
+conservative,Shared A,Baseline,bm25,model_id,BIOMD0000000190,9,0,0,0,0.0
+conservative,Shared A,Baseline,bm25,model_id,BIOMD0000000211,15,1,2,-1,-6.666666666666667
+conservative,Shared A,Baseline,bm25,model_id,BIOMD0000000231,4,0,0,0,0.0
+conservative,Shared A,Baseline,bm25,model_id,BIOMD0000000245,3,0,0,0,0.0
+conservative,Shared A,Baseline,bm25,model_id,BIOMD0000000247,19,4,0,4,21.05263157894737
+conservative,Shared A,Baseline,bm25,model_id,BIOMD0000000602,35,14,2,12,34.285714285714285
+conservative,Shared A,Baseline,bm25,model_id,BIOMD0000001061,419,0,0,0,0.0
+conservative,Shared A,Baseline,bm25,model_id,BIOMD0000001090,373,0,0,0,0.0
+conservative,Shared A,Baseline,bm25,cluster_id,CLU_BIOMD0000000017,9,1,0,1,11.11111111111111
+conservative,Shared A,Baseline,bm25,cluster_id,CLU_BIOMD0000000023,7,0,0,0,0.0
+conservative,Shared A,Baseline,bm25,cluster_id,CLU_BIOMD0000000042,78,7,3,4,5.128205128205129
+conservative,Shared A,Baseline,bm25,cluster_id,CLU_BIOMD0000000068,2,0,0,0,0.0
+conservative,Shared A,Baseline,bm25,cluster_id,CLU_BIOMD0000000088,26,2,0,2,7.6923076923076925
+conservative,Shared A,Baseline,bm25,cluster_id,CLU_BIOMD0000000171,4,0,0,0,0.0
+conservative,Shared A,Baseline,bm25,cluster_id,CLU_BIOMD0000000190,9,0,0,0,0.0
+conservative,Shared A,Baseline,bm25,cluster_id,CLU_BIOMD0000000231,4,0,0,0,0.0
+conservative,Shared A,Baseline,bm25,cluster_id,CLU_BIOMD0000000245,3,0,0,0,0.0
+conservative,Shared A,Baseline,bm25,cluster_id,CLU_BIOMD0000000602,35,14,2,12,34.285714285714285
+conservative,Shared A,Baseline,bm25,cluster_id,CLU_BIOMD0000001061,419,0,0,0,0.0
+conservative,Shared A,Baseline,bm25,cluster_id,CLU_BIOMD0000001090,373,0,0,0,0.0
+conservative,Shared A,Baseline,bm25,comparison_input_changed,False,802,0,0,0,0.0
+conservative,Shared A,Baseline,bm25,comparison_input_changed,True,167,24,5,19,11.377245508982035
+conservative,Shared A,Baseline,biencoder,model_id,BIOMD0000000017,9,3,0,3,33.333333333333336
+conservative,Shared A,Baseline,biencoder,model_id,BIOMD0000000023,7,0,0,0,0.0
+conservative,Shared A,Baseline,biencoder,model_id,BIOMD0000000042,9,2,0,2,22.22222222222222
+conservative,Shared A,Baseline,biencoder,model_id,BIOMD0000000061,11,0,0,0,0.0
+conservative,Shared A,Baseline,biencoder,model_id,BIOMD0000000063,3,0,0,0,0.0
+conservative,Shared A,Baseline,biencoder,model_id,BIOMD0000000064,11,0,1,-1,-9.090909090909092
+conservative,Shared A,Baseline,biencoder,model_id,BIOMD0000000068,2,0,0,0,0.0
+conservative,Shared A,Baseline,biencoder,model_id,BIOMD0000000071,10,0,0,0,0.0
+conservative,Shared A,Baseline,biencoder,model_id,BIOMD0000000088,26,2,0,2,7.6923076923076925
+conservative,Shared A,Baseline,biencoder,model_id,BIOMD0000000171,4,0,0,0,0.0
+conservative,Shared A,Baseline,biencoder,model_id,BIOMD0000000190,9,0,0,0,0.0
+conservative,Shared A,Baseline,biencoder,model_id,BIOMD0000000211,15,0,1,-1,-6.666666666666667
+conservative,Shared A,Baseline,biencoder,model_id,BIOMD0000000231,4,0,0,0,0.0
+conservative,Shared A,Baseline,biencoder,model_id,BIOMD0000000245,3,0,0,0,0.0
+conservative,Shared A,Baseline,biencoder,model_id,BIOMD0000000247,19,0,0,0,0.0
+conservative,Shared A,Baseline,biencoder,model_id,BIOMD0000000602,35,9,0,9,25.714285714285715
+conservative,Shared A,Baseline,biencoder,model_id,BIOMD0000001061,419,0,0,0,0.0
+conservative,Shared A,Baseline,biencoder,model_id,BIOMD0000001090,373,0,0,0,0.0
+conservative,Shared A,Baseline,biencoder,cluster_id,CLU_BIOMD0000000017,9,3,0,3,33.333333333333336
+conservative,Shared A,Baseline,biencoder,cluster_id,CLU_BIOMD0000000023,7,0,0,0,0.0
+conservative,Shared A,Baseline,biencoder,cluster_id,CLU_BIOMD0000000042,78,2,2,0,0.0
+conservative,Shared A,Baseline,biencoder,cluster_id,CLU_BIOMD0000000068,2,0,0,0,0.0
+conservative,Shared A,Baseline,biencoder,cluster_id,CLU_BIOMD0000000088,26,2,0,2,7.6923076923076925
+conservative,Shared A,Baseline,biencoder,cluster_id,CLU_BIOMD0000000171,4,0,0,0,0.0
+conservative,Shared A,Baseline,biencoder,cluster_id,CLU_BIOMD0000000190,9,0,0,0,0.0
+conservative,Shared A,Baseline,biencoder,cluster_id,CLU_BIOMD0000000231,4,0,0,0,0.0
+conservative,Shared A,Baseline,biencoder,cluster_id,CLU_BIOMD0000000245,3,0,0,0,0.0
+conservative,Shared A,Baseline,biencoder,cluster_id,CLU_BIOMD0000000602,35,9,0,9,25.714285714285715
+conservative,Shared A,Baseline,biencoder,cluster_id,CLU_BIOMD0000001061,419,0,0,0,0.0
+conservative,Shared A,Baseline,biencoder,cluster_id,CLU_BIOMD0000001090,373,0,0,0,0.0
+conservative,Shared A,Baseline,biencoder,comparison_input_changed,False,802,0,0,0,0.0
+conservative,Shared A,Baseline,biencoder,comparison_input_changed,True,167,16,2,14,8.383233532934131
+conservative,Shared A,Baseline,rrf,model_id,BIOMD0000000017,9,1,0,1,11.11111111111111
+conservative,Shared A,Baseline,rrf,model_id,BIOMD0000000023,7,0,0,0,0.0
+conservative,Shared A,Baseline,rrf,model_id,BIOMD0000000042,9,1,0,1,11.11111111111111
+conservative,Shared A,Baseline,rrf,model_id,BIOMD0000000061,11,0,0,0,0.0
+conservative,Shared A,Baseline,rrf,model_id,BIOMD0000000063,3,0,0,0,0.0
+conservative,Shared A,Baseline,rrf,model_id,BIOMD0000000064,11,0,1,-1,-9.090909090909092
+conservative,Shared A,Baseline,rrf,model_id,BIOMD0000000068,2,0,0,0,0.0
+conservative,Shared A,Baseline,rrf,model_id,BIOMD0000000071,10,1,0,1,10.0
+conservative,Shared A,Baseline,rrf,model_id,BIOMD0000000088,26,2,0,2,7.6923076923076925
+conservative,Shared A,Baseline,rrf,model_id,BIOMD0000000171,4,0,0,0,0.0
+conservative,Shared A,Baseline,rrf,model_id,BIOMD0000000190,9,0,0,0,0.0
+conservative,Shared A,Baseline,rrf,model_id,BIOMD0000000211,15,2,0,2,13.333333333333334
+conservative,Shared A,Baseline,rrf,model_id,BIOMD0000000231,4,0,0,0,0.0
+conservative,Shared A,Baseline,rrf,model_id,BIOMD0000000245,3,0,0,0,0.0
+conservative,Shared A,Baseline,rrf,model_id,BIOMD0000000247,19,0,1,-1,-5.2631578947368425
+conservative,Shared A,Baseline,rrf,model_id,BIOMD0000000602,35,10,0,10,28.571428571428573
+conservative,Shared A,Baseline,rrf,model_id,BIOMD0000001061,419,0,0,0,0.0
+conservative,Shared A,Baseline,rrf,model_id,BIOMD0000001090,373,0,0,0,0.0
+conservative,Shared A,Baseline,rrf,cluster_id,CLU_BIOMD0000000017,9,1,0,1,11.11111111111111
+conservative,Shared A,Baseline,rrf,cluster_id,CLU_BIOMD0000000023,7,0,0,0,0.0
+conservative,Shared A,Baseline,rrf,cluster_id,CLU_BIOMD0000000042,78,4,2,2,2.5641025641025643
+conservative,Shared A,Baseline,rrf,cluster_id,CLU_BIOMD0000000068,2,0,0,0,0.0
+conservative,Shared A,Baseline,rrf,cluster_id,CLU_BIOMD0000000088,26,2,0,2,7.6923076923076925
+conservative,Shared A,Baseline,rrf,cluster_id,CLU_BIOMD0000000171,4,0,0,0,0.0
+conservative,Shared A,Baseline,rrf,cluster_id,CLU_BIOMD0000000190,9,0,0,0,0.0
+conservative,Shared A,Baseline,rrf,cluster_id,CLU_BIOMD0000000231,4,0,0,0,0.0
+conservative,Shared A,Baseline,rrf,cluster_id,CLU_BIOMD0000000245,3,0,0,0,0.0
+conservative,Shared A,Baseline,rrf,cluster_id,CLU_BIOMD0000000602,35,10,0,10,28.571428571428573
+conservative,Shared A,Baseline,rrf,cluster_id,CLU_BIOMD0000001061,419,0,0,0,0.0
+conservative,Shared A,Baseline,rrf,cluster_id,CLU_BIOMD0000001090,373,0,0,0,0.0
+conservative,Shared A,Baseline,rrf,comparison_input_changed,False,802,0,0,0,0.0
+conservative,Shared A,Baseline,rrf,comparison_input_changed,True,167,17,2,15,8.982035928143713
+conservative,Shared B,Baseline,bm25,model_id,BIOMD0000000017,9,0,0,0,0.0
+conservative,Shared B,Baseline,bm25,model_id,BIOMD0000000023,7,0,0,0,0.0
+conservative,Shared B,Baseline,bm25,model_id,BIOMD0000000042,9,0,0,0,0.0
+conservative,Shared B,Baseline,bm25,model_id,BIOMD0000000061,11,0,0,0,0.0
+conservative,Shared B,Baseline,bm25,model_id,BIOMD0000000063,3,0,0,0,0.0
+conservative,Shared B,Baseline,bm25,model_id,BIOMD0000000064,11,0,0,0,0.0
+conservative,Shared B,Baseline,bm25,model_id,BIOMD0000000068,2,0,0,0,0.0
+conservative,Shared B,Baseline,bm25,model_id,BIOMD0000000071,10,0,0,0,0.0
+conservative,Shared B,Baseline,bm25,model_id,BIOMD0000000088,26,0,0,0,0.0
+conservative,Shared B,Baseline,bm25,model_id,BIOMD0000000171,4,0,0,0,0.0
+conservative,Shared B,Baseline,bm25,model_id,BIOMD0000000190,9,0,0,0,0.0
+conservative,Shared B,Baseline,bm25,model_id,BIOMD0000000211,15,0,0,0,0.0
+conservative,Shared B,Baseline,bm25,model_id,BIOMD0000000231,4,0,0,0,0.0
+conservative,Shared B,Baseline,bm25,model_id,BIOMD0000000245,3,0,0,0,0.0
+conservative,Shared B,Baseline,bm25,model_id,BIOMD0000000247,19,3,0,3,15.789473684210526
+conservative,Shared B,Baseline,bm25,model_id,BIOMD0000000602,35,21,0,21,60.0
+conservative,Shared B,Baseline,bm25,model_id,BIOMD0000001061,419,0,0,0,0.0
+conservative,Shared B,Baseline,bm25,model_id,BIOMD0000001090,373,0,0,0,0.0
+conservative,Shared B,Baseline,bm25,cluster_id,CLU_BIOMD0000000017,9,0,0,0,0.0
+conservative,Shared B,Baseline,bm25,cluster_id,CLU_BIOMD0000000023,7,0,0,0,0.0
+conservative,Shared B,Baseline,bm25,cluster_id,CLU_BIOMD0000000042,78,3,0,3,3.8461538461538463
+conservative,Shared B,Baseline,bm25,cluster_id,CLU_BIOMD0000000068,2,0,0,0,0.0
+conservative,Shared B,Baseline,bm25,cluster_id,CLU_BIOMD0000000088,26,0,0,0,0.0
+conservative,Shared B,Baseline,bm25,cluster_id,CLU_BIOMD0000000171,4,0,0,0,0.0
+conservative,Shared B,Baseline,bm25,cluster_id,CLU_BIOMD0000000190,9,0,0,0,0.0
+conservative,Shared B,Baseline,bm25,cluster_id,CLU_BIOMD0000000231,4,0,0,0,0.0
+conservative,Shared B,Baseline,bm25,cluster_id,CLU_BIOMD0000000245,3,0,0,0,0.0
+conservative,Shared B,Baseline,bm25,cluster_id,CLU_BIOMD0000000602,35,21,0,21,60.0
+conservative,Shared B,Baseline,bm25,cluster_id,CLU_BIOMD0000001061,419,0,0,0,0.0
+conservative,Shared B,Baseline,bm25,cluster_id,CLU_BIOMD0000001090,373,0,0,0,0.0
+conservative,Shared B,Baseline,bm25,comparison_input_changed,False,924,0,0,0,0.0
+conservative,Shared B,Baseline,bm25,comparison_input_changed,True,45,24,0,24,53.333333333333336
+conservative,Shared B,Baseline,biencoder,model_id,BIOMD0000000017,9,0,0,0,0.0
+conservative,Shared B,Baseline,biencoder,model_id,BIOMD0000000023,7,0,0,0,0.0
+conservative,Shared B,Baseline,biencoder,model_id,BIOMD0000000042,9,0,0,0,0.0
+conservative,Shared B,Baseline,biencoder,model_id,BIOMD0000000061,11,0,0,0,0.0
+conservative,Shared B,Baseline,biencoder,model_id,BIOMD0000000063,3,0,0,0,0.0
+conservative,Shared B,Baseline,biencoder,model_id,BIOMD0000000064,11,0,0,0,0.0
+conservative,Shared B,Baseline,biencoder,model_id,BIOMD0000000068,2,0,0,0,0.0
+conservative,Shared B,Baseline,biencoder,model_id,BIOMD0000000071,10,0,0,0,0.0
+conservative,Shared B,Baseline,biencoder,model_id,BIOMD0000000088,26,0,0,0,0.0
+conservative,Shared B,Baseline,biencoder,model_id,BIOMD0000000171,4,0,0,0,0.0
+conservative,Shared B,Baseline,biencoder,model_id,BIOMD0000000190,9,0,0,0,0.0
+conservative,Shared B,Baseline,biencoder,model_id,BIOMD0000000211,15,0,0,0,0.0
+conservative,Shared B,Baseline,biencoder,model_id,BIOMD0000000231,4,0,0,0,0.0
+conservative,Shared B,Baseline,biencoder,model_id,BIOMD0000000245,3,0,0,0,0.0
+conservative,Shared B,Baseline,biencoder,model_id,BIOMD0000000247,19,0,0,0,0.0
+conservative,Shared B,Baseline,biencoder,model_id,BIOMD0000000602,35,1,1,0,0.0
+conservative,Shared B,Baseline,biencoder,model_id,BIOMD0000001061,419,0,0,0,0.0
+conservative,Shared B,Baseline,biencoder,model_id,BIOMD0000001090,373,0,0,0,0.0
+conservative,Shared B,Baseline,biencoder,cluster_id,CLU_BIOMD0000000017,9,0,0,0,0.0
+conservative,Shared B,Baseline,biencoder,cluster_id,CLU_BIOMD0000000023,7,0,0,0,0.0
+conservative,Shared B,Baseline,biencoder,cluster_id,CLU_BIOMD0000000042,78,0,0,0,0.0
+conservative,Shared B,Baseline,biencoder,cluster_id,CLU_BIOMD0000000068,2,0,0,0,0.0
+conservative,Shared B,Baseline,biencoder,cluster_id,CLU_BIOMD0000000088,26,0,0,0,0.0
+conservative,Shared B,Baseline,biencoder,cluster_id,CLU_BIOMD0000000171,4,0,0,0,0.0
+conservative,Shared B,Baseline,biencoder,cluster_id,CLU_BIOMD0000000190,9,0,0,0,0.0
+conservative,Shared B,Baseline,biencoder,cluster_id,CLU_BIOMD0000000231,4,0,0,0,0.0
+conservative,Shared B,Baseline,biencoder,cluster_id,CLU_BIOMD0000000245,3,0,0,0,0.0
+conservative,Shared B,Baseline,biencoder,cluster_id,CLU_BIOMD0000000602,35,1,1,0,0.0
+conservative,Shared B,Baseline,biencoder,cluster_id,CLU_BIOMD0000001061,419,0,0,0,0.0
+conservative,Shared B,Baseline,biencoder,cluster_id,CLU_BIOMD0000001090,373,0,0,0,0.0
+conservative,Shared B,Baseline,biencoder,comparison_input_changed,False,924,0,0,0,0.0
+conservative,Shared B,Baseline,biencoder,comparison_input_changed,True,45,1,1,0,0.0
+conservative,Shared B,Baseline,rrf,model_id,BIOMD0000000017,9,0,0,0,0.0
+conservative,Shared B,Baseline,rrf,model_id,BIOMD0000000023,7,0,0,0,0.0
+conservative,Shared B,Baseline,rrf,model_id,BIOMD0000000042,9,0,0,0,0.0
+conservative,Shared B,Baseline,rrf,model_id,BIOMD0000000061,11,0,0,0,0.0
+conservative,Shared B,Baseline,rrf,model_id,BIOMD0000000063,3,0,0,0,0.0
+conservative,Shared B,Baseline,rrf,model_id,BIOMD0000000064,11,0,0,0,0.0
+conservative,Shared B,Baseline,rrf,model_id,BIOMD0000000068,2,0,0,0,0.0
+conservative,Shared B,Baseline,rrf,model_id,BIOMD0000000071,10,0,0,0,0.0
+conservative,Shared B,Baseline,rrf,model_id,BIOMD0000000088,26,0,0,0,0.0
+conservative,Shared B,Baseline,rrf,model_id,BIOMD0000000171,4,0,0,0,0.0
+conservative,Shared B,Baseline,rrf,model_id,BIOMD0000000190,9,0,0,0,0.0
+conservative,Shared B,Baseline,rrf,model_id,BIOMD0000000211,15,0,0,0,0.0
+conservative,Shared B,Baseline,rrf,model_id,BIOMD0000000231,4,0,0,0,0.0
+conservative,Shared B,Baseline,rrf,model_id,BIOMD0000000245,3,0,0,0,0.0
+conservative,Shared B,Baseline,rrf,model_id,BIOMD0000000247,19,0,0,0,0.0
+conservative,Shared B,Baseline,rrf,model_id,BIOMD0000000602,35,8,0,8,22.857142857142858
+conservative,Shared B,Baseline,rrf,model_id,BIOMD0000001061,419,0,0,0,0.0
+conservative,Shared B,Baseline,rrf,model_id,BIOMD0000001090,373,0,0,0,0.0
+conservative,Shared B,Baseline,rrf,cluster_id,CLU_BIOMD0000000017,9,0,0,0,0.0
+conservative,Shared B,Baseline,rrf,cluster_id,CLU_BIOMD0000000023,7,0,0,0,0.0
+conservative,Shared B,Baseline,rrf,cluster_id,CLU_BIOMD0000000042,78,0,0,0,0.0
+conservative,Shared B,Baseline,rrf,cluster_id,CLU_BIOMD0000000068,2,0,0,0,0.0
+conservative,Shared B,Baseline,rrf,cluster_id,CLU_BIOMD0000000088,26,0,0,0,0.0
+conservative,Shared B,Baseline,rrf,cluster_id,CLU_BIOMD0000000171,4,0,0,0,0.0
+conservative,Shared B,Baseline,rrf,cluster_id,CLU_BIOMD0000000190,9,0,0,0,0.0
+conservative,Shared B,Baseline,rrf,cluster_id,CLU_BIOMD0000000231,4,0,0,0,0.0
+conservative,Shared B,Baseline,rrf,cluster_id,CLU_BIOMD0000000245,3,0,0,0,0.0
+conservative,Shared B,Baseline,rrf,cluster_id,CLU_BIOMD0000000602,35,8,0,8,22.857142857142858
+conservative,Shared B,Baseline,rrf,cluster_id,CLU_BIOMD0000001061,419,0,0,0,0.0
+conservative,Shared B,Baseline,rrf,cluster_id,CLU_BIOMD0000001090,373,0,0,0,0.0
+conservative,Shared B,Baseline,rrf,comparison_input_changed,False,924,0,0,0,0.0
+conservative,Shared B,Baseline,rrf,comparison_input_changed,True,45,8,0,8,17.77777777777778
+conservative,Shared AB,Shared A,bm25,model_id,BIOMD0000000017,9,0,0,0,0.0
+conservative,Shared AB,Shared A,bm25,model_id,BIOMD0000000023,7,0,0,0,0.0
+conservative,Shared AB,Shared A,bm25,model_id,BIOMD0000000042,9,0,0,0,0.0
+conservative,Shared AB,Shared A,bm25,model_id,BIOMD0000000061,11,0,0,0,0.0
+conservative,Shared AB,Shared A,bm25,model_id,BIOMD0000000063,3,0,0,0,0.0
+conservative,Shared AB,Shared A,bm25,model_id,BIOMD0000000064,11,0,0,0,0.0
+conservative,Shared AB,Shared A,bm25,model_id,BIOMD0000000068,2,0,0,0,0.0
+conservative,Shared AB,Shared A,bm25,model_id,BIOMD0000000071,10,0,0,0,0.0
+conservative,Shared AB,Shared A,bm25,model_id,BIOMD0000000088,26,0,0,0,0.0
+conservative,Shared AB,Shared A,bm25,model_id,BIOMD0000000171,4,0,0,0,0.0
+conservative,Shared AB,Shared A,bm25,model_id,BIOMD0000000190,9,0,0,0,0.0
+conservative,Shared AB,Shared A,bm25,model_id,BIOMD0000000211,15,0,0,0,0.0
+conservative,Shared AB,Shared A,bm25,model_id,BIOMD0000000231,4,0,0,0,0.0
+conservative,Shared AB,Shared A,bm25,model_id,BIOMD0000000245,3,0,0,0,0.0
+conservative,Shared AB,Shared A,bm25,model_id,BIOMD0000000247,19,0,0,0,0.0
+conservative,Shared AB,Shared A,bm25,model_id,BIOMD0000000602,35,7,0,7,20.0
+conservative,Shared AB,Shared A,bm25,model_id,BIOMD0000001061,419,0,0,0,0.0
+conservative,Shared AB,Shared A,bm25,model_id,BIOMD0000001090,373,0,0,0,0.0
+conservative,Shared AB,Shared A,bm25,cluster_id,CLU_BIOMD0000000017,9,0,0,0,0.0
+conservative,Shared AB,Shared A,bm25,cluster_id,CLU_BIOMD0000000023,7,0,0,0,0.0
+conservative,Shared AB,Shared A,bm25,cluster_id,CLU_BIOMD0000000042,78,0,0,0,0.0
+conservative,Shared AB,Shared A,bm25,cluster_id,CLU_BIOMD0000000068,2,0,0,0,0.0
+conservative,Shared AB,Shared A,bm25,cluster_id,CLU_BIOMD0000000088,26,0,0,0,0.0
+conservative,Shared AB,Shared A,bm25,cluster_id,CLU_BIOMD0000000171,4,0,0,0,0.0
+conservative,Shared AB,Shared A,bm25,cluster_id,CLU_BIOMD0000000190,9,0,0,0,0.0
+conservative,Shared AB,Shared A,bm25,cluster_id,CLU_BIOMD0000000231,4,0,0,0,0.0
+conservative,Shared AB,Shared A,bm25,cluster_id,CLU_BIOMD0000000245,3,0,0,0,0.0
+conservative,Shared AB,Shared A,bm25,cluster_id,CLU_BIOMD0000000602,35,7,0,7,20.0
+conservative,Shared AB,Shared A,bm25,cluster_id,CLU_BIOMD0000001061,419,0,0,0,0.0
+conservative,Shared AB,Shared A,bm25,cluster_id,CLU_BIOMD0000001090,373,0,0,0,0.0
+conservative,Shared AB,Shared A,bm25,comparison_input_changed,False,924,0,0,0,0.0
+conservative,Shared AB,Shared A,bm25,comparison_input_changed,True,45,7,0,7,15.555555555555555
+conservative,Shared AB,Shared A,biencoder,model_id,BIOMD0000000017,9,0,0,0,0.0
+conservative,Shared AB,Shared A,biencoder,model_id,BIOMD0000000023,7,0,0,0,0.0
+conservative,Shared AB,Shared A,biencoder,model_id,BIOMD0000000042,9,0,0,0,0.0
+conservative,Shared AB,Shared A,biencoder,model_id,BIOMD0000000061,11,0,0,0,0.0
+conservative,Shared AB,Shared A,biencoder,model_id,BIOMD0000000063,3,0,0,0,0.0
+conservative,Shared AB,Shared A,biencoder,model_id,BIOMD0000000064,11,0,0,0,0.0
+conservative,Shared AB,Shared A,biencoder,model_id,BIOMD0000000068,2,0,0,0,0.0
+conservative,Shared AB,Shared A,biencoder,model_id,BIOMD0000000071,10,0,0,0,0.0
+conservative,Shared AB,Shared A,biencoder,model_id,BIOMD0000000088,26,0,0,0,0.0
+conservative,Shared AB,Shared A,biencoder,model_id,BIOMD0000000171,4,0,0,0,0.0
+conservative,Shared AB,Shared A,biencoder,model_id,BIOMD0000000190,9,0,0,0,0.0
+conservative,Shared AB,Shared A,biencoder,model_id,BIOMD0000000211,15,0,0,0,0.0
+conservative,Shared AB,Shared A,biencoder,model_id,BIOMD0000000231,4,0,0,0,0.0
+conservative,Shared AB,Shared A,biencoder,model_id,BIOMD0000000245,3,0,0,0,0.0
+conservative,Shared AB,Shared A,biencoder,model_id,BIOMD0000000247,19,0,0,0,0.0
+conservative,Shared AB,Shared A,biencoder,model_id,BIOMD0000000602,35,0,0,0,0.0
+conservative,Shared AB,Shared A,biencoder,model_id,BIOMD0000001061,419,0,0,0,0.0
+conservative,Shared AB,Shared A,biencoder,model_id,BIOMD0000001090,373,0,0,0,0.0
+conservative,Shared AB,Shared A,biencoder,cluster_id,CLU_BIOMD0000000017,9,0,0,0,0.0
+conservative,Shared AB,Shared A,biencoder,cluster_id,CLU_BIOMD0000000023,7,0,0,0,0.0
+conservative,Shared AB,Shared A,biencoder,cluster_id,CLU_BIOMD0000000042,78,0,0,0,0.0
+conservative,Shared AB,Shared A,biencoder,cluster_id,CLU_BIOMD0000000068,2,0,0,0,0.0
+conservative,Shared AB,Shared A,biencoder,cluster_id,CLU_BIOMD0000000088,26,0,0,0,0.0
+conservative,Shared AB,Shared A,biencoder,cluster_id,CLU_BIOMD0000000171,4,0,0,0,0.0
+conservative,Shared AB,Shared A,biencoder,cluster_id,CLU_BIOMD0000000190,9,0,0,0,0.0
+conservative,Shared AB,Shared A,biencoder,cluster_id,CLU_BIOMD0000000231,4,0,0,0,0.0
+conservative,Shared AB,Shared A,biencoder,cluster_id,CLU_BIOMD0000000245,3,0,0,0,0.0
+conservative,Shared AB,Shared A,biencoder,cluster_id,CLU_BIOMD0000000602,35,0,0,0,0.0
+conservative,Shared AB,Shared A,biencoder,cluster_id,CLU_BIOMD0000001061,419,0,0,0,0.0
+conservative,Shared AB,Shared A,biencoder,cluster_id,CLU_BIOMD0000001090,373,0,0,0,0.0
+conservative,Shared AB,Shared A,biencoder,comparison_input_changed,False,924,0,0,0,0.0
+conservative,Shared AB,Shared A,biencoder,comparison_input_changed,True,45,0,0,0,0.0
+conservative,Shared AB,Shared A,rrf,model_id,BIOMD0000000017,9,0,0,0,0.0
+conservative,Shared AB,Shared A,rrf,model_id,BIOMD0000000023,7,0,0,0,0.0
+conservative,Shared AB,Shared A,rrf,model_id,BIOMD0000000042,9,0,0,0,0.0
+conservative,Shared AB,Shared A,rrf,model_id,BIOMD0000000061,11,0,0,0,0.0
+conservative,Shared AB,Shared A,rrf,model_id,BIOMD0000000063,3,0,0,0,0.0
+conservative,Shared AB,Shared A,rrf,model_id,BIOMD0000000064,11,0,0,0,0.0
+conservative,Shared AB,Shared A,rrf,model_id,BIOMD0000000068,2,0,0,0,0.0
+conservative,Shared AB,Shared A,rrf,model_id,BIOMD0000000071,10,0,0,0,0.0
+conservative,Shared AB,Shared A,rrf,model_id,BIOMD0000000088,26,0,0,0,0.0
+conservative,Shared AB,Shared A,rrf,model_id,BIOMD0000000171,4,0,0,0,0.0
+conservative,Shared AB,Shared A,rrf,model_id,BIOMD0000000190,9,0,0,0,0.0
+conservative,Shared AB,Shared A,rrf,model_id,BIOMD0000000211,15,0,0,0,0.0
+conservative,Shared AB,Shared A,rrf,model_id,BIOMD0000000231,4,0,0,0,0.0
+conservative,Shared AB,Shared A,rrf,model_id,BIOMD0000000245,3,0,0,0,0.0
+conservative,Shared AB,Shared A,rrf,model_id,BIOMD0000000247,19,0,0,0,0.0
+conservative,Shared AB,Shared A,rrf,model_id,BIOMD0000000602,35,0,0,0,0.0
+conservative,Shared AB,Shared A,rrf,model_id,BIOMD0000001061,419,0,0,0,0.0
+conservative,Shared AB,Shared A,rrf,model_id,BIOMD0000001090,373,0,0,0,0.0
+conservative,Shared AB,Shared A,rrf,cluster_id,CLU_BIOMD0000000017,9,0,0,0,0.0
+conservative,Shared AB,Shared A,rrf,cluster_id,CLU_BIOMD0000000023,7,0,0,0,0.0
+conservative,Shared AB,Shared A,rrf,cluster_id,CLU_BIOMD0000000042,78,0,0,0,0.0
+conservative,Shared AB,Shared A,rrf,cluster_id,CLU_BIOMD0000000068,2,0,0,0,0.0
+conservative,Shared AB,Shared A,rrf,cluster_id,CLU_BIOMD0000000088,26,0,0,0,0.0
+conservative,Shared AB,Shared A,rrf,cluster_id,CLU_BIOMD0000000171,4,0,0,0,0.0
+conservative,Shared AB,Shared A,rrf,cluster_id,CLU_BIOMD0000000190,9,0,0,0,0.0
+conservative,Shared AB,Shared A,rrf,cluster_id,CLU_BIOMD0000000231,4,0,0,0,0.0
+conservative,Shared AB,Shared A,rrf,cluster_id,CLU_BIOMD0000000245,3,0,0,0,0.0
+conservative,Shared AB,Shared A,rrf,cluster_id,CLU_BIOMD0000000602,35,0,0,0,0.0
+conservative,Shared AB,Shared A,rrf,cluster_id,CLU_BIOMD0000001061,419,0,0,0,0.0
+conservative,Shared AB,Shared A,rrf,cluster_id,CLU_BIOMD0000001090,373,0,0,0,0.0
+conservative,Shared AB,Shared A,rrf,comparison_input_changed,False,924,0,0,0,0.0
+conservative,Shared AB,Shared A,rrf,comparison_input_changed,True,45,0,0,0,0.0
+conservative,Shared AB,Shared B,bm25,model_id,BIOMD0000000017,9,1,0,1,11.11111111111111
+conservative,Shared AB,Shared B,bm25,model_id,BIOMD0000000023,7,0,0,0,0.0
+conservative,Shared AB,Shared B,bm25,model_id,BIOMD0000000042,9,0,0,0,0.0
+conservative,Shared AB,Shared B,bm25,model_id,BIOMD0000000061,11,0,0,0,0.0
+conservative,Shared AB,Shared B,bm25,model_id,BIOMD0000000063,3,0,1,-1,-33.333333333333336
+conservative,Shared AB,Shared B,bm25,model_id,BIOMD0000000064,11,1,0,1,9.090909090909092
+conservative,Shared AB,Shared B,bm25,model_id,BIOMD0000000068,2,0,0,0,0.0
+conservative,Shared AB,Shared B,bm25,model_id,BIOMD0000000071,10,1,0,1,10.0
+conservative,Shared AB,Shared B,bm25,model_id,BIOMD0000000088,26,2,0,2,7.6923076923076925
+conservative,Shared AB,Shared B,bm25,model_id,BIOMD0000000171,4,0,0,0,0.0
+conservative,Shared AB,Shared B,bm25,model_id,BIOMD0000000190,9,0,0,0,0.0
+conservative,Shared AB,Shared B,bm25,model_id,BIOMD0000000211,15,1,2,-1,-6.666666666666667
+conservative,Shared AB,Shared B,bm25,model_id,BIOMD0000000231,4,0,0,0,0.0
+conservative,Shared AB,Shared B,bm25,model_id,BIOMD0000000245,3,0,0,0,0.0
+conservative,Shared AB,Shared B,bm25,model_id,BIOMD0000000247,19,1,0,1,5.2631578947368425
+conservative,Shared AB,Shared B,bm25,model_id,BIOMD0000000602,35,0,2,-2,-5.714285714285714
+conservative,Shared AB,Shared B,bm25,model_id,BIOMD0000001061,419,0,0,0,0.0
+conservative,Shared AB,Shared B,bm25,model_id,BIOMD0000001090,373,0,0,0,0.0
+conservative,Shared AB,Shared B,bm25,cluster_id,CLU_BIOMD0000000017,9,1,0,1,11.11111111111111
+conservative,Shared AB,Shared B,bm25,cluster_id,CLU_BIOMD0000000023,7,0,0,0,0.0
+conservative,Shared AB,Shared B,bm25,cluster_id,CLU_BIOMD0000000042,78,4,3,1,1.2820512820512822
+conservative,Shared AB,Shared B,bm25,cluster_id,CLU_BIOMD0000000068,2,0,0,0,0.0
+conservative,Shared AB,Shared B,bm25,cluster_id,CLU_BIOMD0000000088,26,2,0,2,7.6923076923076925
+conservative,Shared AB,Shared B,bm25,cluster_id,CLU_BIOMD0000000171,4,0,0,0,0.0
+conservative,Shared AB,Shared B,bm25,cluster_id,CLU_BIOMD0000000190,9,0,0,0,0.0
+conservative,Shared AB,Shared B,bm25,cluster_id,CLU_BIOMD0000000231,4,0,0,0,0.0
+conservative,Shared AB,Shared B,bm25,cluster_id,CLU_BIOMD0000000245,3,0,0,0,0.0
+conservative,Shared AB,Shared B,bm25,cluster_id,CLU_BIOMD0000000602,35,0,2,-2,-5.714285714285714
+conservative,Shared AB,Shared B,bm25,cluster_id,CLU_BIOMD0000001061,419,0,0,0,0.0
+conservative,Shared AB,Shared B,bm25,cluster_id,CLU_BIOMD0000001090,373,0,0,0,0.0
+conservative,Shared AB,Shared B,bm25,comparison_input_changed,False,802,0,0,0,0.0
+conservative,Shared AB,Shared B,bm25,comparison_input_changed,True,167,7,5,2,1.1976047904191616
+conservative,Shared AB,Shared B,biencoder,model_id,BIOMD0000000017,9,3,0,3,33.333333333333336
+conservative,Shared AB,Shared B,biencoder,model_id,BIOMD0000000023,7,0,0,0,0.0
+conservative,Shared AB,Shared B,biencoder,model_id,BIOMD0000000042,9,2,0,2,22.22222222222222
+conservative,Shared AB,Shared B,biencoder,model_id,BIOMD0000000061,11,0,0,0,0.0
+conservative,Shared AB,Shared B,biencoder,model_id,BIOMD0000000063,3,0,0,0,0.0
+conservative,Shared AB,Shared B,biencoder,model_id,BIOMD0000000064,11,0,1,-1,-9.090909090909092
+conservative,Shared AB,Shared B,biencoder,model_id,BIOMD0000000068,2,0,0,0,0.0
+conservative,Shared AB,Shared B,biencoder,model_id,BIOMD0000000071,10,0,0,0,0.0
+conservative,Shared AB,Shared B,biencoder,model_id,BIOMD0000000088,26,2,0,2,7.6923076923076925
+conservative,Shared AB,Shared B,biencoder,model_id,BIOMD0000000171,4,0,0,0,0.0
+conservative,Shared AB,Shared B,biencoder,model_id,BIOMD0000000190,9,0,0,0,0.0
+conservative,Shared AB,Shared B,biencoder,model_id,BIOMD0000000211,15,0,1,-1,-6.666666666666667
+conservative,Shared AB,Shared B,biencoder,model_id,BIOMD0000000231,4,0,0,0,0.0
+conservative,Shared AB,Shared B,biencoder,model_id,BIOMD0000000245,3,0,0,0,0.0
+conservative,Shared AB,Shared B,biencoder,model_id,BIOMD0000000247,19,0,0,0,0.0
+conservative,Shared AB,Shared B,biencoder,model_id,BIOMD0000000602,35,9,0,9,25.714285714285715
+conservative,Shared AB,Shared B,biencoder,model_id,BIOMD0000001061,419,0,0,0,0.0
+conservative,Shared AB,Shared B,biencoder,model_id,BIOMD0000001090,373,0,0,0,0.0
+conservative,Shared AB,Shared B,biencoder,cluster_id,CLU_BIOMD0000000017,9,3,0,3,33.333333333333336
+conservative,Shared AB,Shared B,biencoder,cluster_id,CLU_BIOMD0000000023,7,0,0,0,0.0
+conservative,Shared AB,Shared B,biencoder,cluster_id,CLU_BIOMD0000000042,78,2,2,0,0.0
+conservative,Shared AB,Shared B,biencoder,cluster_id,CLU_BIOMD0000000068,2,0,0,0,0.0
+conservative,Shared AB,Shared B,biencoder,cluster_id,CLU_BIOMD0000000088,26,2,0,2,7.6923076923076925
+conservative,Shared AB,Shared B,biencoder,cluster_id,CLU_BIOMD0000000171,4,0,0,0,0.0
+conservative,Shared AB,Shared B,biencoder,cluster_id,CLU_BIOMD0000000190,9,0,0,0,0.0
+conservative,Shared AB,Shared B,biencoder,cluster_id,CLU_BIOMD0000000231,4,0,0,0,0.0
+conservative,Shared AB,Shared B,biencoder,cluster_id,CLU_BIOMD0000000245,3,0,0,0,0.0
+conservative,Shared AB,Shared B,biencoder,cluster_id,CLU_BIOMD0000000602,35,9,0,9,25.714285714285715
+conservative,Shared AB,Shared B,biencoder,cluster_id,CLU_BIOMD0000001061,419,0,0,0,0.0
+conservative,Shared AB,Shared B,biencoder,cluster_id,CLU_BIOMD0000001090,373,0,0,0,0.0
+conservative,Shared AB,Shared B,biencoder,comparison_input_changed,False,802,0,0,0,0.0
+conservative,Shared AB,Shared B,biencoder,comparison_input_changed,True,167,16,2,14,8.383233532934131
+conservative,Shared AB,Shared B,rrf,model_id,BIOMD0000000017,9,1,0,1,11.11111111111111
+conservative,Shared AB,Shared B,rrf,model_id,BIOMD0000000023,7,0,0,0,0.0
+conservative,Shared AB,Shared B,rrf,model_id,BIOMD0000000042,9,1,0,1,11.11111111111111
+conservative,Shared AB,Shared B,rrf,model_id,BIOMD0000000061,11,0,0,0,0.0
+conservative,Shared AB,Shared B,rrf,model_id,BIOMD0000000063,3,0,0,0,0.0
+conservative,Shared AB,Shared B,rrf,model_id,BIOMD0000000064,11,0,1,-1,-9.090909090909092
+conservative,Shared AB,Shared B,rrf,model_id,BIOMD0000000068,2,0,0,0,0.0
+conservative,Shared AB,Shared B,rrf,model_id,BIOMD0000000071,10,1,0,1,10.0
+conservative,Shared AB,Shared B,rrf,model_id,BIOMD0000000088,26,2,0,2,7.6923076923076925
+conservative,Shared AB,Shared B,rrf,model_id,BIOMD0000000171,4,0,0,0,0.0
+conservative,Shared AB,Shared B,rrf,model_id,BIOMD0000000190,9,0,0,0,0.0
+conservative,Shared AB,Shared B,rrf,model_id,BIOMD0000000211,15,2,0,2,13.333333333333334
+conservative,Shared AB,Shared B,rrf,model_id,BIOMD0000000231,4,0,0,0,0.0
+conservative,Shared AB,Shared B,rrf,model_id,BIOMD0000000245,3,0,0,0,0.0
+conservative,Shared AB,Shared B,rrf,model_id,BIOMD0000000247,19,0,1,-1,-5.2631578947368425
+conservative,Shared AB,Shared B,rrf,model_id,BIOMD0000000602,35,2,0,2,5.714285714285714
+conservative,Shared AB,Shared B,rrf,model_id,BIOMD0000001061,419,0,0,0,0.0
+conservative,Shared AB,Shared B,rrf,model_id,BIOMD0000001090,373,0,0,0,0.0
+conservative,Shared AB,Shared B,rrf,cluster_id,CLU_BIOMD0000000017,9,1,0,1,11.11111111111111
+conservative,Shared AB,Shared B,rrf,cluster_id,CLU_BIOMD0000000023,7,0,0,0,0.0
+conservative,Shared AB,Shared B,rrf,cluster_id,CLU_BIOMD0000000042,78,4,2,2,2.5641025641025643
+conservative,Shared AB,Shared B,rrf,cluster_id,CLU_BIOMD0000000068,2,0,0,0,0.0
+conservative,Shared AB,Shared B,rrf,cluster_id,CLU_BIOMD0000000088,26,2,0,2,7.6923076923076925
+conservative,Shared AB,Shared B,rrf,cluster_id,CLU_BIOMD0000000171,4,0,0,0,0.0
+conservative,Shared AB,Shared B,rrf,cluster_id,CLU_BIOMD0000000190,9,0,0,0,0.0
+conservative,Shared AB,Shared B,rrf,cluster_id,CLU_BIOMD0000000231,4,0,0,0,0.0
+conservative,Shared AB,Shared B,rrf,cluster_id,CLU_BIOMD0000000245,3,0,0,0,0.0
+conservative,Shared AB,Shared B,rrf,cluster_id,CLU_BIOMD0000000602,35,2,0,2,5.714285714285714
+conservative,Shared AB,Shared B,rrf,cluster_id,CLU_BIOMD0000001061,419,0,0,0,0.0
+conservative,Shared AB,Shared B,rrf,cluster_id,CLU_BIOMD0000001090,373,0,0,0,0.0
+conservative,Shared AB,Shared B,rrf,comparison_input_changed,False,802,0,0,0,0.0
+conservative,Shared AB,Shared B,rrf,comparison_input_changed,True,167,9,2,7,4.191616766467066
+conservative,Hybrid B/A,Shared AB,bm25,model_id,BIOMD0000000017,9,0,1,-1,-11.11111111111111
+conservative,Hybrid B/A,Shared AB,bm25,model_id,BIOMD0000000023,7,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,bm25,model_id,BIOMD0000000042,9,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,bm25,model_id,BIOMD0000000061,11,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,bm25,model_id,BIOMD0000000063,3,1,0,1,33.333333333333336
+conservative,Hybrid B/A,Shared AB,bm25,model_id,BIOMD0000000064,11,0,1,-1,-9.090909090909092
+conservative,Hybrid B/A,Shared AB,bm25,model_id,BIOMD0000000068,2,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,bm25,model_id,BIOMD0000000071,10,0,1,-1,-10.0
+conservative,Hybrid B/A,Shared AB,bm25,model_id,BIOMD0000000088,26,0,2,-2,-7.6923076923076925
+conservative,Hybrid B/A,Shared AB,bm25,model_id,BIOMD0000000171,4,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,bm25,model_id,BIOMD0000000190,9,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,bm25,model_id,BIOMD0000000211,15,2,1,1,6.666666666666667
+conservative,Hybrid B/A,Shared AB,bm25,model_id,BIOMD0000000231,4,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,bm25,model_id,BIOMD0000000245,3,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,bm25,model_id,BIOMD0000000247,19,0,1,-1,-5.2631578947368425
+conservative,Hybrid B/A,Shared AB,bm25,model_id,BIOMD0000000602,35,2,0,2,5.714285714285714
+conservative,Hybrid B/A,Shared AB,bm25,model_id,BIOMD0000001061,419,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,bm25,model_id,BIOMD0000001090,373,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,bm25,cluster_id,CLU_BIOMD0000000017,9,0,1,-1,-11.11111111111111
+conservative,Hybrid B/A,Shared AB,bm25,cluster_id,CLU_BIOMD0000000023,7,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,bm25,cluster_id,CLU_BIOMD0000000042,78,3,4,-1,-1.2820512820512822
+conservative,Hybrid B/A,Shared AB,bm25,cluster_id,CLU_BIOMD0000000068,2,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,bm25,cluster_id,CLU_BIOMD0000000088,26,0,2,-2,-7.6923076923076925
+conservative,Hybrid B/A,Shared AB,bm25,cluster_id,CLU_BIOMD0000000171,4,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,bm25,cluster_id,CLU_BIOMD0000000190,9,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,bm25,cluster_id,CLU_BIOMD0000000231,4,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,bm25,cluster_id,CLU_BIOMD0000000245,3,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,bm25,cluster_id,CLU_BIOMD0000000602,35,2,0,2,5.714285714285714
+conservative,Hybrid B/A,Shared AB,bm25,cluster_id,CLU_BIOMD0000001061,419,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,bm25,cluster_id,CLU_BIOMD0000001090,373,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,bm25,comparison_input_changed,False,802,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,bm25,comparison_input_changed,True,167,5,7,-2,-1.1976047904191616
+conservative,Hybrid B/A,Shared AB,biencoder,model_id,BIOMD0000000017,9,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,biencoder,model_id,BIOMD0000000023,7,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,biencoder,model_id,BIOMD0000000042,9,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,biencoder,model_id,BIOMD0000000061,11,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,biencoder,model_id,BIOMD0000000063,3,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,biencoder,model_id,BIOMD0000000064,11,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,biencoder,model_id,BIOMD0000000068,2,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,biencoder,model_id,BIOMD0000000071,10,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,biencoder,model_id,BIOMD0000000088,26,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,biencoder,model_id,BIOMD0000000171,4,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,biencoder,model_id,BIOMD0000000190,9,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,biencoder,model_id,BIOMD0000000211,15,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,biencoder,model_id,BIOMD0000000231,4,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,biencoder,model_id,BIOMD0000000245,3,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,biencoder,model_id,BIOMD0000000247,19,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,biencoder,model_id,BIOMD0000000602,35,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,biencoder,model_id,BIOMD0000001061,419,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,biencoder,model_id,BIOMD0000001090,373,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,biencoder,cluster_id,CLU_BIOMD0000000017,9,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,biencoder,cluster_id,CLU_BIOMD0000000023,7,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,biencoder,cluster_id,CLU_BIOMD0000000042,78,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,biencoder,cluster_id,CLU_BIOMD0000000068,2,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,biencoder,cluster_id,CLU_BIOMD0000000088,26,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,biencoder,cluster_id,CLU_BIOMD0000000171,4,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,biencoder,cluster_id,CLU_BIOMD0000000190,9,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,biencoder,cluster_id,CLU_BIOMD0000000231,4,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,biencoder,cluster_id,CLU_BIOMD0000000245,3,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,biencoder,cluster_id,CLU_BIOMD0000000602,35,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,biencoder,cluster_id,CLU_BIOMD0000001061,419,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,biencoder,cluster_id,CLU_BIOMD0000001090,373,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,biencoder,comparison_input_changed,False,924,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,biencoder,comparison_input_changed,True,45,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,rrf,model_id,BIOMD0000000017,9,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,rrf,model_id,BIOMD0000000023,7,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,rrf,model_id,BIOMD0000000042,9,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,rrf,model_id,BIOMD0000000061,11,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,rrf,model_id,BIOMD0000000063,3,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,rrf,model_id,BIOMD0000000064,11,2,0,2,18.181818181818183
+conservative,Hybrid B/A,Shared AB,rrf,model_id,BIOMD0000000068,2,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,rrf,model_id,BIOMD0000000071,10,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,rrf,model_id,BIOMD0000000088,26,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,rrf,model_id,BIOMD0000000171,4,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,rrf,model_id,BIOMD0000000190,9,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,rrf,model_id,BIOMD0000000211,15,0,2,-2,-13.333333333333334
+conservative,Hybrid B/A,Shared AB,rrf,model_id,BIOMD0000000231,4,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,rrf,model_id,BIOMD0000000245,3,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,rrf,model_id,BIOMD0000000247,19,2,0,2,10.526315789473685
+conservative,Hybrid B/A,Shared AB,rrf,model_id,BIOMD0000000602,35,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,rrf,model_id,BIOMD0000001061,419,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,rrf,model_id,BIOMD0000001090,373,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,rrf,cluster_id,CLU_BIOMD0000000017,9,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,rrf,cluster_id,CLU_BIOMD0000000023,7,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,rrf,cluster_id,CLU_BIOMD0000000042,78,4,2,2,2.5641025641025643
+conservative,Hybrid B/A,Shared AB,rrf,cluster_id,CLU_BIOMD0000000068,2,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,rrf,cluster_id,CLU_BIOMD0000000088,26,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,rrf,cluster_id,CLU_BIOMD0000000171,4,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,rrf,cluster_id,CLU_BIOMD0000000190,9,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,rrf,cluster_id,CLU_BIOMD0000000231,4,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,rrf,cluster_id,CLU_BIOMD0000000245,3,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,rrf,cluster_id,CLU_BIOMD0000000602,35,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,rrf,cluster_id,CLU_BIOMD0000001061,419,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,rrf,cluster_id,CLU_BIOMD0000001090,373,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,rrf,comparison_input_changed,False,801,0,0,0,0.0
+conservative,Hybrid B/A,Shared AB,rrf,comparison_input_changed,True,168,4,2,2,1.1904761904761905
+metadata_assisted,Shared C,Baseline,bm25,model_id,BIOMD0000000017,9,1,0,1,11.11111111111111
+metadata_assisted,Shared C,Baseline,bm25,model_id,BIOMD0000000023,7,1,0,1,14.285714285714286
+metadata_assisted,Shared C,Baseline,bm25,model_id,BIOMD0000000042,9,2,0,2,22.22222222222222
+metadata_assisted,Shared C,Baseline,bm25,model_id,BIOMD0000000061,11,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,bm25,model_id,BIOMD0000000063,3,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,bm25,model_id,BIOMD0000000064,11,1,0,1,9.090909090909092
+metadata_assisted,Shared C,Baseline,bm25,model_id,BIOMD0000000068,2,0,1,-1,-50.0
+metadata_assisted,Shared C,Baseline,bm25,model_id,BIOMD0000000071,10,4,0,4,40.0
+metadata_assisted,Shared C,Baseline,bm25,model_id,BIOMD0000000088,26,1,0,1,3.8461538461538463
+metadata_assisted,Shared C,Baseline,bm25,model_id,BIOMD0000000171,4,1,0,1,25.0
+metadata_assisted,Shared C,Baseline,bm25,model_id,BIOMD0000000190,9,3,0,3,33.333333333333336
+metadata_assisted,Shared C,Baseline,bm25,model_id,BIOMD0000000211,15,3,0,3,20.0
+metadata_assisted,Shared C,Baseline,bm25,model_id,BIOMD0000000231,4,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,bm25,model_id,BIOMD0000000245,3,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,bm25,model_id,BIOMD0000000247,19,3,0,3,15.789473684210526
+metadata_assisted,Shared C,Baseline,bm25,model_id,BIOMD0000000602,35,26,0,26,74.28571428571429
+metadata_assisted,Shared C,Baseline,bm25,model_id,BIOMD0000001061,419,6,0,6,1.431980906921241
+metadata_assisted,Shared C,Baseline,bm25,model_id,BIOMD0000001090,373,1,0,1,0.2680965147453083
+metadata_assisted,Shared C,Baseline,bm25,cluster_id,CLU_BIOMD0000000017,9,1,0,1,11.11111111111111
+metadata_assisted,Shared C,Baseline,bm25,cluster_id,CLU_BIOMD0000000023,7,1,0,1,14.285714285714286
+metadata_assisted,Shared C,Baseline,bm25,cluster_id,CLU_BIOMD0000000042,78,13,0,13,16.666666666666668
+metadata_assisted,Shared C,Baseline,bm25,cluster_id,CLU_BIOMD0000000068,2,0,1,-1,-50.0
+metadata_assisted,Shared C,Baseline,bm25,cluster_id,CLU_BIOMD0000000088,26,1,0,1,3.8461538461538463
+metadata_assisted,Shared C,Baseline,bm25,cluster_id,CLU_BIOMD0000000171,4,1,0,1,25.0
+metadata_assisted,Shared C,Baseline,bm25,cluster_id,CLU_BIOMD0000000190,9,3,0,3,33.333333333333336
+metadata_assisted,Shared C,Baseline,bm25,cluster_id,CLU_BIOMD0000000231,4,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,bm25,cluster_id,CLU_BIOMD0000000245,3,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,bm25,cluster_id,CLU_BIOMD0000000602,35,26,0,26,74.28571428571429
+metadata_assisted,Shared C,Baseline,bm25,cluster_id,CLU_BIOMD0000001061,419,6,0,6,1.431980906921241
+metadata_assisted,Shared C,Baseline,bm25,cluster_id,CLU_BIOMD0000001090,373,1,0,1,0.2680965147453083
+metadata_assisted,Shared C,Baseline,bm25,comparison_input_changed,False,35,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,bm25,comparison_input_changed,True,934,53,1,52,5.56745182012848
+metadata_assisted,Shared C,Baseline,biencoder,model_id,BIOMD0000000017,9,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,biencoder,model_id,BIOMD0000000023,7,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,biencoder,model_id,BIOMD0000000042,9,1,0,1,11.11111111111111
+metadata_assisted,Shared C,Baseline,biencoder,model_id,BIOMD0000000061,11,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,biencoder,model_id,BIOMD0000000063,3,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,biencoder,model_id,BIOMD0000000064,11,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,biencoder,model_id,BIOMD0000000068,2,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,biencoder,model_id,BIOMD0000000071,10,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,biencoder,model_id,BIOMD0000000088,26,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,biencoder,model_id,BIOMD0000000171,4,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,biencoder,model_id,BIOMD0000000190,9,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,biencoder,model_id,BIOMD0000000211,15,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,biencoder,model_id,BIOMD0000000231,4,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,biencoder,model_id,BIOMD0000000245,3,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,biencoder,model_id,BIOMD0000000247,19,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,biencoder,model_id,BIOMD0000000602,35,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,biencoder,model_id,BIOMD0000001061,419,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,biencoder,model_id,BIOMD0000001090,373,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,biencoder,cluster_id,CLU_BIOMD0000000017,9,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,biencoder,cluster_id,CLU_BIOMD0000000023,7,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,biencoder,cluster_id,CLU_BIOMD0000000042,78,1,0,1,1.2820512820512822
+metadata_assisted,Shared C,Baseline,biencoder,cluster_id,CLU_BIOMD0000000068,2,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,biencoder,cluster_id,CLU_BIOMD0000000088,26,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,biencoder,cluster_id,CLU_BIOMD0000000171,4,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,biencoder,cluster_id,CLU_BIOMD0000000190,9,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,biencoder,cluster_id,CLU_BIOMD0000000231,4,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,biencoder,cluster_id,CLU_BIOMD0000000245,3,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,biencoder,cluster_id,CLU_BIOMD0000000602,35,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,biencoder,cluster_id,CLU_BIOMD0000001061,419,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,biencoder,cluster_id,CLU_BIOMD0000001090,373,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,biencoder,comparison_input_changed,False,35,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,biencoder,comparison_input_changed,True,934,1,0,1,0.10706638115631692
+metadata_assisted,Shared C,Baseline,rrf,model_id,BIOMD0000000017,9,1,0,1,11.11111111111111
+metadata_assisted,Shared C,Baseline,rrf,model_id,BIOMD0000000023,7,1,0,1,14.285714285714286
+metadata_assisted,Shared C,Baseline,rrf,model_id,BIOMD0000000042,9,2,0,2,22.22222222222222
+metadata_assisted,Shared C,Baseline,rrf,model_id,BIOMD0000000061,11,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,rrf,model_id,BIOMD0000000063,3,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,rrf,model_id,BIOMD0000000064,11,1,0,1,9.090909090909092
+metadata_assisted,Shared C,Baseline,rrf,model_id,BIOMD0000000068,2,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,rrf,model_id,BIOMD0000000071,10,3,0,3,30.0
+metadata_assisted,Shared C,Baseline,rrf,model_id,BIOMD0000000088,26,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,rrf,model_id,BIOMD0000000171,4,0,1,-1,-25.0
+metadata_assisted,Shared C,Baseline,rrf,model_id,BIOMD0000000190,9,2,0,2,22.22222222222222
+metadata_assisted,Shared C,Baseline,rrf,model_id,BIOMD0000000211,15,3,0,3,20.0
+metadata_assisted,Shared C,Baseline,rrf,model_id,BIOMD0000000231,4,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,rrf,model_id,BIOMD0000000245,3,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,rrf,model_id,BIOMD0000000247,19,1,0,1,5.2631578947368425
+metadata_assisted,Shared C,Baseline,rrf,model_id,BIOMD0000000602,35,10,0,10,28.571428571428573
+metadata_assisted,Shared C,Baseline,rrf,model_id,BIOMD0000001061,419,1,0,1,0.2386634844868735
+metadata_assisted,Shared C,Baseline,rrf,model_id,BIOMD0000001090,373,2,0,2,0.5361930294906166
+metadata_assisted,Shared C,Baseline,rrf,cluster_id,CLU_BIOMD0000000017,9,1,0,1,11.11111111111111
+metadata_assisted,Shared C,Baseline,rrf,cluster_id,CLU_BIOMD0000000023,7,1,0,1,14.285714285714286
+metadata_assisted,Shared C,Baseline,rrf,cluster_id,CLU_BIOMD0000000042,78,10,0,10,12.820512820512821
+metadata_assisted,Shared C,Baseline,rrf,cluster_id,CLU_BIOMD0000000068,2,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,rrf,cluster_id,CLU_BIOMD0000000088,26,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,rrf,cluster_id,CLU_BIOMD0000000171,4,0,1,-1,-25.0
+metadata_assisted,Shared C,Baseline,rrf,cluster_id,CLU_BIOMD0000000190,9,2,0,2,22.22222222222222
+metadata_assisted,Shared C,Baseline,rrf,cluster_id,CLU_BIOMD0000000231,4,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,rrf,cluster_id,CLU_BIOMD0000000245,3,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,rrf,cluster_id,CLU_BIOMD0000000602,35,10,0,10,28.571428571428573
+metadata_assisted,Shared C,Baseline,rrf,cluster_id,CLU_BIOMD0000001061,419,1,0,1,0.2386634844868735
+metadata_assisted,Shared C,Baseline,rrf,cluster_id,CLU_BIOMD0000001090,373,2,0,2,0.5361930294906166
+metadata_assisted,Shared C,Baseline,rrf,comparison_input_changed,False,35,0,0,0,0.0
+metadata_assisted,Shared C,Baseline,rrf,comparison_input_changed,True,934,27,1,26,2.78372591006424
+metadata_assisted,Shared AC,Shared A,bm25,model_id,BIOMD0000000017,9,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,bm25,model_id,BIOMD0000000023,7,1,0,1,14.285714285714286
+metadata_assisted,Shared AC,Shared A,bm25,model_id,BIOMD0000000042,9,2,0,2,22.22222222222222
+metadata_assisted,Shared AC,Shared A,bm25,model_id,BIOMD0000000061,11,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,bm25,model_id,BIOMD0000000063,3,1,0,1,33.333333333333336
+metadata_assisted,Shared AC,Shared A,bm25,model_id,BIOMD0000000064,11,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,bm25,model_id,BIOMD0000000068,2,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,bm25,model_id,BIOMD0000000071,10,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,bm25,model_id,BIOMD0000000088,26,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,bm25,model_id,BIOMD0000000171,4,1,0,1,25.0
+metadata_assisted,Shared AC,Shared A,bm25,model_id,BIOMD0000000190,9,3,0,3,33.333333333333336
+metadata_assisted,Shared AC,Shared A,bm25,model_id,BIOMD0000000211,15,4,0,4,26.666666666666668
+metadata_assisted,Shared AC,Shared A,bm25,model_id,BIOMD0000000231,4,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,bm25,model_id,BIOMD0000000245,3,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,bm25,model_id,BIOMD0000000247,19,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,bm25,model_id,BIOMD0000000602,35,14,0,14,40.0
+metadata_assisted,Shared AC,Shared A,bm25,model_id,BIOMD0000001061,419,6,0,6,1.431980906921241
+metadata_assisted,Shared AC,Shared A,bm25,model_id,BIOMD0000001090,373,1,0,1,0.2680965147453083
+metadata_assisted,Shared AC,Shared A,bm25,cluster_id,CLU_BIOMD0000000017,9,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,bm25,cluster_id,CLU_BIOMD0000000023,7,1,0,1,14.285714285714286
+metadata_assisted,Shared AC,Shared A,bm25,cluster_id,CLU_BIOMD0000000042,78,7,0,7,8.974358974358974
+metadata_assisted,Shared AC,Shared A,bm25,cluster_id,CLU_BIOMD0000000068,2,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,bm25,cluster_id,CLU_BIOMD0000000088,26,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,bm25,cluster_id,CLU_BIOMD0000000171,4,1,0,1,25.0
+metadata_assisted,Shared AC,Shared A,bm25,cluster_id,CLU_BIOMD0000000190,9,3,0,3,33.333333333333336
+metadata_assisted,Shared AC,Shared A,bm25,cluster_id,CLU_BIOMD0000000231,4,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,bm25,cluster_id,CLU_BIOMD0000000245,3,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,bm25,cluster_id,CLU_BIOMD0000000602,35,14,0,14,40.0
+metadata_assisted,Shared AC,Shared A,bm25,cluster_id,CLU_BIOMD0000001061,419,6,0,6,1.431980906921241
+metadata_assisted,Shared AC,Shared A,bm25,cluster_id,CLU_BIOMD0000001090,373,1,0,1,0.2680965147453083
+metadata_assisted,Shared AC,Shared A,bm25,comparison_input_changed,False,35,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,bm25,comparison_input_changed,True,934,33,0,33,3.5331905781584583
+metadata_assisted,Shared AC,Shared A,biencoder,model_id,BIOMD0000000017,9,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,biencoder,model_id,BIOMD0000000023,7,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,biencoder,model_id,BIOMD0000000042,9,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,biencoder,model_id,BIOMD0000000061,11,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,biencoder,model_id,BIOMD0000000063,3,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,biencoder,model_id,BIOMD0000000064,11,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,biencoder,model_id,BIOMD0000000068,2,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,biencoder,model_id,BIOMD0000000071,10,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,biencoder,model_id,BIOMD0000000088,26,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,biencoder,model_id,BIOMD0000000171,4,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,biencoder,model_id,BIOMD0000000190,9,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,biencoder,model_id,BIOMD0000000211,15,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,biencoder,model_id,BIOMD0000000231,4,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,biencoder,model_id,BIOMD0000000245,3,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,biencoder,model_id,BIOMD0000000247,19,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,biencoder,model_id,BIOMD0000000602,35,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,biencoder,model_id,BIOMD0000001061,419,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,biencoder,model_id,BIOMD0000001090,373,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,biencoder,cluster_id,CLU_BIOMD0000000017,9,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,biencoder,cluster_id,CLU_BIOMD0000000023,7,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,biencoder,cluster_id,CLU_BIOMD0000000042,78,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,biencoder,cluster_id,CLU_BIOMD0000000068,2,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,biencoder,cluster_id,CLU_BIOMD0000000088,26,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,biencoder,cluster_id,CLU_BIOMD0000000171,4,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,biencoder,cluster_id,CLU_BIOMD0000000190,9,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,biencoder,cluster_id,CLU_BIOMD0000000231,4,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,biencoder,cluster_id,CLU_BIOMD0000000245,3,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,biencoder,cluster_id,CLU_BIOMD0000000602,35,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,biencoder,cluster_id,CLU_BIOMD0000001061,419,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,biencoder,cluster_id,CLU_BIOMD0000001090,373,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,biencoder,comparison_input_changed,False,35,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,biencoder,comparison_input_changed,True,934,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,rrf,model_id,BIOMD0000000017,9,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,rrf,model_id,BIOMD0000000023,7,1,0,1,14.285714285714286
+metadata_assisted,Shared AC,Shared A,rrf,model_id,BIOMD0000000042,9,1,0,1,11.11111111111111
+metadata_assisted,Shared AC,Shared A,rrf,model_id,BIOMD0000000061,11,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,rrf,model_id,BIOMD0000000063,3,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,rrf,model_id,BIOMD0000000064,11,2,0,2,18.181818181818183
+metadata_assisted,Shared AC,Shared A,rrf,model_id,BIOMD0000000068,2,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,rrf,model_id,BIOMD0000000071,10,1,1,0,0.0
+metadata_assisted,Shared AC,Shared A,rrf,model_id,BIOMD0000000088,26,1,0,1,3.8461538461538463
+metadata_assisted,Shared AC,Shared A,rrf,model_id,BIOMD0000000171,4,0,1,-1,-25.0
+metadata_assisted,Shared AC,Shared A,rrf,model_id,BIOMD0000000190,9,2,0,2,22.22222222222222
+metadata_assisted,Shared AC,Shared A,rrf,model_id,BIOMD0000000211,15,1,0,1,6.666666666666667
+metadata_assisted,Shared AC,Shared A,rrf,model_id,BIOMD0000000231,4,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,rrf,model_id,BIOMD0000000245,3,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,rrf,model_id,BIOMD0000000247,19,2,0,2,10.526315789473685
+metadata_assisted,Shared AC,Shared A,rrf,model_id,BIOMD0000000602,35,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,rrf,model_id,BIOMD0000001061,419,1,0,1,0.2386634844868735
+metadata_assisted,Shared AC,Shared A,rrf,model_id,BIOMD0000001090,373,2,0,2,0.5361930294906166
+metadata_assisted,Shared AC,Shared A,rrf,cluster_id,CLU_BIOMD0000000017,9,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,rrf,cluster_id,CLU_BIOMD0000000023,7,1,0,1,14.285714285714286
+metadata_assisted,Shared AC,Shared A,rrf,cluster_id,CLU_BIOMD0000000042,78,7,1,6,7.6923076923076925
+metadata_assisted,Shared AC,Shared A,rrf,cluster_id,CLU_BIOMD0000000068,2,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,rrf,cluster_id,CLU_BIOMD0000000088,26,1,0,1,3.8461538461538463
+metadata_assisted,Shared AC,Shared A,rrf,cluster_id,CLU_BIOMD0000000171,4,0,1,-1,-25.0
+metadata_assisted,Shared AC,Shared A,rrf,cluster_id,CLU_BIOMD0000000190,9,2,0,2,22.22222222222222
+metadata_assisted,Shared AC,Shared A,rrf,cluster_id,CLU_BIOMD0000000231,4,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,rrf,cluster_id,CLU_BIOMD0000000245,3,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,rrf,cluster_id,CLU_BIOMD0000000602,35,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,rrf,cluster_id,CLU_BIOMD0000001061,419,1,0,1,0.2386634844868735
+metadata_assisted,Shared AC,Shared A,rrf,cluster_id,CLU_BIOMD0000001090,373,2,0,2,0.5361930294906166
+metadata_assisted,Shared AC,Shared A,rrf,comparison_input_changed,False,35,0,0,0,0.0
+metadata_assisted,Shared AC,Shared A,rrf,comparison_input_changed,True,934,14,2,12,1.284796573875803
+metadata_assisted,Hybrid BC/A,Hybrid B/A,bm25,model_id,BIOMD0000000017,9,1,0,1,11.11111111111111
+metadata_assisted,Hybrid BC/A,Hybrid B/A,bm25,model_id,BIOMD0000000023,7,1,0,1,14.285714285714286
+metadata_assisted,Hybrid BC/A,Hybrid B/A,bm25,model_id,BIOMD0000000042,9,2,0,2,22.22222222222222
+metadata_assisted,Hybrid BC/A,Hybrid B/A,bm25,model_id,BIOMD0000000061,11,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,bm25,model_id,BIOMD0000000063,3,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,bm25,model_id,BIOMD0000000064,11,1,0,1,9.090909090909092
+metadata_assisted,Hybrid BC/A,Hybrid B/A,bm25,model_id,BIOMD0000000068,2,0,1,-1,-50.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,bm25,model_id,BIOMD0000000071,10,4,0,4,40.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,bm25,model_id,BIOMD0000000088,26,1,0,1,3.8461538461538463
+metadata_assisted,Hybrid BC/A,Hybrid B/A,bm25,model_id,BIOMD0000000171,4,1,0,1,25.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,bm25,model_id,BIOMD0000000190,9,3,0,3,33.333333333333336
+metadata_assisted,Hybrid BC/A,Hybrid B/A,bm25,model_id,BIOMD0000000211,15,3,0,3,20.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,bm25,model_id,BIOMD0000000231,4,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,bm25,model_id,BIOMD0000000245,3,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,bm25,model_id,BIOMD0000000247,19,1,0,1,5.2631578947368425
+metadata_assisted,Hybrid BC/A,Hybrid B/A,bm25,model_id,BIOMD0000000602,35,5,0,5,14.285714285714286
+metadata_assisted,Hybrid BC/A,Hybrid B/A,bm25,model_id,BIOMD0000001061,419,6,0,6,1.431980906921241
+metadata_assisted,Hybrid BC/A,Hybrid B/A,bm25,model_id,BIOMD0000001090,373,1,0,1,0.2680965147453083
+metadata_assisted,Hybrid BC/A,Hybrid B/A,bm25,cluster_id,CLU_BIOMD0000000017,9,1,0,1,11.11111111111111
+metadata_assisted,Hybrid BC/A,Hybrid B/A,bm25,cluster_id,CLU_BIOMD0000000023,7,1,0,1,14.285714285714286
+metadata_assisted,Hybrid BC/A,Hybrid B/A,bm25,cluster_id,CLU_BIOMD0000000042,78,11,0,11,14.102564102564102
+metadata_assisted,Hybrid BC/A,Hybrid B/A,bm25,cluster_id,CLU_BIOMD0000000068,2,0,1,-1,-50.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,bm25,cluster_id,CLU_BIOMD0000000088,26,1,0,1,3.8461538461538463
+metadata_assisted,Hybrid BC/A,Hybrid B/A,bm25,cluster_id,CLU_BIOMD0000000171,4,1,0,1,25.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,bm25,cluster_id,CLU_BIOMD0000000190,9,3,0,3,33.333333333333336
+metadata_assisted,Hybrid BC/A,Hybrid B/A,bm25,cluster_id,CLU_BIOMD0000000231,4,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,bm25,cluster_id,CLU_BIOMD0000000245,3,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,bm25,cluster_id,CLU_BIOMD0000000602,35,5,0,5,14.285714285714286
+metadata_assisted,Hybrid BC/A,Hybrid B/A,bm25,cluster_id,CLU_BIOMD0000001061,419,6,0,6,1.431980906921241
+metadata_assisted,Hybrid BC/A,Hybrid B/A,bm25,cluster_id,CLU_BIOMD0000001090,373,1,0,1,0.2680965147453083
+metadata_assisted,Hybrid BC/A,Hybrid B/A,bm25,comparison_input_changed,False,35,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,bm25,comparison_input_changed,True,934,30,1,29,3.1049250535331905
+metadata_assisted,Hybrid BC/A,Hybrid B/A,biencoder,model_id,BIOMD0000000017,9,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,biencoder,model_id,BIOMD0000000023,7,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,biencoder,model_id,BIOMD0000000042,9,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,biencoder,model_id,BIOMD0000000061,11,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,biencoder,model_id,BIOMD0000000063,3,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,biencoder,model_id,BIOMD0000000064,11,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,biencoder,model_id,BIOMD0000000068,2,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,biencoder,model_id,BIOMD0000000071,10,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,biencoder,model_id,BIOMD0000000088,26,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,biencoder,model_id,BIOMD0000000171,4,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,biencoder,model_id,BIOMD0000000190,9,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,biencoder,model_id,BIOMD0000000211,15,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,biencoder,model_id,BIOMD0000000231,4,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,biencoder,model_id,BIOMD0000000245,3,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,biencoder,model_id,BIOMD0000000247,19,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,biencoder,model_id,BIOMD0000000602,35,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,biencoder,model_id,BIOMD0000001061,419,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,biencoder,model_id,BIOMD0000001090,373,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,biencoder,cluster_id,CLU_BIOMD0000000017,9,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,biencoder,cluster_id,CLU_BIOMD0000000023,7,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,biencoder,cluster_id,CLU_BIOMD0000000042,78,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,biencoder,cluster_id,CLU_BIOMD0000000068,2,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,biencoder,cluster_id,CLU_BIOMD0000000088,26,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,biencoder,cluster_id,CLU_BIOMD0000000171,4,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,biencoder,cluster_id,CLU_BIOMD0000000190,9,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,biencoder,cluster_id,CLU_BIOMD0000000231,4,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,biencoder,cluster_id,CLU_BIOMD0000000245,3,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,biencoder,cluster_id,CLU_BIOMD0000000602,35,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,biencoder,cluster_id,CLU_BIOMD0000001061,419,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,biencoder,cluster_id,CLU_BIOMD0000001090,373,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,biencoder,comparison_input_changed,False,969,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,rrf,model_id,BIOMD0000000017,9,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,rrf,model_id,BIOMD0000000023,7,1,0,1,14.285714285714286
+metadata_assisted,Hybrid BC/A,Hybrid B/A,rrf,model_id,BIOMD0000000042,9,1,0,1,11.11111111111111
+metadata_assisted,Hybrid BC/A,Hybrid B/A,rrf,model_id,BIOMD0000000061,11,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,rrf,model_id,BIOMD0000000063,3,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,rrf,model_id,BIOMD0000000064,11,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,rrf,model_id,BIOMD0000000068,2,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,rrf,model_id,BIOMD0000000071,10,2,1,1,10.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,rrf,model_id,BIOMD0000000088,26,1,0,1,3.8461538461538463
+metadata_assisted,Hybrid BC/A,Hybrid B/A,rrf,model_id,BIOMD0000000171,4,0,2,-2,-50.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,rrf,model_id,BIOMD0000000190,9,2,0,2,22.22222222222222
+metadata_assisted,Hybrid BC/A,Hybrid B/A,rrf,model_id,BIOMD0000000211,15,3,0,3,20.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,rrf,model_id,BIOMD0000000231,4,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,rrf,model_id,BIOMD0000000245,3,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,rrf,model_id,BIOMD0000000247,19,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,rrf,model_id,BIOMD0000000602,35,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,rrf,model_id,BIOMD0000001061,419,1,0,1,0.2386634844868735
+metadata_assisted,Hybrid BC/A,Hybrid B/A,rrf,model_id,BIOMD0000001090,373,2,0,2,0.5361930294906166
+metadata_assisted,Hybrid BC/A,Hybrid B/A,rrf,cluster_id,CLU_BIOMD0000000017,9,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,rrf,cluster_id,CLU_BIOMD0000000023,7,1,0,1,14.285714285714286
+metadata_assisted,Hybrid BC/A,Hybrid B/A,rrf,cluster_id,CLU_BIOMD0000000042,78,6,1,5,6.410256410256411
+metadata_assisted,Hybrid BC/A,Hybrid B/A,rrf,cluster_id,CLU_BIOMD0000000068,2,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,rrf,cluster_id,CLU_BIOMD0000000088,26,1,0,1,3.8461538461538463
+metadata_assisted,Hybrid BC/A,Hybrid B/A,rrf,cluster_id,CLU_BIOMD0000000171,4,0,2,-2,-50.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,rrf,cluster_id,CLU_BIOMD0000000190,9,2,0,2,22.22222222222222
+metadata_assisted,Hybrid BC/A,Hybrid B/A,rrf,cluster_id,CLU_BIOMD0000000231,4,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,rrf,cluster_id,CLU_BIOMD0000000245,3,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,rrf,cluster_id,CLU_BIOMD0000000602,35,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,rrf,cluster_id,CLU_BIOMD0000001061,419,1,0,1,0.2386634844868735
+metadata_assisted,Hybrid BC/A,Hybrid B/A,rrf,cluster_id,CLU_BIOMD0000001090,373,2,0,2,0.5361930294906166
+metadata_assisted,Hybrid BC/A,Hybrid B/A,rrf,comparison_input_changed,False,35,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Hybrid B/A,rrf,comparison_input_changed,True,934,13,3,10,1.0706638115631693
+metadata_assisted,Hybrid BC/A,Shared AC,bm25,model_id,BIOMD0000000017,9,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,bm25,model_id,BIOMD0000000023,7,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,bm25,model_id,BIOMD0000000042,9,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,bm25,model_id,BIOMD0000000061,11,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,bm25,model_id,BIOMD0000000063,3,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,bm25,model_id,BIOMD0000000064,11,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,bm25,model_id,BIOMD0000000068,2,0,1,-1,-50.0
+metadata_assisted,Hybrid BC/A,Shared AC,bm25,model_id,BIOMD0000000071,10,3,0,3,30.0
+metadata_assisted,Hybrid BC/A,Shared AC,bm25,model_id,BIOMD0000000088,26,0,1,-1,-3.8461538461538463
+metadata_assisted,Hybrid BC/A,Shared AC,bm25,model_id,BIOMD0000000171,4,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,bm25,model_id,BIOMD0000000190,9,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,bm25,model_id,BIOMD0000000211,15,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,bm25,model_id,BIOMD0000000231,4,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,bm25,model_id,BIOMD0000000245,3,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,bm25,model_id,BIOMD0000000247,19,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,bm25,model_id,BIOMD0000000602,35,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,bm25,model_id,BIOMD0000001061,419,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,bm25,model_id,BIOMD0000001090,373,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,bm25,cluster_id,CLU_BIOMD0000000017,9,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,bm25,cluster_id,CLU_BIOMD0000000023,7,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,bm25,cluster_id,CLU_BIOMD0000000042,78,3,0,3,3.8461538461538463
+metadata_assisted,Hybrid BC/A,Shared AC,bm25,cluster_id,CLU_BIOMD0000000068,2,0,1,-1,-50.0
+metadata_assisted,Hybrid BC/A,Shared AC,bm25,cluster_id,CLU_BIOMD0000000088,26,0,1,-1,-3.8461538461538463
+metadata_assisted,Hybrid BC/A,Shared AC,bm25,cluster_id,CLU_BIOMD0000000171,4,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,bm25,cluster_id,CLU_BIOMD0000000190,9,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,bm25,cluster_id,CLU_BIOMD0000000231,4,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,bm25,cluster_id,CLU_BIOMD0000000245,3,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,bm25,cluster_id,CLU_BIOMD0000000602,35,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,bm25,cluster_id,CLU_BIOMD0000001061,419,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,bm25,cluster_id,CLU_BIOMD0000001090,373,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,bm25,comparison_input_changed,False,801,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,bm25,comparison_input_changed,True,168,3,2,1,0.5952380952380952
+metadata_assisted,Hybrid BC/A,Shared AC,biencoder,model_id,BIOMD0000000017,9,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,biencoder,model_id,BIOMD0000000023,7,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,biencoder,model_id,BIOMD0000000042,9,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,biencoder,model_id,BIOMD0000000061,11,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,biencoder,model_id,BIOMD0000000063,3,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,biencoder,model_id,BIOMD0000000064,11,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,biencoder,model_id,BIOMD0000000068,2,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,biencoder,model_id,BIOMD0000000071,10,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,biencoder,model_id,BIOMD0000000088,26,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,biencoder,model_id,BIOMD0000000171,4,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,biencoder,model_id,BIOMD0000000190,9,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,biencoder,model_id,BIOMD0000000211,15,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,biencoder,model_id,BIOMD0000000231,4,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,biencoder,model_id,BIOMD0000000245,3,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,biencoder,model_id,BIOMD0000000247,19,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,biencoder,model_id,BIOMD0000000602,35,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,biencoder,model_id,BIOMD0000001061,419,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,biencoder,model_id,BIOMD0000001090,373,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,biencoder,cluster_id,CLU_BIOMD0000000017,9,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,biencoder,cluster_id,CLU_BIOMD0000000023,7,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,biencoder,cluster_id,CLU_BIOMD0000000042,78,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,biencoder,cluster_id,CLU_BIOMD0000000068,2,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,biencoder,cluster_id,CLU_BIOMD0000000088,26,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,biencoder,cluster_id,CLU_BIOMD0000000171,4,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,biencoder,cluster_id,CLU_BIOMD0000000190,9,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,biencoder,cluster_id,CLU_BIOMD0000000231,4,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,biencoder,cluster_id,CLU_BIOMD0000000245,3,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,biencoder,cluster_id,CLU_BIOMD0000000602,35,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,biencoder,cluster_id,CLU_BIOMD0000001061,419,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,biencoder,cluster_id,CLU_BIOMD0000001090,373,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,biencoder,comparison_input_changed,False,35,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,biencoder,comparison_input_changed,True,934,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,rrf,model_id,BIOMD0000000017,9,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,rrf,model_id,BIOMD0000000023,7,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,rrf,model_id,BIOMD0000000042,9,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,rrf,model_id,BIOMD0000000061,11,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,rrf,model_id,BIOMD0000000063,3,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,rrf,model_id,BIOMD0000000064,11,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,rrf,model_id,BIOMD0000000068,2,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,rrf,model_id,BIOMD0000000071,10,1,0,1,10.0
+metadata_assisted,Hybrid BC/A,Shared AC,rrf,model_id,BIOMD0000000088,26,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,rrf,model_id,BIOMD0000000171,4,0,1,-1,-25.0
+metadata_assisted,Hybrid BC/A,Shared AC,rrf,model_id,BIOMD0000000190,9,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,rrf,model_id,BIOMD0000000211,15,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,rrf,model_id,BIOMD0000000231,4,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,rrf,model_id,BIOMD0000000245,3,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,rrf,model_id,BIOMD0000000247,19,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,rrf,model_id,BIOMD0000000602,35,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,rrf,model_id,BIOMD0000001061,419,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,rrf,model_id,BIOMD0000001090,373,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,rrf,cluster_id,CLU_BIOMD0000000017,9,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,rrf,cluster_id,CLU_BIOMD0000000023,7,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,rrf,cluster_id,CLU_BIOMD0000000042,78,1,0,1,1.2820512820512822
+metadata_assisted,Hybrid BC/A,Shared AC,rrf,cluster_id,CLU_BIOMD0000000068,2,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,rrf,cluster_id,CLU_BIOMD0000000088,26,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,rrf,cluster_id,CLU_BIOMD0000000171,4,0,1,-1,-25.0
+metadata_assisted,Hybrid BC/A,Shared AC,rrf,cluster_id,CLU_BIOMD0000000190,9,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,rrf,cluster_id,CLU_BIOMD0000000231,4,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,rrf,cluster_id,CLU_BIOMD0000000245,3,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,rrf,cluster_id,CLU_BIOMD0000000602,35,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,rrf,cluster_id,CLU_BIOMD0000001061,419,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,rrf,cluster_id,CLU_BIOMD0000001090,373,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,rrf,comparison_input_changed,False,25,0,0,0,0.0
+metadata_assisted,Hybrid BC/A,Shared AC,rrf,comparison_input_changed,True,944,1,1,0,0.0

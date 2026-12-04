@@ -1,0 +1,1342 @@
+ec,observed_in_benchmark,permissible,kegg_reaction_catalog_has_ec,ko_label_count,ko_labels_audit_only,case_study_accepted_label_audit_only,status_for_primary_E
+1.1.1.1,True,False,True,9,"S-(hydroxymethyl)glutathione dehydrogenase / alcohol dehydrogenase | acetaldehyde dehydrogenase / alcohol dehydrogenase | alcohol dehydrogenase | alcohol dehydrogenase 1/7 | alcohol dehydrogenase 4 | alcohol dehydrogenase 6 | alcohol dehydrogenase class-P | alcohol dehydrogenase, propanol-preferring | choline dehydrogenase",,source_pending
+1.1.1.100,True,False,True,1,3-oxoacyl-[acyl-carrier protein] reductase,,source_pending
+1.1.1.103,True,False,True,1,threonine 3-dehydrogenase,,source_pending
+1.1.1.105,True,False,True,2,17beta-estradiol 17-dehydrogenase / all-trans-retinol dehydrogenase (NAD+) / 3alpha(17beta)-hydroxysteroid dehydrogenase (NAD+) | all-trans-retinol dehydrogenase (NAD+),,source_pending
+1.1.1.130,True,False,True,1,3-dehydro-L-gulonate 2-dehydrogenase,,source_pending
+1.1.1.133,True,False,True,2,"dTDP-4-dehydrorhamnose 3,5-epimerase/reductase | dTDP-4-dehydrorhamnose reductase",,source_pending
+1.1.1.137,True,False,True,1,ribulose-5-phosphate 2-dehydrogenase,,source_pending
+1.1.1.14,True,False,True,1,L-iditol 2-dehydrogenase,,source_pending
+1.1.1.140,True,False,True,1,sorbitol-6-phosphate 2-dehydrogenase,,source_pending
+1.1.1.15,True,False,True,0,,,source_pending
+1.1.1.154,True,False,True,0,,,source_pending
+1.1.1.157,True,False,True,1,3-hydroxybutyryl-CoA dehydrogenase,,source_pending
+1.1.1.158,True,False,False,0,,,source_pending
+1.1.1.169,True,False,True,1,2-dehydropantoate 2-reductase,,source_pending
+1.1.1.17,True,False,True,1,mannitol-1-phosphate 5-dehydrogenase,,source_pending
+1.1.1.178,True,False,True,1,3-hydroxyacyl-CoA dehydrogenase / 3-hydroxy-2-methylbutyryl-CoA dehydrogenase,,source_pending
+1.1.1.18,True,False,True,1,myo-inositol 2-dehydrogenase / D-chiro-inositol 1-dehydrogenase,,source_pending
+1.1.1.193,True,False,True,2,5-amino-6-(5-phosphoribosylamino)uracil reductase | diaminohydroxyphosphoribosylaminopyrimidine deaminase / 5-amino-6-(5-phosphoribosylamino)uracil reductase,,source_pending
+1.1.1.2,True,False,True,2,alcohol dehydrogenase (NADP+) | alcohol/geraniol dehydrogenase (NADP+),,source_pending
+1.1.1.204,True,False,False,0,,,source_pending
+1.1.1.205,True,False,True,1,IMP dehydrogenase,,source_pending
+1.1.1.21,True,False,True,1,aldehyde reductase,,source_pending
+1.1.1.211,True,False,True,2,enoyl-CoA hydratase / long-chain 3-hydroxyacyl-CoA dehydrogenase | enoyl-CoA hydratase/3-hydroxyacyl-CoA dehydrogenase,,source_pending
+1.1.1.215,True,False,True,2,2-ketogluconate reductase | glyoxylate/hydroxypyruvate/2-ketogluconate reductase,,source_pending
+1.1.1.22,True,False,True,1,UDPglucose 6-dehydrogenase,,source_pending
+1.1.1.23,True,False,True,2,histidinol dehydrogenase | phosphoribosyl-ATP pyrophosphohydrolase / phosphoribosyl-AMP cyclohydrolase / histidinol dehydrogenase,,source_pending
+1.1.1.24,True,False,True,2,quinate dehydrogenase | quinate/shikimate dehydrogenase (NAD+),,source_pending
+1.1.1.25,True,False,True,3,3-dehydroquinate dehydratase / shikimate dehydrogenase | pentafunctional AROM polypeptide | shikimate dehydrogenase,,source_pending
+1.1.1.251,True,False,True,1,galactitol-1-phosphate 5-dehydrogenase,,source_pending
+1.1.1.26,True,False,True,1,glyoxylate reductase,,source_pending
+1.1.1.267,True,False,True,1,1-deoxy-D-xylulose-5-phosphate reductoisomerase,,source_pending
+1.1.1.27,True,False,True,1,L-lactate dehydrogenase,,source_pending
+1.1.1.276,True,False,True,0,,,source_pending
+1.1.1.28,True,False,True,1,D-lactate dehydrogenase,,source_pending
+1.1.1.282,True,False,True,1,quinate/shikimate dehydrogenase,,source_pending
+1.1.1.283,True,False,True,2,NADPH-dependent methylglyoxal reductase | methylglyoxal/glyoxal reductase,,source_pending
+1.1.1.284,True,False,True,1,S-(hydroxymethyl)glutathione dehydrogenase / alcohol dehydrogenase,,source_pending
+1.1.1.29,True,False,True,1,glycerate dehydrogenase,,source_pending
+1.1.1.290,True,False,True,1,erythronate-4-phosphate dehydrogenase,,source_pending
+1.1.1.298,True,False,True,2,3-hydroxypropionate dehydrogenase (NADP+) | malonyl-CoA reductase / 3-hydroxypropionate dehydrogenase (NADP+),,source_pending
+1.1.1.299,True,False,True,0,,,source_pending
+1.1.1.3,True,False,True,3,bifunctional aspartokinase / homoserine dehydrogenase 1 | bifunctional aspartokinase / homoserine dehydrogenase 2 | homoserine dehydrogenase,,source_pending
+1.1.1.30,True,False,True,1,3-hydroxybutyrate dehydrogenase,,source_pending
+1.1.1.305,True,False,True,1,UDP-4-amino-4-deoxy-L-arabinose formyltransferase / UDP-glucuronic acid dehydrogenase (UDP-4-keto-hexauronic acid decarboxylating),,source_pending
+1.1.1.31,True,False,True,2,3-hydroxyisobutyrate dehydrogenase | 3-hydroxyisobutyrate/3-hydroxypropionate dehydrogenase,,source_pending
+1.1.1.312,True,False,True,1,2-hydroxy-4-carboxymuconate semialdehyde hemiacetal dehydrogenase,,source_pending
+1.1.1.336,True,False,True,1,UDP-N-acetyl-D-mannosaminuronic acid dehydrogenase,,source_pending
+1.1.1.343,True,False,True,1,6-phosphogluconate dehydrogenase,,source_pending
+1.1.1.35,True,False,True,7,"3-hydroxyacyl-CoA dehydrogenase | 3-hydroxyacyl-CoA dehydrogenase / 3-hydroxy-2-methylbutyryl-CoA dehydrogenase | 3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase | 3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase / enoyl-CoA isomerase | enoyl-CoA hydratase / 3-hydroxyacyl-CoA dehydrogenase | enoyl-CoA hydratase / 3-hydroxyacyl-CoA dehydrogenase / 3,2-trans-enoyl-CoA isomerase | enoyl-CoA hydratase/3-hydroxyacyl-CoA dehydrogenase",,source_pending
+1.1.1.350,True,False,True,1,ureidoglycolate dehydrogenase (NAD+),,source_pending
+1.1.1.351,True,False,True,0,,,source_pending
+1.1.1.36,True,False,True,1,acetoacetyl-CoA reductase,,source_pending
+1.1.1.363,True,False,True,1,glucose-6-phosphate 1-dehydrogenase,,source_pending
+1.1.1.37,True,False,True,1,malate dehydrogenase,"(S)-malate dehydrogenase (NAD(+), oxaloacetate-forming)",source_pending
+1.1.1.379,True,False,True,0,,,source_pending
+1.1.1.38,True,False,True,1,malate dehydrogenase (oxaloacetate-decarboxylating),,source_pending
+1.1.1.381,True,False,True,1,3-hydroxy acid dehydrogenase / malonic semialdehyde reductase,,source_pending
+1.1.1.383,True,False,True,0,,,source_pending
+1.1.1.39,True,False,True,1,malate dehydrogenase (decarboxylating),,source_pending
+1.1.1.4,True,False,True,1,"(R,R)-butanediol dehydrogenase / meso-butanediol dehydrogenase / diacetyl reductase",,source_pending
+1.1.1.40,True,False,True,1,malate dehydrogenase (oxaloacetate-decarboxylating)(NADP+),,source_pending
+1.1.1.42,True,False,True,1,isocitrate dehydrogenase,isocitrate dehydrogenase (NADP(+)),source_pending
+1.1.1.43,True,False,True,1,phosphogluconate 2-dehydrogenase,,source_pending
+1.1.1.44,True,False,True,1,6-phosphogluconate dehydrogenase,,source_pending
+1.1.1.49,True,False,True,1,glucose-6-phosphate 1-dehydrogenase,,source_pending
+1.1.1.57,True,False,True,1,fructuronate reductase,,source_pending
+1.1.1.58,True,False,True,1,tagaturonate reductase,,source_pending
+1.1.1.6,True,False,True,1,glycerol dehydrogenase,,source_pending
+1.1.1.60,True,False,True,1,2-hydroxy-3-oxopropionate reductase,,source_pending
+1.1.1.61,True,False,True,2,4-hydroxybutyrate dehydrogenase | 4-hydroxybutyrate dehydrogenase / sulfolactaldehyde 3-reductase,,source_pending
+1.1.1.65,True,False,True,1,pyridoxine 4-dehydrogenase,,source_pending
+1.1.1.69,True,False,True,0,,,source_pending
+1.1.1.71,True,False,True,0,,,source_pending
+1.1.1.72,True,False,True,0,,,source_pending
+1.1.1.75,True,False,True,0,,,source_pending
+1.1.1.76,True,False,True,1,"meso-butanediol dehydrogenase / (S,S)-butanediol dehydrogenase / diacetyl reductase",,source_pending
+1.1.1.77,True,False,True,1,lactaldehyde reductase,,source_pending
+1.1.1.78,True,False,True,0,,,source_pending
+1.1.1.79,True,False,True,3,glyoxylate/hydroxypyruvate reductase | glyoxylate/hydroxypyruvate/2-ketogluconate reductase | glyoxylate/succinic semialdehyde reductase,,source_pending
+1.1.1.8,True,False,True,1,glycerol-3-phosphate dehydrogenase (NAD+),,source_pending
+1.1.1.81,True,False,True,3,glyoxylate/hydroxypyruvate reductase | glyoxylate/hydroxypyruvate/2-ketogluconate reductase | hydroxypyruvate reductase,,source_pending
+1.1.1.83,True,False,True,1,tartrate dehydrogenase/decarboxylase / D-malate dehydrogenase,,source_pending
+1.1.1.85,True,False,True,2,3-isopropylmalate dehydrogenase | 3-isopropylmalate/methylthioalkylmalate dehydrogenase,,source_pending
+1.1.1.86,True,False,True,1,ketol-acid reductoisomerase,,source_pending
+1.1.1.88,True,False,True,1,hydroxymethylglutaryl-CoA reductase,,source_pending
+1.1.1.9,True,False,True,1,D-xylulose reductase,,source_pending
+1.1.1.90,True,False,True,1,aryl-alcohol dehydrogenase,,source_pending
+1.1.1.93,True,False,True,1,tartrate dehydrogenase/decarboxylase / D-malate dehydrogenase,,source_pending
+1.1.1.94,True,False,True,1,glycerol-3-phosphate dehydrogenase (NAD(P)+),,source_pending
+1.1.1.95,True,False,True,1,D-3-phosphoglycerate dehydrogenase / 2-oxoglutarate reductase,,source_pending
+1.1.2.3,True,False,True,1,L-lactate dehydrogenase (cytochrome),,source_pending
+1.1.3.15,True,False,True,1,(S)-2-hydroxy-acid oxidase,,source_pending
+1.1.3.21,True,False,True,2,alpha-glycerophosphate oxidase | glycerol-3-phosphate oxidase,,source_pending
+1.1.5.3,True,False,True,2,glycerol-3-phosphate dehydrogenase | glycerol-3-phosphate dehydrogenase subunit B,,source_pending
+1.1.5.4,True,False,True,1,malate dehydrogenase (quinone),,source_pending
+1.1.5.8,True,False,True,1,quinate dehydrogenase (quinone),,source_pending
+1.1.99.14,True,False,True,3,glycolate dehydrogenase FAD-binding subunit | glycolate dehydrogenase FAD-linked subunit | glycolate dehydrogenase iron-sulfur subunit,,source_pending
+1.1.99.25,True,False,False,0,,,source_pending
+1.1.99.5,True,False,False,0,,,source_pending
+1.11.1.1,True,False,True,0,,,source_pending
+1.11.1.15,True,False,False,0,,,source_pending
+1.11.1.21,True,False,True,1,catalase-peroxidase,,source_pending
+1.11.1.6,True,False,True,2,catalase | dichlorochromopyrrolate synthase / catalase,,source_pending
+1.11.1.7,True,False,True,2,peroxidase | peroxiredoxin 6,,source_pending
+1.11.1.9,True,False,True,1,glutathione peroxidase,,source_pending
+1.13.11.1,True,False,True,1,"catechol 1,2-dioxygenase",,source_pending
+1.13.11.11,True,False,True,1,"tryptophan 2,3-dioxygenase",,source_pending
+1.13.11.15,True,False,True,1,"3,4-dihydroxyphenylacetate 2,3-dioxygenase",,source_pending
+1.13.11.2,True,False,True,1,"catechol 2,3-dioxygenase",,source_pending
+1.13.11.24,True,False,True,0,,,source_pending
+1.13.11.27,True,False,True,1,4-hydroxyphenylpyruvate dioxygenase,,source_pending
+1.13.11.3,True,False,True,2,"protocatechuate 3,4-dioxygenase, alpha subunit | protocatechuate 3,4-dioxygenase, beta subunit",,source_pending
+1.13.11.39,True,False,True,1,"biphenyl-2,3-diol 1,2-dioxygenase",,source_pending
+1.13.11.5,True,False,True,1,"homogentisate 1,2-dioxygenase",,source_pending
+1.13.11.52,True,False,True,1,"indoleamine 2,3-dioxygenase",,source_pending
+1.13.11.54,True,False,True,1,"1,2-dihydroxy-3-keto-5-methylthiopentene dioxygenase",,source_pending
+1.13.11.6,True,False,True,1,"3-hydroxyanthranilate 3,4-dioxygenase",,source_pending
+1.13.11.9,True,False,True,1,"2,5-dihydroxypyridine 5,6-dioxygenase",,source_pending
+1.13.12.2,True,False,True,1,lysine 2-monooxygenase,,source_pending
+1.13.12.3,True,False,True,1,tryptophan 2-monooxygenase,,source_pending
+1.14.11.17,True,False,True,1,taurine dioxygenase,,source_pending
+1.14.12.10,True,False,True,2,"benzoate/toluate 1,2-dioxygenase subunit alpha | benzoate/toluate 1,2-dioxygenase subunit beta",,source_pending
+1.14.12.17,True,False,True,0,,,source_pending
+1.14.13.114,True,False,True,1,6-hydroxynicotinate 3-monooxygenase,,source_pending
+1.14.13.132,True,False,False,0,,,source_pending
+1.14.13.2,True,False,True,1,p-hydroxybenzoate 3-monooxygenase,,source_pending
+1.14.13.27,True,False,True,0,,,source_pending
+1.14.13.3,True,False,False,0,,,source_pending
+1.14.13.33,True,False,True,0,,,source_pending
+1.14.13.39,True,False,True,4,"nitric-oxide synthase, brain | nitric-oxide synthase, endothelial | nitric-oxide synthase, inducible | nitric-oxide synthase, plant",,source_pending
+1.14.13.82,True,False,True,1,vanillate monooxygenase,,source_pending
+1.14.13.9,True,False,True,1,kynurenine 3-monooxygenase,,source_pending
+1.14.13.99,True,False,False,0,,,source_pending
+1.14.14.34,True,False,True,1,alkanesulfonate monooxygenase,,source_pending
+1.14.14.5,True,False,True,1,alkanesulfonate monooxygenase,,source_pending
+1.14.14.9,True,False,True,2,4-hydroxyphenylacetate 3-monooxygenase | anthranilate 3-monooxygenase (FAD) / 4-hydroxyphenylacetate 3-monooxygenase,,source_pending
+1.14.16.4,True,False,True,1,tryptophan 5-monooxygenase,,source_pending
+1.14.99.7,True,False,False,0,,,source_pending
+1.15.1.1,True,False,True,0,,,source_pending
+1.15.1.2,True,False,True,0,,,source_pending
+1.16.1.7,True,False,True,0,,,source_pending
+1.16.3.1,True,False,True,8,"bacterioferritin | bacterioferritin B | ceruloplasmin | ferritin heavy chain | ferritin, mitochondrial | frataxin | hephaestin | multicopper oxidase",,source_pending
+1.17.1.1,True,False,True,2,"CDP-4-dehydro-6-deoxyglucose reductase, E1 | CDP-4-dehydro-6-deoxyglucose reductase, E3",,source_pending
+1.17.1.2,True,False,False,0,,,source_pending
+1.17.1.4,True,False,True,7,xanthine dehydrogenase FAD-binding subunit | xanthine dehydrogenase YagR molybdenum-binding subunit | xanthine dehydrogenase YagS FAD-binding subunit | xanthine dehydrogenase large subunit | xanthine dehydrogenase molybdenum-binding subunit | xanthine dehydrogenase small subunit | xanthine dehydrogenase/oxidase,,source_pending
+1.17.1.9,True,False,True,4,formate dehydrogenase | formate dehydrogenase beta subunit | formate dehydrogenase major subunit | formate dehydrogenase subunit delta,,source_pending
+1.17.3.2,True,False,True,1,xanthine dehydrogenase/oxidase,,source_pending
+1.17.4.1,True,False,True,4,ribonucleoside-diphosphate reductase alpha chain | ribonucleoside-diphosphate reductase beta chain | ribonucleoside-diphosphate reductase subunit M1 | ribonucleoside-diphosphate reductase subunit M2,,source_pending
+1.17.4.2,True,False,True,2,"ribonucleoside-triphosphate reductase (thioredoxin) | ribonucleotide reductase, class II",,source_pending
+1.19.1.1,True,False,True,1,ferredoxin/flavodoxin---NADP+ reductase,,source_pending
+1.2.1.10,True,False,True,4,acetaldehyde dehydrogenase | acetaldehyde dehydrogenase (acetylating) | acetaldehyde dehydrogenase / alcohol dehydrogenase | acetaldehyde/propanal dehydrogenase,,source_pending
+1.2.1.11,True,False,True,1,aspartate-semialdehyde dehydrogenase,,source_pending
+1.2.1.12,True,False,True,2,"glyceraldehyde 3-phosphate dehydrogenase (phosphorylating) | glyceraldehyde-3-phosphate dehydrogenase (phosphorylating), spermatogenic",,source_pending
+1.2.1.13,True,False,True,1,glyceraldehyde-3-phosphate dehydrogenase (NADP+) (phosphorylating),,source_pending
+1.2.1.16,True,False,True,2,succinate-semialdehyde dehydrogenase | succinate-semialdehyde dehydrogenase / glutarate-semialdehyde dehydrogenase,succinate-semialdehyde dehydrogenase [NAD(P)(+)],source_pending
+1.2.1.17,True,False,True,0,,,source_pending
+1.2.1.18,True,False,True,1,malonate-semialdehyde dehydrogenase (acetylating) / methylmalonate-semialdehyde dehydrogenase,,source_pending
+1.2.1.19,True,False,True,1,aminobutyraldehyde dehydrogenase,,source_pending
+1.2.1.2,True,False,False,0,,,source_pending
+1.2.1.20,True,False,True,1,succinate-semialdehyde dehydrogenase / glutarate-semialdehyde dehydrogenase,,source_pending
+1.2.1.21,True,False,True,1,lactaldehyde dehydrogenase / glycolaldehyde dehydrogenase,,source_pending
+1.2.1.22,True,False,True,2,lactaldehyde dehydrogenase | lactaldehyde dehydrogenase / glycolaldehyde dehydrogenase,,source_pending
+1.2.1.24,True,False,True,2,"succinate-semialdehyde dehydrogenase | succinate-semialdehyde dehydrogenase, mitochondrial",,source_pending
+1.2.1.25,True,False,True,0,,,source_pending
+1.2.1.26,True,False,True,1,"2,5-dioxopentanoate dehydrogenase",,source_pending
+1.2.1.27,True,False,True,1,malonate-semialdehyde dehydrogenase (acetylating) / methylmalonate-semialdehyde dehydrogenase,,source_pending
+1.2.1.28,True,False,True,2,benzaldehyde dehydrogenase (NAD) | benzaldehyde dehydrogenase (NAD+) / indole-3-acetaldehyde oxidase,,source_pending
+1.2.1.29,True,False,True,0,,,source_pending
+1.2.1.3,True,False,True,3,aldehyde dehydrogenase (NAD+) | aldehyde dehydrogenase family 7 member A1 | aldehyde dehydrogenase family 9 member A1,,source_pending
+1.2.1.31,True,False,True,1,aldehyde dehydrogenase family 7 member A1,,source_pending
+1.2.1.32,True,False,True,2,aminomuconate-semialdehyde dehydrogenase | aminomuconate-semialdehyde/2-hydroxymuconate-6-semialdehyde dehydrogenase,,source_pending
+1.2.1.36,True,False,True,1,retinal dehydrogenase,,source_pending
+1.2.1.38,True,False,True,2,N-acetyl-gamma-glutamyl-phosphate reductase | N-acetyl-gamma-glutamyl-phosphate reductase / acetylglutamate kinase,,source_pending
+1.2.1.39,True,False,True,1,phenylacetaldehyde dehydrogenase,,source_pending
+1.2.1.4,True,False,True,1,NADP-dependent aldehyde dehydrogenase,,source_pending
+1.2.1.41,True,False,True,2,delta-1-pyrroline-5-carboxylate synthetase | glutamate-5-semialdehyde dehydrogenase,,source_pending
+1.2.1.45,True,False,False,0,,,source_pending
+1.2.1.46,True,False,True,1,glutathione-independent formaldehyde dehydrogenase,,source_pending
+1.2.1.49,True,False,True,0,,,source_pending
+1.2.1.5,True,False,True,1,aldehyde dehydrogenase (NAD(P)+),,source_pending
+1.2.1.51,True,False,True,0,,,source_pending
+1.2.1.52,True,False,True,0,,,source_pending
+1.2.1.54,True,False,True,1,4-guanidinobutyraldehyde dehydrogenase / NAD-dependent aldehyde dehydrogenase,,source_pending
+1.2.1.59,True,False,True,1,glyceraldehyde-3-phosphate dehydrogenase (NAD(P)+) (phosphorylating),,source_pending
+1.2.1.60,True,False,True,1,5-carboxymethyl-2-hydroxymuconic-semialdehyde dehydrogenase,,source_pending
+1.2.1.64,True,False,True,0,,,source_pending
+1.2.1.65,True,False,True,1,salicylaldehyde dehydrogenase,,source_pending
+1.2.1.66,True,False,False,0,,,source_pending
+1.2.1.67,True,False,True,1,vanillin dehydrogenase,,source_pending
+1.2.1.68,True,False,True,1,coniferyl-aldehyde dehydrogenase,,source_pending
+1.2.1.70,True,False,True,1,glutamyl-tRNA reductase,,source_pending
+1.2.1.71,True,False,True,1,succinylglutamic semialdehyde dehydrogenase,,source_pending
+1.2.1.72,True,False,True,1,D-erythrose 4-phosphate dehydrogenase,,source_pending
+1.2.1.75,True,False,True,2,malonyl-CoA reductase / 3-hydroxypropionate dehydrogenase (NADP+) | malonyl-CoA/succinyl-CoA reductase (NADPH),,source_pending
+1.2.1.78,True,False,True,1,2-formylbenzoate dehydrogenase,,source_pending
+1.2.1.79,True,False,True,1,succinate-semialdehyde dehydrogenase / glutarate-semialdehyde dehydrogenase,,source_pending
+1.2.1.8,True,False,True,2,aldehyde dehydrogenase family 7 member A1 | betaine-aldehyde dehydrogenase,,source_pending
+1.2.1.85,True,False,True,1,aminomuconate-semialdehyde/2-hydroxymuconate-6-semialdehyde dehydrogenase,,source_pending
+1.2.1.86,True,False,True,1,geranial dehydrogenase,,source_pending
+1.2.1.88,True,False,True,2,"1-pyrroline-5-carboxylate dehydrogenase | RHH-type transcriptional regulator, proline utilization regulon repressor / proline dehydrogenase / delta 1-pyrroline-5-carboxylate dehydrogenase",,source_pending
+1.2.1.9,True,False,True,1,glyceraldehyde-3-phosphate dehydrogenase (NADP+),,source_pending
+1.2.3.1,True,False,True,1,aldehyde oxidase,,source_pending
+1.2.3.3,True,False,True,1,pyruvate oxidase,,source_pending
+1.2.3.5,True,False,True,0,,,source_pending
+1.2.3.8,True,False,True,0,,,source_pending
+1.2.4.1,True,False,True,3,pyruvate dehydrogenase E1 component | pyruvate dehydrogenase E1 component subunit alpha | pyruvate dehydrogenase E1 component subunit beta,,source_pending
+1.2.4.2,True,False,True,2,2-oxoglutarate dehydrogenase E1 component | multifunctional 2-oxoglutarate metabolism enzyme,,source_pending
+1.2.4.4,True,False,True,3,2-oxoisovalerate dehydrogenase E1 component | 2-oxoisovalerate dehydrogenase E1 component subunit alpha | 2-oxoisovalerate dehydrogenase E1 component subunit beta,,source_pending
+1.2.7.1,True,False,True,6,2-oxoisovalerate/pyruvate ferredoxin oxidoreductase gamma subunit | pyruvate ferredoxin oxidoreductase alpha subunit | pyruvate ferredoxin oxidoreductase beta subunit | pyruvate ferredoxin oxidoreductase delta subunit | pyruvate ferredoxin oxidoreductase gamma subunit | pyruvate-ferredoxin/flavodoxin oxidoreductase,,source_pending
+1.3.1.1,True,False,True,2,dihydropyrimidine dehydrogenase (NAD+) subunit PreA | dihydropyrimidine dehydrogenase (NAD+) subunit PreT,,source_pending
+1.3.1.10,True,False,True,1,enoyl-[acyl-carrier protein] reductase I,,source_pending
+1.3.1.12,True,False,True,4,chorismate mutase / prephenate dehydrogenase | cyclohexadieny/prephenate dehydrogenase | cyclohexadieny/prephenate dehydrogenase / 3-phosphoshikimate 1-carboxyvinyltransferase | prephenate dehydrogenase,,source_pending
+1.3.1.13,True,False,True,1,prephenate dehydrogenase (NADP+),,source_pending
+1.3.1.14,True,False,True,1,dihydroorotate dehydrogenase (NAD+) catalytic subunit,,source_pending
+1.3.1.2,True,False,True,1,dihydropyrimidine dehydrogenase (NADP+),,source_pending
+1.3.1.25,True,False,True,1,dihydroxycyclohexadiene carboxylate dehydrogenase,,source_pending
+1.3.1.26,True,False,False,0,,,source_pending
+1.3.1.28,True,False,True,1,"2,3-dihydro-2,3-dihydroxybenzoate dehydrogenase",,source_pending
+1.3.1.39,True,False,True,0,,,source_pending
+1.3.1.44,True,False,True,1,enoyl-[acyl-carrier protein] reductase / trans-2-enoyl-CoA reductase (NAD+),,source_pending
+1.3.1.54,True,False,True,1,precorrin-6A/cobalt-precorrin-6A reductase,,source_pending
+1.3.1.67,True,False,True,0,,,source_pending
+1.3.1.76,True,False,True,3,precorrin-2 dehydrogenase | precorrin-2 dehydrogenase / sirohydrochlorin ferrochelatase | uroporphyrin-III C-methyltransferase / precorrin-2 dehydrogenase / sirohydrochlorin ferrochelatase,,source_pending
+1.3.1.84,True,False,True,2,acryloyl-coenzyme A reductase | acrylyl-CoA reductase (NADPH) / 3-hydroxypropionyl-CoA dehydratase / 3-hydroxypropionyl-CoA synthetase,,source_pending
+1.3.1.9,True,False,True,3,enoyl-[acyl-carrier protein] reductase / trans-2-enoyl-CoA reductase (NAD+) | enoyl-[acyl-carrier protein] reductase I | enoyl-[acyl-carrier protein] reductase II,,source_pending
+1.3.1.93,True,False,True,1,very-long-chain enoyl-CoA reductase,,source_pending
+1.3.1.98,True,False,True,1,UDP-N-acetylmuramate dehydrogenase,,source_pending
+1.3.3.12,True,False,True,0,,,source_pending
+1.3.3.3,True,False,True,1,coproporphyrinogen III oxidase,,source_pending
+1.3.3.4,True,False,True,1,protoporphyrinogen/coproporphyrinogen III oxidase,,source_pending
+1.3.3.6,True,False,True,1,acyl-CoA oxidase,,source_pending
+1.3.8.1,True,False,True,1,butyryl-CoA dehydrogenase,,source_pending
+1.3.8.4,True,False,True,1,isovaleryl-CoA dehydrogenase,,source_pending
+1.3.8.6,True,False,True,1,glutaryl-CoA dehydrogenase,,source_pending
+1.3.8.7,True,False,True,1,acyl-CoA dehydrogenase,,source_pending
+1.3.8.8,True,False,True,1,long-chain-acyl-CoA dehydrogenase,,source_pending
+1.3.8.9,True,False,True,1,very long chain acyl-CoA dehydrogenase,,source_pending
+1.3.98.1,True,False,True,1,dihydroorotate dehydrogenase (fumarate),,source_pending
+1.3.98.3,True,False,True,1,oxygen-independent coproporphyrinogen III oxidase,,source_pending
+1.3.99.1,True,False,False,0,,,source_pending
+1.3.99.10,True,False,False,0,,,source_pending
+1.3.99.2,True,False,False,0,,,source_pending
+1.3.99.22,True,False,False,0,,,source_pending
+1.3.99.3,True,False,False,0,,,source_pending
+1.3.99.7,True,False,False,0,,,source_pending
+1.4.1.1,True,False,True,1,alanine dehydrogenase,,source_pending
+1.4.1.10,True,False,True,0,,glycine dehydrogenase,source_pending
+1.4.1.12,True,False,True,1,"2,4-diaminopentanoate dehydrogenase",,source_pending
+1.4.1.13,True,False,True,2,glutamate synthase (NADPH) large chain | glutamate synthase (NADPH) small chain,,source_pending
+1.4.1.15,True,False,True,0,,,source_pending
+1.4.1.16,True,False,True,1,diaminopimelate dehydrogenase,,source_pending
+1.4.1.18,True,False,True,1,lysine 6-dehydrogenase,,source_pending
+1.4.1.19,True,False,True,0,,,source_pending
+1.4.1.2,True,False,True,1,glutamate dehydrogenase,,source_pending
+1.4.1.20,True,False,True,1,phenylalanine dehydrogenase,,source_pending
+1.4.1.21,True,False,True,1,aspartate dehydrogenase,,source_pending
+1.4.1.23,True,False,True,1,valine dehydrogenase (NAD+),,source_pending
+1.4.1.3,True,False,True,1,glutamate dehydrogenase (NAD(P)+),,source_pending
+1.4.1.4,True,False,True,1,glutamate dehydrogenase (NADP+),,source_pending
+1.4.1.5,True,False,True,0,,,source_pending
+1.4.1.7,True,False,True,0,,,source_pending
+1.4.1.8,True,False,True,0,,,source_pending
+1.4.1.9,True,False,True,1,leucine dehydrogenase,,source_pending
+1.4.3.1,True,False,True,1,D-aspartate oxidase,,source_pending
+1.4.3.12,True,False,True,0,,,source_pending
+1.4.3.15,True,False,True,0,,,source_pending
+1.4.3.16,True,False,True,1,L-aspartate oxidase,,source_pending
+1.4.3.19,True,False,True,1,glycine oxidase,,source_pending
+1.4.3.2,True,False,True,1,L-amino-acid oxidase,,source_pending
+1.4.3.21,True,False,True,1,primary-amine oxidase,,source_pending
+1.4.3.22,True,False,True,1,diamine oxidase,,source_pending
+1.4.3.3,True,False,True,1,D-amino-acid oxidase,,source_pending
+1.4.3.4,True,False,True,1,monoamine oxidase,,source_pending
+1.4.3.5,True,False,True,2,pyridoxal 5'-phosphate synthase / NAD(P)H-hydrate epimerase | pyridoxamine 5'-phosphate oxidase,,source_pending
+1.4.3.6,True,False,False,0,,,source_pending
+1.4.3.7,True,False,True,0,,,source_pending
+1.4.4.2,True,False,True,3,glycine cleavage system P protein (glycine dehydrogenase) | glycine cleavage system P protein (glycine dehydrogenase) subunit 1 | glycine cleavage system P protein (glycine dehydrogenase) subunit 2,,source_pending
+1.4.7.1,True,False,True,1,glutamate synthase (ferredoxin),,source_pending
+1.5.1.1,True,False,True,1,1-piperideine-2-carboxylate/1-pyrroline-2-carboxylate reductase [NAD(P)H],,source_pending
+1.5.1.12,True,False,False,0,,,source_pending
+1.5.1.15,True,False,True,2,"methylenetetrahydrofolate dehydrogenase (NAD+) | methylenetetrahydrofolate dehydrogenase(NAD+) / 5,10-methenyltetrahydrofolate cyclohydrolase",,source_pending
+1.5.1.16,True,False,True,0,,,source_pending
+1.5.1.2,True,False,True,1,pyrroline-5-carboxylate reductase,,source_pending
+1.5.1.20,True,False,True,1,methylenetetrahydrofolate reductase [NAD(P)H],,source_pending
+1.5.1.21,True,False,True,1,delta1-piperideine-2-carboxylate reductase,,source_pending
+1.5.1.25,True,False,True,0,,,source_pending
+1.5.1.26,True,False,True,0,,,source_pending
+1.5.1.27,True,False,True,1,"1,2-dehydroreticuline synthase/reductase",,source_pending
+1.5.1.29,True,False,False,0,,,source_pending
+1.5.1.3,True,False,True,4,dihydrofolate reductase | dihydrofolate reductase (trimethoprim resistance protein) | dihydrofolate reductase / thymidylate synthase | dihydromonapterin reductase / dihydrofolate reductase,,source_pending
+1.5.1.30,True,False,True,1,biliverdin reductase / flavin reductase,,source_pending
+1.5.1.34,True,False,True,2,dihydropteridine reductase | nitroreductase / dihydropteridine reductase,,source_pending
+1.5.1.36,True,False,True,5,"4-hydroxyphenylacetate 3-hydroxylase, reductase component | flavin reductase (NADH) | flavin reductase (NADH) subunit 1 | flavin reductase (NADH) subunit 2 | flavin-dependent trigonelline monooxygenase, reductase component",,source_pending
+1.5.1.37,True,False,True,1,flavin reductase,,source_pending
+1.5.1.38,True,False,True,2,FMN reductase | FMN reductase (NADPH),,source_pending
+1.5.1.39,True,False,True,1,FMN reductase [NAD(P)H],,source_pending
+1.5.1.41,True,False,True,1,NAD(P)H-flavin reductase,,source_pending
+1.5.1.42,True,False,True,1,nitrilotriacetate monooxygenase reductase component,,source_pending
+1.5.1.43,True,False,True,1,carboxynorspermidine synthase,,source_pending
+1.5.1.45,True,False,True,1,FAD reductase [NAD(P)H],,source_pending
+1.5.1.5,True,False,True,3,methylenetetrahydrofolate dehydrogenase (NADP+) / methenyltetrahydrofolate cyclohydrolase | methylenetetrahydrofolate dehydrogenase (NADP+) / methenyltetrahydrofolate cyclohydrolase / formyltetrahydrofolate synthetase | methylenetetrahydrofolate/methylenetetrahydromethanopterin dehydrogenase (NADP+),,source_pending
+1.5.1.6,True,False,True,1,formyltetrahydrofolate dehydrogenase,,source_pending
+1.5.1.8,True,False,True,1,alpha-aminoadipic semialdehyde synthase,,source_pending
+1.5.1.9,True,False,True,1,alpha-aminoadipic semialdehyde synthase,,source_pending
+1.5.3.1,True,False,True,6,"sarcosine oxidase | sarcosine oxidase / L-pipecolate oxidase | sarcosine oxidase, subunit alpha | sarcosine oxidase, subunit beta | sarcosine oxidase, subunit delta | sarcosine oxidase, subunit gamma",,source_pending
+1.5.3.11,True,False,False,0,,,source_pending
+1.5.3.17,True,False,True,1,polyamine oxidase,,source_pending
+1.5.3.7,True,False,True,1,sarcosine oxidase / L-pipecolate oxidase,,source_pending
+1.5.99.8,True,False,False,0,,,source_pending
+1.6.1.1,True,False,True,1,NAD(P) transhydrogenase,,source_pending
+1.6.1.2,True,False,False,0,,,source_pending
+1.6.1.3,True,False,True,0,,,source_pending
+1.6.4.5,True,False,False,0,,,source_pending
+1.6.5.3,False,False,False,0,,NADH:ubiquinone reductase (H(+)-translocating),source_pending
+1.6.99.3,True,False,False,0,,,source_pending
+1.6.99.7,True,False,False,0,,,source_pending
+1.7.1.1,True,False,True,1,nitrate reductase (NAD(P)H),,source_pending
+1.7.1.13,True,False,True,1,7-cyano-7-deazaguanine reductase,,source_pending
+1.7.1.14,True,False,True,1,fungal nitric oxide reductase,,source_pending
+1.7.1.15,True,False,True,2,nitrite reductase (NADH) large subunit | nitrite reductase (NADH) small subunit,,source_pending
+1.7.1.2,True,False,True,1,nitrate reductase (NAD(P)H),,source_pending
+1.7.1.4,True,False,True,4,nitrite reductase (NAD(P)H) | nitrite reductase [NAD(P)H] | nitrite reductase [NAD(P)H] large subunit | nitrite reductase [NAD(P)H] small subunit,,source_pending
+1.7.1.7,True,False,True,1,GMP reductase,,source_pending
+1.7.2.1,True,False,True,2,nitrite reductase (NO-forming) | nitrite reductase (NO-forming) / hydroxylamine reductase,,source_pending
+1.8.1.2,True,False,True,2,sulfite reductase (NADPH) flavoprotein alpha-component | sulfite reductase (NADPH) hemoprotein beta-component,,source_pending
+1.8.1.4,True,False,True,1,dihydrolipoyl dehydrogenase,,source_pending
+1.8.1.7,True,False,True,1,glutathione reductase (NADPH),,source_pending
+1.8.1.9,True,False,True,1,thioredoxin reductase (NADPH),,source_pending
+1.8.2.2,True,False,True,1,thiosulfate dehydrogenase,,source_pending
+1.8.4.10,True,False,True,1,phosphoadenosine phosphosulfate reductase,,source_pending
+1.8.4.13,True,False,True,0,,,source_pending
+1.8.4.14,True,False,True,1,L-methionine (R)-S-oxide reductase,,source_pending
+1.8.4.8,True,False,True,1,phosphoadenosine phosphosulfate reductase,,source_pending
+1.9.3.1,True,False,False,0,,,source_pending
+2.1.1.10,True,False,True,1,homocysteine S-methyltransferase,,source_pending
+2.1.1.107,True,False,True,3,uroporphyrin-III C-methyltransferase | uroporphyrin-III C-methyltransferase / precorrin-2 dehydrogenase / sirohydrochlorin ferrochelatase | uroporphyrinogen III methyltransferase / synthase,,source_pending
+2.1.1.126,True,False,False,0,,,source_pending
+2.1.1.127,True,False,True,1,[ribulose-bisphosphate carboxylase]/[fructose-bisphosphate aldolase]-lysine N-methyltransferase,,source_pending
+2.1.1.13,True,False,True,2,5-methyltetrahydrofolate--homocysteine methyltransferase | methionine synthase / methylenetetrahydrofolate reductase (NADH),,source_pending
+2.1.1.130,True,False,True,2,precorrin-2 C20-methyltransferase / precorrin-3B C17-methyltransferase | precorrin-2/cobalt-factor-2 C20-methyltransferase,,source_pending
+2.1.1.131,True,False,True,3,cobalt-precorrin 5A hydrolase / cobalt-factor III methyltransferase / precorrin-3B C17-methyltransferase | precorrin-2 C20-methyltransferase / precorrin-3B C17-methyltransferase | precorrin-3B C17-methyltransferase / cobalt-factor III methyltransferase,,source_pending
+2.1.1.132,True,False,True,1,"precorrin-6B C5,15-methyltransferase / cobalt-precorrin-6B C5,C15-methyltransferase",,source_pending
+2.1.1.133,True,False,True,1,precorrin-4/cobalt-precorrin-4 C11-methyltransferase,,source_pending
+2.1.1.14,True,False,True,1,5-methyltetrahydropteroyltriglutamate--homocysteine methyltransferase,,source_pending
+2.1.1.144,True,False,True,0,,,source_pending
+2.1.1.152,True,False,True,1,precorrin-6A synthase,,source_pending
+2.1.1.16,True,False,True,0,,,source_pending
+2.1.1.163,True,False,True,1,"demethylmenaquinone methyltransferase / 2-methoxy-6-polyprenyl-1,4-benzoquinol methylase",,source_pending
+2.1.1.201,True,False,True,2,"2-methoxy-6-polyprenyl-1,4-benzoquinol methylase | demethylmenaquinone methyltransferase / 2-methoxy-6-polyprenyl-1,4-benzoquinol methylase",,source_pending
+2.1.1.222,True,False,True,1,2-polyprenyl-6-hydroxyphenyl methylase / 3-demethylubiquinone-9 3-methyltransferase,,source_pending
+2.1.1.27,True,False,True,0,,,source_pending
+2.1.1.37,True,False,True,3,DNA (cytosine-5)-methyltransferase 1 | DNA (cytosine-5)-methyltransferase 3A | DNA (cytosine-5)-methyltransferase 3B,,source_pending
+2.1.1.41,True,False,True,1,sterol 24-C-methyltransferase,,source_pending
+2.1.1.45,True,False,True,2,dihydrofolate reductase / thymidylate synthase | thymidylate synthase,,source_pending
+2.1.1.49,True,False,True,1,methyltransferase,,source_pending
+2.1.1.64,True,False,True,2,2-polyprenyl-6-hydroxyphenyl methylase / 3-demethylubiquinone-9 3-methyltransferase | polyprenyldihydroxybenzoate methyltransferase / 3-demethylubiquinol 3-O-methyltransferase,,source_pending
+2.1.1.99,True,False,True,1,"3-hydroxy-16-methoxy-2,3-dihydrotabersonine N-methyltransferase",,source_pending
+2.1.2.1,True,False,True,1,glycine hydroxymethyltransferase,,source_pending
+2.1.2.10,True,False,True,1,glycine cleavage system T protein (aminomethyltransferase),,source_pending
+2.1.2.11,True,False,True,1,3-methyl-2-oxobutanoate hydroxymethyltransferase,,source_pending
+2.1.2.13,True,False,True,1,UDP-4-amino-4-deoxy-L-arabinose formyltransferase / UDP-glucuronic acid dehydrogenase (UDP-4-keto-hexauronic acid decarboxylating),,source_pending
+2.1.2.2,True,False,True,4,phosphoribosylamine--glycine ligase / phosphoribosylglycinamide formyltransferase / phosphoribosylformylglycinamidine cyclo-ligase | phosphoribosylglycinamide formyltransferase | phosphoribosylglycinamide formyltransferase 1 | phosphoribosylglycinamide/phosphoribosylaminoimidazolecarboxamide formyltransferase,,source_pending
+2.1.2.3,True,False,True,2,phosphoribosylaminoimidazolecarboxamide formyltransferase / IMP cyclohydrolase | phosphoribosylglycinamide/phosphoribosylaminoimidazolecarboxamide formyltransferase,,source_pending
+2.1.2.5,True,False,True,2,glutamate formiminotransferase / 5-formyltetrahydrofolate cyclo-ligase | glutamate formiminotransferase / formiminotetrahydrofolate cyclodeaminase,,source_pending
+2.1.2.9,True,False,True,1,methionyl-tRNA formyltransferase,,source_pending
+2.1.3.1,True,False,True,3,methylmalonyl-CoA carboxyltransferase 1.3S subunit | methylmalonyl-CoA carboxyltransferase 12S subunit | methylmalonyl-CoA carboxyltransferase 5S subunit,,source_pending
+2.1.3.2,True,False,True,4,aspartate carbamoyltransferase | aspartate carbamoyltransferase catalytic subunit | carbamoyl-phosphate synthase / aspartate carbamoyltransferase | carbamoyl-phosphate synthase / aspartate carbamoyltransferase / dihydroorotase,,source_pending
+2.1.3.3,True,False,True,1,ornithine carbamoyltransferase,,source_pending
+2.1.3.5,True,False,True,1,oxamate carbamoyltransferase,,source_pending
+2.1.3.9,True,False,True,1,N-acetylornithine carbamoyltransferase,,source_pending
+2.1.4.1,True,False,True,1,glycine amidinotransferase,,source_pending
+2.2.1.1,True,False,True,1,transketolase,,source_pending
+2.2.1.11,True,False,True,1,fructose-bisphosphate aldolase / 6-deoxy-5-ketofructose 1-phosphate synthase,,source_pending
+2.2.1.2,True,False,True,2,transaldolase | transaldolase / glucose-6-phosphate isomerase,,source_pending
+2.2.1.3,True,False,True,1,dihydroxyacetone synthase,,source_pending
+2.2.1.5,True,False,True,1,multifunctional 2-oxoglutarate metabolism enzyme,,source_pending
+2.2.1.6,True,False,True,3,acetolactate synthase I/II/III large subunit | acetolactate synthase I/III small subunit | acetolactate synthase II small subunit,,source_pending
+2.2.1.7,True,False,True,1,1-deoxy-D-xylulose-5-phosphate synthase,,source_pending
+2.2.1.9,True,False,True,2,"2-succinyl-5-enolpyruvyl-6-hydroxy-3-cyclohexene-1-carboxylate synthase | isochorismate synthase / 2-succinyl-5-enolpyruvyl-6-hydroxy-3-cyclohexene-1-carboxylate synthase / 2-succinyl-6-hydroxy-2,4-cyclohexadiene-1-carboxylate synthase / o-succinylbenzoate synthase",,source_pending
+2.3.1.0,True,False,False,0,,,source_pending
+2.3.1.1,True,False,True,5,N-acetylglutamate synthase | amino-acid N-acetyltransferase | argininosuccinate lyase / amino-acid N-acetyltransferase | bifunctional N-acetylglutamate synthase/kinase | glutamate N-acetyltransferase / amino-acid N-acetyltransferase,,source_pending
+2.3.1.109,True,False,True,1,arginine N-succinyltransferase,,source_pending
+2.3.1.117,True,False,True,1,"2,3,4,5-tetrahydropyridine-2,6-dicarboxylate N-succinyltransferase",,source_pending
+2.3.1.12,True,False,True,1,pyruvate dehydrogenase E2 component (dihydrolipoyllysine-residue acetyltransferase),,source_pending
+2.3.1.129,True,False,True,1,UDP-N-acetylglucosamine acyltransferase,,source_pending
+2.3.1.15,True,False,True,5,glycerol-3-phosphate O-acyltransferase | glycerol-3-phosphate O-acyltransferase / dihydroxyacetone phosphate acyltransferase | glycerol-3-phosphate O-acyltransferase 1/2 | glycerol-3-phosphate O-acyltransferase 3/4 | glycerol-3-phosphate acyltransferase,,source_pending
+2.3.1.153,True,False,True,1,anthocyanin 5-aromatic acyltransferase,,source_pending
+2.3.1.155,True,False,True,0,,,source_pending
+2.3.1.157,True,False,True,3,UDP-N-acetylglucosamine diphosphorylase / glucose-1-phosphate thymidylyltransferase / UDP-N-acetylgalactosamine diphosphorylase / glucosamine-1-phosphate N-acetyltransferase / galactosamine-1-phosphate N-acetyltransferase | bifunctional UDP-N-acetylglucosamine pyrophosphorylase / glucosamine-1-phosphate N-acetyltransferase | glucosamine-1-phosphate N-acetyltransferase,,source_pending
+2.3.1.16,True,False,True,3,acetyl-CoA acyltransferase | acetyl-CoA acyltransferase 1 | acetyl-CoA acyltransferase 2,,source_pending
+2.3.1.168,True,False,True,1,2-oxoisovalerate dehydrogenase E2 component (dihydrolipoyl transacylase),,source_pending
+2.3.1.174,True,False,True,2,"3-oxo-5,6-didehydrosuberyl-CoA/3-oxoadipyl-CoA thiolase | 3-oxoadipyl-CoA thiolase",,source_pending
+2.3.1.179,True,False,True,1,3-oxoacyl-[acyl-carrier-protein] synthase II,,source_pending
+2.3.1.18,True,False,True,0,,,source_pending
+2.3.1.180,True,False,True,2,3-oxoacyl-[acyl-carrier-protein] synthase III | acetoacetyl-[acyl-carrier protein] synthase,,source_pending
+2.3.1.186,True,False,True,0,,,source_pending
+2.3.1.187,True,False,True,1,malonate decarboxylase alpha subunit,,source_pending
+2.3.1.191,True,False,True,1,UDP-3-O-[3-hydroxymyristoyl] glucosamine N-acyltransferase,,source_pending
+2.3.1.199,True,False,True,10,3-ketoacyl-CoA synthase | elongation of very long chain fatty acids protein 1 | elongation of very long chain fatty acids protein 2 | elongation of very long chain fatty acids protein 3 | elongation of very long chain fatty acids protein 4 | elongation of very long chain fatty acids protein 5 | elongation of very long chain fatty acids protein 6 | elongation of very long chain fatty acids protein 7 | fatty acid elongase 2 | fatty acid elongase 3,,source_pending
+2.3.1.210,True,False,True,1,"dTDP-4-amino-4,6-dideoxy-D-galactose acyltransferase",,source_pending
+2.3.1.222,True,False,True,1,phosphate propanoyltransferase,,source_pending
+2.3.1.29,True,False,True,1,glycine C-acetyltransferase,,source_pending
+2.3.1.30,True,False,True,2,serine O-acetyltransferase | serine/homoserine O-acetyltransferase,,source_pending
+2.3.1.31,True,False,True,3,homoserine O-acetyltransferase/O-succinyltransferase | homoserine O-succinyltransferase/O-acetyltransferase | serine/homoserine O-acetyltransferase,,source_pending
+2.3.1.35,True,False,True,1,glutamate N-acetyltransferase / amino-acid N-acetyltransferase,,source_pending
+2.3.1.37,True,False,True,1,5-aminolevulinate synthase,,source_pending
+2.3.1.38,True,False,True,0,,,source_pending
+2.3.1.39,True,False,True,2,[acyl-carrier-protein] S-malonyltransferase | malonate decarboxylase epsilon subunit,,source_pending
+2.3.1.41,True,False,True,1,3-oxoacyl-[acyl-carrier-protein] synthase I,,source_pending
+2.3.1.42,True,False,True,2,glycerol-3-phosphate O-acyltransferase / dihydroxyacetone phosphate acyltransferase | glyceronephosphate O-acyltransferase,,source_pending
+2.3.1.43,True,False,True,1,lecithin-cholesterol acyltransferase,,source_pending
+2.3.1.46,True,False,True,2,homoserine O-acetyltransferase/O-succinyltransferase | homoserine O-succinyltransferase/O-acetyltransferase,,source_pending
+2.3.1.47,True,False,True,1,8-amino-7-oxononanoate synthase,,source_pending
+2.3.1.51,True,False,True,10,1-acyl-sn-glycerol-3-phosphate acyltransferase | 1-acylglycerol-3-phosphate O-acyltransferase | TAG lipase / steryl ester hydrolase / phospholipase A2 / LPA acyltransferase | abhydrolase domain-containing protein 5 | lysocardiolipin and lysophospholipid acyltransferase | lysophosphatidate acyltransferase | lysophosphatidiate acyltransferase | lysophosphatidic acid acyltransferase / lysophosphatidylinositol acyltransferase | lysophospholipid acyltransferase | lysophospholipid acyltransferase 1/2,,source_pending
+2.3.1.54,True,False,True,1,formate C-acetyltransferase,,source_pending
+2.3.1.57,True,False,True,1,diamine N-acetyltransferase,,source_pending
+2.3.1.61,True,False,True,2,2-oxoglutarate dehydrogenase E2 component (dihydrolipoamide succinyltransferase) | multifunctional 2-oxoglutarate metabolism enzyme,,source_pending
+2.3.1.76,True,False,True,2,diacylglycerol O-acyltransferase 1 | diacylglycerol O-acyltransferase 2-like protein 4,,source_pending
+2.3.1.79,True,False,True,0,,,source_pending
+2.3.1.8,True,False,True,2,phosphate acetyltransferase | putative phosphotransacetylase,,source_pending
+2.3.1.85,True,False,True,1,"fatty acid synthase, animal type",,source_pending
+2.3.1.86,True,False,True,2,"fatty acid synthase subunit alpha, fungi type | fatty acid synthase subunit beta, fungi type",,source_pending
+2.3.1.87,True,False,True,2,aralkylamine N-acetyltransferase | arylalkylamine N-acetyltransferase,,source_pending
+2.3.1.89,True,False,True,1,tetrahydrodipicolinate N-acetyltransferase,,source_pending
+2.3.1.9,True,False,True,1,acetyl-CoA C-acetyltransferase,,source_pending
+2.3.2.1,True,False,True,0,,,source_pending
+2.3.2.15,True,False,True,0,,,source_pending
+2.3.2.2,True,False,True,2,gamma-glutamyltranspeptidase / glutathione hydrolase | gamma-glutamyltranspeptidase / glutathione hydrolase / leukotriene-C4 hydrolase,,source_pending
+2.3.2.4,True,False,False,0,,,source_pending
+2.3.3.1,True,False,True,1,citrate synthase,citrate (Si)-synthase,source_pending
+2.3.3.10,True,False,True,1,hydroxymethylglutaryl-CoA synthase,,source_pending
+2.3.3.13,True,False,True,1,2-isopropylmalate synthase,,source_pending
+2.3.3.16,True,False,True,0,,,source_pending
+2.3.3.3,True,False,True,1,citrate (Re)-synthase,,source_pending
+2.3.3.5,True,False,True,1,2-methylcitrate synthase,,source_pending
+2.3.3.9,True,False,True,1,malate synthase,malate synthase,source_pending
+2.4.1.1,True,False,True,2,glycogen phosphorylase | glycogen phosphorylase/synthase,,source_pending
+2.4.1.129,True,False,False,0,,,source_pending
+2.4.1.13,True,False,True,1,sucrose synthase,,source_pending
+2.4.1.14,True,False,True,1,sucrose-phosphate synthase,,source_pending
+2.4.1.15,True,False,True,2,trehalose 6-phosphate synthase | trehalose 6-phosphate synthase/phosphatase,,source_pending
+2.4.1.157,True,False,False,0,,,source_pending
+2.4.1.180,True,False,True,0,,,source_pending
+2.4.1.182,True,False,True,1,lipid-A-disaccharide synthase,,source_pending
+2.4.1.187,True,False,True,1,N-acetylglucosaminyldiphosphoundecaprenol N-acetyl-beta-D-mannosaminyltransferase,,source_pending
+2.4.1.227,True,False,True,1,UDP-N-acetylglucosamine--N-acetylmuramyl-(pentapeptide) pyrophosphoryl-undecaprenol N-acetylglucosamine transferase,,source_pending
+2.4.1.7,True,False,True,1,sucrose phosphorylase,,source_pending
+2.4.1.99,True,False,True,1,sucrose:sucrose fructosyltransferase,,source_pending
+2.4.2.1,True,False,True,3,purine-nucleoside phosphorylase | purine-nucleoside/S-methyl-5'-thioadenosine phosphorylase / adenosine deaminase | purine/pyrimidine-nucleoside phosphorylase,,source_pending
+2.4.2.10,True,False,True,2,orotate phosphoribosyltransferase | uridine monophosphate synthetase,,source_pending
+2.4.2.11,True,False,False,0,,,source_pending
+2.4.2.14,True,False,True,1,amidophosphoribosyltransferase,,source_pending
+2.4.2.15,True,False,True,1,guanosine phosphorylase,,source_pending
+2.4.2.16,True,False,True,0,,,source_pending
+2.4.2.17,True,False,True,1,ATP phosphoribosyltransferase,,source_pending
+2.4.2.18,True,False,True,2,anthranilate phosphoribosyltransferase | anthranilate synthase/phosphoribosyltransferase,,source_pending
+2.4.2.19,True,False,True,1,nicotinate-nucleotide pyrophosphorylase (carboxylating),,source_pending
+2.4.2.2,True,False,True,2,purine/pyrimidine-nucleoside phosphorylase | pyrimidine-nucleoside phosphorylase,,source_pending
+2.4.2.21,True,False,True,1,nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase,,source_pending
+2.4.2.22,True,False,True,1,xanthine phosphoribosyltransferase,,source_pending
+2.4.2.23,True,False,False,0,,,source_pending
+2.4.2.25,True,False,True,0,,,source_pending
+2.4.2.3,True,False,True,1,uridine phosphorylase,,source_pending
+2.4.2.36,True,False,True,0,,,source_pending
+2.4.2.4,True,False,True,1,thymidine phosphorylase,,source_pending
+2.4.2.52,True,False,True,2,holo-ACP synthase / triphosphoribosyl-dephospho-CoA synthase | triphosphoribosyl-dephospho-CoA synthase,,source_pending
+2.4.2.7,True,False,True,1,adenine phosphoribosyltransferase,,source_pending
+2.4.2.8,True,False,True,2,bifunctional protein TilS/HprT | hypoxanthine phosphoribosyltransferase,,source_pending
+2.4.2.9,True,False,True,2,pyrimidine operon attenuation protein / uracil phosphoribosyltransferase | uracil phosphoribosyltransferase,,source_pending
+2.4.99.12,True,False,True,1,3-deoxy-D-manno-octulosonic-acid transferase,,source_pending
+2.4.99.13,True,False,True,1,3-deoxy-D-manno-octulosonic-acid transferase,,source_pending
+2.4.99.8,True,False,False,0,,,source_pending
+2.5.1.1,True,False,True,5,"farnesyl diphosphate synthase | geranyl diphosphate synthase | geranylgeranyl diphosphate synthase, type I | geranylgeranyl diphosphate synthase, type II | geranylgeranyl diphosphate synthase, type III",,source_pending
+2.5.1.10,True,False,True,4,"farnesyl diphosphate synthase | geranylgeranyl diphosphate synthase, type I | geranylgeranyl diphosphate synthase, type II | geranylgeranyl diphosphate synthase, type III",,source_pending
+2.5.1.112,True,False,True,1,adenylate dimethylallyltransferase (cytokinin synthase),,source_pending
+2.5.1.15,True,False,True,7,2-amino-4-hydroxy-6-hydroxymethyldihydropteridine diphosphokinase / dihydropteroate synthase | dihydrofolate synthase / dihydropteroate synthase | dihydroneopterin aldolase / 2-amino-4-hydroxy-6-hydroxymethyldihydropteridine diphosphokinase / dihydropteroate synthase | dihydropteroate synthase | dihydropteroate synthase type 1 | dihydropteroate synthase type 2 | dihydropteroate synthase type 3,,source_pending
+2.5.1.16,True,False,True,2,"spermidine synthase | spermidine synthase / saccharopine dehydrogenase (NADP+, L-glutamate-forming)",,source_pending
+2.5.1.17,True,False,True,1,cob(I)alamin adenosyltransferase,,source_pending
+2.5.1.19,True,False,True,3,3-phosphoshikimate 1-carboxyvinyltransferase | cyclohexadieny/prephenate dehydrogenase / 3-phosphoshikimate 1-carboxyvinyltransferase | pentafunctional AROM polypeptide,,source_pending
+2.5.1.22,True,False,True,1,spermine synthase,,source_pending
+2.5.1.27,True,False,True,1,adenylate dimethylallyltransferase (cytokinin synthase),,source_pending
+2.5.1.29,True,False,True,3,"geranylgeranyl diphosphate synthase, type I | geranylgeranyl diphosphate synthase, type II | geranylgeranyl diphosphate synthase, type III",,source_pending
+2.5.1.3,True,False,True,4,hydroxymethylpyrimidine kinase / phosphomethylpyrimidine kinase / thiamine-phosphate diphosphorylase | thiamine-phosphate diphosphorylase | thiamine-phosphate diphosphorylase / hydroxyethylthiazole kinase | thiamine-phosphate pyrophosphorylase,,source_pending
+2.5.1.30,True,False,True,2,heptaprenyl diphosphate synthase component 1 | heptaprenyl diphosphate synthase component 2,,source_pending
+2.5.1.31,True,False,True,1,undecaprenyl diphosphate synthase,,source_pending
+2.5.1.33,True,False,False,0,,,source_pending
+2.5.1.39,True,False,True,1,4-hydroxybenzoate polyprenyltransferase,,source_pending
+2.5.1.43,True,False,True,1,nicotianamine synthase,,source_pending
+2.5.1.44,True,False,True,1,homospermidine synthase,,source_pending
+2.5.1.45,True,False,True,0,,,source_pending
+2.5.1.47,True,False,True,5,L-3-cyanoalanine synthase/ cysteine synthase | O-acetylhomoserine/O-acetylserine sulfhydrylase | O-ureido-L-serine/cysteine synthase | cysteine synthase | cysteine synthase / O-phosphoserine sulfhydrylase / cystathionine beta-synthase,,source_pending
+2.5.1.48,True,False,True,1,cystathionine gamma-synthase,,source_pending
+2.5.1.49,True,False,True,2,O-acetylhomoserine (thiol)-lyase | O-acetylhomoserine/O-acetylserine sulfhydrylase,,source_pending
+2.5.1.52,True,False,True,0,,,source_pending
+2.5.1.54,True,False,True,2,3-deoxy-7-phosphoheptulonate synthase | 3-deoxy-7-phosphoheptulonate synthase / chorismate mutase,,source_pending
+2.5.1.55,True,False,True,1,2-dehydro-3-deoxyphosphooctonate aldolase (KDO 8-P synthase),,source_pending
+2.5.1.56,True,False,True,2,N-acetylneuraminate synthase | sialic acid synthase,,source_pending
+2.5.1.6,True,False,True,1,S-adenosylmethionine synthetase,,source_pending
+2.5.1.61,True,False,True,1,hydroxymethylbilane synthase,,source_pending
+2.5.1.65,True,False,True,1,cysteine synthase / O-phosphoserine sulfhydrylase / cystathionine beta-synthase,,source_pending
+2.5.1.66,True,False,True,1,N2-(2-carboxyethyl)arginine synthase,,source_pending
+2.5.1.7,True,False,True,1,UDP-N-acetylglucosamine 1-carboxyvinyltransferase,,source_pending
+2.5.1.70,True,False,True,0,,,source_pending
+2.5.1.71,True,False,True,0,,,source_pending
+2.5.1.72,True,False,True,1,quinolinate synthase,,source_pending
+2.5.1.78,True,False,True,1,"6,7-dimethyl-8-ribityllumazine synthase",,source_pending
+2.5.1.81,True,False,True,1,geranylfarnesyl diphosphate synthase,,source_pending
+2.5.1.9,True,False,True,1,riboflavin synthase,,source_pending
+2.5.1.90,True,False,True,1,octaprenyl-diphosphate synthase,,source_pending
+2.6.1.1,True,False,True,5,"aspartate aminotransferase | aspartate aminotransferase, chloroplastic | aspartate aminotransferase, cytoplasmic | aspartate aminotransferase, mitochondrial | bifunctional aspartate aminotransferase and glutamate/aspartate-prephenate aminotransferase",,source_pending
+2.6.1.11,True,False,True,2,acetylornithine aminotransferase | acetylornithine/N-succinyldiaminopimelate aminotransferase,,source_pending
+2.6.1.13,True,False,True,1,ornithine--oxo-acid transaminase,,source_pending
+2.6.1.16,True,False,True,1,glutamine---fructose-6-phosphate transaminase (isomerizing),,source_pending
+2.6.1.17,True,False,True,2,N-succinyldiaminopimelate aminotransferase | acetylornithine/N-succinyldiaminopimelate aminotransferase,,source_pending
+2.6.1.18,True,False,True,1,beta-alanine--pyruvate transaminase,,source_pending
+2.6.1.19,True,False,True,4,4-aminobutyrate aminotransferase | 4-aminobutyrate aminotransferase / (S)-3-amino-2-methylpropionate transaminase | 4-aminobutyrate aminotransferase / (S)-3-amino-2-methylpropionate transaminase / 5-aminovalerate transaminase | 5-aminovalerate/4-aminobutyrate aminotransferase,,source_pending
+2.6.1.2,True,False,True,3,alanine transaminase | alanine-synthesizing transaminase | glutamate--glyoxylate aminotransferase,,source_pending
+2.6.1.21,True,False,True,1,D-alanine transaminase,,source_pending
+2.6.1.23,True,False,True,0,,,source_pending
+2.6.1.27,True,False,True,2,aromatic amino acid aminotransferase I / 2-aminoadipate transaminase | tryptophan aminotransferase,,source_pending
+2.6.1.29,True,False,True,0,,,source_pending
+2.6.1.3,True,False,True,0,,,source_pending
+2.6.1.33,True,False,True,2,"dTDP-4-amino-4,6-dideoxy-D-glucose transaminase | dTDP-4-amino-4,6-dideoxy-D-glucose/dTDP-4-amino-2,4-dideoxy-beta-L-xylose transaminase",,source_pending
+2.6.1.39,True,False,True,3,2-aminoadipate transaminase | aromatic amino acid aminotransferase I / 2-aminoadipate transaminase | kynurenine/2-aminoadipate aminotransferase,,source_pending
+2.6.1.42,True,False,True,1,branched-chain amino acid aminotransferase,,source_pending
+2.6.1.44,True,False,True,3,alanine-glyoxylate transaminase / (R)-3-amino-2-methylpropionate-pyruvate transaminase | alanine-glyoxylate transaminase / serine-glyoxylate transaminase / serine-pyruvate transaminase | glutamate--glyoxylate aminotransferase,,source_pending
+2.6.1.48,True,False,True,2,4-aminobutyrate aminotransferase / (S)-3-amino-2-methylpropionate transaminase / 5-aminovalerate transaminase | 5-aminovalerate/4-aminobutyrate aminotransferase,,source_pending
+2.6.1.5,True,False,True,2,aromatic amino acid aminotransferase I / 2-aminoadipate transaminase | tyrosine aminotransferase,,source_pending
+2.6.1.52,True,False,True,2,phosphoserine aminotransferase | phosphoserine transaminase,,source_pending
+2.6.1.57,True,False,True,2,aromatic amino acid aminotransferase I / 2-aminoadipate transaminase | aromatic-amino-acid transaminase,,source_pending
+2.6.1.58,True,False,True,1,aromatic amino acid aminotransferase II,,source_pending
+2.6.1.59,True,False,True,1,"dTDP-4-amino-4,6-dideoxygalactose transaminase",,source_pending
+2.6.1.6,True,False,True,0,,,source_pending
+2.6.1.62,True,False,True,1,adenosylmethionine---8-amino-7-oxononanoate aminotransferase,,source_pending
+2.6.1.66,True,False,True,2,alanine-synthesizing transaminase | valine--pyruvate aminotransferase,,source_pending
+2.6.1.67,True,False,True,0,,,source_pending
+2.6.1.7,True,False,True,3,kynurenine aminotransferase | kynurenine---oxoglutarate transaminase / cysteine-S-conjugate beta-lyase / glutamine---phenylpyruvate transaminase | kynurenine/2-aminoadipate aminotransferase,,source_pending
+2.6.1.78,True,False,True,1,bifunctional aspartate aminotransferase and glutamate/aspartate-prephenate aminotransferase,,source_pending
+2.6.1.81,True,False,True,1,succinylornithine aminotransferase,,source_pending
+2.6.1.82,True,False,True,1,putrescine aminotransferase,,source_pending
+2.6.1.84,True,False,True,1,arginine:pyruvate transaminase,,source_pending
+2.6.1.85,True,False,True,4,para-aminobenzoate synthetase | para-aminobenzoate synthetase / 4-amino-4-deoxychorismate lyase | para-aminobenzoate synthetase component I | para-aminobenzoate synthetase component II,,source_pending
+2.6.1.87,True,False,True,1,UDP-4-amino-4-deoxy-L-arabinose-oxoglutarate aminotransferase,,source_pending
+2.6.1.9,True,False,True,1,histidinol-phosphate aminotransferase,,source_pending
+2.7.1.1,True,False,True,1,hexokinase,,source_pending
+2.7.1.100,True,False,True,1,5-methylthioribose kinase,,source_pending
+2.7.1.103,True,False,True,0,,,source_pending
+2.7.1.106,True,False,True,1,"glucose-1,6-bisphosphate synthase",,source_pending
+2.7.1.107,True,False,True,1,diacylglycerol kinase (ATP),,source_pending
+2.7.1.11,True,False,True,4,6-phosphofructokinase | 6-phosphofructokinase 1 | 6-phosphofructokinase 2 | ATP-dependent phosphofructokinase / diphosphate-dependent phosphofructokinase,,source_pending
+2.7.1.12,True,False,True,1,gluconokinase,,source_pending
+2.7.1.121,True,False,True,3,phosphoenolpyruvate---glycerone phosphotransferase subunit DhaK | phosphoenolpyruvate---glycerone phosphotransferase subunit DhaL | phosphoenolpyruvate---glycerone phosphotransferase subunit DhaM,,source_pending
+2.7.1.13,True,False,True,1,dehydrogluconokinase,,source_pending
+2.7.1.130,True,False,True,1,tetraacyldisaccharide 4'-kinase,,source_pending
+2.7.1.144,True,False,True,1,tagatose 6-phosphate kinase,,source_pending
+2.7.1.145,True,False,True,1,deoxynucleoside kinase,,source_pending
+2.7.1.146,True,False,True,1,ADP-dependent phosphofructokinase/glucokinase,,source_pending
+2.7.1.148,True,False,True,1,4-diphosphocytidyl-2-C-methyl-D-erythritol kinase,,source_pending
+2.7.1.15,True,False,True,1,ribokinase,,source_pending
+2.7.1.156,True,False,True,1,adenosylcobinamide kinase / adenosylcobinamide-phosphate guanylyltransferase,,source_pending
+2.7.1.16,True,False,True,2,L-ribulokinase | ribulokinase,,source_pending
+2.7.1.165,True,False,True,1,glycerate 2-kinase,,source_pending
+2.7.1.17,True,False,True,1,xylulokinase,,source_pending
+2.7.1.173,True,False,True,1,nicotinamide/nicotinate riboside kinase,,source_pending
+2.7.1.178,True,False,True,1,2-dehydro-3-deoxygluconokinase / 2-dehydro-3-deoxygalactonokinase,,source_pending
+2.7.1.18,True,False,True,0,,,source_pending
+2.7.1.19,True,False,True,1,phosphoribulokinase,,source_pending
+2.7.1.2,True,False,True,1,glucokinase,,source_pending
+2.7.1.20,True,False,True,1,adenosine kinase,,source_pending
+2.7.1.21,True,False,True,1,thymidine kinase,,source_pending
+2.7.1.213,True,False,True,2,cytidine kinase | nucleoside kinase,,source_pending
+2.7.1.22,True,False,True,2,"HTH-type transcriptional regulator, transcriptional repressor of NAD biosynthesis genes | nicotinamide/nicotinate riboside kinase",,source_pending
+2.7.1.23,True,False,True,1,NAD+ kinase,,source_pending
+2.7.1.24,True,False,True,2,dephospho-CoA kinase | phosphopantetheine adenylyltransferase / dephospho-CoA kinase,,source_pending
+2.7.1.25,True,False,True,3,3'-phosphoadenosine 5'-phosphosulfate synthase | adenylylsulfate kinase | bifunctional enzyme CysN/CysC,,source_pending
+2.7.1.26,True,False,True,3,riboflavin kinase | riboflavin kinase / FMN adenylyltransferase | riboflavin kinase / FMN hydrolase,,source_pending
+2.7.1.27,True,False,True,0,,,source_pending
+2.7.1.28,True,False,True,1,triose/dihydroxyacetone kinase / FAD-AMP lyase (cyclizing),,source_pending
+2.7.1.29,True,False,True,1,triose/dihydroxyacetone kinase / FAD-AMP lyase (cyclizing),,source_pending
+2.7.1.3,True,False,True,1,ketohexokinase,,source_pending
+2.7.1.30,True,False,True,1,glycerol kinase,,source_pending
+2.7.1.31,True,False,True,1,D-glycerate 3-kinase,,source_pending
+2.7.1.32,True,False,True,2,choline kinase | choline/ethanolamine kinase,,source_pending
+2.7.1.33,True,False,True,4,biotin---[acetyl-CoA-carboxylase] ligase / type III pantothenate kinase | type I pantothenate kinase | type II pantothenate kinase | type III pantothenate kinase,,source_pending
+2.7.1.34,True,False,True,0,,,source_pending
+2.7.1.35,True,False,True,1,pyridoxine kinase,,source_pending
+2.7.1.36,True,False,True,1,mevalonate kinase,,source_pending
+2.7.1.39,True,False,True,3,homoserine kinase | homoserine kinase type II | phosphoserine / homoserine phosphotransferase,,source_pending
+2.7.1.4,True,False,True,1,fructokinase,,source_pending
+2.7.1.40,True,False,True,2,pyruvate kinase | pyruvate kinase isozymes R/L,,source_pending
+2.7.1.44,True,False,True,1,galacturonokinase,,source_pending
+2.7.1.45,True,False,True,1,2-dehydro-3-deoxygluconokinase,,source_pending
+2.7.1.47,True,False,True,1,D-ribulokinase,,source_pending
+2.7.1.48,True,False,True,1,uridine kinase,,source_pending
+2.7.1.49,True,False,True,3,hydroxymethylpyrimidine kinase / phosphomethylpyrimidine kinase / thiamine-phosphate diphosphorylase | hydroxymethylpyrimidine/phosphomethylpyrimidine kinase | hydroxymethylpyrimidine/phosphomethylpyrimidine kinase / thiaminase,,source_pending
+2.7.1.5,True,False,True,1,rhamnulokinase,,source_pending
+2.7.1.50,True,False,True,2,hydroxyethylthiazole kinase | thiamine-phosphate diphosphorylase / hydroxyethylthiazole kinase,,source_pending
+2.7.1.51,True,False,True,1,L-fuculokinase,,source_pending
+2.7.1.52,True,False,True,3,arabinokinase / fucokinase / arabinose-1-phosphate guanylyltransferase / fucose-1-phosphate guanylyltransferase | fucokinase | fucokinase / fucose-1-phosphate guanylyltransferase,,source_pending
+2.7.1.53,True,False,True,1,L-xylulokinase,,source_pending
+2.7.1.55,True,False,True,1,allose kinase,,source_pending
+2.7.1.56,True,False,True,1,1-phosphofructokinase,,source_pending
+2.7.1.58,True,False,True,1,2-dehydro-3-deoxygalactonokinase,,source_pending
+2.7.1.59,True,False,True,2,N-acetylglucosamine kinase | N-acetylmuramate/N-acetylglucosamine kinase,,source_pending
+2.7.1.6,True,False,True,1,galactokinase,,source_pending
+2.7.1.60,True,False,True,3,N-acetylmannosamine-6-phosphate 2-epimerase / N-acetylmannosamine kinase | N-acylmannosamine kinase | bifunctional UDP-N-acetylglucosamine 2-epimerase / N-acetylmannosamine kinase,,source_pending
+2.7.1.68,True,False,True,2,1-phosphatidylinositol-4-phosphate 5-kinase | phosphatidylinositol-4-phosphate 5-kinase-like protein 1,,source_pending
+2.7.1.7,True,False,True,0,,,source_pending
+2.7.1.71,True,False,True,3,pentafunctional AROM polypeptide | shikimate kinase | shikimate kinase / 3-dehydroquinate synthase,,source_pending
+2.7.1.73,True,False,True,2,inosine kinase | nucleoside kinase,,source_pending
+2.7.1.74,True,False,True,2,deoxyadenosine/deoxycytidine kinase | deoxycitidine/deoxyadenosine/deoxyguanosine kinase,,source_pending
+2.7.10.1,True,False,True,0,,,source_pending
+2.7.10.2,True,False,True,0,,,source_pending
+2.7.11.1,True,False,True,3,bifunctional N6-L-threonylcarbamoyladenine synthase / protein kinase Bud32 | leucine-rich repeat receptor-like protein kinase PEPR | phytosulfokine receptor 1,,source_pending
+2.7.11.18,True,False,True,0,,,source_pending
+2.7.12.1,True,False,True,0,,,source_pending
+2.7.12.2,True,False,True,0,,,source_pending
+2.7.13.1,True,False,True,0,,,source_pending
+2.7.2.1,True,False,True,1,acetate kinase,,source_pending
+2.7.2.11,True,False,True,2,delta-1-pyrroline-5-carboxylate synthetase | glutamate 5-kinase,,source_pending
+2.7.2.13,True,False,False,0,,,source_pending
+2.7.2.14,True,False,True,0,,,source_pending
+2.7.2.15,True,False,True,1,propionate kinase,,source_pending
+2.7.2.2,True,False,True,1,carbamate kinase,,source_pending
+2.7.2.3,True,False,True,1,phosphoglycerate kinase,,source_pending
+2.7.2.4,True,False,True,4,aspartate kinase | bifunctional aspartokinase / homoserine dehydrogenase 1 | bifunctional aspartokinase / homoserine dehydrogenase 2 | bifunctional diaminopimelate decarboxylase / aspartate kinase,,source_pending
+2.7.2.7,True,False,True,1,butyrate kinase,,source_pending
+2.7.2.8,True,False,True,3,N-acetyl-gamma-glutamyl-phosphate reductase / acetylglutamate kinase | acetylglutamate kinase | bifunctional N-acetylglutamate synthase/kinase,,source_pending
+2.7.4.11,True,False,True,0,,,source_pending
+2.7.4.12,True,False,True,1,Straboviridae T-even-induced deoxynucleotide kinase,,source_pending
+2.7.4.13,True,False,True,0,,,source_pending
+2.7.4.14,True,False,True,2,"UMP-CMP kinase | UMP-CMP kinase 2, mitochondrial",,source_pending
+2.7.4.16,True,False,True,1,thiamine-monophosphate kinase,,source_pending
+2.7.4.2,True,False,True,1,phosphomevalonate kinase,,source_pending
+2.7.4.22,True,False,True,1,uridylate kinase,,source_pending
+2.7.4.23,True,False,True,1,"ribose 1,5-bisphosphokinase",,source_pending
+2.7.4.25,True,False,True,2,CMP/dCMP kinase | pantoate ligase / CMP/dCMP kinase,,source_pending
+2.7.4.3,True,False,True,2,adenylate kinase | adenylate/nucleoside-diphosphate kinase,,source_pending
+2.7.4.4,True,False,True,0,,,source_pending
+2.7.4.6,True,False,True,2,adenylate/nucleoside-diphosphate kinase | nucleoside-diphosphate kinase,,source_pending
+2.7.4.7,True,False,True,3,hydroxymethylpyrimidine kinase / phosphomethylpyrimidine kinase / thiamine-phosphate diphosphorylase | hydroxymethylpyrimidine/phosphomethylpyrimidine kinase | hydroxymethylpyrimidine/phosphomethylpyrimidine kinase / thiaminase,,source_pending
+2.7.4.8,True,False,True,1,guanylate kinase,,source_pending
+2.7.4.9,True,False,True,1,dTMP kinase,,source_pending
+2.7.6.1,True,False,True,1,ribose-phosphate pyrophosphokinase,,source_pending
+2.7.6.2,True,False,True,1,thiamine pyrophosphokinase,,source_pending
+2.7.6.3,True,False,True,4,2-amino-4-hydroxy-6-hydroxymethyldihydropteridine diphosphokinase | 2-amino-4-hydroxy-6-hydroxymethyldihydropteridine diphosphokinase / dihydropteroate synthase | dihydroneopterin aldolase / 2-amino-4-hydroxy-6-hydroxymethyldihydropteridine diphosphokinase | dihydroneopterin aldolase / 2-amino-4-hydroxy-6-hydroxymethyldihydropteridine diphosphokinase / dihydropteroate synthase,,source_pending
+2.7.6.5,True,False,True,2,"GTP diphosphokinase / guanosine-3',5'-bis(diphosphate) 3'-diphosphatase | GTP pyrophosphokinase",,source_pending
+2.7.7.1,True,False,True,4,"HTH-type transcriptional regulator, transcriptional repressor of NAD biosynthesis genes | bifunctional NMN adenylyltransferase/nudix hydrolase | nicotinamide mononucleotide adenylyltransferase | nicotinamide-nucleotide adenylyltransferase",,source_pending
+2.7.7.10,True,False,True,0,,,source_pending
+2.7.7.12,True,False,True,1,UDPglucose--hexose-1-phosphate uridylyltransferase,,source_pending
+2.7.7.13,True,False,True,3,mannose-1-phosphate guanylyltransferase | mannose-1-phosphate guanylyltransferase / mannose-6-phosphate isomerase | mannose-1-phosphate guanylyltransferase / phosphomannomutase,,source_pending
+2.7.7.14,True,False,True,1,ethanolamine-phosphate cytidylyltransferase,,source_pending
+2.7.7.18,True,False,True,2,nicotinamide mononucleotide adenylyltransferase | nicotinate-nucleotide adenylyltransferase,,source_pending
+2.7.7.2,True,False,True,2,FAD synthetase | riboflavin kinase / FMN adenylyltransferase,,source_pending
+2.7.7.22,True,False,True,0,,,source_pending
+2.7.7.23,True,False,True,4,UDP-N-acetylglucosamine diphosphorylase / glucose-1-phosphate thymidylyltransferase / UDP-N-acetylgalactosamine diphosphorylase / glucosamine-1-phosphate N-acetyltransferase / galactosamine-1-phosphate N-acetyltransferase | UDP-N-acetylglucosamine pyrophosphorylase | UDP-N-acetylglucosamine/UDP-N-acetylgalactosamine diphosphorylase | bifunctional UDP-N-acetylglucosamine pyrophosphorylase / glucosamine-1-phosphate N-acetyltransferase,,source_pending
+2.7.7.24,True,False,True,2,UDP-N-acetylglucosamine diphosphorylase / glucose-1-phosphate thymidylyltransferase / UDP-N-acetylgalactosamine diphosphorylase / glucosamine-1-phosphate N-acetyltransferase / galactosamine-1-phosphate N-acetyltransferase | glucose-1-phosphate thymidylyltransferase,,source_pending
+2.7.7.27,True,False,True,1,glucose-1-phosphate adenylyltransferase,,source_pending
+2.7.7.3,True,False,True,2,pantetheine-phosphate adenylyltransferase | phosphopantetheine adenylyltransferase / dephospho-CoA kinase,,source_pending
+2.7.7.36,True,False,True,0,,,source_pending
+2.7.7.38,True,False,True,1,3-deoxy-manno-octulosonate cytidylyltransferase (CMP-KDO synthetase),,source_pending
+2.7.7.39,True,False,True,1,glycerol-3-phosphate cytidylyltransferase,,source_pending
+2.7.7.4,True,False,True,5,3'-phosphoadenosine 5'-phosphosulfate synthase | bifunctional enzyme CysN/CysC | sulfate adenylyltransferase | sulfate adenylyltransferase subunit 1 | sulfate adenylyltransferase subunit 2,,source_pending
+2.7.7.41,True,False,True,1,phosphatidate cytidylyltransferase,,source_pending
+2.7.7.43,True,False,True,2,N-acylneuraminate cytidylyltransferase | N-acylneuraminate/3-deoxy-D-glycero-D-galacto-nononate cytidylyltransferase,,source_pending
+2.7.7.57,True,False,True,0,,,source_pending
+2.7.7.58,True,False,False,0,,,source_pending
+2.7.7.6,True,False,True,0,,,source_pending
+2.7.7.60,True,False,True,2,"2-C-methyl-D-erythritol 4-phosphate cytidylyltransferase | 2-C-methyl-D-erythritol 4-phosphate cytidylyltransferase / 2-C-methyl-D-erythritol 2,4-cyclodiphosphate synthase",,source_pending
+2.7.7.62,True,False,True,2,adenosylcobinamide kinase / adenosylcobinamide-phosphate guanylyltransferase | adenosylcobinamide-phosphate guanylyltransferase,,source_pending
+2.7.7.63,True,False,False,0,,,source_pending
+2.7.7.64,True,False,True,1,UDP-sugar pyrophosphorylase,,source_pending
+2.7.7.7,True,False,True,1,Straboviridae DNA polymerase,,source_pending
+2.7.7.70,True,False,True,2,D-beta-D-heptose 7-phosphate kinase / D-beta-D-heptose 1-phosphate adenosyltransferase | D-glycero-beta-D-manno-heptose 1-phosphate adenylyltransferase,,source_pending
+2.7.7.75,True,False,True,2,gephyrin | molybdopterin adenylyltransferase,,source_pending
+2.7.7.9,True,False,True,2,UTP---glucose-1-phosphate uridylyltransferase | UTP--glucose-1-phosphate uridylyltransferase,,source_pending
+2.7.8.1,True,False,True,2,choline/ethanolamine phosphotransferase | ethanolaminephosphotransferase,,source_pending
+2.7.8.13,True,False,True,1,phospho-N-acetylmuramoyl-pentapeptide-transferase,,source_pending
+2.7.8.25,True,False,False,0,,,source_pending
+2.7.8.26,True,False,True,1,adenosylcobinamide-GDP ribazoletransferase,,source_pending
+2.7.8.33,True,False,True,1,UDP-GlcNAc:undecaprenyl-phosphate/decaprenyl-phosphate GlcNAc-1-phosphate transferase,,source_pending
+2.7.8.5,True,False,True,1,CDP-diacylglycerol---glycerol-3-phosphate 3-phosphatidyltransferase,,source_pending
+2.7.8.7,True,False,True,2,enterobactin synthetase component D / holo-[acyl-carrier protein] synthase | holo-[acyl-carrier protein] synthase,,source_pending
+2.7.9.1,True,False,True,1,"pyruvate, orthophosphate dikinase",,source_pending
+2.7.9.2,True,False,True,1,"pyruvate, water dikinase",,source_pending
+2.7.9.3,True,False,True,1,"selenide, water dikinase",,source_pending
+2.8.1.1,True,False,True,2,thiosulfate sulfurtransferase | thiosulfate/3-mercaptopyruvate sulfurtransferase,,source_pending
+2.8.1.2,True,False,True,1,thiosulfate/3-mercaptopyruvate sulfurtransferase,,source_pending
+2.8.1.3,True,False,True,0,,,source_pending
+2.8.3.16,True,False,True,1,formyl-CoA transferase,,source_pending
+2.8.3.21,True,False,True,1,L-carnitine CoA-transferase,,source_pending
+2.8.3.5,True,False,True,3,3-oxoacid CoA-transferase | 3-oxoacid CoA-transferase subunit A | 3-oxoacid CoA-transferase subunit B,,source_pending
+2.8.3.6,True,False,True,2,"3-oxoadipate CoA-transferase, alpha subunit | 3-oxoadipate CoA-transferase, beta subunit",,source_pending
+2.8.3.8,True,False,True,3,acetate CoA-transferase | acetate CoA/acetoacetate CoA-transferase alpha subunit | acetate CoA/acetoacetate CoA-transferase beta subunit,,source_pending
+2.8.3.9,True,False,True,2,acetate CoA/acetoacetate CoA-transferase alpha subunit | acetate CoA/acetoacetate CoA-transferase beta subunit,,source_pending
+2.9.1.1,True,False,True,1,L-seryl-tRNA(Ser) seleniumtransferase,,source_pending
+3.1.1.24,True,False,True,2,3-oxoadipate enol-lactonase | 3-oxoadipate enol-lactonase / 4-carboxymuconolactone decarboxylase,,source_pending
+3.1.1.31,True,False,True,2,6-phosphogluconolactonase | hexose-6-phosphate dehydrogenase,,source_pending
+3.1.1.85,True,False,True,1,pimeloyl-[acyl-carrier protein] methyl ester esterase,,source_pending
+3.1.2.12,True,False,True,1,S-formylglutathione hydrolase,,source_pending
+3.1.2.14,True,False,True,2,fatty acyl-ACP thioesterase A | fatty acyl-ACP thioesterase B,,source_pending
+3.1.2.17,True,False,True,0,,,source_pending
+3.1.2.18,True,False,True,0,,,source_pending
+3.1.2.19,True,False,True,0,,,source_pending
+3.1.2.2,True,False,True,7,acyl-CoA thioesterase I | acyl-coenzyme A thioesterase 1/2/4 | acyl-coenzyme A thioesterase 7 | acyl-coenzyme A thioesterase MBLAC2 | acyl-coenzyme A thioesterase THEM4 | acyl-coenzyme A thioesterase THEM5 | bile acid-CoA:amino acid N-acyltransferase,,source_pending
+3.1.2.20,True,False,True,0,,,source_pending
+3.1.2.21,True,False,True,2,fatty acyl-ACP thioesterase B | medium-chain acyl-[acyl-carrier-protein] hydrolase,,source_pending
+3.1.2.22,True,False,True,1,palmitoyl-protein thioesterase,,source_pending
+3.1.2.6,True,False,True,1,hydroxyacylglutathione hydrolase,,source_pending
+3.1.3.1,True,False,True,2,alkaline phosphatase | alkaline phosphatase D,,source_pending
+3.1.3.10,True,False,True,1,glucose-1-phosphatase,,source_pending
+3.1.3.102,True,False,True,2,FMN hydrolase / 5-amino-6-(5-phospho-D-ribitylamino)uracil phosphatase | riboflavin kinase / FMN hydrolase,,source_pending
+3.1.3.104,True,False,True,2,5-amino-6-(5-phospho-D-ribitylamino)uracil phosphatase | FMN hydrolase / 5-amino-6-(5-phospho-D-ribitylamino)uracil phosphatase,,source_pending
+3.1.3.11,True,False,True,6,"fructose 1,6-bisphosphate aldolase/phosphatase | fructose-1,6-bisphosphatase I | fructose-1,6-bisphosphatase I / sedoheptulose-1,7-bisphosphatase | fructose-1,6-bisphosphatase II | fructose-1,6-bisphosphatase II / sedoheptulose-1,7-bisphosphatase | fructose-1,6-bisphosphatase III",,source_pending
+3.1.3.12,True,False,True,2,trehalose 6-phosphate phosphatase | trehalose 6-phosphate synthase/phosphatase,,source_pending
+3.1.3.13,True,False,False,0,,,source_pending
+3.1.3.15,True,False,True,4,histidinol-phosphatase | histidinol-phosphatase (PHP family) | imidazoleglycerol-phosphate dehydratase / histidinol-phosphatase | inositol-phosphate phosphatase / L-galactose 1-phosphate phosphatase / histidinol-phosphatase,,source_pending
+3.1.3.18,True,False,True,1,phosphoglycolate phosphatase,,source_pending
+3.1.3.19,True,False,True,0,,,source_pending
+3.1.3.2,True,False,True,10,4-phytase / acid phosphatase | acid phosphatase | acid phosphatase (class A) | acid phosphatase (class B) | low molecular weight phosphotyrosine protein phosphatase | lysophosphatidic acid phosphatase type 6 | lysosomal acid phosphatase | prostatic acid phosphatase | repressible acid phosphatase | tartrate-resistant acid phosphatase type 5,,source_pending
+3.1.3.21,True,False,True,2,(DL)-glycerol-3-phosphatase | glycerol-1-phosphatase,,source_pending
+3.1.3.24,True,False,True,1,sucrose-6-phosphatase,,source_pending
+3.1.3.25,True,False,True,3,inositol-phosphate phosphatase / L-galactose 1-phosphate phosphatase | inositol-phosphate phosphatase / L-galactose 1-phosphate phosphatase / histidinol-phosphatase | myo-inositol-1(or 4)-monophosphatase,,source_pending
+3.1.3.27,True,False,True,4,phosphatidylglycerophosphatase A | phosphatidylglycerophosphatase B | phosphatidylglycerophosphatase C | phosphatidylglycerophosphatase GEP4,,source_pending
+3.1.3.28,True,False,True,0,,,source_pending
+3.1.3.3,True,False,True,2,phosphoserine / homoserine phosphotransferase | phosphoserine phosphatase,,source_pending
+3.1.3.35,True,False,True,0,,,source_pending
+3.1.3.37,True,False,True,3,"fructose-1,6-bisphosphatase I / sedoheptulose-1,7-bisphosphatase | fructose-1,6-bisphosphatase II / sedoheptulose-1,7-bisphosphatase | sedoheptulose-bisphosphatase",,source_pending
+3.1.3.4,True,False,True,4,diacylglycerol diphosphate phosphatase / phosphatidate phosphatase | phosphatidate phosphatase | phosphatidate phosphatase LPIN | phosphatidylglycerophosphatase B,,source_pending
+3.1.3.41,True,False,True,1,4-nitrophenyl phosphatase,,source_pending
+3.1.3.46,True,False,True,5,"6-phosphofructo-2-kinase / fructose-2,6-biphosphatase 1 | 6-phosphofructo-2-kinase / fructose-2,6-biphosphatase 2 | 6-phosphofructo-2-kinase / fructose-2,6-biphosphatase 3 | 6-phosphofructo-2-kinase / fructose-2,6-biphosphatase 4 | fructose-2,6-bisphosphatase",,source_pending
+3.1.3.5,True,False,True,5,"2',3'-cyclic-nucleotide 2'-phosphodiesterase / 3'-nucleotidase / 5'-nucleotidase | 5'-nucleotidase | 5'-nucleotidase / UDP-sugar diphosphatase | 5'/3'-nucleotidase | prostatic acid phosphatase",,source_pending
+3.1.3.53,True,False,True,0,,,source_pending
+3.1.3.58,True,False,True,0,,,source_pending
+3.1.3.6,True,False,True,3,"2',3'-cyclic-nucleotide 2'-phosphodiesterase / 3'-nucleotidase | 2',3'-cyclic-nucleotide 2'-phosphodiesterase / 3'-nucleotidase / 5'-nucleotidase | 5'/3'-nucleotidase",,source_pending
+3.1.3.68,True,False,True,1,mannitol-1-/sugar-/sorbitol-6-/2-deoxyglucose-6-phosphatase,,source_pending
+3.1.3.7,True,False,True,4,"3'(2'), 5'-bisphosphate nucleotidase | 3'(2'), 5'-bisphosphate nucleotidase / inositol polyphosphate 1-phosphatase | Golgi-resident PAP phosphatase | bifunctional oligoribonuclease and PAP phosphatase NrnA",,source_pending
+3.1.3.73,True,False,True,2,alpha-ribazole phosphatase | ribonuclease H / adenosylcobalamin/alpha-ribazole phosphatase,,source_pending
+3.1.3.74,True,False,True,2,pyridoxal phosphatase | pyridoxal phosphate phosphatase PHOSPHO2,,source_pending
+3.1.3.75,True,False,True,1,phosphoethanolamine/phosphocholine phosphatase,,source_pending
+3.1.3.77,True,False,True,2,enolase-phosphatase E1 | methylthioribulose 1-phosphate dehydratase / enolase-phosphatase E1,,source_pending
+3.1.3.81,True,False,False,0,,,source_pending
+3.1.3.87,True,False,True,1,2-hydroxy-3-keto-5-methylthiopentenyl-1-phosphate phosphatase,,source_pending
+3.1.3.89,True,False,True,2,5'-deoxynucleotidase | 5'-nucleotidase,,source_pending
+3.1.3.9,True,False,True,1,glucose-6-phosphatase,,source_pending
+3.1.3.91,True,False,True,1,7-methylguanosine nucleotidase,,source_pending
+3.1.3.97,True,False,True,1,"3',5'-nucleoside bisphosphate phosphatase",,source_pending
+3.1.3.99,True,False,True,1,IMP and pyridine-specific 5'-nucleotidase,,source_pending
+3.1.4.11,True,False,True,7,"phosphatidylinositol phospholipase C, beta | phosphatidylinositol phospholipase C, delta | phosphatidylinositol phospholipase C, epsilon | phosphatidylinositol phospholipase C, eta | phosphatidylinositol phospholipase C, gamma-1 | phosphatidylinositol phospholipase C, gamma-2 | phosphatidylinositol phospholipase C, zeta",,source_pending
+3.1.4.16,True,False,True,4,"2',3'-cyclic-nucleotide 2'-phosphodiesterase | 2',3'-cyclic-nucleotide 2'-phosphodiesterase / 3'-nucleotidase | 2',3'-cyclic-nucleotide 2'-phosphodiesterase / 3'-nucleotidase / 5'-nucleotidase | 2',3'-cyclic-nucleotide 2'-phosphodiesterase / phosphoenolpyruvate phosphatase",,source_pending
+3.1.4.17,True,False,True,7,"3',5'-cyclic-nucleotide phosphodiesterase | cAMP and cAMP-inhibited cGMP 3',5'-cyclic phosphodiesterase 10 | cGMP-dependent 3',5'-cyclic phosphodiesterase | cGMP-inhibited 3',5'-cyclic phosphodiesterase A | cGMP-inhibited 3',5'-cyclic phosphodiesterase B | calcium/calmodulin-dependent 3',5'-cyclic nucleotide phosphodiesterase | dual 3',5'-cyclic-AMP and -GMP phosphodiesterase 11",,source_pending
+3.1.4.2,True,False,True,1,glycerophosphocholine phosphodiesterase GPCPD1,,source_pending
+3.1.4.35,True,False,True,8,"cAMP and cAMP-inhibited cGMP 3',5'-cyclic phosphodiesterase 10 | cGMP-specific 3',5'-cyclic phosphodiesterase | cGMP-specific 3',5'-cyclic phosphodiesterase, invertebrate | cone cGMP-specific 3',5'-cyclic phosphodiesterase subunit alpha' | dual 3',5'-cyclic-AMP and -GMP phosphodiesterase 11 | high affinity cGMP-specific 3',5'-cyclic phosphodiesterase 9 | rod cGMP-specific 3',5'-cyclic phosphodiesterase subunit alpha | rod cGMP-specific 3',5'-cyclic phosphodiesterase subunit beta",,source_pending
+3.1.4.44,True,False,True,0,,,source_pending
+3.1.4.46,True,False,True,2,glycerophosphodiester phosphodiesterase | glycerophosphoryl diester phosphodiesterase,,source_pending
+3.1.4.53,True,False,True,5,"3',5'-cyclic-AMP phosphodiesterase | cAMP-specific phosphodiesterase | cAMP-specific phosphodiesterase 4 | high affinity cAMP-specific 3',5'-cyclic phosphodiesterase 7 | high affinity cAMP-specific and IBMX-insensitive 3',5'-cyclic phosphodiesterase 8",,source_pending
+3.1.5.1,True,False,True,1,dGTPase,,source_pending
+3.1.6.6,True,False,True,0,,,source_pending
+3.1.7.2,True,False,True,2,"GTP diphosphokinase / guanosine-3',5'-bis(diphosphate) 3'-diphosphatase | guanosine-3',5'-bis(diphosphate) 3'-pyrophosphohydrolase",,source_pending
+3.13.1.3,True,False,True,0,,,source_pending
+3.2.1.10,True,False,True,2,"oligo-1,6-glucosidase | sucrase-isomaltase",,source_pending
+3.2.1.108,True,False,True,1,lactase-phlorizin hydrolase,,source_pending
+3.2.1.122,True,False,True,1,maltose-6'-phosphate glucosidase,,source_pending
+3.2.1.18,True,False,True,3,sialidase | sialidase-1 | sialidase-2/3/4,,source_pending
+3.2.1.183,True,False,True,2,UDP-N-acetylglucosamine 2-epimerase (hydrolysing) | bifunctional UDP-N-acetylglucosamine 2-epimerase / N-acetylmannosamine kinase,,source_pending
+3.2.1.20,True,False,True,4,alpha-glucosidase | lysosomal alpha-glucosidase | maltase-glucoamylase | neutral alpha-glucosidase C,,source_pending
+3.2.1.21,True,False,True,1,beta-glucosidase,,source_pending
+3.2.1.22,True,False,True,1,alpha-galactosidase,,source_pending
+3.2.1.23,True,False,True,2,beta-galactosidase | evolved beta-galactosidase subunit alpha,,source_pending
+3.2.1.26,True,False,True,1,beta-fructofuranosidase,,source_pending
+3.2.1.28,True,False,True,1,"alpha,alpha-trehalase",,source_pending
+3.2.1.48,True,False,True,1,sucrase-isomaltase,,source_pending
+3.2.1.74,True,False,True,0,,,source_pending
+3.2.1.85,True,False,True,1,6-phospho-beta-galactosidase,,source_pending
+3.2.1.86,True,False,True,1,6-phospho-beta-glucosidase,,source_pending
+3.2.1.93,True,False,True,1,trehalose-6-phosphate hydrolase,,source_pending
+3.2.2.1,True,False,True,1,purine nucleosidase,,source_pending
+3.2.2.16,True,False,True,1,5'-methylthioadenosine nucleosidase,,source_pending
+3.2.2.2,True,False,True,1,inosine/uridine nucleosidase,,source_pending
+3.2.2.3,True,False,True,2,inosine/uridine nucleosidase | uridine nucleosidase,,source_pending
+3.2.2.5,True,False,True,3,ADP-ribosyltransferase 2 / NAD+ glycohydrolase | NAD(P)(+) glycohydrolase toxin Tse6 | NAD+ glycohydrolase,,source_pending
+3.2.2.6,True,False,True,3,ADP-ribosyl cyclase 1 | ADP-ribosyl cyclase 2 | NAD(+) hydrolase SARM1,,source_pending
+3.2.2.7,True,False,True,0,,,source_pending
+3.2.2.8,True,False,True,1,ribosylpyrimidine nucleosidase,,source_pending
+3.2.2.9,True,False,True,2,adenosylhomocysteine nucleosidase | adenosylhomocysteine/aminodeoxyfutalosine nucleosidase,,source_pending
+3.3.1.1,True,False,False,0,,,source_pending
+3.3.2.1,True,False,True,1,bifunctional isochorismate lyase / aryl carrier protein,,source_pending
+3.4.11.1,True,False,True,2,cytosol aminopeptidase | leucyl aminopeptidase,,source_pending
+3.4.11.2,True,False,True,1,aminopeptidase N,,source_pending
+3.4.11.23,True,False,True,1,PepB aminopeptidase,,source_pending
+3.4.13.18,True,False,True,1,cytosolic nonspecific dipeptidase,,source_pending
+3.4.13.20,True,False,True,1,beta-Ala-His dipeptidase,,source_pending
+3.4.13.5,True,False,True,0,,,source_pending
+3.4.19.13,True,False,True,2,gamma-glutamyltranspeptidase / glutathione hydrolase | gamma-glutamyltranspeptidase / glutathione hydrolase / leukotriene-C4 hydrolase,,source_pending
+3.5.1.1,True,False,True,2,L-asparaginase | L-asparaginase / beta-aspartyl-peptidase,,source_pending
+3.5.1.10,True,False,True,1,formyltetrahydrofolate deformylase,,source_pending
+3.5.1.106,True,False,True,1,N-formylmaleamate deformylase,,source_pending
+3.5.1.107,True,False,True,1,maleamate amidohydrolase,,source_pending
+3.5.1.108,True,False,True,2,UDP-3-O-[3-hydroxymyristoyl] N-acetylglucosamine deacetylase | UDP-3-O-[3-hydroxymyristoyl] N-acetylglucosamine deacetylase / 3-hydroxyacyl-[acyl-carrier-protein] dehydratase,,source_pending
+3.5.1.110,True,False,True,1,ureidoacrylate peracid hydrolase,,source_pending
+3.5.1.111,True,False,True,1,2-oxoglutaramate amidase,,source_pending
+3.5.1.116,True,False,True,1,ureidoglycolate amidohydrolase,,source_pending
+3.5.1.12,True,False,True,1,biotinidase,,source_pending
+3.5.1.14,True,False,True,1,aminoacylase,,source_pending
+3.5.1.15,True,False,True,1,aspartoacylase,,source_pending
+3.5.1.16,True,False,True,1,acetylornithine deacetylase,,source_pending
+3.5.1.18,True,False,True,1,succinyl-diaminopimelate desuccinylase,,source_pending
+3.5.1.19,True,False,True,2,nicotinamidase | nicotinamidase/pyrazinamidase,,source_pending
+3.5.1.2,True,False,True,2,glutaminase | phosphoribosylformylglycinamidine synthase subunit PurQ / glutaminase,,source_pending
+3.5.1.20,True,False,True,0,,,source_pending
+3.5.1.21,True,False,True,0,,,source_pending
+3.5.1.24,True,False,True,1,choloylglycine hydrolase,,source_pending
+3.5.1.25,True,False,True,1,N-acetylglucosamine-6-phosphate deacetylase,,source_pending
+3.5.1.29,True,False,True,1,2-(acetamidomethylene)succinate hydrolase,,source_pending
+3.5.1.3,True,False,True,1,omega-amidase,,source_pending
+3.5.1.30,True,False,True,1,5-aminopentanamidase,,source_pending
+3.5.1.35,True,False,True,0,,,source_pending
+3.5.1.38,True,False,True,1,glutamin-(asparagin-)ase,,source_pending
+3.5.1.4,True,False,True,1,amidase,,source_pending
+3.5.1.42,True,False,True,1,nicotinamide-nucleotide amidase,,source_pending
+3.5.1.43,True,False,True,0,,,source_pending
+3.5.1.44,True,False,True,0,,,source_pending
+3.5.1.47,True,False,True,1,N-acetyldiaminopimelate deacetylase,,source_pending
+3.5.1.5,True,False,True,5,urease | urease subunit alpha | urease subunit beta | urease subunit gamma | urease subunit gamma/beta,,source_pending
+3.5.1.53,True,False,True,1,N-carbamoylputrescine amidase,,source_pending
+3.5.1.54,True,False,True,2,allophanate hydrolase | urea carboxylase / allophanate hydrolase,,source_pending
+3.5.1.6,True,False,True,2,beta-ureidopropionase | beta-ureidopropionase / N-carbamoyl-L-amino-acid hydrolase,,source_pending
+3.5.1.74,True,False,True,0,,,source_pending
+3.5.1.78,True,False,True,1,glutathionylspermidine amidase/synthetase,,source_pending
+3.5.1.8,True,False,True,0,,,source_pending
+3.5.1.84,True,False,True,1,biuret amidohydrolase,,source_pending
+3.5.1.86,True,False,True,1,mandelamide amidase,,source_pending
+3.5.1.9,True,False,True,2,arylformamidase | kynurenine formamidase,,source_pending
+3.5.1.90,True,False,True,1,adenosylcobinamide hydrolase,,source_pending
+3.5.1.94,True,False,True,1,gamma-glutamyl-gamma-aminobutyrate hydrolase,,source_pending
+3.5.1.96,True,False,True,1,succinylglutamate desuccinylase,,source_pending
+3.5.2.17,True,False,True,3,5-hydroxyisourate hydrolase | 5-hydroxyisourate hydrolase / 2-oxo-4-hydroxy-4-carboxy-5-ureidoimidazoline decarboxylase | hydroxyisourate hydrolase,,source_pending
+3.5.2.2,True,False,True,1,dihydropyrimidinase,,source_pending
+3.5.2.3,True,False,True,2,carbamoyl-phosphate synthase / aspartate carbamoyltransferase / dihydroorotase | dihydroorotase,,source_pending
+3.5.2.6,True,False,True,8,beta-lactamase class A | beta-lactamase class A BlaZ | beta-lactamase class A CTX-M | beta-lactamase class A SHV | beta-lactamase class A TEM | beta-lactamase class C | beta-lactamase class D | metallo-beta-lactamase class B,,source_pending
+3.5.2.7,True,False,True,1,imidazolonepropionase,,source_pending
+3.5.2.9,True,False,True,4,5-oxoprolinase (ATP-hydrolysing) | 5-oxoprolinase (ATP-hydrolysing) subunit A | 5-oxoprolinase (ATP-hydrolysing) subunit B | 5-oxoprolinase (ATP-hydrolysing) subunit C,,source_pending
+3.5.3.1,True,False,True,1,arginase,,source_pending
+3.5.3.11,True,False,True,1,agmatinase,,source_pending
+3.5.3.12,True,False,True,1,agmatine deiminase,,source_pending
+3.5.3.19,True,False,False,0,,,source_pending
+3.5.3.23,True,False,True,1,succinylarginine dihydrolase,,source_pending
+3.5.3.26,True,False,True,1,(S)-ureidoglycine aminohydrolase,,source_pending
+3.5.3.3,True,False,True,1,creatinase,,source_pending
+3.5.3.6,True,False,True,1,arginine deiminase,,source_pending
+3.5.3.7,True,False,True,3,guanidinobutyrase | guanidinobutyrase / D-arginase | taurocyamine/4-guanidinobutanoate/3-guanidinopropanoate hydrolase,,source_pending
+3.5.3.8,True,False,True,1,formiminoglutamase,,source_pending
+3.5.3.9,True,False,True,1,allantoate deiminase,,source_pending
+3.5.4.1,True,False,True,1,cytosine/creatinine deaminase,,source_pending
+3.5.4.10,True,False,True,2,IMP cyclohydrolase | phosphoribosylaminoimidazolecarboxamide formyltransferase / IMP cyclohydrolase,,source_pending
+3.5.4.12,True,False,True,1,dCMP deaminase,,source_pending
+3.5.4.13,True,False,True,1,dCTP deaminase,,source_pending
+3.5.4.14,True,False,False,0,,,source_pending
+3.5.4.15,True,False,True,0,,,source_pending
+3.5.4.16,True,False,True,3,GTP cyclohydrolase I | GTP cyclohydrolase IA | GTP cyclohydrolase IB,,source_pending
+3.5.4.17,True,False,True,0,,,source_pending
+3.5.4.18,True,False,True,0,,,source_pending
+3.5.4.19,True,False,True,3,phosphoribosyl-AMP cyclohydrolase | phosphoribosyl-AMP cyclohydrolase / phosphoribosyl-ATP pyrophosphohydrolase | phosphoribosyl-ATP pyrophosphohydrolase / phosphoribosyl-AMP cyclohydrolase / histidinol dehydrogenase,,source_pending
+3.5.4.2,True,False,True,1,adenine deaminase,,source_pending
+3.5.4.21,True,False,True,1,cytosine/creatinine deaminase,,source_pending
+3.5.4.22,True,False,True,1,1-pyrroline-4-hydroxy-2-carboxylate deaminase,,source_pending
+3.5.4.25,True,False,True,2,"3,4-dihydroxy 2-butanone 4-phosphate synthase / GTP cyclohydrolase II | GTP cyclohydrolase II",,source_pending
+3.5.4.26,True,False,True,2,diaminohydroxyphosphoribosylaminopyrimidine deaminase | diaminohydroxyphosphoribosylaminopyrimidine deaminase / 5-amino-6-(5-phosphoribosylamino)uracil reductase,,source_pending
+3.5.4.3,True,False,True,1,guanine deaminase,,source_pending
+3.5.4.30,True,False,True,1,dCTP deaminase (dUMP-forming),,source_pending
+3.5.4.4,True,False,True,3,adenosine deaminase | adenosine deaminase CECR1 | purine-nucleoside/S-methyl-5'-thioadenosine phosphorylase / adenosine deaminase,,source_pending
+3.5.4.5,True,False,True,1,cytidine deaminase,,source_pending
+3.5.4.6,True,False,True,1,AMP deaminase,,source_pending
+3.5.4.9,True,False,True,4,"methenyltetrahydrofolate cyclohydrolase | methylenetetrahydrofolate dehydrogenase (NADP+) / methenyltetrahydrofolate cyclohydrolase | methylenetetrahydrofolate dehydrogenase (NADP+) / methenyltetrahydrofolate cyclohydrolase / formyltetrahydrofolate synthetase | methylenetetrahydrofolate dehydrogenase(NAD+) / 5,10-methenyltetrahydrofolate cyclohydrolase",,source_pending
+3.5.5.1,True,False,True,1,nitrilase,,source_pending
+3.5.5.2,True,False,True,0,,,source_pending
+3.5.5.4,True,False,True,1,beta-cyano-L-alanine hydratase/nitrilase,,source_pending
+3.5.5.5,True,False,True,0,,,source_pending
+3.5.5.7,True,False,True,1,aliphatic nitrilase,,source_pending
+3.5.99.2,True,False,True,2,hydroxymethylpyrimidine/phosphomethylpyrimidine kinase / thiaminase | thiaminase (transcriptional activator TenA),,source_pending
+3.5.99.6,True,False,True,1,glucosamine-6-phosphate deaminase,,source_pending
+3.6.1.1,True,False,True,0,,,source_pending
+3.6.1.11,True,False,True,2,"exopolyphosphatase | exopolyphosphatase / guanosine-5'-triphosphate,3'-diphosphate pyrophosphatase",,source_pending
+3.6.1.12,True,False,True,1,dCTP diphosphatase,,source_pending
+3.6.1.13,True,False,True,5,ADP-ribose diphosphatase | ADP-ribose diphosphatase / 8-oxo-dGDP phosphatase / ADP-D-ribose pyrophosphorylase | ADP-ribose/FAD diphosphatase | ADP-ribose/NAD+ diphosphatase | manganese-dependent ADP-ribose/CDP-alcohol diphosphatase,,source_pending
+3.6.1.15,True,False,True,1,nucleoside-triphosphatase,,source_pending
+3.6.1.17,True,False,True,1,bis(5'-nucleosidyl)-tetraphosphatase,,source_pending
+3.6.1.19,True,False,False,0,,,source_pending
+3.6.1.21,True,False,True,1,ADP-sugar diphosphatase,,source_pending
+3.6.1.22,True,False,True,2,ADP-ribose/NAD+ diphosphatase | NAD+ diphosphatase,,source_pending
+3.6.1.23,True,False,True,1,dUTP diphosphatase,,source_pending
+3.6.1.25,True,False,True,0,,,source_pending
+3.6.1.27,True,False,True,2,phosphatidylglycerophosphatase B | undecaprenyl-diphosphatase,,source_pending
+3.6.1.3,True,False,False,0,,,source_pending
+3.6.1.31,True,False,True,3,phosphoribosyl-AMP cyclohydrolase / phosphoribosyl-ATP pyrophosphohydrolase | phosphoribosyl-ATP pyrophosphohydrolase | phosphoribosyl-ATP pyrophosphohydrolase / phosphoribosyl-AMP cyclohydrolase / histidinol dehydrogenase,,source_pending
+3.6.1.40,True,False,True,1,"exopolyphosphatase / guanosine-5'-triphosphate,3'-diphosphate pyrophosphatase",,source_pending
+3.6.1.41,True,False,True,1,bis(5'-nucleosyl)-tetraphosphatase (symmetrical),,source_pending
+3.6.1.42,True,False,True,0,,,source_pending
+3.6.1.45,True,False,True,1,5'-nucleotidase / UDP-sugar diphosphatase,,source_pending
+3.6.1.5,True,False,True,2,apyrase | golgi apyrase,,source_pending
+3.6.1.53,True,False,True,1,manganese-dependent ADP-ribose/CDP-alcohol diphosphatase,,source_pending
+3.6.1.54,True,False,True,1,"UDP-2,3-diacylglucosamine hydrolase",,source_pending
+3.6.1.6,True,False,True,3,ectonucleoside triphosphate diphosphohydrolase 4 | ectonucleoside triphosphate diphosphohydrolase 5/6 | soluble calcium-activated nucleotidase 1,,source_pending
+3.6.1.61,True,False,True,1,diadenosine hexaphosphate hydrolase (ATP-forming),,source_pending
+3.6.1.65,True,False,True,1,(d)CTP diphosphatase,,source_pending
+3.6.1.66,True,False,True,1,XTP/dITP diphosphohydrolase,,source_pending
+3.6.1.67,True,False,True,2,dihydroneopterin triphosphate diphosphatase | dihydroneopterin triphosphate pyrophosphohydrolase,,source_pending
+3.6.1.7,True,False,True,1,acylphosphatase,,source_pending
+3.6.1.8,True,False,True,0,,,source_pending
+3.6.1.9,True,False,True,2,ectonucleotide pyrophosphatase/phosphodiesterase family member 1/3 | nucleoside triphosphate diphosphatase,,source_pending
+3.6.3.1,True,False,False,0,,,source_pending
+3.6.3.10,True,False,False,0,,,source_pending
+3.6.3.11,True,False,False,0,,,source_pending
+3.6.3.12,True,False,False,0,,,source_pending
+3.6.3.14,True,False,False,0,,H(+)-transporting two-sector ATPase,source_pending
+3.6.3.15,True,False,False,0,,,source_pending
+3.6.3.16,True,False,False,0,,,source_pending
+3.6.3.17,True,False,False,0,,,source_pending
+3.6.3.18,True,False,False,0,,,source_pending
+3.6.3.19,True,False,False,0,,,source_pending
+3.6.3.2,True,False,False,0,,,source_pending
+3.6.3.20,True,False,False,0,,,source_pending
+3.6.3.21,True,False,False,0,,,source_pending
+3.6.3.22,True,False,False,0,,,source_pending
+3.6.3.23,True,False,False,0,,,source_pending
+3.6.3.24,True,False,False,0,,,source_pending
+3.6.3.25,True,False,False,0,,,source_pending
+3.6.3.26,True,False,False,0,,,source_pending
+3.6.3.27,True,False,False,0,,,source_pending
+3.6.3.28,True,False,False,0,,,source_pending
+3.6.3.29,True,False,False,0,,,source_pending
+3.6.3.3,True,False,False,0,,,source_pending
+3.6.3.30,True,False,False,0,,,source_pending
+3.6.3.31,True,False,False,0,,,source_pending
+3.6.3.32,True,False,False,0,,,source_pending
+3.6.3.33,True,False,False,0,,,source_pending
+3.6.3.34,True,False,False,0,,,source_pending
+3.6.3.35,True,False,False,0,,,source_pending
+3.6.3.36,True,False,False,0,,,source_pending
+3.6.3.37,True,False,False,0,,,source_pending
+3.6.3.38,True,False,False,0,,,source_pending
+3.6.3.39,True,False,False,0,,,source_pending
+3.6.3.4,True,False,False,0,,,source_pending
+3.6.3.40,True,False,False,0,,,source_pending
+3.6.3.41,True,False,False,0,,,source_pending
+3.6.3.42,True,False,False,0,,,source_pending
+3.6.3.43,True,False,False,0,,,source_pending
+3.6.3.44,True,False,False,0,,,source_pending
+3.6.3.46,True,False,False,0,,,source_pending
+3.6.3.47,True,False,False,0,,,source_pending
+3.6.3.48,True,False,False,0,,,source_pending
+3.6.3.49,True,False,False,0,,,source_pending
+3.6.3.5,True,False,False,0,,,source_pending
+3.6.3.50,True,False,False,0,,,source_pending
+3.6.3.51,True,False,False,0,,,source_pending
+3.6.3.52,True,False,False,0,,,source_pending
+3.6.3.53,True,False,False,0,,,source_pending
+3.6.3.54,True,False,False,0,,,source_pending
+3.6.3.55,True,False,False,0,,,source_pending
+3.6.3.6,True,False,False,0,,,source_pending
+3.6.3.7,True,False,False,0,,,source_pending
+3.6.3.8,True,False,False,0,,,source_pending
+3.6.3.9,True,False,False,0,,,source_pending
+3.6.4.1,True,False,False,0,,,source_pending
+3.6.4.10,True,False,False,0,,,source_pending
+3.6.4.11,True,False,False,0,,,source_pending
+3.6.4.12,True,False,False,0,,,source_pending
+3.6.4.13,True,False,False,0,,,source_pending
+3.6.4.2,True,False,False,0,,,source_pending
+3.6.4.3,True,False,False,0,,,source_pending
+3.6.4.4,True,False,False,0,,,source_pending
+3.6.4.5,True,False,False,0,,,source_pending
+3.6.4.6,True,False,False,0,,,source_pending
+3.6.4.7,True,False,False,0,,,source_pending
+3.6.4.8,True,False,False,0,,,source_pending
+3.6.4.9,True,False,False,0,,,source_pending
+3.6.5.1,True,False,True,0,,,source_pending
+3.6.5.2,True,False,True,0,,,source_pending
+3.6.5.3,True,False,True,0,,,source_pending
+3.6.5.4,True,False,True,0,,,source_pending
+3.6.5.5,True,False,True,0,,,source_pending
+3.6.5.6,True,False,True,0,,,source_pending
+3.7.1.12,True,False,True,2,cobalt-precorrin 5A hydrolase | cobalt-precorrin 5A hydrolase / cobalt-factor III methyltransferase / precorrin-3B C17-methyltransferase,,source_pending
+3.7.1.13,True,False,True,1,"2-hydroxy-6-oxo-6-(2'-aminophenyl)hexa-2,4-dienoate hydrolase",,source_pending
+3.7.1.14,True,False,True,1,"2-hydroxy-6-oxonona-2,4-dienedioate hydrolase",,source_pending
+3.7.1.19,True,False,True,1,"2,6-dihydroxypseudooxynicotine hydrolase",,source_pending
+3.7.1.2,True,False,True,2,fumarylacetoacetase | fumarylacetoacetate (FAA) hydrolase,,source_pending
+3.7.1.21,True,False,True,1,6-oxocyclohex-1-ene-carbonyl-CoA hydrolase,,source_pending
+3.7.1.22,True,False,True,1,"3D-(3,5/4)-trihydroxycyclohexane-1,2-dione acylhydrolase (decyclizing)",,source_pending
+3.7.1.3,True,False,True,1,kynureninase,,source_pending
+3.7.1.9,True,False,True,1,2-hydroxymuconate-semialdehyde hydrolase,,source_pending
+4.1.1.1,True,False,True,1,pyruvate decarboxylase,,source_pending
+4.1.1.11,True,False,True,3,aspartate 1-decarboxylase | sulfinoalanine decarboxylase / aspartate 1-decarboxylase | tyrosine decarboxylase / aspartate 1-decarboxylase,,source_pending
+4.1.1.12,True,False,True,1,aspartate 4-decarboxylase,,source_pending
+4.1.1.15,True,False,True,1,glutamate decarboxylase,,source_pending
+4.1.1.17,True,False,True,1,ornithine decarboxylase,,source_pending
+4.1.1.18,True,False,True,1,lysine decarboxylase,,source_pending
+4.1.1.19,True,False,True,1,arginine decarboxylase,,source_pending
+4.1.1.20,True,False,True,2,bifunctional diaminopimelate decarboxylase / aspartate kinase | diaminopimelate decarboxylase,,source_pending
+4.1.1.21,True,False,True,2,phosphoribosylaminoimidazole carboxylase | phosphoribosylaminoimidazole carboxylase / phosphoribosylaminoimidazole-succinocarboxamide synthase,,source_pending
+4.1.1.23,True,False,True,2,orotidine-5'-phosphate decarboxylase | uridine monophosphate synthetase,,source_pending
+4.1.1.28,True,False,True,1,aromatic-L-amino-acid/L-tryptophan decarboxylase,,source_pending
+4.1.1.29,True,False,True,1,sulfinoalanine decarboxylase / aspartate 1-decarboxylase,,source_pending
+4.1.1.3,True,False,False,0,,,source_pending
+4.1.1.31,True,False,True,1,phosphoenolpyruvate carboxylase,,source_pending
+4.1.1.32,True,False,True,1,phosphoenolpyruvate carboxykinase (GTP),,source_pending
+4.1.1.33,True,False,True,1,diphosphomevalonate decarboxylase,,source_pending
+4.1.1.36,True,False,True,2,phosphopantothenoylcysteine decarboxylase | phosphopantothenoylcysteine decarboxylase / phosphopantothenate---cysteine ligase,,source_pending
+4.1.1.37,True,False,True,1,uroporphyrinogen decarboxylase,,source_pending
+4.1.1.39,True,False,True,2,ribulose-bisphosphate carboxylase large chain | ribulose-bisphosphate carboxylase small chain,,source_pending
+4.1.1.43,True,False,True,0,,,source_pending
+4.1.1.44,True,False,True,2,3-oxoadipate enol-lactonase / 4-carboxymuconolactone decarboxylase | 4-carboxymuconolactone decarboxylase,,source_pending
+4.1.1.45,True,False,True,1,aminocarboxymuconate-semialdehyde decarboxylase,,source_pending
+4.1.1.47,True,False,True,1,tartronate-semialdehyde synthase,,source_pending
+4.1.1.48,True,False,True,4,anthranilate synthase / indole-3-glycerol phosphate synthase | anthranilate synthase / indole-3-glycerol phosphate synthase / phosphoribosylanthranilate isomerase | indole-3-glycerol phosphate synthase | indole-3-glycerol phosphate synthase / phosphoribosylanthranilate isomerase,,source_pending
+4.1.1.49,True,False,True,1,phosphoenolpyruvate carboxykinase (ATP),,source_pending
+4.1.1.5,True,False,True,1,acetolactate decarboxylase,,source_pending
+4.1.1.50,True,False,True,1,S-adenosylmethionine decarboxylase,,source_pending
+4.1.1.61,True,False,True,3,4-hydroxybenzoate decarboxylase subunit C | vanillate/4-hydroxybenzoate decarboxylase subunit C | vanillate/4-hydroxybenzoate decarboxylase subunit D,,source_pending
+4.1.1.68,True,False,True,1,"5-oxopent-3-ene-1,2,5-tricarboxylate decarboxylase / 2-hydroxyhepta-2,4-diene-1,7-dioate isomerase",,source_pending
+4.1.1.7,True,False,True,1,benzoylformate decarboxylase,,source_pending
+4.1.1.71,False,False,True,1,multifunctional 2-oxoglutarate metabolism enzyme,2-oxoglutarate decarboxylase,source_pending
+4.1.1.73,True,False,True,1,tartrate dehydrogenase/decarboxylase / D-malate dehydrogenase,,source_pending
+4.1.1.75,True,False,True,1,5-guanidino-2-oxopentanoate decarboxylase,,source_pending
+4.1.1.77,True,False,True,1,2-oxo-3-hexenedioate decarboxylase,,source_pending
+4.1.1.78,True,False,True,0,,,source_pending
+4.1.1.8,True,False,True,1,oxalyl-CoA decarboxylase,,source_pending
+4.1.1.81,True,False,True,1,threonine-phosphate decarboxylase,,source_pending
+4.1.1.85,True,False,True,1,3-dehydro-L-gulonate-6-phosphate decarboxylase,,source_pending
+4.1.1.87,True,False,True,0,,,source_pending
+4.1.1.96,True,False,True,1,carboxynorspermidine decarboxylase,,source_pending
+4.1.1.98,True,False,True,1,4-hydroxy-3-polyprenylbenzoate decarboxylase,,source_pending
+4.1.2.12,True,False,True,0,,,source_pending
+4.1.2.13,True,False,True,5,"fructose 1,6-bisphosphate aldolase/phosphatase | fructose-bisphosphate aldolase / 2-amino-3,7-dideoxy-D-threo-hept-6-ulosonate synthase | fructose-bisphosphate aldolase / 6-deoxy-5-ketofructose 1-phosphate synthase | fructose-bisphosphate aldolase, class I | fructose-bisphosphate aldolase, class II",,source_pending
+4.1.2.14,True,False,True,2,2-dehydro-3-deoxy-phosphogluconate aldolase | 2-dehydro-3-deoxyphosphogluconate aldolase / (4S)-4-hydroxy-2-oxoglutarate aldolase,,source_pending
+4.1.2.15,True,False,False,0,,,source_pending
+4.1.2.17,True,False,True,1,L-fuculose-phosphate aldolase,,source_pending
+4.1.2.19,True,False,True,1,rhamnulose-1-phosphate aldolase,,source_pending
+4.1.2.20,True,False,True,1,2-dehydro-3-deoxyglucarate aldolase,,source_pending
+4.1.2.21,True,False,True,1,2-dehydro-3-deoxyphosphogalactonate aldolase,,source_pending
+4.1.2.25,True,False,True,4,"7,8-dihydroneopterin aldolase/epimerase/oxygenase | dihydroneopterin aldolase | dihydroneopterin aldolase / 2-amino-4-hydroxy-6-hydroxymethyldihydropteridine diphosphokinase | dihydroneopterin aldolase / 2-amino-4-hydroxy-6-hydroxymethyldihydropteridine diphosphokinase / dihydropteroate synthase",,source_pending
+4.1.2.29,True,False,True,1,6-phospho-5-dehydro-2-deoxy-D-gluconate aldolase,,source_pending
+4.1.2.36,True,False,True,0,,,source_pending
+4.1.2.4,True,False,True,1,deoxyribose-phosphate aldolase,,source_pending
+4.1.2.40,True,False,True,2,"tagatose 1,6-diphosphate aldolase | tagatose 1,6-diphosphate aldolase GatY/KbaY",,source_pending
+4.1.2.48,True,False,True,1,threonine aldolase,,source_pending
+4.1.2.5,True,False,True,0,,,source_pending
+4.1.2.50,True,False,True,1,6-pyruvoyltetrahydropterin/6-carboxytetrahydropterin synthase,,source_pending
+4.1.2.55,True,False,True,1,2-dehydro-3-deoxy-phosphogluconate/2-dehydro-3-deoxy-6-phosphogalactonate aldolase,,source_pending
+4.1.2.8,True,False,True,1,indole-3-glycerol-phosphate lyase,,source_pending
+4.1.3.1,True,False,True,1,isocitrate/methylisocitrate lyase,isocitrate lyase,source_pending
+4.1.3.12,True,False,False,0,,,source_pending
+4.1.3.19,True,False,False,0,,,source_pending
+4.1.3.2,True,False,False,0,,,source_pending
+4.1.3.27,True,False,True,6,anthranilate synthase | anthranilate synthase / indole-3-glycerol phosphate synthase | anthranilate synthase / indole-3-glycerol phosphate synthase / phosphoribosylanthranilate isomerase | anthranilate synthase component I | anthranilate synthase component II | anthranilate synthase/phosphoribosyltransferase,,source_pending
+4.1.3.3,True,False,True,1,N-acetylneuraminate lyase,,source_pending
+4.1.3.30,True,False,True,2,isocitrate/methylisocitrate lyase | methylisocitrate lyase,,source_pending
+4.1.3.31,True,False,False,0,,,source_pending
+4.1.3.34,True,False,True,2,citrate lyase subunit beta / citryl-CoA lyase | citryl-CoA lyase,,source_pending
+4.1.3.36,True,False,True,1,naphthoate synthase,,source_pending
+4.1.3.38,True,False,True,2,4-amino-4-deoxychorismate lyase | para-aminobenzoate synthetase / 4-amino-4-deoxychorismate lyase,,source_pending
+4.1.3.39,True,False,True,2,4-hydroxy 2-oxovalerate aldolase | 4-hydroxy-2-oxovalerate/4-hydroxy-2-oxohexanoate aldolase,,source_pending
+4.1.3.4,True,False,True,1,hydroxymethylglutaryl-CoA lyase,,source_pending
+4.1.3.40,True,False,True,2,chorismate lyase | chorismate lyase / 3-hydroxybenzoate synthase,,source_pending
+4.1.3.43,True,False,True,1,4-hydroxy-2-oxovalerate/4-hydroxy-2-oxohexanoate aldolase,,source_pending
+4.1.3.6,True,False,True,0,,,source_pending
+4.1.3.7,True,False,False,0,,,source_pending
+4.1.99.1,True,False,True,1,tryptophanase,,source_pending
+4.1.99.12,True,False,True,2,"3,4-dihydroxy 2-butanone 4-phosphate synthase | 3,4-dihydroxy 2-butanone 4-phosphate synthase / GTP cyclohydrolase II",,source_pending
+4.2.1.1,True,False,True,3,carbonic anhydrase | carbonic anhydrase 2 | carbonic anhydrase 4,,source_pending
+4.2.1.10,True,False,True,4,3-dehydroquinate dehydratase / shikimate dehydrogenase | 3-dehydroquinate dehydratase I | 3-dehydroquinate dehydratase II | pentafunctional AROM polypeptide,,source_pending
+4.2.1.104,True,False,True,1,cyanate lyase,,source_pending
+4.2.1.109,True,False,True,2,methylthioribulose 1-phosphate dehydratase / enolase-phosphatase E1 | methylthioribulose-1-phosphate dehydratase,,source_pending
+4.2.1.11,True,False,True,2,enolase 1/2/3 | enolase 4,,source_pending
+4.2.1.113,True,False,True,2,"isochorismate synthase / 2-succinyl-5-enolpyruvyl-6-hydroxy-3-cyclohexene-1-carboxylate synthase / 2-succinyl-6-hydroxy-2,4-cyclohexadiene-1-carboxylate synthase / o-succinylbenzoate synthase | o-succinylbenzoate synthase",,source_pending
+4.2.1.116,True,False,True,2,3-hydroxypropionyl-coenzyme A dehydratase | acrylyl-CoA reductase (NADPH) / 3-hydroxypropionyl-CoA dehydratase / 3-hydroxypropionyl-CoA synthetase,,source_pending
+4.2.1.118,True,False,True,1,3-dehydroshikimate dehydratase,,source_pending
+4.2.1.12,True,False,True,1,phosphogluconate dehydratase,,source_pending
+4.2.1.122,True,False,True,0,,,source_pending
+4.2.1.126,True,False,True,1,N-acetylmuramic acid 6-phosphate etherase,,source_pending
+4.2.1.13,True,False,False,0,,,source_pending
+4.2.1.130,True,False,True,2,D-lactate dehydratase | D-lactate dehydratase / protein deglycase,,source_pending
+4.2.1.132,True,False,True,1,2-oxopent-4-enoate/cis-2-oxohex-4-enoate hydratase,,source_pending
+4.2.1.134,True,False,True,1,very-long-chain (3R)-3-hydroxyacyl-CoA dehydratase,,source_pending
+4.2.1.140,True,False,True,1,gluconate/galactonate dehydratase,,source_pending
+4.2.1.148,True,False,True,1,2-methylfumaryl-CoA hydratase,,source_pending
+4.2.1.149,True,False,True,1,crotonobetainyl-CoA hydratase,,source_pending
+4.2.1.150,True,False,False,0,,,source_pending
+4.2.1.17,True,False,True,7,"3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase | 3-hydroxyacyl-CoA dehydrogenase / enoyl-CoA hydratase / 3-hydroxybutyryl-CoA epimerase / enoyl-CoA isomerase | enoyl-CoA hydratase | enoyl-CoA hydratase / 3-hydroxyacyl-CoA dehydrogenase | enoyl-CoA hydratase / 3-hydroxyacyl-CoA dehydrogenase / 3,2-trans-enoyl-CoA isomerase | enoyl-CoA hydratase / long-chain 3-hydroxyacyl-CoA dehydrogenase | enoyl-CoA hydratase/3-hydroxyacyl-CoA dehydrogenase",,source_pending
+4.2.1.18,True,False,True,1,methylglutaconyl-CoA hydratase,,source_pending
+4.2.1.19,True,False,True,2,imidazoleglycerol-phosphate dehydratase | imidazoleglycerol-phosphate dehydratase / histidinol-phosphatase,,source_pending
+4.2.1.2,True,False,True,6,"fumarate hydratase D | fumarate hydratase E | fumarate hydratase subunit alpha | fumarate hydratase subunit beta | fumarate hydratase, class I | fumarate hydratase, class II",fumarate hydratase,source_pending
+4.2.1.20,True,False,True,3,tryptophan synthase | tryptophan synthase alpha chain | tryptophan synthase beta chain,,source_pending
+4.2.1.22,True,False,True,2,cystathionine beta-synthase | cysteine synthase / O-phosphoserine sulfhydrylase / cystathionine beta-synthase,,source_pending
+4.2.1.24,True,False,True,1,porphobilinogen synthase,,source_pending
+4.2.1.3,True,False,True,3,aconitate hydratase | aconitate hydratase 2 / 2-methylisocitrate dehydratase | aconitate hydratase A / 2-methylisocitrate dehydratase,aconitate hydratase,source_pending
+4.2.1.32,True,False,True,2,L(+)-tartrate dehydratase alpha subunit | L(+)-tartrate dehydratase beta subunit,,source_pending
+4.2.1.33,True,False,True,4,3-isopropylmalate dehydratase | 3-isopropylmalate/(R)-2-methylmalate dehydratase large subunit | 3-isopropylmalate/(R)-2-methylmalate dehydratase small subunit | 3-isopropylmalate/methylthioalkylmalate dehydratase small subunit,,source_pending
+4.2.1.4,True,False,False,0,,,source_pending
+4.2.1.40,True,False,True,1,glucarate dehydratase,,source_pending
+4.2.1.42,True,False,True,2,L-talarate/galactarate dehydratase | galactarate dehydratase,,source_pending
+4.2.1.45,True,False,True,1,"CDP-glucose 4,6-dehydratase",,source_pending
+4.2.1.46,True,False,True,1,"dTDP-glucose 4,6-dehydratase",,source_pending
+4.2.1.47,True,False,True,1,"GDPmannose 4,6-dehydratase",,source_pending
+4.2.1.48,True,False,True,1,D-glutamate cyclase,,source_pending
+4.2.1.49,True,False,True,1,urocanate hydratase,,source_pending
+4.2.1.51,True,False,True,4,arogenate/prephenate dehydratase | chorismate mutase / prephenate dehydratase | cyclohexadienyl dehydratase | prephenate dehydratase,,source_pending
+4.2.1.52,True,False,False,0,,,source_pending
+4.2.1.55,True,False,True,1,3-hydroxybutyryl-CoA dehydratase,,source_pending
+4.2.1.58,True,False,False,0,,,source_pending
+4.2.1.59,True,False,True,3,3-hydroxyacyl-[acyl-carrier protein] dehydratase / trans-2-decenoyl-[acyl-carrier protein] isomerase | 3-hydroxyacyl-[acyl-carrier-protein] dehydratase | UDP-3-O-[3-hydroxymyristoyl] N-acetylglucosamine deacetylase / 3-hydroxyacyl-[acyl-carrier-protein] dehydratase,,source_pending
+4.2.1.6,True,False,True,1,galactonate dehydratase,,source_pending
+4.2.1.60,True,False,False,0,,,source_pending
+4.2.1.61,True,False,False,0,,,source_pending
+4.2.1.7,True,False,True,3,altronate dehydratase large subunit | altronate dehydratase small subunit | altronate hydrolase,,source_pending
+4.2.1.70,True,False,True,2,pseudouridylate synthase | pseudouridylate synthase / pseudouridine kinase,,source_pending
+4.2.1.74,True,False,True,0,,,source_pending
+4.2.1.75,True,False,True,2,uroporphyrinogen III methyltransferase / synthase | uroporphyrinogen-III synthase,,source_pending
+4.2.1.79,True,False,True,1,2-methylcitrate dehydratase,,source_pending
+4.2.1.8,True,False,True,1,mannonate dehydratase,,source_pending
+4.2.1.80,True,False,True,2,2-keto-4-pentenoate hydratase | 2-oxopent-4-enoate/cis-2-oxohex-4-enoate hydratase,,source_pending
+4.2.1.81,True,False,True,0,,,source_pending
+4.2.1.9,True,False,True,1,dihydroxy-acid dehydratase,,source_pending
+4.2.1.91,True,False,True,2,arogenate/prephenate dehydratase | cyclohexadienyl dehydratase,,source_pending
+4.2.1.96,True,False,True,1,4a-hydroxytetrahydrobiopterin dehydratase,,source_pending
+4.2.1.99,True,False,True,2,aconitate hydratase 2 / 2-methylisocitrate dehydratase | aconitate hydratase A / 2-methylisocitrate dehydratase,,source_pending
+4.2.3.1,True,False,True,1,threonine synthase,,source_pending
+4.2.3.26,True,False,True,1,(3R)-linalool synthase,,source_pending
+4.2.3.3,True,False,True,1,methylglyoxal synthase,,source_pending
+4.2.3.4,True,False,True,3,3-dehydroquinate synthase | pentafunctional AROM polypeptide | shikimate kinase / 3-dehydroquinate synthase,,source_pending
+4.2.3.46,True,False,True,1,alpha-farnesene synthase,,source_pending
+4.2.3.5,True,False,True,1,chorismate synthase,,source_pending
+4.2.99.10,True,False,False,0,,,source_pending
+4.2.99.2,True,False,False,0,,,source_pending
+4.2.99.20,True,False,True,2,"2-succinyl-6-hydroxy-2,4-cyclohexadiene-1-carboxylate synthase | isochorismate synthase / 2-succinyl-5-enolpyruvyl-6-hydroxy-3-cyclohexene-1-carboxylate synthase / 2-succinyl-6-hydroxy-2,4-cyclohexadiene-1-carboxylate synthase / o-succinylbenzoate synthase",,source_pending
+4.2.99.21,True,False,True,2,isochorismate pyruvate lyase | salicylate synthetase,,source_pending
+4.3.1.1,True,False,True,1,aspartate ammonia-lyase,,source_pending
+4.3.1.12,True,False,True,2,arginine dihydrolase / ornithine cyclodeaminase | ornithine cyclodeaminase,,source_pending
+4.3.1.15,True,False,True,0,,,source_pending
+4.3.1.17,True,False,True,2,L-serine dehydratase | L-serine/L-threonine ammonia-lyase,,source_pending
+4.3.1.18,True,False,True,2,D-serine ammonia-lyase | D-serine dehydratase,,source_pending
+4.3.1.19,True,False,True,2,L-serine/L-threonine ammonia-lyase | threonine dehydratase,,source_pending
+4.3.1.24,True,False,True,1,phenylalanine ammonia-lyase,,source_pending
+4.3.1.25,True,False,True,1,phenylalanine/tyrosine ammonia-lyase,,source_pending
+4.3.1.3,True,False,True,1,histidine ammonia-lyase,,source_pending
+4.3.1.5,True,False,False,0,,,source_pending
+4.3.1.6,True,False,True,0,,,source_pending
+4.3.1.7,True,False,True,2,ethanolamine ammonia-lyase large subunit | ethanolamine ammonia-lyase small subunit,,source_pending
+4.3.1.8,True,False,False,0,,,source_pending
+4.3.2.1,True,False,True,2,argininosuccinate lyase | argininosuccinate lyase / amino-acid N-acetyltransferase,,source_pending
+4.3.2.10,True,False,True,3,imidazole glycerol-phosphate synthase | imidazole glycerol-phosphate synthase subunit HisF | imidazole glycerol-phosphate synthase subunit HisH,,source_pending
+4.3.2.2,True,False,True,1,adenylosuccinate lyase,,source_pending
+4.3.3.6,True,False,True,2,pyridoxal 5'-phosphate synthase pdxS subunit | pyridoxal 5'-phosphate synthase pdxT subunit,,source_pending
+4.3.3.7,True,False,True,1,4-hydroxy-tetrahydrodipicolinate synthase,,source_pending
+4.3.99.3,True,False,True,1,7-carboxy-7-deazaguanine synthase,,source_pending
+4.4.1.1,True,False,True,2,cystathionine gamma-lyase | cystathionine gamma-lyase / homocysteine desulfhydrase,,source_pending
+4.4.1.11,True,False,True,1,methionine-gamma-lyase,,source_pending
+4.4.1.15,True,False,True,1,D-cysteine desulfhydrase,,source_pending
+4.4.1.21,True,False,True,1,S-ribosylhomocysteine lyase,,source_pending
+4.4.1.22,True,False,True,1,S-(hydroxymethyl)glutathione synthase,,source_pending
+4.4.1.24,True,False,True,2,(2R)-sulfolactate sulfo-lyase subunit alpha | (2R)-sulfolactate sulfo-lyase subunit beta,,source_pending
+4.4.1.28,True,False,True,2,L-cysteine desulfhydrase | L-cysteine desulfidase,,source_pending
+4.4.1.4,True,False,True,0,,,source_pending
+4.4.1.5,True,False,True,1,lactoylglutathione lyase,,source_pending
+4.4.1.8,True,False,False,0,,,source_pending
+4.5.1.3,True,False,True,1,dichloromethane dehalogenase,,source_pending
+4.6.1.1,True,False,True,15,"adenylate cyclase | adenylate cyclase 1 | adenylate cyclase 10 | adenylate cyclase 2 | adenylate cyclase 3 | adenylate cyclase 4 | adenylate cyclase 5 | adenylate cyclase 6 | adenylate cyclase 7 | adenylate cyclase 8 | adenylate cyclase 9 | adenylate cyclase, class 1 | adenylate cyclase, class 2 | anthrax edema toxin adenylate cyclase | bifunctional hemolysin/adenylate cyclase",,source_pending
+4.6.1.12,True,False,True,2,"2-C-methyl-D-erythritol 2,4-cyclodiphosphate synthase | 2-C-methyl-D-erythritol 4-phosphate cytidylyltransferase / 2-C-methyl-D-erythritol 2,4-cyclodiphosphate synthase",,source_pending
+4.6.1.2,True,False,True,11,"atrial natriuretic peptide receptor 1 | atrial natriuretic peptide receptor 2 | guanylate cyclase 2D/E | guanylate cyclase 2F | guanylate cyclase 2G | guanylate cyclase soluble subunit alpha | guanylate cyclase soluble subunit beta | guanylate cyclase, other | heat-stable enterotoxin receptor | leucine-rich repeat receptor-like protein kinase PEPR | phytosulfokine receptor 1",,source_pending
+4.99.1.1,True,False,False,0,,,source_pending
+4.99.1.3,True,False,True,2,sirohydrochlorin cobalto/nickelchelatase | sirohydrochlorin cobaltochelatase,,source_pending
+4.99.1.4,True,False,True,3,precorrin-2 dehydrogenase / sirohydrochlorin ferrochelatase | sirohydrochlorin ferrochelatase | uroporphyrin-III C-methyltransferase / precorrin-2 dehydrogenase / sirohydrochlorin ferrochelatase,,source_pending
+4.99.1.7,True,False,False,0,,,source_pending
+5.1.1.1,True,False,True,2,Alr-MurF fusion protein | alanine racemase,,source_pending
+5.1.1.16,True,False,True,0,,,source_pending
+5.1.1.20,True,False,True,1,L-Ala-D/L-Glu epimerase / N-acetyl-D-glutamate racemase,,source_pending
+5.1.1.3,True,False,True,1,glutamate racemase,,source_pending
+5.1.1.5,True,False,True,0,,,source_pending
+5.1.1.7,True,False,True,1,diaminopimelate epimerase,,source_pending
+5.1.1.9,True,False,True,0,,,source_pending
+5.1.2.4,True,False,True,0,,,source_pending
+5.1.3.1,True,False,True,1,ribulose-phosphate 3-epimerase,,source_pending
+5.1.3.10,True,False,True,1,CDP-paratose 2-epimerase,,source_pending
+5.1.3.13,True,False,True,2,"dTDP-4-dehydrorhamnose 3,5-epimerase | dTDP-4-dehydrorhamnose 3,5-epimerase/reductase",,source_pending
+5.1.3.14,True,False,True,1,UDP-N-acetylglucosamine 2-epimerase (non-hydrolysing),,source_pending
+5.1.3.15,True,False,True,1,glucose-6-phosphate 1-epimerase,,source_pending
+5.1.3.16,True,False,True,0,,,source_pending
+5.1.3.2,True,False,True,1,UDP-glucose 4-epimerase,,source_pending
+5.1.3.20,True,False,True,1,ADP-L-glycero-D-manno-heptose 6-epimerase,,source_pending
+5.1.3.22,True,False,True,1,L-ribulose-5-phosphate 3-epimerase,,source_pending
+5.1.3.3,True,False,True,1,aldose 1-epimerase,,source_pending
+5.1.3.4,True,False,True,1,L-ribulose-5-phosphate 4-epimerase,,source_pending
+5.1.3.6,True,False,True,1,UDP-glucuronate 4-epimerase,,source_pending
+5.1.3.7,True,False,True,1,UDP-N-acetylglucosamine/UDP-N-acetyl-alpha-D-glucosaminouronate 4-epimerase,,source_pending
+5.1.3.9,True,False,True,2,N-acetylmannosamine-6-phosphate 2-epimerase / N-acetylmannosamine kinase | N-acylglucosamine-6-phosphate 2-epimerase,,source_pending
+5.1.99.1,True,False,True,1,methylmalonyl-CoA/ethylmalonyl-CoA epimerase,,source_pending
+5.2.1.1,True,False,True,1,maleate isomerase,,source_pending
+5.2.1.2,True,False,True,1,maleylacetoacetate isomerase,,source_pending
+5.2.1.4,True,False,True,1,maleylpyruvate isomerase,,source_pending
+5.2.1.8,True,False,True,0,,,source_pending
+5.3.1.1,True,False,True,1,triosephosphate isomerase (TIM),,source_pending
+5.3.1.12,True,False,True,1,glucuronate isomerase,,source_pending
+5.3.1.13,True,False,True,2,arabinose 5-phosphate isomerase | arabinose-5-phosphate isomerase,,source_pending
+5.3.1.14,True,False,True,2,L-rhamnose isomerase | L-rhamnose isomerase / sugar isomerase,,source_pending
+5.3.1.16,True,False,True,2,phosphoribosyl isomerase A | phosphoribosylformimino-5-aminoimidazole carboxamide ribotide isomerase,,source_pending
+5.3.1.20,True,False,True,0,,,source_pending
+5.3.1.22,True,False,True,1,hydroxypyruvate isomerase,,source_pending
+5.3.1.23,True,False,True,1,methylthioribose-1-phosphate isomerase,,source_pending
+5.3.1.24,True,False,True,4,anthranilate synthase / indole-3-glycerol phosphate synthase / phosphoribosylanthranilate isomerase | indole-3-glycerol phosphate synthase / phosphoribosylanthranilate isomerase | phosphoribosyl isomerase A | phosphoribosylanthranilate isomerase,,source_pending
+5.3.1.26,True,False,True,1,galactose-6-phosphate isomerase,,source_pending
+5.3.1.27,True,False,True,2,3-hexulose-6-phosphate synthase / 6-phospho-3-hexuloisomerase | 6-phospho-3-hexuloisomerase,,source_pending
+5.3.1.28,True,False,True,1,D-sedoheptulose 7-phosphate isomerase,,source_pending
+5.3.1.3,True,False,True,1,L-fucose/D-arabinose isomerase,,source_pending
+5.3.1.4,True,False,True,1,L-arabinose isomerase,,source_pending
+5.3.1.5,True,False,True,1,xylose isomerase,,source_pending
+5.3.1.6,True,False,True,2,ribose 5-phosphate isomerase A | ribose 5-phosphate isomerase B,,source_pending
+5.3.1.8,True,False,True,3,glucose/mannose-6-phosphate isomerase | mannose-1-phosphate guanylyltransferase / mannose-6-phosphate isomerase | mannose-6-phosphate isomerase,,source_pending
+5.3.1.9,True,False,True,4,"glucose-6-phosphate isomerase | glucose-6-phosphate isomerase, archaeal | glucose/mannose-6-phosphate isomerase | transaldolase / glucose-6-phosphate isomerase",,source_pending
+5.3.2.5,True,False,True,1,"2,3-diketo-5-methylthiopentyl-1-phosphate enolase",,source_pending
+5.3.2.6,True,False,True,1,4-oxalocrotonate tautomerase,,source_pending
+5.3.3.10,True,False,True,1,5-carboxymethyl-2-hydroxymuconate isomerase,,source_pending
+5.3.3.2,True,False,True,1,isopentenyl-diphosphate Delta-isomerase,,source_pending
+5.3.3.4,True,False,True,1,muconolactone D-isomerase,,source_pending
+5.3.3.7,True,False,True,1,aconitate Delta-isomerase,,source_pending
+5.3.99.7,True,False,True,1,styrene-oxide isomerase,,source_pending
+5.3.99.9,True,False,True,1,neoxanthin synthase,,source_pending
+5.4.1.1,True,False,True,0,,,source_pending
+5.4.1.2,True,False,False,0,,,source_pending
+5.4.2.1,True,False,False,0,,,source_pending
+5.4.2.10,True,False,True,2,phosphogalactosamine/phosphoglucosamine mutase | phosphoglucosamine mutase,,source_pending
+5.4.2.11,True,False,True,2,"2,3-bisphosphoglycerate-dependent phosphoglycerate mutase | bisphosphoglycerate/phosphoglycerate mutase",,source_pending
+5.4.2.12,True,False,True,1,"2,3-bisphosphoglycerate-independent phosphoglycerate mutase",,source_pending
+5.4.2.2,True,False,True,3,phosphoglucomutase | phosphoglucomutase / phosphopentomutase | phosphomannomutase / phosphoglucomutase,,source_pending
+5.4.2.3,True,False,True,1,phosphoacetylglucosamine mutase,,source_pending
+5.4.2.4,True,False,True,1,bisphosphoglycerate/phosphoglycerate mutase,,source_pending
+5.4.2.5,True,False,True,0,,,source_pending
+5.4.2.7,True,False,True,2,phosphoglucomutase / phosphopentomutase | phosphopentomutase,,source_pending
+5.4.2.8,True,False,True,3,mannose-1-phosphate guanylyltransferase / phosphomannomutase | phosphomannomutase | phosphomannomutase / phosphoglucomutase,,source_pending
+5.4.3.2,True,False,True,1,"lysine 2,3-aminomutase",,source_pending
+5.4.3.7,True,False,True,0,,,source_pending
+5.4.3.8,True,False,True,1,"glutamate-1-semialdehyde 2,1-aminomutase",,source_pending
+5.4.4.2,True,False,True,5,"isochorismate synthase | isochorismate synthase / 2-succinyl-5-enolpyruvyl-6-hydroxy-3-cyclohexene-1-carboxylate synthase / 2-succinyl-6-hydroxy-2,4-cyclohexadiene-1-carboxylate synthase / o-succinylbenzoate synthase | menaquinone-specific isochorismate synthase | salicylate biosynthesis isochorismate synthase | salicylate synthetase",,source_pending
+5.4.99.16,True,False,True,1,maltose alpha-D-glucosyltransferase / alpha-amylase,,source_pending
+5.4.99.18,True,False,True,1,5-(carboxyamino)imidazole ribonucleotide mutase,,source_pending
+5.4.99.2,True,False,True,3,"methylmalonyl-CoA mutase | methylmalonyl-CoA mutase, C-terminal domain | methylmalonyl-CoA mutase, N-terminal domain",,source_pending
+5.4.99.3,True,False,True,0,,,source_pending
+5.4.99.5,True,False,True,4,3-deoxy-7-phosphoheptulonate synthase / chorismate mutase | chorismate mutase | chorismate mutase / prephenate dehydratase | chorismate mutase / prephenate dehydrogenase,,source_pending
+5.4.99.6,True,False,False,0,,,source_pending
+5.4.99.60,True,False,True,1,precorrin-8X/cobalt-precorrin-8 methylmutase,,source_pending
+5.4.99.61,True,False,True,1,precorrin-8X/cobalt-precorrin-8 methylmutase,,source_pending
+5.4.99.9,True,False,True,1,UDP-galactopyranose mutase,,source_pending
+5.5.1.1,True,False,True,1,muconate cycloisomerase,,source_pending
+5.5.1.2,True,False,True,1,"3-carboxy-cis,cis-muconate cycloisomerase",,source_pending
+6.1.1.1,True,False,True,1,tyrosyl-tRNA synthetase,,source_pending
+6.1.1.10,True,False,True,1,methionyl-tRNA synthetase,,source_pending
+6.1.1.11,True,False,True,1,seryl-tRNA synthetase,,source_pending
+6.1.1.12,True,False,True,2,aspartyl-tRNA synthetase | ergosteryl-3beta-O-L-aspartate synthase,,source_pending
+6.1.1.14,True,False,True,3,glycyl-tRNA synthetase | glycyl-tRNA synthetase alpha chain | glycyl-tRNA synthetase beta chain,,source_pending
+6.1.1.15,True,False,True,2,bifunctional glutamyl/prolyl-tRNA synthetase | prolyl-tRNA synthetase,,source_pending
+6.1.1.16,True,False,True,2,"cysteinyl-tRNA synthetase | cysteinyl-tRNA synthetase, unknown class",,source_pending
+6.1.1.17,True,False,True,2,bifunctional glutamyl/prolyl-tRNA synthetase | glutamyl-tRNA synthetase,,source_pending
+6.1.1.18,True,False,True,1,glutaminyl-tRNA synthetase,,source_pending
+6.1.1.19,True,False,True,1,arginyl-tRNA synthetase,,source_pending
+6.1.1.2,True,False,True,1,tryptophanyl-tRNA synthetase,,source_pending
+6.1.1.20,True,False,True,2,phenylalanyl-tRNA synthetase alpha chain | phenylalanyl-tRNA synthetase beta chain,,source_pending
+6.1.1.21,True,False,True,1,histidyl-tRNA synthetase,,source_pending
+6.1.1.22,True,False,True,1,asparaginyl-tRNA synthetase,,source_pending
+6.1.1.23,True,False,True,1,nondiscriminating aspartyl-tRNA synthetase,,source_pending
+6.1.1.24,True,False,True,1,nondiscriminating glutamyl-tRNA synthetase,,source_pending
+6.1.1.3,True,False,True,1,threonyl-tRNA synthetase,,source_pending
+6.1.1.4,True,False,True,1,leucyl-tRNA synthetase,,source_pending
+6.1.1.5,True,False,True,1,isoleucyl-tRNA synthetase,,source_pending
+6.1.1.6,True,False,True,2,"lysyl-tRNA synthetase, class I | lysyl-tRNA synthetase, class II",,source_pending
+6.1.1.9,True,False,True,1,valyl-tRNA synthetase,,source_pending
+6.2.1.1,True,False,True,2,acetate/butyrate---CoA ligase | acetyl-CoA synthetase,,source_pending
+6.2.1.11,True,False,True,0,,,source_pending
+6.2.1.12,True,False,True,1,4-coumarate--CoA ligase,,source_pending
+6.2.1.13,True,False,True,3,acetate---CoA ligase (ADP-forming) | acetate---CoA ligase (ADP-forming) subunit alpha | acetate---CoA ligase (ADP-forming) subunit beta,,source_pending
+6.2.1.16,True,False,True,1,acetoacetyl-CoA synthetase,,source_pending
+6.2.1.17,True,False,True,1,propionyl-CoA synthetase,,source_pending
+6.2.1.26,True,False,True,1,o-succinylbenzoate---CoA ligase,,source_pending
+6.2.1.3,True,False,True,1,long-chain-fatty-acid---CoA ligase,,source_pending
+6.2.1.30,True,False,True,1,phenylacetate-CoA ligase,,source_pending
+6.2.1.34,True,False,True,0,,,source_pending
+6.2.1.5,True,False,True,2,succinyl-CoA synthetase alpha subunit | succinyl-CoA synthetase beta subunit,,source_pending
+6.2.1.6,True,False,True,0,,,source_pending
+6.2.1.8,True,False,True,1,oxalate---CoA ligase,,source_pending
+6.3.1.1,True,False,True,1,aspartate--ammonia ligase,,source_pending
+6.3.1.10,True,False,True,1,adenosylcobinamide-phosphate synthase,,source_pending
+6.3.1.2,True,False,True,1,glutamine synthetase,,source_pending
+6.3.1.20,True,False,True,1,lipoate---protein ligase,,source_pending
+6.3.1.5,True,False,True,1,NAD+ synthase,,source_pending
+6.3.1.8,True,False,True,2,glutathionylspermidine amidase/synthetase | glutathionylspermidine synthase,,source_pending
+6.3.1.9,True,False,True,1,trypanothione synthetase/amidase,,source_pending
+6.3.2.1,True,False,True,2,pantoate ligase / CMP/dCMP kinase | pantoate--beta-alanine ligase,,source_pending
+6.3.2.10,True,False,True,3,Alr-MurF fusion protein | MurE/MurF fusion protein | UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase,,source_pending
+6.3.2.12,True,False,True,3,dihydrofolate synthase | dihydrofolate synthase / dihydropteroate synthase | dihydrofolate synthase / folylpolyglutamate synthase,,source_pending
+6.3.2.13,True,False,True,2,"MurE/MurF fusion protein | UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2,6-diaminopimelate ligase",,source_pending
+6.3.2.15,True,False,False,0,,,source_pending
+6.3.2.17,True,False,True,2,dihydrofolate synthase / folylpolyglutamate synthase | folylpolyglutamate synthase,,source_pending
+6.3.2.2,True,False,True,3,glutamate---cysteine ligase / carboxylate-amine ligase | glutamate--cysteine ligase | glutamate--cysteine ligase catalytic subunit,,source_pending
+6.3.2.3,True,False,True,1,glutathione synthase,,source_pending
+6.3.2.4,True,False,True,1,D-alanine-D-alanine ligase,,source_pending
+6.3.2.5,True,False,True,2,phosphopantothenate---cysteine ligase (CTP) | phosphopantothenoylcysteine decarboxylase / phosphopantothenate---cysteine ligase,,source_pending
+6.3.2.51,True,False,True,1,phosphopantothenate---cysteine ligase (ATP),,source_pending
+6.3.2.6,True,False,True,3,fusion protein PurCD | phosphoribosylaminoimidazole carboxylase / phosphoribosylaminoimidazole-succinocarboxamide synthase | phosphoribosylaminoimidazole-succinocarboxamide synthase,,source_pending
+6.3.2.7,True,False,True,1,UDP-N-acetylmuramoyl-L-alanyl-D-glutamate-L-lysine ligase,,source_pending
+6.3.2.8,True,False,True,1,UDP-N-acetylmuramate--alanine ligase,,source_pending
+6.3.2.9,True,False,True,1,UDP-N-acetylmuramoylalanine--D-glutamate ligase,,source_pending
+6.3.3.1,True,False,True,3,phosphoribosylamine--glycine ligase / phosphoribosylformylglycinamidine cyclo-ligase | phosphoribosylamine--glycine ligase / phosphoribosylglycinamide formyltransferase / phosphoribosylformylglycinamidine cyclo-ligase | phosphoribosylformylglycinamidine cyclo-ligase,,source_pending
+6.3.3.2,True,False,True,2,5-formyltetrahydrofolate cyclo-ligase | glutamate formiminotransferase / 5-formyltetrahydrofolate cyclo-ligase,,source_pending
+6.3.3.3,True,False,True,2,bifunctional dethiobiotin synthetase / spermidine---8-amino-7-oxononanoate transaminase | dethiobiotin synthetase,,source_pending
+6.3.4.1,True,False,False,0,,,source_pending
+6.3.4.10,True,False,True,1,biotin---protein ligase,,source_pending
+6.3.4.11,True,False,True,1,biotin---protein ligase,,source_pending
+6.3.4.13,True,False,True,4,fusion protein PurCD | phosphoribosylamine---glycine ligase | phosphoribosylamine--glycine ligase / phosphoribosylformylglycinamidine cyclo-ligase | phosphoribosylamine--glycine ligase / phosphoribosylglycinamide formyltransferase / phosphoribosylformylglycinamidine cyclo-ligase,,source_pending
+6.3.4.14,True,False,True,4,"acetyl-CoA carboxylase / biotin carboxylase 1 | acetyl-CoA carboxylase / biotin carboxylase 2 | acetyl-CoA carboxylase, biotin carboxylase subunit | acetyl-CoA/propionyl-CoA/long-chain acyl-CoA carboxylase, biotin carboxylase, biotin carboxyl carrier protein",,source_pending
+6.3.4.15,True,False,True,3,"BirA family transcriptional regulator, biotin operon repressor / biotin---[acetyl-CoA-carboxylase] ligase | biotin---[acetyl-CoA-carboxylase] ligase / type III pantothenate kinase | biotin---protein ligase",,source_pending
+6.3.4.16,True,False,True,1,carbamoyl-phosphate synthase (ammonia),,source_pending
+6.3.4.17,True,False,True,0,,,source_pending
+6.3.4.18,True,False,True,1,5-(carboxyamino)imidazole ribonucleotide synthase,,source_pending
+6.3.4.2,True,False,True,1,CTP synthase,,source_pending
+6.3.4.20,True,False,True,1,7-cyano-7-deazaguanine synthase,,source_pending
+6.3.4.21,True,False,True,1,nicotinate phosphoribosyltransferase,,source_pending
+6.3.4.3,True,False,True,3,"formate--tetrahydrofolate ligase | methylenetetrahydrofolate dehydrogenase (NADP+) / methenyltetrahydrofolate cyclohydrolase / formyltetrahydrofolate synthetase | monofunctional C1-tetrahydrofolate synthase, mitochondrial",,source_pending
+6.3.4.4,True,False,True,1,adenylosuccinate synthase,,source_pending
+6.3.4.5,True,False,True,1,argininosuccinate synthase,,source_pending
+6.3.4.9,True,False,True,1,biotin---protein ligase,,source_pending
+6.3.5.1,True,False,True,1,NAD+ synthase (glutamine-hydrolysing),,source_pending
+6.3.5.10,True,False,True,1,adenosylcobyric acid synthase,,source_pending
+6.3.5.11,True,False,True,1,"cobyrinic acid a,c-diamide synthase",,source_pending
+6.3.5.2,True,False,True,1,GMP synthase (glutamine-hydrolysing),,source_pending
+6.3.5.3,True,False,True,5,phosphoribosylformylglycinamidine synthase | phosphoribosylformylglycinamidine synthase subunit PurL | phosphoribosylformylglycinamidine synthase subunit PurQ / glutaminase | phosphoribosylformylglycinamidine synthase subunit PurS | phosphoribosylformylglycinamidine synthase subunit PurSL,,source_pending
+6.3.5.4,True,False,True,1,asparagine synthase (glutamine-hydrolysing),,source_pending
+6.3.5.5,True,False,True,5,carbamoyl-phosphate synthase | carbamoyl-phosphate synthase / aspartate carbamoyltransferase | carbamoyl-phosphate synthase / aspartate carbamoyltransferase / dihydroorotase | carbamoyl-phosphate synthase large subunit | carbamoyl-phosphate synthase small subunit,,source_pending
+6.3.5.7,True,False,True,6,aspartyl-tRNA(Asn)/glutamyl-tRNA(Gln) amidotransferase subunit A | aspartyl-tRNA(Asn)/glutamyl-tRNA(Gln) amidotransferase subunit B | aspartyl-tRNA(Asn)/glutamyl-tRNA(Gln) amidotransferase subunit C | glutamyl-tRNA(Gln) amidotransferase subunit D | glutamyl-tRNA(Gln) amidotransferase subunit E | glutamyl-tRNA(Gln) amidotransferase subunit F,,source_pending
+6.3.5.9,True,False,True,1,"cobyrinic acid a,c-diamide synthase",,source_pending
+6.4.1.1,True,False,True,3,pyruvate carboxylase | pyruvate carboxylase subunit A | pyruvate carboxylase subunit B,,source_pending
+6.4.1.2,True,False,True,9,"acetyl-CoA carboxylase / biotin carboxylase 1 | acetyl-CoA carboxylase / biotin carboxylase 2 | acetyl-CoA carboxylase carboxyl transferase subunit alpha | acetyl-CoA carboxylase carboxyl transferase subunit beta | acetyl-CoA carboxylase, biotin carboxylase subunit | acetyl-CoA/propionyl-CoA carboxylase | acetyl-CoA/propionyl-CoA carboxylase carboxyl transferase subunit | acetyl-CoA/propionyl-CoA carboxylase, PccX subunit | acetyl-CoA/propionyl-CoA/long-chain acyl-CoA carboxylase, biotin carboxylase, biotin carboxyl carrier protein",,source_pending
+6.4.1.4,True,False,True,2,3-methylcrotonyl-CoA carboxylase alpha subunit | 3-methylcrotonyl-CoA carboxylase beta subunit,,source_pending
+6.6.1.2,True,False,True,3,cobaltochelatase CobN | cobaltochelatase CobS | cobaltochelatase CobT,,source_pending

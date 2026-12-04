@@ -1,0 +1,19 @@
+{
+  "local_files": {
+    "data/chebi/chebi2label.lzma": "e02021b71a0a4b58aedc22c1432a412e1d0f2e44deb82a791b7115d4eed9c4d0",
+    "data/kegg/chebi_to_kegg_map.lzma": "5fad31bca2b45cdb6017836ac8c313d35f3d83e36db177a7b0b2b9ad2cb4528f",
+    "data/kegg/kegg2ec.lzma": "b4255f05421b0a1ce397cd9946eaae7d6fb61883c1e90ba1a5fb02e8e7212da9",
+    "data/kegg/kegg_reaction_features.lzma": "00acb4de1bbfb1ddae0298a09d218f93eb22241844179439ff34a2912fba046c",
+    "benchmark/case_studies/may_sershen_retrieval_ablation/followup/enzyme_names.csv": "b6956844e5f0c5c1654f7c6457eb717836ddf82e2983e3bd903786c7f703b13c"
+  },
+  "catalog_distinct_ecs": 5992,
+  "catalog_ecs_with_ko_label": 3908,
+  "catalog_ecs_with_multiple_ko_labels": 846,
+  "observed_ecs": 1339,
+  "permissible_ecs": 0,
+  "enzyme_snapshot": null,
+  "enzyme_mapping_approved_for_queries": false,
+  "case_study_table_role": "case-study subset only; not a benchmark coverage snapshot",
+  "considered_source": "https://www.kegg.jp/kegg/annotation/enzyme.html",
+  "lookup_snapshot_and_retrieval_date": "pending user decision; no new download"
+}

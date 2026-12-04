@@ -1,0 +1,17 @@
+stage,method,queries,seconds,milliseconds_per_query
+baseline_fresh,bm25,951,18.93819269999949,19.913977602523122
+baseline_fresh,biencoder,951,29.95346850000351,31.49681230284281
+enriched_unique,bm25,1317,28.333494400001655,21.513663173881287
+enriched_unique,biencoder,1285,29.798380600004748,23.18940124513988
+Baseline,component_reuse_and_pair_index,969,0.0018185999942943454,
+Shared A,component_reuse_and_pair_index,969,0.0012148000023444183,
+Shared B,component_reuse_and_pair_index,969,0.0010118999998667277,
+Shared AB,component_reuse_and_pair_index,969,0.0010146999993594363,
+Hybrid B/A,component_reuse_and_pair_index,969,0.001022600001306273,
+Baseline,component_reuse_and_pair_index,969,0.0009148999961325899,
+Shared A,component_reuse_and_pair_index,969,0.000934299998334609,
+Hybrid B/A,component_reuse_and_pair_index,969,0.000930299996980466,
+Shared C,component_reuse_and_pair_index,969,0.0013877000019419938,
+Shared AC,component_reuse_and_pair_index,969,0.001602799995453097,
+Hybrid BC/A,component_reuse_and_pair_index,969,0.0013180000023567118,
+unique_pairs,rrf,3334,3.351518000003125,

@@ -1,0 +1,38 @@
+# EC naming source review
+
+## Revision dated 2026-12-03
+
+**KEGG ENZYME is suitable in principle as an offline source of accepted names for verified active ECs.** Legacy coverage and permissions need preflight before an E experiment or distribution. No new snapshot was acquired. This review inspected documentation and a small set of public entries. [Initial source review](revisions/initial/enzyme_source_review.md)
+
+KEGG ENZYME keys entries by EC and uses ExplorEnz nomenclature. Its `NAME` field has accepted and alternative names, with systematic text separate. `Reaction(IUBMB)` and `Reaction(KEGG)` associate ECs with one or multiple KEGG reactions, including overall, more specific, and sometimes other reactions. EC 4.2.1.3 lists an overall reaction and two component reactions. These fields are outside query construction and candidate generation. [KEGG entry help](https://www.genome.jp/kegg/document/help_bget_enzyme.html) · [EC 4.2.1.3](https://www.kegg.jp/entry/4.2.1.3)
+
+| May–Sershen EC | Frozen SIB outcome | Public KEGG check |
+|---|---|---|
+| 2.3.3.1 | Active, citrate (Si)-synthase | Accepted name agrees. History records a transfer from an older accession. [KEGG](https://www.kegg.jp/entry/2.3.3.1) |
+| 4.1.3.1 | Active, isocitrate lyase | Accepted name agrees. [KEGG](https://www.kegg.jp/entry/4.1.3.1) |
+| 4.2.1.3 | Active, aconitate hydratase | Accepted name agrees. [KEGG](https://www.kegg.jp/entry/4.2.1.3) |
+| 1.4.1.10 | Active, glycine dehydrogenase | Accepted name agrees. [KEGG](https://www.kegg.jp/entry/1.4.1.10) |
+| 1.6.5.3 | Unique transfer to 7.1.1.2 | Legacy and destination KEGG entries could not be verified in the public views tested. IUBMB independently confirms the SIB destination. [IUBMB](https://iubmb.qmul.ac.uk/enzyme/EC7/1/1/2.html) |
+| 3.6.3.14 | Unique transfer to 7.1.2.2 | Legacy and destination KEGG entries could not be verified in the public views tested. IUBMB independently confirms the SIB destination. [IUBMB](https://iubmb.qmul.ac.uk/enzyme/EC7/1/2/2.html) |
+| 1.3.99.1 | Deleted, no label used | KEGG status unresolved by these checks. A failed lookup does not establish deletion. [SIB](https://enzyme.expasy.org/EC/1.3.99.1) |
+
+The frozen case-study table has 13 distinct ECs. Four verified active pairs agree. The sample cannot establish release-wide agreement or whether KEGG exposes all obsolete entries. Distinguish active, transferred, deleted, ambiguous, missing and retrieval failure. Resolve a transfer only when a single destination is explicitly documented and reaches an active entry in a finite acyclic chain. Multiple replacements or unresolved status leave E empty. Keep the original supplied EC in C.
+
+If approved, capture `info/enzyme` release metadata or the authorized distribution version, retrieval date, exact model-local EC allowlist and per-record hashes. KEGG documents live release information and individual flat-file records. This review identified no public API for retrieving an arbitrary historical release by version. Retain exact authorized source records where permitted. A compact UTF-8 table with original EC, resolved EC, status, accepted name and source can be loaded alongside existing KEGG resources without runtime network access. A sidecar manifest should carry transfer evidence, parser version and SHA-256. One accepted name per EC enters E. [API manual](https://www.kegg.jp/kegg/rest/keggapi.html) · [Release history](https://www.kegg.jp/kegg/docs/upd_all.html)
+
+KEGG publishes academic-use conditions for its website and API, offers subscription FTP access and requires licensing for non-academic use. These terms do not establish permission to redistribute a derived lookup with AAAIM. Confirm rights for the intended use and distribution before bundling. Keep code and schema separate from any authorized locally prepared data, with the latter outside public packages and repositories pending clearance. This resource is optional for E only. SIB acquisition remains deferred. [KEGG terms](https://www.kegg.jp/kegg/legal.html) · [API conditions](https://www.kegg.jp/kegg/rest/) · [FTP terms](https://www.kegg.jp/kegg/download/)
+
+## Local resources reviewed in the initial audit
+
+| Source | Coverage and naming | Obsolete EC handling | Suitability |
+|---|---|---|---|
+| Local `data/kegg/kegg2ec.lzma` | 12,304 reaction-keyed entries with EC lists. No accepted enzyme labels | No nomenclature status or transfers | Reaction-to-EC index only |
+| Local `kegg_reaction_features.lzma` | 5,992 distinct complete ECs in reaction ENZYME fields. Across the catalog 3,908 ECs have at least one EC-tagged KO label, and 846 have multiple distinct labels. Of 1,339 observed benchmark ECs, 1,041 have a KO label and 386 of those have multiple labels | No systematic life-cycle status | Can construct a label-blind EC-to-KO glossary, but not a reliable canonical name table |
+| KEGG ENZYME | Dedicated EC entries based on ExplorEnz. Entries can contain a primary name, aliases and a systematic name. The accepted name for EC 2.3.3.1 agrees with SIB, while the catalog KO uses a shorter label and the reaction record uses different systematic text | History can document a transfer. Exact legacy entry coverage and unique-transfer completeness need verification against pinned eligible codes | Preferred single-source candidate if independently admissible ECs become available |
+| SIB ENZYME | Dedicated nomenclature resource based on IUBMB recommendations. The release page showed 7,010 active entries on 2026-12-03. Accepts a main name separately from synonyms | Explicit transferred and deleted status is visible in sampled entries | Good status-aware reference and the source used in May–Sershen. No new snapshot approved or acquired here |
+
+The [local KEGG build notebook](../../../data/kegg/create_kegg_reference.ipynb) contains code that can fetch separate KEGG ENZYME entries, but this checkout contains no standalone enzyme flat files or exported EC-to-accepted-name table. The notebook's `kegg2ec` export is deliberately reaction keyed. `NAME` in the reaction catalog describes the reaction. `ORTHOLOGY` labels may describe one isozyme, a multifunctional enzyme or a subunit. For example, EC 1.1.1.1 has nine different local KO strings. A single observed KO string does not establish that the string is the nomenclature authority's accepted name.
+
+KEGG ENZYME can be queried from a predeclared model-local EC allowlist with the `get` operation. If authorized later, retain only the positively identified accepted name, EC status and documented transfer path. Exclude reaction IDs, linked expressions, KOs, pathway and sequence fields from query inputs. Freeze the source version or response snapshot, per-record provenance and checksums. A missing legacy KEGG entry does not prove deletion or authorize selecting a replacement. SIB's EC 1.6.5.3 entry explicitly transfers to 7.1.1.2, and 1.3.99.1 explicitly shows deletion. This audit did not measure bulk KEGG ENZYME coverage or equivalence for obsolete entries. [KEGG ENZYME](https://www.kegg.jp/kegg/annotation/enzyme.html) · [KEGG API](https://www.kegg.jp/kegg/rest/keggapi.html) · [KEGG EC 2.3.3.1](https://www.kegg.jp/entry/2.3.3.1) · [SIB release](https://enzyme.expasy.org/) · [SIB transfer](https://enzyme.expasy.org/EC/1.6.5.3) · [SIB deletion](https://enzyme.expasy.org/EC/1.3.99.1)
+
+Defer nomenclature acquisition under the current approval. If the separately approved E comparison proceeds, test a targeted, pinned extraction from the eligible model-local EC allowlist for coverage, naming and status resolution. Preserve the May–Sershen SIB mapping as historical evidence.

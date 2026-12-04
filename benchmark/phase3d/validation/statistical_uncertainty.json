@@ -1,0 +1,686 @@
+{
+  "procedure": {
+    "cluster_resampling": true,
+    "replicates": 10000,
+    "seed": 20260902,
+    "interval": "percentile 95%",
+    "weighting": "reaction-weighted within draw for primary metric"
+  },
+  "results": [
+    {
+      "regime": "conservative",
+      "configuration": "Shared A",
+      "control": "Baseline",
+      "method": "bm25",
+      "estimate": 0.0196078431372549,
+      "pointwise_95_ci": [
+        0.0014910166607110071,
+        0.14285714285714285
+      ],
+      "clusters": {
+        "CLU_BIOMD0000000017": 1,
+        "CLU_BIOMD0000000023": 0,
+        "CLU_BIOMD0000000042": 4,
+        "CLU_BIOMD0000000068": 0,
+        "CLU_BIOMD0000000088": 2,
+        "CLU_BIOMD0000000171": 0,
+        "CLU_BIOMD0000000190": 0,
+        "CLU_BIOMD0000000231": 0,
+        "CLU_BIOMD0000000245": 0,
+        "CLU_BIOMD0000000602": 12,
+        "CLU_BIOMD0000001061": 0,
+        "CLU_BIOMD0000001090": 0
+      }
+    },
+    {
+      "regime": "conservative",
+      "configuration": "Shared A",
+      "control": "Baseline",
+      "method": "biencoder",
+      "estimate": 0.014447884416924664,
+      "pointwise_95_ci": [
+        0.0,
+        0.11789468941487433
+      ],
+      "clusters": {
+        "CLU_BIOMD0000000017": 3,
+        "CLU_BIOMD0000000023": 0,
+        "CLU_BIOMD0000000042": 0,
+        "CLU_BIOMD0000000068": 0,
+        "CLU_BIOMD0000000088": 2,
+        "CLU_BIOMD0000000171": 0,
+        "CLU_BIOMD0000000190": 0,
+        "CLU_BIOMD0000000231": 0,
+        "CLU_BIOMD0000000245": 0,
+        "CLU_BIOMD0000000602": 9,
+        "CLU_BIOMD0000001061": 0,
+        "CLU_BIOMD0000001090": 0
+      }
+    },
+    {
+      "regime": "conservative",
+      "configuration": "Shared A",
+      "control": "Baseline",
+      "method": "rrf",
+      "estimate": 0.015479876160990712,
+      "pointwise_95_ci": [
+        0.0012349874362942038,
+        0.11745459928938011
+      ],
+      "clusters": {
+        "CLU_BIOMD0000000017": 1,
+        "CLU_BIOMD0000000023": 0,
+        "CLU_BIOMD0000000042": 2,
+        "CLU_BIOMD0000000068": 0,
+        "CLU_BIOMD0000000088": 2,
+        "CLU_BIOMD0000000171": 0,
+        "CLU_BIOMD0000000190": 0,
+        "CLU_BIOMD0000000231": 0,
+        "CLU_BIOMD0000000245": 0,
+        "CLU_BIOMD0000000602": 10,
+        "CLU_BIOMD0000001061": 0,
+        "CLU_BIOMD0000001090": 0
+      }
+    },
+    {
+      "regime": "conservative",
+      "configuration": "Shared B",
+      "control": "Baseline",
+      "method": "bm25",
+      "estimate": 0.02476780185758514,
+      "pointwise_95_ci": [
+        0.0,
+        0.2054794520547945
+      ],
+      "clusters": {
+        "CLU_BIOMD0000000017": 0,
+        "CLU_BIOMD0000000023": 0,
+        "CLU_BIOMD0000000042": 3,
+        "CLU_BIOMD0000000068": 0,
+        "CLU_BIOMD0000000088": 0,
+        "CLU_BIOMD0000000171": 0,
+        "CLU_BIOMD0000000190": 0,
+        "CLU_BIOMD0000000231": 0,
+        "CLU_BIOMD0000000245": 0,
+        "CLU_BIOMD0000000602": 21,
+        "CLU_BIOMD0000001061": 0,
+        "CLU_BIOMD0000001090": 0
+      }
+    },
+    {
+      "regime": "conservative",
+      "configuration": "Shared B",
+      "control": "Baseline",
+      "method": "biencoder",
+      "estimate": 0.0,
+      "pointwise_95_ci": [
+        0.0,
+        0.0
+      ],
+      "clusters": {
+        "CLU_BIOMD0000000017": 0,
+        "CLU_BIOMD0000000023": 0,
+        "CLU_BIOMD0000000042": 0,
+        "CLU_BIOMD0000000068": 0,
+        "CLU_BIOMD0000000088": 0,
+        "CLU_BIOMD0000000171": 0,
+        "CLU_BIOMD0000000190": 0,
+        "CLU_BIOMD0000000231": 0,
+        "CLU_BIOMD0000000245": 0,
+        "CLU_BIOMD0000000602": 0,
+        "CLU_BIOMD0000001061": 0,
+        "CLU_BIOMD0000001090": 0
+      }
+    },
+    {
+      "regime": "conservative",
+      "configuration": "Shared B",
+      "control": "Baseline",
+      "method": "rrf",
+      "estimate": 0.008255933952528379,
+      "pointwise_95_ci": [
+        0.0,
+        0.07442729841338827
+      ],
+      "clusters": {
+        "CLU_BIOMD0000000017": 0,
+        "CLU_BIOMD0000000023": 0,
+        "CLU_BIOMD0000000042": 0,
+        "CLU_BIOMD0000000068": 0,
+        "CLU_BIOMD0000000088": 0,
+        "CLU_BIOMD0000000171": 0,
+        "CLU_BIOMD0000000190": 0,
+        "CLU_BIOMD0000000231": 0,
+        "CLU_BIOMD0000000245": 0,
+        "CLU_BIOMD0000000602": 8,
+        "CLU_BIOMD0000001061": 0,
+        "CLU_BIOMD0000001090": 0
+      }
+    },
+    {
+      "regime": "conservative",
+      "configuration": "Shared AB",
+      "control": "Shared A",
+      "method": "bm25",
+      "estimate": 0.007223942208462332,
+      "pointwise_95_ci": [
+        0.0,
+        0.06512388611171473
+      ],
+      "clusters": {
+        "CLU_BIOMD0000000017": 0,
+        "CLU_BIOMD0000000023": 0,
+        "CLU_BIOMD0000000042": 0,
+        "CLU_BIOMD0000000068": 0,
+        "CLU_BIOMD0000000088": 0,
+        "CLU_BIOMD0000000171": 0,
+        "CLU_BIOMD0000000190": 0,
+        "CLU_BIOMD0000000231": 0,
+        "CLU_BIOMD0000000245": 0,
+        "CLU_BIOMD0000000602": 7,
+        "CLU_BIOMD0000001061": 0,
+        "CLU_BIOMD0000001090": 0
+      }
+    },
+    {
+      "regime": "conservative",
+      "configuration": "Shared AB",
+      "control": "Shared A",
+      "method": "biencoder",
+      "estimate": 0.0,
+      "pointwise_95_ci": [
+        0.0,
+        0.0
+      ],
+      "clusters": {
+        "CLU_BIOMD0000000017": 0,
+        "CLU_BIOMD0000000023": 0,
+        "CLU_BIOMD0000000042": 0,
+        "CLU_BIOMD0000000068": 0,
+        "CLU_BIOMD0000000088": 0,
+        "CLU_BIOMD0000000171": 0,
+        "CLU_BIOMD0000000190": 0,
+        "CLU_BIOMD0000000231": 0,
+        "CLU_BIOMD0000000245": 0,
+        "CLU_BIOMD0000000602": 0,
+        "CLU_BIOMD0000001061": 0,
+        "CLU_BIOMD0000001090": 0
+      }
+    },
+    {
+      "regime": "conservative",
+      "configuration": "Shared AB",
+      "control": "Shared A",
+      "method": "rrf",
+      "estimate": 0.0,
+      "pointwise_95_ci": [
+        0.0,
+        0.0
+      ],
+      "clusters": {
+        "CLU_BIOMD0000000017": 0,
+        "CLU_BIOMD0000000023": 0,
+        "CLU_BIOMD0000000042": 0,
+        "CLU_BIOMD0000000068": 0,
+        "CLU_BIOMD0000000088": 0,
+        "CLU_BIOMD0000000171": 0,
+        "CLU_BIOMD0000000190": 0,
+        "CLU_BIOMD0000000231": 0,
+        "CLU_BIOMD0000000245": 0,
+        "CLU_BIOMD0000000602": 0,
+        "CLU_BIOMD0000001061": 0,
+        "CLU_BIOMD0000001090": 0
+      }
+    },
+    {
+      "regime": "conservative",
+      "configuration": "Shared AB",
+      "control": "Shared B",
+      "method": "bm25",
+      "estimate": 0.0020639834881320948,
+      "pointwise_95_ci": [
+        -0.006756756756756757,
+        0.024272335993082025
+      ],
+      "clusters": {
+        "CLU_BIOMD0000000017": 1,
+        "CLU_BIOMD0000000023": 0,
+        "CLU_BIOMD0000000042": 1,
+        "CLU_BIOMD0000000068": 0,
+        "CLU_BIOMD0000000088": 2,
+        "CLU_BIOMD0000000171": 0,
+        "CLU_BIOMD0000000190": 0,
+        "CLU_BIOMD0000000231": 0,
+        "CLU_BIOMD0000000245": 0,
+        "CLU_BIOMD0000000602": -2,
+        "CLU_BIOMD0000001061": 0,
+        "CLU_BIOMD0000001090": 0
+      }
+    },
+    {
+      "regime": "conservative",
+      "configuration": "Shared AB",
+      "control": "Shared B",
+      "method": "biencoder",
+      "estimate": 0.014447884416924664,
+      "pointwise_95_ci": [
+        0.0,
+        0.11789468941487433
+      ],
+      "clusters": {
+        "CLU_BIOMD0000000017": 3,
+        "CLU_BIOMD0000000023": 0,
+        "CLU_BIOMD0000000042": 0,
+        "CLU_BIOMD0000000068": 0,
+        "CLU_BIOMD0000000088": 2,
+        "CLU_BIOMD0000000171": 0,
+        "CLU_BIOMD0000000190": 0,
+        "CLU_BIOMD0000000231": 0,
+        "CLU_BIOMD0000000245": 0,
+        "CLU_BIOMD0000000602": 9,
+        "CLU_BIOMD0000001061": 0,
+        "CLU_BIOMD0000001090": 0
+      }
+    },
+    {
+      "regime": "conservative",
+      "configuration": "Shared AB",
+      "control": "Shared B",
+      "method": "rrf",
+      "estimate": 0.007223942208462332,
+      "pointwise_95_ci": [
+        0.0012091898428053204,
+        0.04782660703141252
+      ],
+      "clusters": {
+        "CLU_BIOMD0000000017": 1,
+        "CLU_BIOMD0000000023": 0,
+        "CLU_BIOMD0000000042": 2,
+        "CLU_BIOMD0000000068": 0,
+        "CLU_BIOMD0000000088": 2,
+        "CLU_BIOMD0000000171": 0,
+        "CLU_BIOMD0000000190": 0,
+        "CLU_BIOMD0000000231": 0,
+        "CLU_BIOMD0000000245": 0,
+        "CLU_BIOMD0000000602": 2,
+        "CLU_BIOMD0000001061": 0,
+        "CLU_BIOMD0000001090": 0
+      }
+    },
+    {
+      "regime": "conservative",
+      "configuration": "Hybrid B/A",
+      "control": "Shared AB",
+      "method": "bm25",
+      "estimate": -0.0020639834881320948,
+      "pointwise_95_ci": [
+        -0.024272335993082032,
+        0.006756756756756757
+      ],
+      "clusters": {
+        "CLU_BIOMD0000000017": -1,
+        "CLU_BIOMD0000000023": 0,
+        "CLU_BIOMD0000000042": -1,
+        "CLU_BIOMD0000000068": 0,
+        "CLU_BIOMD0000000088": -2,
+        "CLU_BIOMD0000000171": 0,
+        "CLU_BIOMD0000000190": 0,
+        "CLU_BIOMD0000000231": 0,
+        "CLU_BIOMD0000000245": 0,
+        "CLU_BIOMD0000000602": 2,
+        "CLU_BIOMD0000001061": 0,
+        "CLU_BIOMD0000001090": 0
+      }
+    },
+    {
+      "regime": "conservative",
+      "configuration": "Hybrid B/A",
+      "control": "Shared AB",
+      "method": "biencoder",
+      "estimate": 0.0,
+      "pointwise_95_ci": [
+        0.0,
+        0.0
+      ],
+      "clusters": {
+        "CLU_BIOMD0000000017": 0,
+        "CLU_BIOMD0000000023": 0,
+        "CLU_BIOMD0000000042": 0,
+        "CLU_BIOMD0000000068": 0,
+        "CLU_BIOMD0000000088": 0,
+        "CLU_BIOMD0000000171": 0,
+        "CLU_BIOMD0000000190": 0,
+        "CLU_BIOMD0000000231": 0,
+        "CLU_BIOMD0000000245": 0,
+        "CLU_BIOMD0000000602": 0,
+        "CLU_BIOMD0000001061": 0,
+        "CLU_BIOMD0000001090": 0
+      }
+    },
+    {
+      "regime": "conservative",
+      "configuration": "Hybrid B/A",
+      "control": "Shared AB",
+      "method": "rrf",
+      "estimate": 0.0020639834881320948,
+      "pointwise_95_ci": [
+        0.0,
+        0.015625
+      ],
+      "clusters": {
+        "CLU_BIOMD0000000017": 0,
+        "CLU_BIOMD0000000023": 0,
+        "CLU_BIOMD0000000042": 2,
+        "CLU_BIOMD0000000068": 0,
+        "CLU_BIOMD0000000088": 0,
+        "CLU_BIOMD0000000171": 0,
+        "CLU_BIOMD0000000190": 0,
+        "CLU_BIOMD0000000231": 0,
+        "CLU_BIOMD0000000245": 0,
+        "CLU_BIOMD0000000602": 0,
+        "CLU_BIOMD0000001061": 0,
+        "CLU_BIOMD0000001090": 0
+      }
+    },
+    {
+      "regime": "metadata_assisted",
+      "configuration": "Shared C",
+      "control": "Baseline",
+      "method": "bm25",
+      "estimate": 0.053663570691434466,
+      "pointwise_95_ci": [
+        0.011353960420422195,
+        0.3254014396456256
+      ],
+      "clusters": {
+        "CLU_BIOMD0000000017": 1,
+        "CLU_BIOMD0000000023": 1,
+        "CLU_BIOMD0000000042": 13,
+        "CLU_BIOMD0000000068": -1,
+        "CLU_BIOMD0000000088": 1,
+        "CLU_BIOMD0000000171": 1,
+        "CLU_BIOMD0000000190": 3,
+        "CLU_BIOMD0000000231": 0,
+        "CLU_BIOMD0000000245": 0,
+        "CLU_BIOMD0000000602": 26,
+        "CLU_BIOMD0000001061": 6,
+        "CLU_BIOMD0000001090": 1
+      }
+    },
+    {
+      "regime": "metadata_assisted",
+      "configuration": "Shared C",
+      "control": "Baseline",
+      "method": "biencoder",
+      "estimate": 0.0010319917440660474,
+      "pointwise_95_ci": [
+        0.0,
+        0.0078125
+      ],
+      "clusters": {
+        "CLU_BIOMD0000000017": 0,
+        "CLU_BIOMD0000000023": 0,
+        "CLU_BIOMD0000000042": 1,
+        "CLU_BIOMD0000000068": 0,
+        "CLU_BIOMD0000000088": 0,
+        "CLU_BIOMD0000000171": 0,
+        "CLU_BIOMD0000000190": 0,
+        "CLU_BIOMD0000000231": 0,
+        "CLU_BIOMD0000000245": 0,
+        "CLU_BIOMD0000000602": 0,
+        "CLU_BIOMD0000001061": 0,
+        "CLU_BIOMD0000001090": 0
+      }
+    },
+    {
+      "regime": "metadata_assisted",
+      "configuration": "Shared C",
+      "control": "Baseline",
+      "method": "rrf",
+      "estimate": 0.026831785345717233,
+      "pointwise_95_ci": [
+        0.004711425206124852,
+        0.1543320105820104
+      ],
+      "clusters": {
+        "CLU_BIOMD0000000017": 1,
+        "CLU_BIOMD0000000023": 1,
+        "CLU_BIOMD0000000042": 10,
+        "CLU_BIOMD0000000068": 0,
+        "CLU_BIOMD0000000088": 0,
+        "CLU_BIOMD0000000171": -1,
+        "CLU_BIOMD0000000190": 2,
+        "CLU_BIOMD0000000231": 0,
+        "CLU_BIOMD0000000245": 0,
+        "CLU_BIOMD0000000602": 10,
+        "CLU_BIOMD0000001061": 1,
+        "CLU_BIOMD0000001090": 2
+      }
+    },
+    {
+      "regime": "metadata_assisted",
+      "configuration": "Shared AC",
+      "control": "Shared A",
+      "method": "bm25",
+      "estimate": 0.034055727554179564,
+      "pointwise_95_ci": [
+        0.010046725857196183,
+        0.18807744198596865
+      ],
+      "clusters": {
+        "CLU_BIOMD0000000017": 0,
+        "CLU_BIOMD0000000023": 1,
+        "CLU_BIOMD0000000042": 7,
+        "CLU_BIOMD0000000068": 0,
+        "CLU_BIOMD0000000088": 0,
+        "CLU_BIOMD0000000171": 1,
+        "CLU_BIOMD0000000190": 3,
+        "CLU_BIOMD0000000231": 0,
+        "CLU_BIOMD0000000245": 0,
+        "CLU_BIOMD0000000602": 14,
+        "CLU_BIOMD0000001061": 6,
+        "CLU_BIOMD0000001090": 1
+      }
+    },
+    {
+      "regime": "metadata_assisted",
+      "configuration": "Shared AC",
+      "control": "Shared A",
+      "method": "biencoder",
+      "estimate": 0.0,
+      "pointwise_95_ci": [
+        0.0,
+        0.0
+      ],
+      "clusters": {
+        "CLU_BIOMD0000000017": 0,
+        "CLU_BIOMD0000000023": 0,
+        "CLU_BIOMD0000000042": 0,
+        "CLU_BIOMD0000000068": 0,
+        "CLU_BIOMD0000000088": 0,
+        "CLU_BIOMD0000000171": 0,
+        "CLU_BIOMD0000000190": 0,
+        "CLU_BIOMD0000000231": 0,
+        "CLU_BIOMD0000000245": 0,
+        "CLU_BIOMD0000000602": 0,
+        "CLU_BIOMD0000001061": 0,
+        "CLU_BIOMD0000001090": 0
+      }
+    },
+    {
+      "regime": "metadata_assisted",
+      "configuration": "Shared AC",
+      "control": "Shared A",
+      "method": "rrf",
+      "estimate": 0.01238390092879257,
+      "pointwise_95_ci": [
+        0.0029304029304029304,
+        0.06410377358490564
+      ],
+      "clusters": {
+        "CLU_BIOMD0000000017": 0,
+        "CLU_BIOMD0000000023": 1,
+        "CLU_BIOMD0000000042": 6,
+        "CLU_BIOMD0000000068": 0,
+        "CLU_BIOMD0000000088": 1,
+        "CLU_BIOMD0000000171": -1,
+        "CLU_BIOMD0000000190": 2,
+        "CLU_BIOMD0000000231": 0,
+        "CLU_BIOMD0000000245": 0,
+        "CLU_BIOMD0000000602": 0,
+        "CLU_BIOMD0000001061": 1,
+        "CLU_BIOMD0000001090": 2
+      }
+    },
+    {
+      "regime": "metadata_assisted",
+      "configuration": "Hybrid BC/A",
+      "control": "Hybrid B/A",
+      "method": "bm25",
+      "estimate": 0.029927760577915376,
+      "pointwise_95_ci": [
+        0.01048881118881119,
+        0.13934497629519618
+      ],
+      "clusters": {
+        "CLU_BIOMD0000000017": 1,
+        "CLU_BIOMD0000000023": 1,
+        "CLU_BIOMD0000000042": 11,
+        "CLU_BIOMD0000000068": -1,
+        "CLU_BIOMD0000000088": 1,
+        "CLU_BIOMD0000000171": 1,
+        "CLU_BIOMD0000000190": 3,
+        "CLU_BIOMD0000000231": 0,
+        "CLU_BIOMD0000000245": 0,
+        "CLU_BIOMD0000000602": 5,
+        "CLU_BIOMD0000001061": 6,
+        "CLU_BIOMD0000001090": 1
+      }
+    },
+    {
+      "regime": "metadata_assisted",
+      "configuration": "Hybrid BC/A",
+      "control": "Hybrid B/A",
+      "method": "biencoder",
+      "estimate": 0.0,
+      "pointwise_95_ci": [
+        0.0,
+        0.0
+      ],
+      "clusters": {
+        "CLU_BIOMD0000000017": 0,
+        "CLU_BIOMD0000000023": 0,
+        "CLU_BIOMD0000000042": 0,
+        "CLU_BIOMD0000000068": 0,
+        "CLU_BIOMD0000000088": 0,
+        "CLU_BIOMD0000000171": 0,
+        "CLU_BIOMD0000000190": 0,
+        "CLU_BIOMD0000000231": 0,
+        "CLU_BIOMD0000000245": 0,
+        "CLU_BIOMD0000000602": 0,
+        "CLU_BIOMD0000001061": 0,
+        "CLU_BIOMD0000001090": 0
+      }
+    },
+    {
+      "regime": "metadata_assisted",
+      "configuration": "Hybrid BC/A",
+      "control": "Hybrid B/A",
+      "method": "rrf",
+      "estimate": 0.010319917440660475,
+      "pointwise_95_ci": [
+        0.0,
+        0.05376496390386546
+      ],
+      "clusters": {
+        "CLU_BIOMD0000000017": 0,
+        "CLU_BIOMD0000000023": 1,
+        "CLU_BIOMD0000000042": 5,
+        "CLU_BIOMD0000000068": 0,
+        "CLU_BIOMD0000000088": 1,
+        "CLU_BIOMD0000000171": -2,
+        "CLU_BIOMD0000000190": 2,
+        "CLU_BIOMD0000000231": 0,
+        "CLU_BIOMD0000000245": 0,
+        "CLU_BIOMD0000000602": 0,
+        "CLU_BIOMD0000001061": 1,
+        "CLU_BIOMD0000001090": 2
+      }
+    },
+    {
+      "regime": "metadata_assisted",
+      "configuration": "Hybrid BC/A",
+      "control": "Shared AC",
+      "method": "bm25",
+      "estimate": 0.0010319917440660474,
+      "pointwise_95_ci": [
+        -0.011904761904761904,
+        0.01666841004184098
+      ],
+      "clusters": {
+        "CLU_BIOMD0000000017": 0,
+        "CLU_BIOMD0000000023": 0,
+        "CLU_BIOMD0000000042": 3,
+        "CLU_BIOMD0000000068": -1,
+        "CLU_BIOMD0000000088": -1,
+        "CLU_BIOMD0000000171": 0,
+        "CLU_BIOMD0000000190": 0,
+        "CLU_BIOMD0000000231": 0,
+        "CLU_BIOMD0000000245": 0,
+        "CLU_BIOMD0000000602": 0,
+        "CLU_BIOMD0000001061": 0,
+        "CLU_BIOMD0000001090": 0
+      }
+    },
+    {
+      "regime": "metadata_assisted",
+      "configuration": "Hybrid BC/A",
+      "control": "Shared AC",
+      "method": "biencoder",
+      "estimate": 0.0,
+      "pointwise_95_ci": [
+        0.0,
+        0.0
+      ],
+      "clusters": {
+        "CLU_BIOMD0000000017": 0,
+        "CLU_BIOMD0000000023": 0,
+        "CLU_BIOMD0000000042": 0,
+        "CLU_BIOMD0000000068": 0,
+        "CLU_BIOMD0000000088": 0,
+        "CLU_BIOMD0000000171": 0,
+        "CLU_BIOMD0000000190": 0,
+        "CLU_BIOMD0000000231": 0,
+        "CLU_BIOMD0000000245": 0,
+        "CLU_BIOMD0000000602": 0,
+        "CLU_BIOMD0000001061": 0,
+        "CLU_BIOMD0000001090": 0
+      }
+    },
+    {
+      "regime": "metadata_assisted",
+      "configuration": "Hybrid BC/A",
+      "control": "Shared AC",
+      "method": "rrf",
+      "estimate": 0.0,
+      "pointwise_95_ci": [
+        -0.007722755978569931,
+        0.0050004705144291025
+      ],
+      "clusters": {
+        "CLU_BIOMD0000000017": 0,
+        "CLU_BIOMD0000000023": 0,
+        "CLU_BIOMD0000000042": 1,
+        "CLU_BIOMD0000000068": 0,
+        "CLU_BIOMD0000000088": 0,
+        "CLU_BIOMD0000000171": -1,
+        "CLU_BIOMD0000000190": 0,
+        "CLU_BIOMD0000000231": 0,
+        "CLU_BIOMD0000000245": 0,
+        "CLU_BIOMD0000000602": 0,
+        "CLU_BIOMD0000001061": 0,
+        "CLU_BIOMD0000001090": 0
+      }
+    }
+  ]
+}

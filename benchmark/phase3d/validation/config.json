@@ -1,0 +1,163 @@
+{
+  "phase": "3D.5b",
+  "revision": "2026-12-03 audit review",
+  "execution_authorized": true,
+  "database_acquisition_authorized": false,
+  "split_manifest": "benchmark/phase3/splits.csv",
+  "development": {
+    "split": "train",
+    "rows": 3497,
+    "role": "implementation checks only"
+  },
+  "primary": {
+    "split": "validation",
+    "rows": 969,
+    "clusters": 12
+  },
+  "secondary_pilot": {
+    "path": "benchmark/phase3/pilot_sample.csv",
+    "rows": 163
+  },
+  "regimes": {
+    "conservative": {
+      "configurations": {
+        "Baseline": {
+          "bm25": "",
+          "biencoder": ""
+        },
+        "Shared A": {
+          "bm25": "A",
+          "biencoder": "A"
+        },
+        "Shared B": {
+          "bm25": "B",
+          "biencoder": "B"
+        },
+        "Shared AB": {
+          "bm25": "AB",
+          "biencoder": "AB"
+        },
+        "Hybrid B/A": {
+          "bm25": "B",
+          "biencoder": "A"
+        }
+      },
+      "paired_comparisons": [
+        [
+          "Shared A",
+          "Baseline"
+        ],
+        [
+          "Shared B",
+          "Baseline"
+        ],
+        [
+          "Shared AB",
+          "Shared A"
+        ],
+        [
+          "Shared AB",
+          "Shared B"
+        ],
+        [
+          "Hybrid B/A",
+          "Shared AB"
+        ]
+      ]
+    },
+    "metadata_assisted": {
+      "configurations": {
+        "Shared C": {
+          "bm25": "C",
+          "biencoder": "C"
+        },
+        "Shared AC": {
+          "bm25": "AC",
+          "biencoder": "AC"
+        },
+        "Hybrid BC/A": {
+          "bm25": "BC",
+          "biencoder": "A"
+        }
+      },
+      "reuse_conservative": [
+        "Baseline",
+        "Shared A",
+        "Hybrid B/A"
+      ],
+      "paired_comparisons": [
+        [
+          "Shared C",
+          "Baseline"
+        ],
+        [
+          "Shared AC",
+          "Shared A"
+        ],
+        [
+          "Hybrid BC/A",
+          "Hybrid B/A"
+        ],
+        [
+          "Hybrid BC/A",
+          "Shared AC"
+        ]
+      ]
+    }
+  },
+  "enzyme_extension": {
+    "enabled": false,
+    "configuration": "Shared ACE",
+    "bm25": "ACE",
+    "biencoder": "ACE",
+    "paired_comparison": [
+      "Shared ACE",
+      "Shared AC"
+    ],
+    "preferred_source": "KEGG ENZYME"
+  },
+  "enzyme_snapshot": null,
+  "field_order": [
+    "A",
+    "B",
+    "C",
+    "E"
+  ],
+  "bm25": {
+    "k1": 1.2,
+    "b": 0.75,
+    "tokenizer": "biochemical-regex-v1"
+  },
+  "dense": {
+    "checkpoint": "benchmark-phase3b-selected-epoch1",
+    "max_length": 256,
+    "pooling": "CLS",
+    "normalization": "L2"
+  },
+  "rrf": {
+    "k": 60,
+    "depth_per_component": 100,
+    "weights": [
+      1,
+      1
+    ],
+    "tie_break": "KEGG ID ascending",
+    "candidate_budget": 10
+  },
+  "primary_metric": "exact reaction-micro RRF recall@10",
+  "primary_regime": "conservative",
+  "ec_candidate_filter": false,
+  "bootstrap": {
+    "cluster_resampling": true,
+    "replicates": 10000,
+    "seed": 20260902,
+    "interval": "percentile 95%",
+    "weighting": "reaction-weighted within draw for primary metric"
+  },
+  "output_scope": "validation only",
+  "approval": "User’s Phase 3D.5b execution brief, 2026-12-03",
+  "dtype": "float32",
+  "device": "cpu",
+  "batch_size": 32,
+  "torch_threads": 8
+}

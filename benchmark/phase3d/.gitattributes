@@ -1,0 +1,6 @@
+# Preserve exact bytes for the frozen artifacts and their hashed source projections.
+metadata_audit/benchmark_provenance.json -text
+metadata_audit/metadata_availability.csv -text
+metadata_audit/participant_metadata.csv -text
+validation/config.json -text
+validation/ec_provenance_ledger.csv -text

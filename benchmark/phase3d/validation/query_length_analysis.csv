@@ -1,0 +1,23 @@
+regime,configuration,method,field,n,median,p90,p95,max,n_truncated,A_partial,A_lost,B_partial,B_lost,C_partial,C_lost
+conservative,Baseline,rrf,bm25_tokens,969,40.0,98.0,113.0,199,0,0,0,0,0,0,0
+conservative,Baseline,rrf,dense_tokens,969,214.0,538.2,621.1999999999998,1149,418,0,0,0,0,0,0
+conservative,Shared A,rrf,bm25_tokens,969,48.0,98.0,113.0,199,0,0,0,0,0,0,0
+conservative,Shared A,rrf,dense_tokens,969,229.0,540.2,622.5999999999999,1149,447,29,32,0,0,0,0
+conservative,Shared B,rrf,bm25_tokens,969,42.0,98.0,113.0,199,0,0,0,0,0,0,0
+conservative,Shared B,rrf,dense_tokens,969,220.0,538.2,621.1999999999998,1149,434,0,0,16,0,0,0
+conservative,Shared AB,rrf,bm25_tokens,969,49.0,102.0,117.0,199,0,0,0,0,0,0,0
+conservative,Shared AB,rrf,dense_tokens,969,235.0,548.0000000000002,622.5999999999999,1149,461,29,32,14,26,0,0
+conservative,Hybrid B/A,rrf,bm25_tokens,969,42.0,98.0,113.0,199,0,0,0,0,0,0,0
+conservative,Hybrid B/A,rrf,dense_tokens,969,229.0,540.2,622.5999999999999,1149,447,29,32,0,0,0,0
+metadata_assisted,Baseline,rrf,bm25_tokens,969,40.0,98.0,113.0,199,0,0,0,0,0,0,0
+metadata_assisted,Baseline,rrf,dense_tokens,969,214.0,538.2,621.1999999999998,1149,418,0,0,0,0,0,0
+metadata_assisted,Shared A,rrf,bm25_tokens,969,48.0,98.0,113.0,199,0,0,0,0,0,0,0
+metadata_assisted,Shared A,rrf,dense_tokens,969,229.0,540.2,622.5999999999999,1149,447,29,32,0,0,0,0
+metadata_assisted,Hybrid B/A,rrf,bm25_tokens,969,42.0,98.0,113.0,199,0,0,0,0,0,0,0
+metadata_assisted,Hybrid B/A,rrf,dense_tokens,969,229.0,540.2,622.5999999999999,1149,447,29,32,0,0,0,0
+metadata_assisted,Shared C,rrf,bm25_tokens,969,50.0,109.20000000000005,123.59999999999991,514,0,0,0,0,0,0,0
+metadata_assisted,Shared C,rrf,dense_tokens,969,244.0,573.2,657.0,1854,460,0,0,0,0,42,412
+metadata_assisted,Shared AC,rrf,bm25_tokens,969,59.0,111.0,123.59999999999991,514,0,0,0,0,0,0,0
+metadata_assisted,Shared AC,rrf,dense_tokens,969,263.0,574.0,657.0,1854,493,29,32,0,0,46,441
+metadata_assisted,Hybrid BC/A,rrf,bm25_tokens,969,52.0,109.20000000000005,123.59999999999991,514,0,0,0,0,0,0,0
+metadata_assisted,Hybrid BC/A,rrf,dense_tokens,969,229.0,540.2,622.5999999999999,1149,447,29,32,0,0,0,0

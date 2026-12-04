@@ -1,0 +1,26 @@
+{
+  "phase": "3D.5b proposal",
+  "execution_authorized": false,
+  "split_manifest": "benchmark/phase3/splits.csv",
+  "development": {"split": "train", "rows": 3497, "role": "implementation checks only"},
+  "primary": {"split": "validation", "rows": 969, "clusters": 12},
+  "secondary_pilot": {"path": "benchmark/phase3/pilot_sample.csv", "rows": 163},
+  "configurations": {
+    "Baseline": {"bm25": "", "biencoder": ""},
+    "Shared AC": {"bm25": "AC", "biencoder": "AC"},
+    "Shared ACE": {"bm25": "ACE", "biencoder": "ACE"},
+    "Hybrid 2": {"bm25": "BC", "biencoder": "A"}
+  },
+  "effective_shared_ace_status": "identical to Shared AC under audited policy",
+  "enzyme_snapshot": null,
+  "field_order": ["A", "B", "C", "E"],
+  "bm25": {"k1": 1.2, "b": 0.75, "tokenizer": "biochemical-regex-v1"},
+  "dense": {"checkpoint": "benchmark-phase3b-selected-epoch1", "max_length": 256, "pooling": "CLS", "normalization": "L2"},
+  "rrf": {"k": 60, "depth_per_component": 100, "weights": [1, 1], "tie_break": "KEGG ID ascending", "candidate_budget": 10},
+  "primary_metric": "exact reaction-micro RRF recall@10",
+  "primary_comparison": ["Shared AC", "Baseline"],
+  "paired_secondary_comparisons": [
+    ["Shared ACE", "Shared AC"], ["Hybrid 2", "Baseline"], ["Hybrid 2", "Shared AC"], ["Hybrid 2", "Shared ACE"]
+  ],
+  "bootstrap": {"cluster_resampling": true, "replicates": 10000, "seed": 20260902, "interval": "percentile 95%", "weighting": "reaction-weighted within draw for primary metric"}
+}

@@ -1,0 +1,99 @@
+split,regime,field,unit,denominator,count,proportion
+train,metadata_assisted,gene_product_name_or_cvterm,reaction,3497,0,0.0
+train,metadata_assisted,gene_product_structured_id,reaction,3497,0,0.0
+train,metadata_assisted,modifier_name_or_cvterm,reaction,3497,0,0.0
+train,metadata_assisted,modifier_structured_id,reaction,3497,0,0.0
+train,metadata_assisted,reaction_cvterm,reaction,3497,2667,0.7626537031741493
+train,metadata_assisted,reaction_id,reaction,3497,0,0.0
+train,metadata_assisted,reaction_name,reaction,3497,1,0.00028595939376608524
+train,conservative,Baseline / either,reaction,3497,0,0.0
+train,conservative,Baseline / bm25,reaction,3497,0,0.0
+train,conservative,Baseline / biencoder,reaction,3497,0,0.0
+train,conservative,Shared A / either,reaction,3497,866,0.2476408350014298
+train,conservative,Shared A / bm25,reaction,3497,866,0.2476408350014298
+train,conservative,Shared A / biencoder,reaction,3497,866,0.2476408350014298
+train,conservative,Shared B / either,reaction,3497,35,0.010008578781812983
+train,conservative,Shared B / bm25,reaction,3497,35,0.010008578781812983
+train,conservative,Shared B / biencoder,reaction,3497,35,0.010008578781812983
+train,conservative,Shared AB / either,reaction,3497,866,0.2476408350014298
+train,conservative,Shared AB / bm25,reaction,3497,866,0.2476408350014298
+train,conservative,Shared AB / biencoder,reaction,3497,866,0.2476408350014298
+train,conservative,Hybrid B/A / either,reaction,3497,866,0.2476408350014298
+train,conservative,Hybrid B/A / bm25,reaction,3497,35,0.010008578781812983
+train,conservative,Hybrid B/A / biencoder,reaction,3497,866,0.2476408350014298
+train,metadata_assisted,Shared C / either,reaction,3497,2667,0.7626537031741493
+train,metadata_assisted,Shared C / bm25,reaction,3497,2667,0.7626537031741493
+train,metadata_assisted,Shared C / biencoder,reaction,3497,2667,0.7626537031741493
+train,metadata_assisted,Shared AC / either,reaction,3497,3285,0.9393766085215899
+train,metadata_assisted,Shared AC / bm25,reaction,3497,3285,0.9393766085215899
+train,metadata_assisted,Shared AC / biencoder,reaction,3497,3285,0.9393766085215899
+train,metadata_assisted,Hybrid BC/A / either,reaction,3497,3285,0.9393766085215899
+train,metadata_assisted,Hybrid BC/A / bm25,reaction,3497,2701,0.7723763225621961
+train,metadata_assisted,Hybrid BC/A / biencoder,reaction,3497,866,0.2476408350014298
+train,baseline_participants,present_in_frozen_query,chemical_participant_occurrence_proxy,15118,15118,1.0
+train,baseline_participants,nonempty_display,baseline_chemical_participant_occurrence_proxy,15118,15118,1.0
+train,baseline_participants,display_differs_from_id,baseline_chemical_participant_occurrence_proxy,15118,14612,0.9665299642809896
+train,baseline_participants,has_chebi,baseline_chemical_participant_occurrence_proxy,15118,10112,0.6688715438550072
+train,baseline_participants,has_direct_kegg,baseline_chemical_participant_occurrence_proxy,15118,14901,0.9856462495039027
+train,baseline_participants,has_either_identity,baseline_chemical_participant_occurrence_proxy,15118,15091,0.9982140494774441
+train,baseline_participants,has_neither_identity,baseline_chemical_participant_occurrence_proxy,15118,27,0.0017859505225558936
+train,baseline_participants,new_name,baseline_chemical_participant_occurrence_proxy,15118,2316,0.15319486704590554
+train,baseline_participants,new_compound,baseline_chemical_participant_occurrence_proxy,15118,87,0.005754729461568991
+train,baseline_participants,redundant_label,baseline_chemical_participant_occurrence_proxy,15118,770,0.05093266305066808
+train,baseline_participants,missing_label_single_accepted_chebi,baseline_chemical_participant_occurrence_proxy,15118,16,0.0010583410504034925
+train,baseline_participants,missing_mapping_single_accepted_chebi,baseline_chemical_participant_occurrence_proxy,15118,1630,0.1078184945098558
+train,baseline_participants,ambiguous,baseline_chemical_participant_occurrence_proxy,15118,7153,0.4731445958460114
+train,baseline_participants,unsupported_chebi_qualifier,baseline_chemical_participant_occurrence_proxy,15118,312,0.020637650482868104
+train,baseline_reactions,has_chebi,reaction,3497,2428,0.694309408064055
+train,baseline_reactions,has_direct_kegg,reaction,3497,3464,0.9905633400057192
+train,baseline_reactions,has_either_identity,reaction,3497,3496,0.9997140406062339
+train,baseline_reactions,no_participant_with_either_identity,reaction,3497,1,0.00028595939376608524
+validation,metadata_assisted,gene_product_name_or_cvterm,reaction,969,0,0.0
+validation,metadata_assisted,gene_product_structured_id,reaction,969,0,0.0
+validation,metadata_assisted,modifier_name_or_cvterm,reaction,969,0,0.0
+validation,metadata_assisted,modifier_structured_id,reaction,969,0,0.0
+validation,metadata_assisted,reaction_cvterm,reaction,969,934,0.9638802889576883
+validation,metadata_assisted,reaction_id,reaction,969,0,0.0
+validation,metadata_assisted,reaction_name,reaction,969,0,0.0
+validation,conservative,Baseline / either,reaction,969,0,0.0
+validation,conservative,Baseline / bm25,reaction,969,0,0.0
+validation,conservative,Baseline / biencoder,reaction,969,0,0.0
+validation,conservative,Shared A / either,reaction,969,167,0.17234262125902994
+validation,conservative,Shared A / bm25,reaction,969,167,0.17234262125902994
+validation,conservative,Shared A / biencoder,reaction,969,167,0.17234262125902994
+validation,conservative,Shared B / either,reaction,969,45,0.04643962848297214
+validation,conservative,Shared B / bm25,reaction,969,45,0.04643962848297214
+validation,conservative,Shared B / biencoder,reaction,969,45,0.04643962848297214
+validation,conservative,Shared AB / either,reaction,969,168,0.17337461300309598
+validation,conservative,Shared AB / bm25,reaction,969,168,0.17337461300309598
+validation,conservative,Shared AB / biencoder,reaction,969,168,0.17337461300309598
+validation,conservative,Hybrid B/A / either,reaction,969,168,0.17337461300309598
+validation,conservative,Hybrid B/A / bm25,reaction,969,45,0.04643962848297214
+validation,conservative,Hybrid B/A / biencoder,reaction,969,167,0.17234262125902994
+validation,metadata_assisted,Shared C / either,reaction,969,934,0.9638802889576883
+validation,metadata_assisted,Shared C / bm25,reaction,969,934,0.9638802889576883
+validation,metadata_assisted,Shared C / biencoder,reaction,969,934,0.9638802889576883
+validation,metadata_assisted,Shared AC / either,reaction,969,944,0.9742002063983488
+validation,metadata_assisted,Shared AC / bm25,reaction,969,944,0.9742002063983488
+validation,metadata_assisted,Shared AC / biencoder,reaction,969,944,0.9742002063983488
+validation,metadata_assisted,Hybrid BC/A / either,reaction,969,944,0.9742002063983488
+validation,metadata_assisted,Hybrid BC/A / bm25,reaction,969,940,0.9700722394220846
+validation,metadata_assisted,Hybrid BC/A / biencoder,reaction,969,167,0.17234262125902994
+validation,baseline_participants,present_in_frozen_query,chemical_participant_occurrence_proxy,4035,4035,1.0
+validation,baseline_participants,nonempty_display,baseline_chemical_participant_occurrence_proxy,4035,4035,1.0
+validation,baseline_participants,display_differs_from_id,baseline_chemical_participant_occurrence_proxy,4035,3900,0.966542750929368
+validation,baseline_participants,has_chebi,baseline_chemical_participant_occurrence_proxy,4035,2426,0.6012391573729864
+validation,baseline_participants,has_direct_kegg,baseline_chemical_participant_occurrence_proxy,4035,3855,0.9553903345724907
+validation,baseline_participants,has_either_identity,baseline_chemical_participant_occurrence_proxy,4035,4035,1.0
+validation,baseline_participants,has_neither_identity,baseline_chemical_participant_occurrence_proxy,4035,0,0.0
+validation,baseline_participants,new_name,baseline_chemical_participant_occurrence_proxy,4035,376,0.09318463444857497
+validation,baseline_participants,new_compound,baseline_chemical_participant_occurrence_proxy,4035,153,0.0379182156133829
+validation,baseline_participants,redundant_label,baseline_chemical_participant_occurrence_proxy,4035,117,0.02899628252788104
+validation,baseline_participants,missing_label_single_accepted_chebi,baseline_chemical_participant_occurrence_proxy,4035,5,0.0012391573729863693
+validation,baseline_participants,missing_mapping_single_accepted_chebi,baseline_chemical_participant_occurrence_proxy,4035,32,0.007930607187112764
+validation,baseline_participants,ambiguous,baseline_chemical_participant_occurrence_proxy,4035,1902,0.47137546468401487
+validation,baseline_participants,unsupported_chebi_qualifier,baseline_chemical_participant_occurrence_proxy,4035,31,0.0076827757125154895
+validation,baseline_reactions,has_chebi,reaction,969,570,0.5882352941176471
+validation,baseline_reactions,has_direct_kegg,reaction,969,911,0.9401444788441693
+validation,baseline_reactions,has_either_identity,reaction,969,943,0.9731682146542827
+validation,baseline_reactions,no_participant_with_either_identity,reaction,969,26,0.026831785345717233
