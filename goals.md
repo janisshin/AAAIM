@@ -15,7 +15,7 @@ This update preserves historical benchmark results and revises the roadmap using
 | Phase 3B learned full-catalog retrieval | Bi-encoder trained; lexical, dense, and fusion comparisons performed; verify exact experiment coverage in repository reports |
 | Phase 3C grounded-fusion validation pilot | Complete under its implemented scope |
 | Phase 3C human audit | Complete as a scoped single-reviewer, two-pass descriptive audit |
-| Phase 3D biological context enrichment | Proposed; retrieval-only case study and validation before adoption decision |
+| Phase 3D biological context enrichment | 3D.1–5 experiments complete; 3D.6 implemented; 3D.7 hardening/compact query/retraining and 3D.8 default integration pending |
 | Phase 4 routing, uncertainty, and abstention | Bounded cached study complete; grounded method retained |
 | Final method and evaluation freeze | Draft; finalize after Phase 5 and operational gates |
 | Held-out test evaluation | Remains sealed; later one-time evaluation after the final freeze and run authorization |
@@ -23,7 +23,7 @@ This update preserves historical benchmark results and revises the roadmap using
 | LunaStarr MODEL2507280001 request | Selected RRF retrieval verified for all 541 reactions; exact grounded plans prepared; predictions and biological review pending |
 | Phase 6 packaging and manuscript | Remaining work; may proceed alongside Phase 4 |
 
-**Agreed order:** consolidate and review the phase/task branches and Luna handoff → execute Luna's grounded plan only after separate explicit authorization → revisit Phase 5 only through a fresh budget decision → resolve Phase 3D adoption or deferral → final method/evaluation freeze → separately authorized held-out evaluation → Phase 6 packaging, scope closure, and manuscript.
+**Agreed order:** consolidate and review the phase/task branches and Luna handoff → execute Luna's grounded plan only after separate explicit authorization → revisit Phase 5 only through a fresh budget decision → complete Phase 3D.7–8 and review default integration → final method/evaluation freeze → separately authorized held-out evaluation → Phase 6 packaging, scope closure, and manuscript.
 
 Phases 4 and 5 were originally stretch work; the user chose to pursue both. Phase 4 is complete under its bounded protocol. This does not make every older proposed experiment a requirement. Earlier calendar targets below are historical, not current deadlines.
 
@@ -250,16 +250,16 @@ Audit counts describe a stratified sample. Do not generalize unweighted sample r
 
 Personal review exports and private case-level analyses remain ignored by Git. Frozen labels, predictions, and original benchmark accuracy remain unchanged.
 
-### Phase 3D: Biological context enrichment for reaction retrieval — proposed
+### Phase 3D: Biological context enrichment for reaction retrieval — retrieval experiments and initial integration complete; hardening and retraining pending
 
 **Objective:** Extract all reliable, reaction-relevant biological information already present in the SBML model before performing retrieval. Investigate whether richer reaction-local queries improve retrieval without changing the Phase 3B/3C architecture or grounded selection policy.
 
-**Motivation:** The reported May–Sershen tuberculosis metabolism case study recovered 6/15 expected KEGG matches at Top-10; all nine missed references were absent from the candidate sets. Abbreviated metabolite names and unused EC context motivate this exploratory study, but their causal contribution remains unverified.
+**Motivation:** The reported May–Sershen tuberculosis metabolism case study recovered 6/15 expected KEGG matches at Top-10; all nine missed references were absent from the candidate sets. Controlled case-study ablations support the benefit of canonical names, compound IDs and EC context on this model; broader validation results are recorded in 3D.5 below.
 
 #### 3D.1 — Audit existing query construction
 
 - [ ] Audit historical Phase 3B/3C and current public query construction; identify already supported fields and omissions.
-- [ ] Verify May–Sershen run provenance, exact queries, checkpoint, catalog, mapping resources and retrieval settings; reproduce the archived baseline or document blockers.
+- [x] Verify May–Sershen retrieval assets/settings and reproduce the archived baseline (reported); exact original code commit remains unknown.
 
 #### 3D.2 — Metabolite identity enrichment
 
@@ -277,6 +277,8 @@ Personal review exports and private case-level analyses remain ignored by Git. F
 - [ ] Use enzyme information as retrieval evidence, not hard candidate filters. Keep queries compact and do not invent missing chemical participants.
 
 #### 3D.4 — Controlled retrieval ablation
+
+- [x] Initial A/B/C factorial ablation and D/E/retriever-specific follow-up completed.
 
 Use May–Sershen as the initial exploratory case study. Preserve the original reviewed species inputs and fixed reference set.
 
@@ -297,23 +299,132 @@ Use May–Sershen as the initial exploratory case study. Preserve the original r
 - [ ] Record exact queries, mappings, provenance, rankings, paired results, metrics, figures and reproducible scripts/tests in a separate versioned experiment directory. Distinguish experimentally supported explanations from hypotheses.
 - [ ] Do not retrain the encoder or run LLM selection during the initial ablation.
 
-#### 3D.5 — Validation on the frozen benchmark
+#### Initial May–Sershen ablation results (2026-12-03)
 
-- [ ] If promising, evaluate prespecified enrichment on permitted frozen Phase 3 development/validation cases with unchanged labels and leakage-resistant splits.
-- [ ] Report paired reaction-, model- and cluster-level results and limitations; assess predicted versus reviewed species inputs separately where feasible.
-- [ ] Assess query distribution shift and whether additional encoder fine-tuning is warranted. Keep held-out data sealed.
+Reported by the in-editor agent; source: `benchmark/case_studies/may_sershen_retrieval_ablation/README.md`. Baseline reproduced exactly for all 22 queries, archived Top-10 rankings and component ranks. The run used a later Phase 3C adaptation with matching retrieval assets/settings; exact original commit was not recorded. Neither investigated query builder resolved ChEBI canonical names or compound mappings automatically; modifier EC numbers were excluded.
 
-#### 3D.6 — Method selection and integration
+Recall@10 (references retrieved out of 15):
 
-- [ ] Select, revise or defer enrichment based on evidence before the final method freeze.
-- [ ] Document provenance of every added query field; integrate selected strategies if justified and verify reaction-only and combined species-to-reaction modes.
-- [ ] If adopted, revalidate downstream grounded selection and affected Phase 4/5 comparisons before transferring claims; pin the selected configuration in the final freeze.
+| Condition | BM25 | Bi-encoder | RRF |
+|---|---:|---:|---:|
+| Baseline | 2 | 8 | 6 |
+| A: canonical names | 12 | 15 | 13 |
+| B: compound IDs | 14 | 9 | 14 |
+| C: EC numbers | 14 | 6 | 14 |
+| AB | 15 | 14 | 15 |
+| AC | 13 | 14 | 15 |
+| BC | 15 | 6 | 15 |
+| ABC | 15 | 14 | 15 |
+
+All combined conditions recovered nine original RRF misses without losing any of six successes (40% to 100% recall@10). Canonical names most benefited dense retrieval; compound IDs and EC numbers mainly benefited BM25. Fusion suppressed two correct dense Top-10 results in A. AC achieved 15/15 at Top-5 without truncation; AB and ABC truncated some inputs. AC is the leading shared-query candidate, not a frozen method decision.
+
+Reported tests: 12 passed. No LLM inference, retraining, production or frozen-benchmark changes, commits or pushes during the experiment. Results are exploratory, based on one model with reviewed species inputs, 15 expected matches and seven no-match cases; retrieval recall is not end-to-end annotation accuracy. The roadmap editor has not independently inspected local artifacts.
+
+#### May–Sershen follow-up results (2026-12-03) — complete
+
+Sources: `benchmark/may-sershen-case-study` branch, `benchmark/case_studies/may_sershen_retrieval_ablation/followup/README.md` and `provenance.json` (reviewed directly; experiment not independently rerun).
+
+| RRF configuration (BM25 / dense) | Recall@1 | Recall@5 | Recall@10 | MRR | Dense queries truncated |
+|---|---:|---:|---:|---:|---:|
+| Baseline | 1/15 | 5/15 | 6/15 | 0.1654 | 0/22 |
+| Shared AC | 13/15 | 15/15 | 15/15 | 0.9333 | 0/22 |
+| Shared ACE | 15/15 | 15/15 | 15/15 | 1.0000 | 0/22 |
+| Hybrid 1 (ABC / A) | 15/15 | 15/15 | 15/15 | 1.0000 | 0/22 |
+| Hybrid 2 (BC / A) | 15/15 | 15/15 | 15/15 | 1.0000 | 0/22 |
+
+- D added no information: generic reaction IDs and no explicit reaction/enzyme names or reaction annotations in either SBML file.
+- E added EC-derived enzyme class labels on 18/22 rows using independent ENZYME nomenclature: 12 active ECs, six unique documented transfers, two deleted ECs and two missing ECs. E alone recovered eight baseline misses and lost one hit (13/15 fused Recall@10). No protein identity asserted.
+- ACE's two rank-one gains over AC involve v3/v4, which share one reference ID. The case study contains 15 positive rows but only 13 distinct reference IDs.
+- All five prespecified hybrids resolved the two A fusion failures: dense rank 2, BM25 rank 568 (outside depth 100), fused rank 30 under A. Hybrid 2 ranks both first in BM25 and second in dense.
+- Hybrid 2 ties ACE and Hybrid 1 on this case, with shorter dense queries than ACE (median 129.5 vs 176 tokens; maxima 188 vs 230), shorter BM25 queries than Hybrid 1, and no enzyme-name mapping dependency. Shared ABC truncated 7/22 dense queries.
+- Seven no-match rows remain qualitative; ACE ranks ATP hydrolysis first for an artificial biomass sink. Retrieval gains do not establish selection precision or abstention accuracy.
+- All 33 parent artifacts verified and five follow-up tests reported passed. Fresh AC encoding reproduced all 22 top tens and 21/22 top hundreds; v1 ranks 31/32 swapped. Reported comparisons use verified archived AC rankings. Candidate rankings were frozen before reference-table evaluation according to the report.
+- No further May–Sershen optimization planned; subsequent benchmark validation is recorded below.
+
+- [x] Complete D/E availability audit and shared-query comparisons on May–Sershen.
+- [x] Complete prespecified retriever-specific query comparisons and fusion analysis.
+- [x] Preserve initial artifacts and nominate configurations for benchmark validation.
+
+#### 3D.5 — Validation on the frozen benchmark — complete
+
+**3D.5a — Metadata availability and provenance audit — complete**
+
+Sources: `benchmark/may-sershen-case-study` branch, `benchmark/phase3d/metadata_audit/` (agent-reported audit and revised protocol).
+
+| New permissible evidence | Training/development checks (3,497) | Validation (969) |
+|---|---:|---:|
+| A: canonical names | 866 | 167 |
+| B: mapped compound IDs | 35 | 45 |
+| Independently supported ECs | 0 | 0 |
+| No new conservative evidence | 2,631 | 801 |
+
+934 validation reactions have native reaction EC annotations of uncertain historical independence; zero confirmed target-derived claims were found. Uncertain provenance is not confirmed leakage. Exclude confirmed target-derived claims and keep conservative and metadata-assisted regimes separate. The revised audit reported six passing tests. A preliminary inventory inadvertently displayed historical held-out aggregate/cross-split overlap information; the agent reports no individual held-out records accessed or use in decisions. Preserve disclosure and safeguards in `held_out_exposure.md`; do not reopen the summary.
+
+KEGG ENZYME is the preferred potential resource for E; four sampled active names agreed with the May–Sershen SIB table, but legacy transfer/deletion coverage and redistribution rights remain unresolved. No new database acquired. Defer E and SIB ENZYME; A/B/C require only existing resources and model-local evidence.
+
+**3D.5b — Controlled retrieval evaluation — complete**
+
+Source: [validation report](https://github.com/janisshin/AAAIM/blob/benchmark/may-sershen-case-study/benchmark/phase3d/validation/README.md), paired comparisons, method recommendation and baseline verification reviewed directly; not independently rerun.
+
+All configurations retain original query information. Shared configurations add the same fields to both retrievers; hybrid notation lists BM25 / dense additions. A = canonical metabolite names; B = KEGG compound identifiers; C = existing model-local EC numbers.
+
+| Regime | Configuration | Fused Recall@1 | Recall@5 | Recall@10 | Full MRR | Recovered/lost vs baseline |
+|---|---|---:|---:|---:|---:|---:|
+| Conservative | Baseline | 87.62% | 93.70% | 95.25% | 0.9036 | 0/0 |
+| Conservative | Shared A | 88.75% | 94.94% | 96.80% | 0.9150 | 17/2 |
+| Conservative | Shared B | 89.06% | 94.63% | 96.08% | 0.9157 | 8/0 |
+| Conservative | Shared AB | 89.47% | 95.05% | 96.80% | 0.9196 | 17/2 |
+| Conservative | Hybrid B/A | 89.37% | 95.36% | 97.01% | 0.9199 | 17/0 |
+| Metadata-assisted | Shared C | 89.16% | 96.59% | 97.94% | 0.9251 | 27/1 |
+| Metadata-assisted | Shared AC | 90.20% | 96.90% | 98.04% | 0.9310 | 28/1 |
+| Metadata-assisted | Hybrid BC/A | 90.30% | 96.49% | 98.04% | 0.9317 | 29/2 |
+
+- Baseline 923/969; Hybrid B/A 940/969; Shared AC and Hybrid BC/A 950/969. Ten rows lack an accepted reference in the frozen catalog; retain the full denominator (ceiling 959/969). Retrieval recall is not end-to-end annotation accuracy.
+- Conservative B/A reduces misses from 46 to 29 without losing baseline hits. Ten gains come from cluster 0602 and four from 0042. Its +0.21 pp advantage over Shared AB has a pointwise paired cluster-bootstrap 95% interval of 0.00 to 1.56 pp; do not claim general hybrid superiority.
+- A improves BM25/dense Recall@10 by 1.96/1.44 pp; B by 2.48/0 pp; C by 5.37/0.10 pp (metadata-assisted). AC versus A gains 14 and loses two (+1.24 pp; interval +0.29 to +6.41). BC/A versus B/A gains 13 and loses three (+1.03 pp; interval 0.00 to +5.38). BC/A versus AC ties, interval -0.77 to +0.50 pp.
+- EC loss events point to component disagreement/fusion suppression, not established incorrect ECs or chemistry override. ECs remain soft evidence, not hard filters.
+- All 969 historical queries and archived fused rankings reproduced; fresh CPU float32 versus historical CUDA autocast float16 matched 925/969 dense and 940/969 fused Top-10 orders, with zero changes in baseline Top-10 reference outcomes. Evaluation uses archived prefixes for unchanged queries and fresh CPU rankings for enriched queries; verify leading methods on a consistent fresh backend during integration.
+- Rankings frozen before label join; training keys used for development checks, not independent scoring; 163-row pilot secondary. Five tests reported passed. Full artifacts under `benchmark/phase3d/validation/`.
+- No additional retrieval optimization or pooled ACE experiment planned. A targeted ACE-versus-AC comparison on independently sourced ECs with adequate token budget remains optional, subject to resource and rights review.
+
+#### 3D.6 — Public workflow integration — implemented and verified
+
+Source: [integration branch](https://github.com/janisshin/AAAIM/tree/feature/phase3d-retrieval-enrichment), commit `bdbcacef1eedc3c4ab58169921b2f362a3d2d503`, reports under `benchmark/phase3d/integration/`. Independent branch based on fork main at `80a6c1b`; not merged. The initial implementation exposes opt-in presets and preserves baseline default; this is transitional, superseded by the adoption decision below.
+
+- [x] Implement separate BM25 and dense queries using existing local resources, provenance and unchanged grounded selection interface.
+- [x] Verify public reaction-only and combined annotation, fallback, request identity and mocked selection; 108 tests reported passed including full-catalog dry run.
+- [x] Reproduce all 9,690 validation component query texts using the frozen evidence projection and fresh CPU float32 replay. Fused Recall@10: baseline 923/969, Shared A 938/969, Hybrid B/A 940/969, Shared AC and BC/A 950/969. B/A recovered 17 and lost zero; BC/A recovered 29 and lost two. Native May–Sershen BC/A retrieved 15/15 at rank one and ten; seven no-match rows still return candidates. Native validation extraction was not replayed across all 969 rows.
+- [x] Document numerical ranking drift, cache compatibility and runtime. Batched overhead estimates: B/A 1.9 ms/reaction, BC/A 3.2 ms/reaction. 136 and 937 complete validation requests changed respectively; archived 163 pilot payloads are incompatible. No live inference.
+- [x] Identify remaining EC qualifier and dense truncation issues during read-only review. Tests were not independently rerun by roadmap editor.
+
+#### 3D.7a — EC qualifier eligibility correction — pending
+
+- [ ] Establish an explicit conservative eligibility policy using official SBML/MIRIAM qualifier semantics, distinguishing reaction and associated enzyme species assertions. Evaluate is/isVersionOf and indirect relationships; reject unknown, unsupported or ambiguous qualifiers unless justified. Model qualifiers must not be mistaken for biological qualifiers.
+- [ ] Preserve every EC claim, qualifier, syntax, provenance and exclusion reason; include only eligible complete reaction-local claims as soft BM25 evidence. Do not infer activity from arbitrary modifiers or use target-derived reference information. Preserve explicit EC-labelled reaction/associated enzyme variable handling where justified.
+- [ ] Test eligible/ineligible qualifiers, duplicates, conflicts, malformed/incomplete ECs, unrelated modifiers and missing-evidence fallback. Audit permitted EC ledger; rerun affected EC-assisted comparisons if eligibility changes, retaining historical results and separating uncertain-provenance metadata-assisted results from conservative results.
+
+#### 3D.7b — Truncation audit and compact query design — pending
+
+- [ ] Measure actual tokenizer input and retained evidence including special tokens, partially/fully truncated canonical entries, original fields lost and baseline versus enrichment-induced truncation. Report all permitted validation rows and enriched subset, plus May–Sershen. Existing counts above 256 tokens: baseline 418/969, A and hybrids 447/969, Shared AC 493/969.
+- [ ] Design compact dense serialization integrating canonical names alongside participant identities where appropriate, minimizing redundancy and preserving important original chemistry. Use actual token budget; do not assume retraining fixes invisible truncated tokens.
+- [ ] Compare a prespecified compact representation using the existing checkpoint against original and appended-enrichment representations; report retrieval, retention, regressions and runtime. Freeze query design before retraining; preserve historical artifacts and avoid repeated validation-driven tuning.
+
+#### 3D.7c — Bi-encoder fine-tuning and checkpoint comparison — pending
+
+- [ ] Fine-tune on the selected production-like compact query representation using only the existing cluster-separated training population (3,497 reactions); use an internal cluster-separated fit/dev split for checkpoint selection and early stopping. Keep the 969 validation population for comparison and held-out payloads sealed. Document initialization, negatives, training objective, seeds, hyperparameters, compute, checkpoint/tokenizer hashes and document embedding regeneration.
+- [ ] Compare existing and newly fine-tuned checkpoints on the same compact queries and frozen catalog, with historical original/appended configurations as references. Report dense and fused recall, early ranks, MRR, paired recovered/lost references, cluster-aware uncertainty, truncation and resource costs. Adopt a new checkpoint only if supported by evidence; retraining is not assumed to improve performance.
+- [ ] No paid LLM inference or new database dependency. Preserve all original checkpoints, splits and benchmark outputs.
+
+#### 3D.8 — Final integration, regression and default adoption — pending
+
+- [ ] Make biological enrichment unconditional in the public grounded reaction workflow: BM25 original evidence plus supported KEGG compound IDs and eligible local ECs; dense canonical-name enrichment using the selected representation/checkpoint. Missing evidence naturally falls back to available context. Remove transitional public query_enrichment opt-in/out controls; retain historical configurations in benchmark/reproducibility code only.
+- [ ] Keep RRF and grounded selection/abstention interface, prompt and schema unchanged. Verify public reaction-only, combined and species-only behavior, resource and cache identity, no-enrichment fallback, qualifier handling, token diagnostics, mocked selection, full-catalog CPU dry run and permitted validation/May–Sershen regression.
+- [ ] Document uncertain EC provenance and distinguish retrieval improvement from annotation accuracy. User decision: a new paid downstream selection evaluation is not a merge prerequisite for this modular retrieval upgrade. Do not transfer historical end-to-end claims to changed candidate sets without evidence. Preserve Phase 4/5 and Luna plans; reassess method-dependent claims and request identities before any later authorized execution.
+- [ ] Review final implementation on `feature/phase3d-retrieval-enrichment`, then open independent PR to fork main and merge after approval. No stacked PR required unless dependencies change. Pin selected resources and method for the final evaluation freeze. KEGG ENZYME/E remains deferred.
 
 #### Scientific constraints and completion criteria
 
-Distinguish explicit SBML evidence, deterministic database-derived evidence and AI-inferred identities. Existing reaction IDs or direct reaction cross-references (e.g., Rhea-to-KEGG) may support production annotation but must not leak benchmark targets. Audit EC/name provenance and exclude fields derived from reference reaction labels. Preserve historical Phase 3C results and frozen artifacts; do not reintroduce rule-based reaction matching.
-
-Completion requires reproducible evidence extraction, controlled retrieval comparisons and a documented adoption or deferral decision. This proposed extension does not reopen completed phases, authorize paid calls or retraining, change production defaults, or unseal held-out data.
+Distinguish explicit model evidence, deterministic derived evidence and inferred identities. Exclude confirmed target-derived evidence from benchmark queries; report uncertain EC provenance separately. Preserve historical experiments and checkpoints, no rule-based matching, no new database acquisition, no paid inference or held-out access. Completion requires qualifier correction, compact-query evaluation, fine-tuning comparison, selected default integration and regression review. This roadmap records the agreed direction; it does not itself execute experiments or merge code.
 
 ## Phase 4: Routed hybrid system, uncertainty, and abstention — bounded study complete
 
@@ -453,7 +564,7 @@ Official short-context Standard prices checked 2026-11-06: GPT-5.6 Terra $2 inpu
 
 ## Project completion after Phase 5
 
-**Phase 3D addendum (2026-12-03):** Resolve the proposed biological context enrichment study through an adoption or explicit deferral decision before the final method freeze. Preserve existing Phase 4/5 results and paid-run pauses; if enrichment is adopted, reassess affected method-dependent claims.
+**Phase 3D addendum (2026-12-03):** Complete Phase 3D.7–8 qualifier correction, compact-query evaluation, checkpoint comparison and unconditional default integration before the final method freeze. A new paid downstream evaluation is not a merge prerequisite. Preserve existing Phase 4/5 results and paid-run pauses; if enrichment is adopted, reassess affected method-dependent claims.
 
 **Finishing Phase 5 completes the currently selected development experiments, not the entire project.** No further exploratory phase is automatically required. The remaining work is final evaluation, reproducibility, scope closure, and writing. Negative routing results and robustness limitations can be reported without starting another optimization cycle.
 
@@ -579,7 +690,7 @@ This is feasible for an October **writing start**, not necessarily an October su
 1. Review the consolidated canonical phase branches and the separate Luna task branch using `benchmark/BRANCHES.md`.
 2. Keep Luna's 541-request GPT-6.1 Terra plan at 2,048 total output tokens; its proposed USD 16 cap requires separate authorization before any paid execution.
 3. Keep Phase 5 paid execution paused and preserve every model-specific plan and completed result.
-4. Resolve broader scope/ownership, final freeze, later authorized held-out evaluation, and Phase 6 packaging/writing without launching new experiments during branch cleanup.
+4. Complete Phase 3D.7a–c and 3D.8 on the independent implementation branch, then review default integration; resolve broader scope/ownership and final freeze before later authorized held-out evaluation and Phase 6.
 5. Keep the held-out benchmark sealed and the collaborator handoff unsent unless separately authorized.
 
 ### LunaStarr MODEL2507280001 request — local status, updated 2026-11-07
@@ -592,6 +703,8 @@ This is feasible for an October **writing start**, not necessarily an October su
 - The historical human-review summary remains descriptive rubric evidence (e.g. 182/264 strict Top-1 support for selected fusion), not independent gold-standard accuracy. Do not describe mocked output as a biological prediction or alter frozen artifacts.
 
 ## Revision record
+
+- 2026-12-03: Reconciled Phase 3D progress from fork main and integration commit bdbcace; recorded user-approved 3D.7a EC qualifier correction, 3D.7b compact query/truncation, 3D.7c fine-tuning comparison and 3D.8 unconditional default adoption. No new paid downstream evaluation required for merge; historical claims remain scoped. Roadmap-only edit on benchmark/may-sershen-case-study; no code or other branch changes.
 
 - 2026-12-03: Added proposed Phase 3D biological context enrichment, motivated by the reported May–Sershen retrieval failures. No experiments, paid calls, production changes or held-out access authorized by this roadmap edit.
 
