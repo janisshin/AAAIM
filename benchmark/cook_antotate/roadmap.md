@@ -19,6 +19,13 @@ confirmed Smart App Control's active `VerifiedAndReputableDesktop` base as the
 direct blocker. No remediation is authorized; inference remains stopped pending
 further approval. No package or security-policy change occurred.
 
+Prompt 10B-R2 [supported remediation assessment](environment_recovery/remediation_options/report.md)
+is complete. Eight current Windows native artifacts from PyPI/conda-forge
+(5.21.1, 5.21.2, 5.22.0) are unsigned. Microsoft provides a Smart App Control
+submission route; an unsent draft is prepared. WSL2/RTX 3070 is a documented
+contingency requiring a new approved environment, portability changes and full
+validation. No submission, remediation or inference is authorized or performed.
+
 Prompt 10A completed [exact-ID species ranking](staged/species_ranking_report.md):
 45 Qwen selections and 11 approved single-candidate bypasses are frozen as
 **provisional**, not accepted annotations. The candidate-blind offline

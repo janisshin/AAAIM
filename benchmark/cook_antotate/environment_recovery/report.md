@@ -1,5 +1,11 @@
 # Prompt 10B-R environment recovery checkpoint
 
+**Prompt 10B-R2:** [supported remediation options](remediation_options/report.md)
+are now assessed. The installed extension matches the official PyPI wheel;
+eight inspected Windows artifacts are unsigned. A Microsoft Smart App Control
+submission draft is prepared but unsent. No recovery action or inference is
+authorized by that assessment.
+
 **Latest follow-up:** the user approved administrator read-only diagnostics.
 CiTool succeeded with a verified administrator token and identified the active
 Smart App Control base policy as the direct libSBML blocker. See

@@ -1,0 +1,79 @@
+{
+  "collected_date_local": "2026-12-04",
+  "timezone": "America/Los_Angeles",
+  "method": "Read-only GitHub connector retrieval; no release archives executed or installed",
+  "releases": [
+    {
+      "url": "https://github.com/sbmlteam/python-libsbml/releases/tag/v5.21.1",
+      "tag": "v5.21.1",
+      "published_at": "2026-03-09T13:19:55Z",
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "python-libsbml-5.21.1.tar.gz",
+          "size": 41854207,
+          "digest": "sha256:378077e37a1b5cd32d8c33bf845b23c22b7a6915d217d7ab811e71e022f982ea"
+        },
+        {
+          "name": "python_libsbml-5.21.1.tar.gz",
+          "size": 41854207,
+          "digest": "sha256:378077e37a1b5cd32d8c33bf845b23c22b7a6915d217d7ab811e71e022f982ea"
+        },
+        {
+          "name": "python_libsbml_experimental-5.21.1.tar.gz",
+          "size": 41862779,
+          "digest": "sha256:bf63cb505029a8c198249c3ea0b2d7708a52b294e48085c7c966ba7886ad0b1e"
+        }
+      ],
+      "notes": "This release fixes an issue with the 5.21.0 `python-libsbml` package on pypi where it would not run on linux with `-Werror`."
+    },
+    {
+      "url": "https://github.com/sbmlteam/python-libsbml/releases/tag/v5.21.2",
+      "tag": "v5.21.2",
+      "published_at": "2026-09-17T12:28:45Z",
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "python-libsbml-5.21.2.tar.gz",
+          "size": 41894677,
+          "digest": "sha256:95c203ffc72c9c1e654a1b2a329c4a7bef3ac4858facc58debdbeab3fe950a7c"
+        }
+      ],
+      "notes": "This release contains a number of fixes with the interconversion \r\nbetween markdown and html. As well as a number of bug fixes. This\r\nrelease is primarily made, to support python 3.15.\r\n\r\n## What's Changed\r\n* Allow building zlib and libsbml at the same time. by @luciansmith in https://github.com/sbmlteam/libsbml/pull/474\r\n* Allow a model history parent to be set. by @luciansmith in https://github.com/sbmlteam/libsbml/pull/475\r\n* Pull develop into branch by @luciansmith in https://github.com/sbmlteam/libsbml/pull/478\r\n* Remove warnings by @luciansmith in https://github.com/sbmlteam/libsbml/pull/477\r\n* Only call loadPlugins once in constructors. by @luciansmith in https://github.com/sbmlteam/libsbml/pull/469\r\n* Use python 3.11 instead of 3.8 to build on manylinux by @fbergmann in https://github.com/sbmlteam/libsbml/pull/479\r\n* Add main option to converters by @fbergmann in https://github.com/sbmlteam/libsbml/pull/480\r\n* Fix memory leak in GeneProductAssociation::getFbcAssociationFor. by @luciansmith in https://github.com/sbmlteam/libsbml/pull/482\r\n* log species reference with hOSU and initialConcentration as implicit reference by @fbergmann in https://github.com/sbmlteam/libsbml/pull/484\r\n* Fix ASTNode's copyNode for constants. by @luciansmith in https://github.com/sbmlteam/libsbml/pull/485\r\n* Fix table round-tripping. by @luciansmith in https://github.com/sbmlteam/libsbml/pull/486\r\n* - bump version by @fbergmann in https://github.com/sbmlteam/libsbml/pull/487\r\n\r\n\r\n**Full Changelog**: https://github.com/sbmlteam/libsbml/compare/v5.21.1...v5.21.2"
+    },
+    {
+      "url": "https://github.com/sbmlteam/python-libsbml/releases/tag/v5.22.0",
+      "tag": "v5.22.0",
+      "published_at": "2026-12-02T09:34:18Z",
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "python-libsbml-5.22.0.tar.gz",
+          "size": 41951452,
+          "digest": "sha256:40b57dfa26e9e7e56c836ce542a9a5b2d451ce3f3dba499e04a9459600c9c468"
+        }
+      ],
+      "notes": "This release improves the handling of 'id' and 'name' attributes\r\n(particularly in SBML L3V2), makes consistency checking of 'comp'\r\ndocuments considerably faster, and fixes a number of bugs in unit\r\nchecking, math evaluation (e.g. honoring log bases), lambda\r\nserialization, getElementBySId and the removal of empty RDF\r\ndescriptions. It also fixes memory leaks and updates the bundled \r\nmarkdown libraries for compatibility with Visual Studio 2026.\r\n\r\nFull log:\r\n\r\n## What's Changed\r\n* Update maddy to simplify regexes, so VS2026 won't complain. by @luciansmith in https://github.com/sbmlteam/libsbml/pull/488\r\n* Fix #354: Remove empty RDF Description nodes after unsetModifiedDates by @dyrpsf in https://github.com/sbmlteam/libsbml/pull/481\r\n* Issue 489 by @fbergmann in https://github.com/sbmlteam/libsbml/pull/496\r\n* #490: allow to set the name of a species reference with invalid id by @fbergmann in https://github.com/sbmlteam/libsbml/pull/497\r\n* #491 only evaluate assignmentRules by @fbergmann in https://github.com/sbmlteam/libsbml/pull/498\r\n* #492: allow correct spelling to pass by @fbergmann in https://github.com/sbmlteam/libsbml/pull/499\r\n* #493: need to parse annotations for speciesreference by @fbergmann in https://github.com/sbmlteam/libsbml/pull/500\r\n* #495 modeldefinition should write extension attributes only once by @fbergmann in https://github.com/sbmlteam/libsbml/pull/501\r\n* Added a missing author name by @skeating in https://github.com/sbmlteam/libsbml/pull/502\r\n* UnitDefinition::areIdentical no longer leaks its temporary copies (#503) by @matthiaskoenig in https://github.com/sbmlteam/libsbml/pull/504\r\n* Fix configure finding only static zlib. by @luciansmith in https://github.com/sbmlteam/libsbml/pull/511\r\n* Fix comp dummy doc when flattening by @luciansmith in https://github.com/sbmlteam/libsbml/pull/514\r\n* More fixes for when zlib is only static. by @luciansmith in https://github.com/sbmlteam/libsbml/pull/517\r\n* Make comp flattening more efficient by @luciansmith in https://github.com/sbmlteam/libsbml/pull/516\r\n* Fix how 'id' and 'name' are handled, particularly in L3v2. by @luciansmith in https://github.com/sbmlteam/libsbml/pull/518\r\n* - include <new> by @fbergmann in https://github.com/sbmlteam/libsbml/pull/519\r\n* Issue 522 / 521 by @fbergmann in https://github.com/sbmlteam/libsbml/pull/523\r\n* Fix getElementBySId for rules and assignments. by @luciansmith in https://github.com/sbmlteam/libsbml/pull/526\r\n* #524: honor log bases when evaluating by @fbergmann in https://github.com/sbmlteam/libsbml/pull/525\r\n* Bump version by @fbergmann in https://github.com/sbmlteam/libsbml/pull/527\r\n\r\n## New Contributors\r\n* @dyrpsf made their first contribution in https://github.com/sbmlteam/libsbml/pull/481\r\n* @matthiaskoenig made their first contribution in https://github.com/sbmlteam/libsbml/pull/504\r\n\r\n**Full Changelog**: https://github.com/sbmlteam/libsbml/compare/v5.21.2...v5.22.0"
+    },
+    {
+      "url": "https://github.com/sbmlteam/libsbml/releases/tag/v5.22.0",
+      "tag": "v5.22.0",
+      "published_at": "2026-12-02T09:33:07Z",
+      "prerelease": false,
+      "assets": [],
+      "notes": "This release improves the handling of 'id' and 'name' attributes\r\n(particularly in SBML L3V2), makes consistency checking of 'comp'\r\ndocuments considerably faster, and fixes a number of bugs in unit\r\nchecking, math evaluation (e.g. honoring log bases), lambda\r\nserialization, getElementBySId and the removal of empty RDF\r\ndescriptions. It also fixes memory leaks and updates the bundled \r\nmarkdown libraries for compatibility with Visual Studio 2026.\r\n\r\nFull log:\r\n\r\n## What's Changed\r\n* Update maddy to simplify regexes, so VS2026 won't complain. by @luciansmith in https://github.com/sbmlteam/libsbml/pull/488\r\n* Fix #354: Remove empty RDF Description nodes after unsetModifiedDates by @dyrpsf in https://github.com/sbmlteam/libsbml/pull/481\r\n* Issue 489 by @fbergmann in https://github.com/sbmlteam/libsbml/pull/496\r\n* #490: allow to set the name of a species reference with invalid id by @fbergmann in https://github.com/sbmlteam/libsbml/pull/497\r\n* #491 only evaluate assignmentRules by @fbergmann in https://github.com/sbmlteam/libsbml/pull/498\r\n* #492: allow correct spelling to pass by @fbergmann in https://github.com/sbmlteam/libsbml/pull/499\r\n* #493: need to parse annotations for speciesreference by @fbergmann in https://github.com/sbmlteam/libsbml/pull/500\r\n* #495 modeldefinition should write extension attributes only once by @fbergmann in https://github.com/sbmlteam/libsbml/pull/501\r\n* Added a missing author name by @skeating in https://github.com/sbmlteam/libsbml/pull/502\r\n* UnitDefinition::areIdentical no longer leaks its temporary copies (#503) by @matthiaskoenig in https://github.com/sbmlteam/libsbml/pull/504\r\n* Fix configure finding only static zlib. by @luciansmith in https://github.com/sbmlteam/libsbml/pull/511\r\n* Fix comp dummy doc when flattening by @luciansmith in https://github.com/sbmlteam/libsbml/pull/514\r\n* More fixes for when zlib is only static. by @luciansmith in https://github.com/sbmlteam/libsbml/pull/517\r\n* Make comp flattening more efficient by @luciansmith in https://github.com/sbmlteam/libsbml/pull/516\r\n* Fix how 'id' and 'name' are handled, particularly in L3v2. by @luciansmith in https://github.com/sbmlteam/libsbml/pull/518\r\n* - include <new> by @fbergmann in https://github.com/sbmlteam/libsbml/pull/519\r\n* Issue 522 / 521 by @fbergmann in https://github.com/sbmlteam/libsbml/pull/523\r\n* Fix getElementBySId for rules and assignments. by @luciansmith in https://github.com/sbmlteam/libsbml/pull/526\r\n* #524: honor log bases when evaluating by @fbergmann in https://github.com/sbmlteam/libsbml/pull/525\r\n* Bump version by @fbergmann in https://github.com/sbmlteam/libsbml/pull/527\r\n\r\n## New Contributors\r\n* @dyrpsf made their first contribution in https://github.com/sbmlteam/libsbml/pull/481\r\n* @matthiaskoenig made their first contribution in https://github.com/sbmlteam/libsbml/pull/504\r\n\r\n**Full Changelog**: https://github.com/sbmlteam/libsbml/compare/v5.21.2...v5.22.0"
+    }
+  ],
+  "workflows": [
+    {
+      "url": "https://github.com/sbmlteam/python-libsbml/blob/v5.21.1/.github/workflows/wheels.yml",
+      "observed_explicit_native_signing_step": false,
+      "note": "Review of this workflow alone cannot establish absence of signing in all nested build logic. Direct PE/signature inspection is recorded separately."
+    },
+    {
+      "url": "https://github.com/sbmlteam/python-libsbml/blob/v5.21.2/.github/workflows/wheels.yml",
+      "observed_explicit_native_signing_step": false,
+      "note": "Review of this workflow alone cannot establish absence of signing in all nested build logic. Direct PE/signature inspection is recorded separately."
+    }
+  ]
+}

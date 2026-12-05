@@ -18,6 +18,13 @@ the direct blocker; see [policy findings](../environment_recovery/policy_report.
 The restriction is not agent-specific. No remediation or formal execution has
 occurred; both remain stopped pending further approval.
 
+Prompt 10B-R2 investigated [supported remediation options](../environment_recovery/remediation_options/report.md).
+The installed native file matches the official PyPI 5.21.1 wheel; all eight
+inspected current PyPI/conda-forge Windows artifacts are unsigned. Microsoft
+Smart App Control review is the recommended next approval; WSL2 needs a new
+runtime/portability decision. No submission, installation, package-code execution
+or inference occurred.
+
 **Blocked before formal inference.** Windows Application Control denied loading
 the installed `libsbml._libsbml` native extension in the required `aaaim`
 environment. The production context could not be rebuilt, and the staged suite

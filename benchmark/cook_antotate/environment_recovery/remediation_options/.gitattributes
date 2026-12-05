@@ -1,0 +1,2 @@
+# Evidence checksums refer to the exact captured bytes, including BOM/newlines.
+*.json -text whitespace=cr-at-eol

@@ -1,0 +1,12 @@
+﻿{
+    "read_only":  true,
+    "administrator_uac_requested":  false,
+    "display_version":  "26H2",
+    "build":  "26300",
+    "ubr":  9974,
+    "registry_product_name":  "Windows 10 Home",
+    "wsl_status_exit":  0,
+    "wsl_status":  "Default Version: 2\n\nWSL1 is not supported with your current machine configuration.\n\nPlease enable the \"Windows Subsystem for Linux\" optional component to use WSL1.\n\n",
+    "wsl_list_exit":  -1,
+    "wsl_list":  "Windows Subsystem for Linux has no installed distributions.\n\nYou can resolve this by installing a distribution with the instructions below:\n\n\n\nUse \u0027wsl.exe --list --online\u0027 to list available distributions\n\nand \u0027wsl.exe --install \u003cDistro\u003e\u0027 to install.\n\n"
+}

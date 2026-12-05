@@ -1,0 +1,268 @@
+{
+  "collected_utc": "2026-12-05T05:06:25.098372+00:00",
+  "channels": {
+    "conda_forge": {
+      "url": "https://api.anaconda.org/package/conda-forge/python-libsbml",
+      "response_sha256": "25913621380e40eba521b84ceadd50dbe9b87c8c7cbc26849165c71055bc03a0",
+      "latest_version": "5.22.0",
+      "versions": [
+        "5.18.3",
+        "5.19.0",
+        "5.19.2",
+        "5.19.3",
+        "5.19.5",
+        "5.19.6",
+        "5.19.7",
+        "5.20.0",
+        "5.20.1",
+        "5.20.2",
+        "5.20.4",
+        "5.20.5",
+        "5.21.0",
+        "5.21.1",
+        "5.21.2",
+        "5.22.0"
+      ],
+      "windows_py312_target_versions": [
+        {
+          "basename": "win-64/python-libsbml-5.21.1-py312h6fb6c2c_0.conda",
+          "version": "5.21.1",
+          "sha256": "54fe66d3ff5e30af12f72250ca1f0adbcaaa3ce9e139342e69645da93ca0c682",
+          "upload_time": "2026-03-09 15:15:02.218000+00:00",
+          "attrs": {
+            "operatingsystem": "win32",
+            "machine": "x86_64",
+            "target-triplet": "x86_64-any-win32",
+            "has_prefix": false,
+            "subdir": "win-64",
+            "arch": "x86_64",
+            "build": "py312h6fb6c2c_0",
+            "build_number": 0,
+            "depends": [
+              "libzlib >=1.3.1,<2.0a0",
+              "python >=3.12,<3.13.0a0",
+              "python_abi 3.12.* *_cp312",
+              "ucrt >=10.0.20348.0",
+              "vc >=14.3,<15",
+              "vc14_runtime >=14.44.35208",
+              "zlib"
+            ],
+            "license": "LGPL-2.1-only",
+            "license_family": "LGPL",
+            "platform": "win",
+            "timestamp": 1773069229803
+          }
+        },
+        {
+          "basename": "win-64/python-libsbml-5.21.1-py312h6fb6c2c_1.conda",
+          "version": "5.21.1",
+          "sha256": "60e9365e20aac495c2c0b630936aebbe7f77068ec425e20ca919d72df765614f",
+          "upload_time": "2026-05-29 14:21:08.026000+00:00",
+          "attrs": {
+            "operatingsystem": "win32",
+            "machine": "x86_64",
+            "target-triplet": "x86_64-any-win32",
+            "has_prefix": false,
+            "subdir": "win-64",
+            "arch": "x86_64",
+            "build": "py312h6fb6c2c_1",
+            "build_number": 1,
+            "depends": [
+              "libzlib >=1.3.2,<2.0a0",
+              "python >=3.12,<3.13.0a0",
+              "python_abi 3.12.* *_cp312",
+              "ucrt >=10.0.20348.0",
+              "vc >=14.3,<15",
+              "vc14_runtime >=14.44.35208",
+              "zlib"
+            ],
+            "license": "LGPL-2.1-only",
+            "license_family": "LGPL",
+            "platform": "win",
+            "timestamp": 1780064405836
+          }
+        },
+        {
+          "basename": "win-64/python-libsbml-5.21.1-py312h6fb6c2c_2.conda",
+          "version": "5.21.1",
+          "sha256": "002d0dca778af7f1f77acfeadb2a28a7b69c2f468ac2c4375997d05d5d308e3b",
+          "upload_time": "2026-09-16 15:42:16.018000+00:00",
+          "attrs": {
+            "operatingsystem": "win32",
+            "machine": "x86_64",
+            "target-triplet": "x86_64-any-win32",
+            "has_prefix": false,
+            "subdir": "win-64",
+            "arch": "x86_64",
+            "build": "py312h6fb6c2c_2",
+            "build_number": 2,
+            "depends": [
+              "libzlib >=1.3.2,<2.0a0",
+              "python >=3.12,<3.13.0a0",
+              "python_abi 3.12.* *_cp312",
+              "ucrt >=10.0.20348.0",
+              "vc >=14.3,<15",
+              "vc14_runtime >=14.44.35208",
+              "zlib"
+            ],
+            "license": "LGPL-2.1-only",
+            "license_family": "LGPL",
+            "platform": "win",
+            "timestamp": 1789573286713
+          }
+        },
+        {
+          "basename": "win-64/python-libsbml-5.21.2-py312h6fb6c2c_0.conda",
+          "version": "5.21.2",
+          "sha256": "094e757aaa94f4d74d20197303c2d40a98c4b5b7d9d3d890c1e12a76f22460f8",
+          "upload_time": "2026-09-17 14:02:34.156000+00:00",
+          "attrs": {
+            "operatingsystem": "win32",
+            "machine": "x86_64",
+            "target-triplet": "x86_64-any-win32",
+            "has_prefix": false,
+            "subdir": "win-64",
+            "arch": "x86_64",
+            "build": "py312h6fb6c2c_0",
+            "build_number": 0,
+            "depends": [
+              "libzlib >=1.3.2,<2.0a0",
+              "python >=3.12,<3.13.0a0",
+              "python_abi 3.12.* *_cp312",
+              "ucrt >=10.0.20348.0",
+              "vc >=14.3,<15",
+              "vc14_runtime >=14.44.35208",
+              "zlib"
+            ],
+            "license": "LGPL-2.1-only",
+            "license_family": "LGPL",
+            "platform": "win",
+            "timestamp": 1789653687894
+          }
+        },
+        {
+          "basename": "win-64/python-libsbml-5.22.0-py312heaa08da_0.conda",
+          "version": "5.22.0",
+          "sha256": "c8ff1c072419dc2c8aee923a6a0f495ca02e176365e26ec4a314244ebdd95936",
+          "upload_time": "2026-12-02 12:19:02.510000+00:00",
+          "attrs": {
+            "operatingsystem": "win32",
+            "machine": "x86_64",
+            "target-triplet": "x86_64-any-win32",
+            "has_prefix": false,
+            "subdir": "win-64",
+            "arch": "x86_64",
+            "build": "py312heaa08da_0",
+            "build_number": 0,
+            "depends": [
+              "libzlib >=1.3.2,<2.0a0",
+              "python >=3.12,<3.13.0a0",
+              "python_abi 3.12.* *_cp312",
+              "ucrt >=10.0.20348.0",
+              "vc >=14.3,<15",
+              "vc14_runtime >=14.44.35211",
+              "zlib"
+            ],
+            "license": "LGPL-2.1-only",
+            "license_family": "LGPL",
+            "platform": "win",
+            "timestamp": 1796213897062
+          }
+        }
+      ]
+    },
+    "sourceforge": {
+      "url": "https://sourceforge.net/projects/sbml/files/libsbml/",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  },
+  "installed_reverse_libsbml_requirements": [],
+  "repository_requirement_lines": {
+    "requirements.txt": [
+      "python-libsbml==5.20.5"
+    ],
+    "benchmark\\cook_antotate\\staged\\requirements-species-current.txt": [
+      "python-libsbml==5.21.1"
+    ]
+  },
+  "linux_metadata_candidates": {
+    "llguidance": {
+      "version": "1.9.1",
+      "url": "https://pypi.org/pypi/llguidance/1.9.1/json",
+      "requires_python": ">=3.10",
+      "requires_dist": null,
+      "wheels": [
+        {
+          "filename": "llguidance-1.9.1-cp39-abi3-manylinux_2_31_x86_64.whl",
+          "digests": {
+            "blake2b_256": "46c3b50a05a16af0a84f5a9a6fb4707006d3fc377d1b446599d23ac78f3e144c",
+            "md5": "40d08753537adfb204e3ad17c0403f96",
+            "sha256": "dfac6021d9c4c5ef16b3a1d336c05ca5e8208ff30dec29d1c63ebcafbee3a346"
+          },
+          "size": 3071973,
+          "url": "https://files.pythonhosted.org/packages/46/c3/b50a05a16af0a84f5a9a6fb4707006d3fc377d1b446599d23ac78f3e144c/llguidance-1.9.1-cp39-abi3-manylinux_2_31_x86_64.whl"
+        }
+      ]
+    },
+    "bitsandbytes": {
+      "version": "0.48.1",
+      "url": "https://pypi.org/pypi/bitsandbytes/0.48.1/json",
+      "requires_python": ">=3.9",
+      "requires_dist": [
+        "torch<3,>=2.3",
+        "numpy>=1.17",
+        "packaging>=20.9",
+        "pandas; extra == \"benchmark\"",
+        "matplotlib; extra == \"benchmark\"",
+        "hf-doc-builder==0.5.0; extra == \"docs\"",
+        "bitsandbytes[test]; extra == \"dev\"",
+        "build<2,>=1.0.0; extra == \"dev\"",
+        "ruff==0.11.2; extra == \"dev\"",
+        "pre-commit<4,>=3.5.0; extra == \"dev\"",
+        "wheel<1,>=0.42; extra == \"dev\"",
+        "einops~=0.8.0; extra == \"test\"",
+        "lion-pytorch==0.2.3; extra == \"test\"",
+        "pytest~=8.3; extra == \"test\"",
+        "scipy<2,>=1.11.4; extra == \"test\"",
+        "transformers<5,>=4.30.1; extra == \"test\""
+      ],
+      "wheels": [
+        {
+          "filename": "bitsandbytes-0.48.1-py3-none-manylinux_2_24_x86_64.whl",
+          "digests": {
+            "blake2b_256": "a16300b3f2af0b88edf5855792681641a71cf0605d6d88c62e98d75cff86d105",
+            "md5": "ab8f17366225bb3cb9495f287c3834fd",
+            "sha256": "3e72cf07ba6d2169e69a61282a6f072fc675efee86049e56a33de099a0363ef2"
+          },
+          "size": 60088899,
+          "url": "https://files.pythonhosted.org/packages/a1/63/00b3f2af0b88edf5855792681641a71cf0605d6d88c62e98d75cff86d105/bitsandbytes-0.48.1-py3-none-manylinux_2_24_x86_64.whl"
+        }
+      ]
+    },
+    "antimony": {
+      "version": "3.1.3",
+      "url": "https://pypi.org/pypi/antimony/3.1.3/json",
+      "requires_python": null,
+      "requires_dist": null,
+      "wheels": [
+        {
+          "filename": "antimony-3.1.3-py3-none-manylinux_2_28_x86_64.whl",
+          "digests": {
+            "blake2b_256": "161c52b06ca4c31e1d222bac1b047cf31acb04689b528393396252c987af431a",
+            "md5": "73ea84dbe5eb62cb81a847cf2712ffe5",
+            "sha256": "268fbe8d39abc9b4c59ea5458e2bac47c303ba897b1b2502f851f24a1cadd109"
+          },
+          "size": 5451084,
+          "url": "https://files.pythonhosted.org/packages/16/1c/52b06ca4c31e1d222bac1b047cf31acb04689b528393396252c987af431a/antimony-3.1.3-py3-none-manylinux_2_28_x86_64.whl"
+        }
+      ]
+    }
+  },
+  "pytorch_linux_candidates": {
+    "url": "https://download.pytorch.org/whl/cu128/torch/",
+    "index_sha256": "62bd0947305ffd3d4b56c6adcb581c49af67faec3b45af7661b6a9457f2a959e",
+    "filenames": [
+      "torch-2.7.1+cu128-cp312-cp312-manylinux_2_28_x86_64.whl"
+    ]
+  }
+}

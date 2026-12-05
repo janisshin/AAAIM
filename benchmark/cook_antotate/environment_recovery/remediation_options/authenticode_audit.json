@@ -1,0 +1,98 @@
+﻿[
+    {
+        "source_audit":  "pypi_artifact_audit.json",
+        "version":  "5.21.1",
+        "package":  "python_libsbml-5.21.1-cp312-cp312-win_amd64.whl",
+        "member":  "libsbml/_libsbml.cp312-win_amd64.pyd",
+        "native_sha256":  "15f32998ec7285320b06d031be7586f969a78a22b2d5ede1161401e3837dd62a",
+        "status":  "NotSigned",
+        "status_message":  "The file C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\integration_worktrees\\cook_antotate\\benchmark\\cook_antotate\\environment_recovery\\remediation_options\\_artifacts\\5.21.1\\_libsbml.cp312-win_amd64.pyd is not digitally signed. You cannot run this script on the current system. For more information about running scripts and setting execution policy, see about_Execution_Policies at https:/go.microsoft.com/fwlink/?LinkID=135170",
+        "signature_type":  "None",
+        "signer_subject":  null,
+        "signer_thumbprint":  null
+    },
+    {
+        "source_audit":  "pypi_artifact_audit.json",
+        "version":  "5.21.2",
+        "package":  "python_libsbml-5.21.2-cp312-cp312-win_amd64.whl",
+        "member":  "libsbml/_libsbml.cp312-win_amd64.pyd",
+        "native_sha256":  "18b5ce284983178232442f2b8a42878492f5ca5e600e4b703350c8b537946232",
+        "status":  "NotSigned",
+        "status_message":  "The file C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\integration_worktrees\\cook_antotate\\benchmark\\cook_antotate\\environment_recovery\\remediation_options\\_artifacts\\5.21.2\\_libsbml.cp312-win_amd64.pyd is not digitally signed. You cannot run this script on the current system. For more information about running scripts and setting execution policy, see about_Execution_Policies at https:/go.microsoft.com/fwlink/?LinkID=135170",
+        "signature_type":  "None",
+        "signer_subject":  null,
+        "signer_thumbprint":  null
+    },
+    {
+        "source_audit":  "pypi_artifact_audit.json",
+        "version":  "5.22.0",
+        "package":  "python_libsbml-5.22.0-cp312-cp312-win_amd64.whl",
+        "member":  "libsbml/_libsbml.cp312-win_amd64.pyd",
+        "native_sha256":  "77a41b44d6414690f8e67c9df9edb2d74b3272c1c409d73531f06a19b29584f9",
+        "status":  "NotSigned",
+        "status_message":  "The file C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\integration_worktrees\\cook_antotate\\benchmark\\cook_antotate\\environment_recovery\\remediation_options\\_artifacts\\5.22.0\\_libsbml.cp312-win_amd64.pyd is not digitally signed. You cannot run this script on the current system. For more information about running scripts and setting execution policy, see about_Execution_Policies at https:/go.microsoft.com/fwlink/?LinkID=135170",
+        "signature_type":  "None",
+        "signer_subject":  null,
+        "signer_thumbprint":  null
+    },
+    {
+        "source_audit":  "conda_artifact_audit.json",
+        "version":  "5.21.1",
+        "package":  "win-64/python-libsbml-5.21.1-py312h6fb6c2c_0.conda",
+        "member":  "Lib/site-packages/libsbml/_libsbml.cp312-win_amd64.pyd",
+        "native_sha256":  "713612873416ac95bc2724e5945316a11c48954fb75c8110eeddf11bf43f5e4d",
+        "status":  "NotSigned",
+        "status_message":  "The file C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\integration_worktrees\\cook_antotate\\benchmark\\cook_antotate\\environment_recovery\\remediation_options\\_artifacts\\c5.21.1_0\\_libsbml.cp312-win_amd64.pyd is not digitally signed. You cannot run this script on the current system. For more information about running scripts and setting execution policy, see about_Execution_Policies at https:/go.microsoft.com/fwlink/?LinkID=135170",
+        "signature_type":  "None",
+        "signer_subject":  null,
+        "signer_thumbprint":  null
+    },
+    {
+        "source_audit":  "conda_artifact_audit.json",
+        "version":  "5.21.1",
+        "package":  "win-64/python-libsbml-5.21.1-py312h6fb6c2c_1.conda",
+        "member":  "Lib/site-packages/libsbml/_libsbml.cp312-win_amd64.pyd",
+        "native_sha256":  "de4fb3c083b5cd45748dfb002607869fab6ddbca2425dc6d379a6ad02336d784",
+        "status":  "NotSigned",
+        "status_message":  "The file C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\integration_worktrees\\cook_antotate\\benchmark\\cook_antotate\\environment_recovery\\remediation_options\\_artifacts\\c5.21.1_1\\_libsbml.cp312-win_amd64.pyd is not digitally signed. You cannot run this script on the current system. For more information about running scripts and setting execution policy, see about_Execution_Policies at https:/go.microsoft.com/fwlink/?LinkID=135170",
+        "signature_type":  "None",
+        "signer_subject":  null,
+        "signer_thumbprint":  null
+    },
+    {
+        "source_audit":  "conda_artifact_audit.json",
+        "version":  "5.21.1",
+        "package":  "win-64/python-libsbml-5.21.1-py312h6fb6c2c_2.conda",
+        "member":  "Lib/site-packages/libsbml/_libsbml.cp312-win_amd64.pyd",
+        "native_sha256":  "fdf570b2c82ed3fef9bfa564f9760399d6b32c0aefcc5ad9ad02ceab05243a9e",
+        "status":  "NotSigned",
+        "status_message":  "The file C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\integration_worktrees\\cook_antotate\\benchmark\\cook_antotate\\environment_recovery\\remediation_options\\_artifacts\\c5.21.1_2\\_libsbml.cp312-win_amd64.pyd is not digitally signed. You cannot run this script on the current system. For more information about running scripts and setting execution policy, see about_Execution_Policies at https:/go.microsoft.com/fwlink/?LinkID=135170",
+        "signature_type":  "None",
+        "signer_subject":  null,
+        "signer_thumbprint":  null
+    },
+    {
+        "source_audit":  "conda_artifact_audit.json",
+        "version":  "5.21.2",
+        "package":  "win-64/python-libsbml-5.21.2-py312h6fb6c2c_0.conda",
+        "member":  "Lib/site-packages/libsbml/_libsbml.cp312-win_amd64.pyd",
+        "native_sha256":  "feb95c9fb370ec0f4939df32ae6f95edd5a79cd32075da044505e9e4071f645b",
+        "status":  "NotSigned",
+        "status_message":  "The file C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\integration_worktrees\\cook_antotate\\benchmark\\cook_antotate\\environment_recovery\\remediation_options\\_artifacts\\c5.21.2_0\\_libsbml.cp312-win_amd64.pyd is not digitally signed. You cannot run this script on the current system. For more information about running scripts and setting execution policy, see about_Execution_Policies at https:/go.microsoft.com/fwlink/?LinkID=135170",
+        "signature_type":  "None",
+        "signer_subject":  null,
+        "signer_thumbprint":  null
+    },
+    {
+        "source_audit":  "conda_artifact_audit.json",
+        "version":  "5.22.0",
+        "package":  "win-64/python-libsbml-5.22.0-py312heaa08da_0.conda",
+        "member":  "Lib/site-packages/libsbml/_libsbml.cp312-win_amd64.pyd",
+        "native_sha256":  "4880c774038a8d566ccf0f77bc6ea56a6276e2a791250bbbc9898069a7c975df",
+        "status":  "NotSigned",
+        "status_message":  "The file C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\integration_worktrees\\cook_antotate\\benchmark\\cook_antotate\\environment_recovery\\remediation_options\\_artifacts\\c5.22.0_0\\_libsbml.cp312-win_amd64.pyd is not digitally signed. You cannot run this script on the current system. For more information about running scripts and setting execution policy, see about_Execution_Policies at https:/go.microsoft.com/fwlink/?LinkID=135170",
+        "signature_type":  "None",
+        "signer_subject":  null,
+        "signer_thumbprint":  null
+    }
+]

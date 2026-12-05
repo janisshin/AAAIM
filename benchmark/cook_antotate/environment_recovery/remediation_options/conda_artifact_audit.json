@@ -1,0 +1,101 @@
+{
+  "collected_utc": "2026-12-05T05:09:00.884508+00:00",
+  "method": "Conda-forge API digest verification; ZIP and built-in Windows tar.exe reading only; no package/native code execution",
+  "packages": [
+    {
+      "version": "5.21.1",
+      "basename": "win-64/python-libsbml-5.21.1-py312h6fb6c2c_0.conda",
+      "url": "https://api.anaconda.org/download/conda-forge/python-libsbml/5.21.1/win-64/python-libsbml-5.21.1-py312h6fb6c2c_0.conda",
+      "package_sha256": "54fe66d3ff5e30af12f72250ca1f0adbcaaa3ce9e139342e69645da93ca0c682",
+      "native_files": [
+        {
+          "member": "Lib/site-packages/libsbml/_libsbml.cp312-win_amd64.pyd",
+          "sha256": "713612873416ac95bc2724e5945316a11c48954fb75c8110eeddf11bf43f5e4d",
+          "size": 20256768,
+          "diagnostic_path": "_artifacts\\c5.21.1_0\\_libsbml.cp312-win_amd64.pyd",
+          "machine": "0x8664",
+          "optional_header_magic": "0x20b",
+          "certificate_table_offset": 0,
+          "certificate_table_bytes": 0,
+          "embedded_certificate_present": false
+        }
+      ]
+    },
+    {
+      "version": "5.21.1",
+      "basename": "win-64/python-libsbml-5.21.1-py312h6fb6c2c_1.conda",
+      "url": "https://api.anaconda.org/download/conda-forge/python-libsbml/5.21.1/win-64/python-libsbml-5.21.1-py312h6fb6c2c_1.conda",
+      "package_sha256": "60e9365e20aac495c2c0b630936aebbe7f77068ec425e20ca919d72df765614f",
+      "native_files": [
+        {
+          "member": "Lib/site-packages/libsbml/_libsbml.cp312-win_amd64.pyd",
+          "sha256": "de4fb3c083b5cd45748dfb002607869fab6ddbca2425dc6d379a6ad02336d784",
+          "size": 20250112,
+          "diagnostic_path": "_artifacts\\c5.21.1_1\\_libsbml.cp312-win_amd64.pyd",
+          "machine": "0x8664",
+          "optional_header_magic": "0x20b",
+          "certificate_table_offset": 0,
+          "certificate_table_bytes": 0,
+          "embedded_certificate_present": false
+        }
+      ]
+    },
+    {
+      "version": "5.21.1",
+      "basename": "win-64/python-libsbml-5.21.1-py312h6fb6c2c_2.conda",
+      "url": "https://api.anaconda.org/download/conda-forge/python-libsbml/5.21.1/win-64/python-libsbml-5.21.1-py312h6fb6c2c_2.conda",
+      "package_sha256": "002d0dca778af7f1f77acfeadb2a28a7b69c2f468ac2c4375997d05d5d308e3b",
+      "native_files": [
+        {
+          "member": "Lib/site-packages/libsbml/_libsbml.cp312-win_amd64.pyd",
+          "sha256": "fdf570b2c82ed3fef9bfa564f9760399d6b32c0aefcc5ad9ad02ceab05243a9e",
+          "size": 20229632,
+          "diagnostic_path": "_artifacts\\c5.21.1_2\\_libsbml.cp312-win_amd64.pyd",
+          "machine": "0x8664",
+          "optional_header_magic": "0x20b",
+          "certificate_table_offset": 0,
+          "certificate_table_bytes": 0,
+          "embedded_certificate_present": false
+        }
+      ]
+    },
+    {
+      "version": "5.21.2",
+      "basename": "win-64/python-libsbml-5.21.2-py312h6fb6c2c_0.conda",
+      "url": "https://api.anaconda.org/download/conda-forge/python-libsbml/5.21.2/win-64/python-libsbml-5.21.2-py312h6fb6c2c_0.conda",
+      "package_sha256": "094e757aaa94f4d74d20197303c2d40a98c4b5b7d9d3d890c1e12a76f22460f8",
+      "native_files": [
+        {
+          "member": "Lib/site-packages/libsbml/_libsbml.cp312-win_amd64.pyd",
+          "sha256": "feb95c9fb370ec0f4939df32ae6f95edd5a79cd32075da044505e9e4071f645b",
+          "size": 20244992,
+          "diagnostic_path": "_artifacts\\c5.21.2_0\\_libsbml.cp312-win_amd64.pyd",
+          "machine": "0x8664",
+          "optional_header_magic": "0x20b",
+          "certificate_table_offset": 0,
+          "certificate_table_bytes": 0,
+          "embedded_certificate_present": false
+        }
+      ]
+    },
+    {
+      "version": "5.22.0",
+      "basename": "win-64/python-libsbml-5.22.0-py312heaa08da_0.conda",
+      "url": "https://api.anaconda.org/download/conda-forge/python-libsbml/5.22.0/win-64/python-libsbml-5.22.0-py312heaa08da_0.conda",
+      "package_sha256": "c8ff1c072419dc2c8aee923a6a0f495ca02e176365e26ec4a314244ebdd95936",
+      "native_files": [
+        {
+          "member": "Lib/site-packages/libsbml/_libsbml.cp312-win_amd64.pyd",
+          "sha256": "4880c774038a8d566ccf0f77bc6ea56a6276e2a791250bbbc9898069a7c975df",
+          "size": 20269056,
+          "diagnostic_path": "_artifacts\\c5.22.0_0\\_libsbml.cp312-win_amd64.pyd",
+          "machine": "0x8664",
+          "optional_header_magic": "0x20b",
+          "certificate_table_offset": 0,
+          "certificate_table_bytes": 0,
+          "embedded_certificate_present": false
+        }
+      ]
+    }
+  ]
+}

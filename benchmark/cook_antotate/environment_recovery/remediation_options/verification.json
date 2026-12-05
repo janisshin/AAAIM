@@ -1,0 +1,19 @@
+{
+  "collected_utc": "2026-12-05T05:13:46.106733+00:00",
+  "artifact_and_signature_consistency": "pass",
+  "inspected_unsigned_extensions": 8,
+  "installed_native_matches_official_pypi_5211": true,
+  "tracked_scientific_code_inputs_configs_frozen_artifacts_unchanged_from": "e3bea6e",
+  "distribution_archives_ignored": true,
+  "submission_draft_characters": 1643,
+  "native_or_model_execution": false,
+  "remediation_implemented": false,
+  "evidence_sha256": {
+    "pypi_artifact_audit.json": "ac570d56484a14fa19c736b0b16e662f5429fa7a43c5180d64f167f42bce1fe2",
+    "conda_artifact_audit.json": "2c64634e77a3fda6363c24bb0e4a8abe75644f57cf44f5fd29af73980af99029",
+    "authenticode_audit.json": "5b7259f804fc48fc168cf0c8aacf24fdbccaa11b5ffa4ea48ac2f1b114a3455d",
+    "channel_survey.json": "4dc30521077f632adae725915fb700f41f2c05289737f0766e01888418570dd2",
+    "github_release_survey.json": "a09c8a320e76cf90c1c362dcad1844c625fbd87962c42cfa791a5cfc60ec76cd",
+    "host_readiness.json": "911eae86920055963b4d70b8f62feb24193c59ef78751196f5a9dc5e6a3ddd24"
+  }
+}

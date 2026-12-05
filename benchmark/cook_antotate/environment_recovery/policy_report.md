@@ -1,5 +1,10 @@
 # Administrator read-only policy identification
 
+Follow-up: [Prompt 10B-R2](remediation_options/report.md) directly inspected
+eight distribution artifacts, confirmed their unsigned status and documented
+the supported Microsoft Smart App Control review route and WSL2 contingency.
+No remediation or inference followed this diagnostic.
+
 December 4, 2026, America/Los_Angeles. Inventory captured at
 2026-12-05T04:56:59.1708148Z (December 4, 8:56 PM PST).
 
