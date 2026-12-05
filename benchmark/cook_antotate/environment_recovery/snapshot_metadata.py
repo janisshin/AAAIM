@@ -76,7 +76,8 @@ def main():
             'conclusion':'The observed import block is not specific to agent execution'},
         'policy_inventory_query':{'command':'CiTool.exe -lp -json','operation_result':-2147024891,
             'hresult':'0x80070005','status':'access_denied','read_only':True,
-            'administrator_execution_not_attempted':True,'policy_changes':False},
+            'administrator_execution_not_attempted':True,'policy_changes':False,
+            'scope':'Historical unprivileged checkpoint; see approved_policy_followup for later administrator result'},
         'windows_evidence':{'provider':'Microsoft-Windows-CodeIntegrity','event_ids':[3033,3077],
             'representative_records':[3001,3003],'representative_time_utc':'2026-12-05T03:41:31Z',
             'local_time_description':'December 4, 2026, approximately 7:41 PM PST',
@@ -97,6 +98,22 @@ def main():
         'formal_identity_requests':0,'approval_contract_created':False,'formal_journal_created':False,
         'qualifier_or_reaction_inference':False,'package_or_security_changes':False,
         'read_only_package_checks_not_formal_runtime_reapproval':True}
+    inventory_path=HERE/'policy_inventory.json'
+    if inventory_path.exists():
+        inventory=json.loads(inventory_path.read_text(encoding='utf-8-sig'))
+        assert inventory['administrator_token'] and inventory['exit_code']==inventory['inventory']['OperationResult']==0
+        policies=inventory['inventory']['Policies']
+        blocker=next(p for p in policies if p['PolicyID']=='0283ac0f-fff1-49ae-ada1-8a933130cad6')
+        assert blocker['IsEnforced'] and blocker['IsSystemPolicy']
+        public['approved_policy_followup']={
+            'collected_utc':inventory['collected_utc'],'administrator_token':True,
+            'inventory_sha256':sha(inventory_path),
+            'event_evidence_sha256':sha(HERE/'code_integrity_policy_events.json'),
+            'enumerated_policy_count':len(policies),
+            'active_policy_ids':[p['PolicyID'] for p in policies if p['IsEnforced']],
+            'blocking_policy_guid':blocker['PolicyID'],'blocking_policy_name':blocker['FriendlyName'],
+            'attribution_records':[3006,3007,3008],'activation_record':2953,
+            'remediation_authorized':False,'inference_stopped':True,'report':'policy_report.md'}
     (HERE/'results.json').write_text(json.dumps(public,indent=2)+'\n',encoding='utf-8')
     print(json.dumps({'status':public['status'],'runtime_differences':differences,
                       'population':public['population'],'frozen_inputs_match':True},indent=2))

@@ -54,7 +54,8 @@
     "status": "access_denied",
     "read_only": true,
     "administrator_execution_not_attempted": true,
-    "policy_changes": false
+    "policy_changes": false,
+    "scope": "Historical unprivileged checkpoint; see approved_policy_followup for later administrator result"
   },
   "windows_evidence": {
     "provider": "Microsoft-Windows-CodeIntegrity",
@@ -138,5 +139,32 @@
   "formal_journal_created": false,
   "qualifier_or_reaction_inference": false,
   "package_or_security_changes": false,
-  "read_only_package_checks_not_formal_runtime_reapproval": true
+  "read_only_package_checks_not_formal_runtime_reapproval": true,
+  "approved_policy_followup": {
+    "collected_utc": "2026-12-05T04:56:59.1708148Z",
+    "administrator_token": true,
+    "inventory_sha256": "e01ce854ffcefae34d578ee0469d6ee5d35d9fc312e8335186c8dfe69481ba57",
+    "event_evidence_sha256": "d82eec610adc5aca91bb0adcbf93708971b4a4858d93ffeaeac0062b2a400993",
+    "enumerated_policy_count": 15,
+    "active_policy_ids": [
+      "0283ac0f-fff1-49ae-ada1-8a933130cad6",
+      "784c4414-79f4-4c32-a6a5-f0fb42a51d0d",
+      "1678656c-05ef-481f-bc5b-ebd8c991502d",
+      "d2bda982-ccf6-4344-ac5b-0b44427b6816",
+      "8f9cb695-5d48-48d6-a329-7202b44607e3",
+      "a072029f-588b-4b5e-b7f9-05aad67df687",
+      "60fd87f8-4593-44a0-91b0-2e0da022f248"
+    ],
+    "blocking_policy_guid": "0283ac0f-fff1-49ae-ada1-8a933130cad6",
+    "blocking_policy_name": "VerifiedAndReputableDesktop",
+    "attribution_records": [
+      3006,
+      3007,
+      3008
+    ],
+    "activation_record": 2953,
+    "remediation_authorized": false,
+    "inference_stopped": true,
+    "report": "policy_report.md"
+  }
 }

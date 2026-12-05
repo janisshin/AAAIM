@@ -12,9 +12,11 @@ Fresh production preflight and the full staged suite remain required; archived
 checks below are historical evidence only.
 
 The user also confirmed the same failure in ordinary PowerShell. A read-only
-CiTool policy listing was access-denied; elevated policy inspection awaits
-explicit approval. The restriction is not agent-specific. No remediation or
-formal execution has occurred.
+CiTool policy listing was initially access-denied. Subsequently approved
+administrator inspection confirmed Smart App Control's active base policy as
+the direct blocker; see [policy findings](../environment_recovery/policy_report.md).
+The restriction is not agent-specific. No remediation or formal execution has
+occurred; both remain stopped pending further approval.
 
 **Blocked before formal inference.** Windows Application Control denied loading
 the installed `libsbml._libsbml` native extension in the required `aaaim`

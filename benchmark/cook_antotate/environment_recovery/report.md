@@ -1,5 +1,13 @@
 # Prompt 10B-R environment recovery checkpoint
 
+**Latest follow-up:** the user approved administrator read-only diagnostics.
+CiTool succeeded with a verified administrator token and identified the active
+Smart App Control base policy as the direct libSBML blocker. See
+[policy_report.md](policy_report.md) for all 15 policies, seven active policies,
+correlated event evidence, remediation options and reproducibility implications.
+The earlier access-denied observations below remain historical evidence.
+No remediation is authorized; inference remains stopped awaiting further approval.
+
 December 4, 2026, America/Los_Angeles. Starting commit:
 `6e09f89430f151bef553d86c43926095d47fc213`.
 
@@ -37,9 +45,9 @@ The user subsequently ran the minimal import command in ordinary PowerShell
 and supplied the same Application Control ImportError. The block is therefore
 **not specific to the agent**. The read-only policy-list query
 `CiTool.exe -lp -json` returned OperationResult -2147024891 (`0x80070005`,
-access denied). No administrator-run query or policy change was attempted.
-An elevated, read-only policy investigation requires user approval before
-proceeding under the recovery instructions.
+access denied). At that checkpoint no administrator-run query or policy change
+had been attempted. The subsequently approved administrator query and its
+findings are documented in the linked follow-up; no policy change occurred.
 
 Both agent executions used the same interpreter, package path, version and native
 binary hash. The outside-sandbox diagnostic was an import check only, not a
@@ -142,9 +150,9 @@ The user provided this command's result: the same Application Control import
 failure. The next proposed diagnostic is administrator/security-owner execution
 of the read-only policy listing (`CiTool.exe -lp -json`) to identify the enforcing
 policy from the Code Integrity evidence. The unprivileged query was denied.
-Approval is required before elevated inspection; no policy modification,
-protection disabling or package reinstallation is proposed. Any concrete
-remediation requires a separate decision after that review.
+That inspection was subsequently approved and completed, as documented in
+`policy_report.md`. No policy modification, protection disabling or package
+reinstallation occurred. Any concrete remediation requires a separate decision.
 
 `diagnose_libsbml.py` reproduces the detailed read-only import check;
 `--metadata-only` avoids native loading. `snapshot_metadata.py` records package

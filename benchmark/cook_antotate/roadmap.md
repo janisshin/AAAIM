@@ -13,8 +13,11 @@ authorized.
 
 Recovery follow-up: the user reproduced the same import block in ordinary
 PowerShell. It is not specific to agent execution. `CiTool.exe -lp -json`
-returned access denied; administrator-run read-only policy identification
-requires explicit approval. No reinstall or security-policy change is proposed.
+initially returned access denied. The user then approved administrator-run
+read-only diagnostics: [policy identification](environment_recovery/policy_report.md)
+confirmed Smart App Control's active `VerifiedAndReputableDesktop` base as the
+direct blocker. No remediation is authorized; inference remains stopped pending
+further approval. No package or security-policy change occurred.
 
 Prompt 10A completed [exact-ID species ranking](staged/species_ranking_report.md):
 45 Qwen selections and 11 approved single-candidate bypasses are frozen as
