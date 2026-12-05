@@ -1,0 +1,145 @@
+# Prompt 10B-R environment recovery checkpoint
+
+December 4, 2026, America/Los_Angeles. Starting commit:
+`6e09f89430f151bef553d86c43926095d47fc213`.
+
+**Stopped under the explicit recovery gate: Windows still blocks libSBML.**
+No remediation, package installation, security change, new environment,
+replacement parser, production prompt substitution or formal inference was
+performed. No new formal approval contract, execution journal, identity freeze,
+qualifier inference or reaction annotation was created. The original blocked
+checkpoint and private predictions, journals and reference review remain intact.
+
+## Diagnostic evidence
+
+| Item | Observed result |
+| --- | --- |
+| Exact interpreter | Primary repository `aaaim/Scripts/python.exe` |
+| Python | 3.12.10, MSC v.1943, 64-bit AMD64 |
+| Base executable | `C:/Users/janis/AppData/Local/Programs/Python/Python312/python.exe` |
+| Package | python-libsbml 5.21.1, matching prior successful-stage manifests |
+| Native extension | Primary `aaaim/Lib/site-packages/libsbml/_libsbml.cp312-win_amd64.pyd` |
+| Native file size | 20,258,304 bytes |
+| Native SHA-256 | `15f32998ec7285320b06d031be7586f969a78a22b2d5ede1161401e3837dd62a` |
+| Installed RECORD SHA-256 | Identical to the native file hash |
+| Import exception | `ImportError: DLL load failed while importing _libsbml: An Application Control policy has blocked this file.` |
+| Direct Windows loader exception | `[WinError 4551] An Application Control policy has blocked this file` |
+| Windows error / HRESULT | 4551 / `0x800711c7`; Python OSError errno 22 |
+| Execution-context comparison | Same failure in normal agent execution and an explicitly approved out-of-sandbox diagnostic |
+| Code Integrity | Events 3033 and 3077 name this exact native extension and the base Python process |
+| Representative events | Records 3001/3003, approximately 2026-12-05 03:41:31 UTC = December 4, 7:41 PM PST |
+| Event meaning, as recorded | Native extension did not meet Enterprise signing level requirements or violated Code Integrity policy |
+| Authenticode | NotSigned |
+| Mark-of-the-Web check | No Zone.Identifier stream found; no stream was changed or removed |
+| AppLocker | No matching libSBML event in the inspected recent EXE/DLL records; MSI/Script query found no events in the inspected two-day window |
+
+Both executions used the same interpreter, package path, version and native
+binary hash. The outside-sandbox diagnostic was an import check only, not a
+way to run inference around the policy. No Windows policy was disabled or
+modified. An ordinary interactive PowerShell session has not yet been tested;
+both observed processes still originated from the agent. Thus the evidence
+rules out a restriction confined to the ordinary filesystem sandbox, but does
+not exclude an agent-lineage versus interactive-session policy difference.
+
+The Code Integrity log directly identifies the installed native extension,
+rather than a missing dependent DLL. No missing-dependency error 126 or
+architecture-mismatch error 193 was observed. Secondary dependency problems
+cannot be ruled out until policy-compliant native loading is restored. The
+ambient PATH contains other Python installations, but the explicitly invoked
+3.12 interpreter resolves the expected 3.12 package/native path; PYTHONPATH is
+unset. The logged base-Python process is consistent with the venv's recorded
+base executable, not evidence that another Python was substituted.
+
+## Provenance and limits of the conclusion
+
+The installed distribution records pip as installer and has no direct_url.json.
+Its installed RECORD matches the native binary, which weighs against accidental
+post-install file corruption. RECORD is an installed manifest, not an independent
+signature or authenticated wheel-source proof. The prior successful manifests
+record version 5.21.1 but no native extension checksum; historical byte identity
+with that installation cannot be established. Native mtime and current digest
+are retained in `results.json`; no file timestamp was changed.
+
+All package versions named in `staged/qwen_runtime.json` still match, including
+Torch, Transformers, Antimony, NumPy, pandas, OpenAI and libSBML. Runtime and
+checkpoint manifest files were hashed without loading Qwen. This does not
+reapprove the runtime or establish successful native loading. The immediate
+blocker is confirmed application-control/signing enforcement. Why the policy
+began blocking a formerly successful binary, and whether the ordinary user
+session is also affected, remain unresolved.
+
+A same-version reinstall is **not recommended as an assumed fix**: the current
+binary matches RECORD, and reinstalling identical unsigned bytes may leave
+the signing-level failure unchanged. No reinstall, binary copying, parser
+replacement or security-control workaround was attempted. A security/system
+owner can review the exact Code Integrity records and package provenance to
+identify a policy-compliant remediation. Any concrete package, privilege,
+environment or policy-affecting action requires explicit user approval first;
+this report does not authorize one or propose disabling protection.
+
+## Frozen input checks completed without libSBML
+
+The three parent artifacts match both their previously published serialized
+SHA-256 and recomputed canonical seal:
+
+| Parent | Canonical seal | Serialized SHA-256 |
+| --- | --- | --- |
+| Prompt 8 primary normalization | `1f21fdd6b17b47a6229b2fece58681cec0b0f2df0eeae62fac2686a7ba754830` | `c73bcf2d7ea866c57b31d3ed0727bd2025f86c5519b00bff0deda681a71f5873` |
+| Prompt 9 frozen retrieval | `b24195e007a5832dee9682a39460cacea77bd09968d06e5780fb699dc29535b4` | `bdda206a2a19b6ac947dcc2a270434eb9c630f59a96ada224e36d3ceb5e93c51` |
+| Prompt 10A provisional ranking | `c5c54ce12ffe5d3333a52f1e953912740a9f7137681dad8997b1c96b742b92f5` | `6ce999020d2890de669987fe3dca5da91886c863ffcac7b32f389fd22d0832fa` |
+
+There are still 101 represented species and 56 provisional identities:
+45 LLM-origin and 11 single-candidate bypass. Exact serialized-byte equality
+preserves all candidate identifiers, original retrieval ranks and selection
+provenance relative to the blocked checkpoint. No detailed identity or reference
+review payload is published here. S001 original Antimony SHA-256 remains
+`b32e7e8cfe755aea356dad5df5b8c812c0c04856ddcfb8ef906c6d5c7f5d01e5`;
+derived SBML remains
+`9d2369c316b64721f40579e0a3bf068a63d64376fc0653bb99e1778c6c25b5ff`.
+Reference files were not used as prediction evidence or rewritten.
+
+## Checks and execution not performed
+
+Native import is not recovered, so fresh S001 parsing and production context
+construction cannot be verified. The fresh production preflight and full staged
+regression suite were not rerun after the explicit native-load stop condition.
+No five-test/offline subset was substituted, and no archived sizing was treated
+as fresh preflight evidence. There are zero formal identity requests; no support
+or unresolved rates, computational telemetry, new qualifier sizing or downstream
+acceptance claims are available. Original Prompt 10B code/config remains unchanged.
+
+Once an approved, policy-compliant recovery succeeds, the existing authorization
+can be resumed only after successful native loading and S001 parsing, unchanged
+fingerprints, all frozen-input/provenance checks, the complete applicable staged
+suite including Prompt 10B tests, and actual production preflight. The preflight
+must verify 10 deterministic cases, 46 modeled units, nine five-unit batches
+plus one singleton, exact membership/order and prompt/schema hashes, decoder
+constraints, and the expected maximum combined budget of 7,323 tokens.
+
+The approved scientific/inference condition stays low effort, pinned Qwen/NF4
+double quantization/BF16, 8,192 combined tokens, 4,096 output reserve, one semantic
+repair, no automatic backend retry, ten initial and twenty total logical attempts.
+Only then may a fresh formal approval/journal and the first actual Prompt 10B
+request be created. Stop again on any unexpected fingerprint, prompt, test,
+context, decoder or runtime change. Stop before qualifier inference afterward.
+
+## Minimal ordinary-PowerShell diagnostic and next decision
+
+Run this in an ordinary PowerShell window, without changing policy/settings:
+
+```powershell
+& 'C:\Users\janis\Documents\software_projects\janisshin\AAAIM\aaaim\Scripts\python.exe' -c "import libsbml, libsbml._libsbml; print(libsbml.getLibSBMLDottedVersion()); print(libsbml._libsbml.__file__)"
+```
+
+Please provide the result. If it also fails, the next step is review of the
+application-control block by the system/security owner before proposing a
+concrete remediation. If it succeeds, compare the interactive and agent
+execution contexts before requesting approval for any different formal execution
+context. Neither outcome authorizes bypassing an enforced policy.
+
+`diagnose_libsbml.py` reproduces the detailed read-only import check;
+`--metadata-only` avoids native loading. `snapshot_metadata.py` records package
+and frozen-input checks without native imports. Its recorded two-context failure
+and event details refer to this diagnostic session, not an automated new probe.
+`results.json` is the public aggregate record. Restricted source models, prompts,
+raw predictions, response journals and reference-review records stay local.

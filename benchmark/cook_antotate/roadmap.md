@@ -1,5 +1,16 @@
 ﻿# Cook–Antotate roadmap — revised execution gates
 
+Prompt 10B-R remains **blocked before formal inference**. Read-only diagnostics
+found the same libSBML native failure inside and outside the agent sandbox:
+WinError 4551 and Code Integrity signing/policy events 3033/3077. Package versions
+and frozen parents remain unchanged. No remediation or inference was performed.
+The [recovery report](environment_recovery/report.md) requests an ordinary-user
+PowerShell comparison and policy-compliant remediation review. Stop before any
+package/security/environment change; successful native/context recovery, fresh
+production preflight and the complete staged regression suite are still required
+before the approved identity-only run can resume. No qualifier/reaction run is
+authorized.
+
 Prompt 10A completed [exact-ID species ranking](staged/species_ranking_report.md):
 45 Qwen selections and 11 approved single-candidate bypasses are frozen as
 **provisional**, not accepted annotations. The candidate-blind offline

@@ -1,5 +1,16 @@
 # Cook–Antotate — Prompt 10B identity support checkpoint
 
+**Prompt 10B-R recovery update:** the same libSBML block was reproduced in normal
+agent execution and an approved out-of-sandbox import diagnostic. WinError 4551
+and Code Integrity events 3033/3077 identify the native extension's signing/policy
+failure. Version 5.21.1 and all pinned package versions still match; the binary
+matches its installed RECORD. No package/security changes or formal inference
+occurred. All three parent seals/byte hashes, 101 species and 56 provisional
+identities remain unchanged. See the [recovery report](../environment_recovery/report.md)
+for evidence, limitations, the ordinary-PowerShell diagnostic and approval gate.
+Fresh production preflight and the full staged suite remain required; archived
+checks below are historical evidence only.
+
 **Blocked before formal inference.** Windows Application Control denied loading
 the installed `libsbml._libsbml` native extension in the required `aaaim`
 environment. The production context could not be rebuilt, and the staged suite

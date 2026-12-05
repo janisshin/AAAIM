@@ -1,0 +1,126 @@
+{
+  "date_local": "2026-12-04",
+  "timezone": "America/Los_Angeles",
+  "starting_commit": "6e09f89430f151bef553d86c43926095d47fc213",
+  "status": "blocked_by_application_control_no_remediation_or_formal_execution",
+  "python": {
+    "executable": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\aaaim\\Scripts\\python.exe",
+    "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "architecture_bits": 64,
+    "platform_machine": "AMD64",
+    "sys_prefix": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\aaaim",
+    "base_prefix": "C:\\Users\\janis\\AppData\\Local\\Programs\\Python\\Python312",
+    "base_executable": "C:\\Users\\janis\\AppData\\Local\\Programs\\Python\\Python312\\python.exe"
+  },
+  "python_libsbml_version": "5.21.1",
+  "native_files": [
+    {
+      "path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\aaaim\\Lib\\site-packages\\libsbml\\_libsbml.cp312-win_amd64.pyd",
+      "bytes": 20258304,
+      "sha256": "15f32998ec7285320b06d031be7586f969a78a22b2d5ede1161401e3837dd62a",
+      "record_sha256": "15f32998ec7285320b06d031be7586f969a78a22b2d5ede1161401e3837dd62a",
+      "matches_installed_record": true,
+      "mtime_ns": 1788317402907932500
+    }
+  ],
+  "installation": {
+    "installer": "pip\n",
+    "direct_url_present": false
+  },
+  "recorded_import_diagnostics": {
+    "contexts": [
+      "standard_agent",
+      "approved_outside_sandbox_diagnostic"
+    ],
+    "both_failed": true,
+    "exception": "DLL load failed while importing _libsbml: An Application Control policy has blocked this file.",
+    "native_exception": "[WinError 4551] An Application Control policy has blocked this file",
+    "winerror": 4551,
+    "errno": 22,
+    "hresult": "0x800711c7",
+    "note": "Observed in this recovery session; snapshot script does not repeat native loading"
+  },
+  "windows_evidence": {
+    "provider": "Microsoft-Windows-CodeIntegrity",
+    "event_ids": [
+      3033,
+      3077
+    ],
+    "representative_records": [
+      3001,
+      3003
+    ],
+    "representative_time_utc": "2026-12-05T03:41:31Z",
+    "local_time_description": "December 4, 2026, approximately 7:41 PM PST",
+    "finding": "The exact libSBML native extension did not meet Enterprise signing level requirements or violated Code Integrity policy.",
+    "authenticode_status": "NotSigned",
+    "zone_identifier_stream_present": false,
+    "applocker_exe_dll_matching_events": 0,
+    "applocker_msi_script_window": "No matching events in inspected two-day window",
+    "limits": "Bounded recent-log inspection; not a full policy or transitive-DLL audit"
+  },
+  "runtime_package_versions": {
+    "torch": "2.7.1+cu128",
+    "transformers": "5.17.0",
+    "bitsandbytes": "0.48.1",
+    "accelerate": "1.10.1",
+    "safetensors": "0.8.0",
+    "tokenizers": "0.23.1",
+    "huggingface-hub": "1.29.0",
+    "jinja2": "3.1.6",
+    "jsonschema": "4.26.0",
+    "pydantic": "2.13.5",
+    "openai": "3.7.0",
+    "numpy": "2.5.2",
+    "pandas": "3.0.5",
+    "antimony": "3.1.3",
+    "python-libsbml": "5.21.1"
+  },
+  "differences_from_qwen_runtime": {},
+  "qwen_runtime_manifest_sha256": "d24099b9f9c5ca2509e982bbd0ff34d179bccdc6ce1259179d23390982a7ba5e",
+  "qwen_checkpoint_manifest_sha256": "c2065f5fd21ca061ed495563acae9613e9b3d60322558a825b9f6b6501ef9790",
+  "prior_native_binary_hash_available": false,
+  "prior_native_comparison_limit": "Prior manifests record version 5.21.1, not a successful-stage native-extension hash. Installed RECORD matches, but historical byte equality is not established.",
+  "frozen_parents": {
+    "normalization": {
+      "path": "staged\\_runs\\prompt8-qwen-nf4-exact-id.json",
+      "serialized_sha256": "c73bcf2d7ea866c57b31d3ed0727bd2025f86c5519b00bff0deda681a71f5873",
+      "canonical_seal": "1f21fdd6b17b47a6229b2fece58681cec0b0f2df0eeae62fac2686a7ba754830",
+      "matches_prior_checkpoint": true
+    },
+    "frozen_retrieval": {
+      "path": "staged\\_runs\\prompt9-species-primary\\frozen.json",
+      "serialized_sha256": "bdda206a2a19b6ac947dcc2a270434eb9c630f59a96ada224e36d3ceb5e93c51",
+      "canonical_seal": "b24195e007a5832dee9682a39460cacea77bd09968d06e5780fb699dc29535b4",
+      "matches_prior_checkpoint": true
+    },
+    "provisional_ranking": {
+      "path": "staged\\_runs\\prompt10a-species-ranking\\provisional.json",
+      "serialized_sha256": "6ce999020d2890de669987fe3dca5da91886c863ffcac7b32f389fd22d0832fa",
+      "canonical_seal": "c5c54ce12ffe5d3333a52f1e953912740a9f7137681dad8997b1c96b742b92f5",
+      "matches_prior_checkpoint": true
+    }
+  },
+  "population": {
+    "species": 101,
+    "provisional": 56,
+    "origins": {
+      "single_candidate_bypass": 11,
+      "llm_selected": 45
+    }
+  },
+  "candidate_and_retrieval_rank_preservation": "Exact Prompt 9/10A serialized-byte equality preserves all prior candidate rows, ranks and provenance; no values rewritten.",
+  "s001": {
+    "source_antimony_sha256": "b32e7e8cfe755aea356dad5df5b8c812c0c04856ddcfb8ef906c6d5c7f5d01e5",
+    "derived_sbml_sha256": "9d2369c316b64721f40579e0a3bf068a63d64376fc0653bb99e1778c6c25b5ff",
+    "modified": false
+  },
+  "fresh_production_preflight": "not run: native load stop condition remains",
+  "full_regression_suite": "not rerun: native load stop condition remains; no partial/offline tests substituted",
+  "formal_identity_requests": 0,
+  "approval_contract_created": false,
+  "formal_journal_created": false,
+  "qualifier_or_reaction_inference": false,
+  "package_or_security_changes": false,
+  "read_only_package_checks_not_formal_runtime_reapproval": true
+}
