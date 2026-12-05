@@ -40,6 +40,22 @@
     "hresult": "0x800711c7",
     "note": "Observed in this recovery session; snapshot script does not repeat native loading"
   },
+  "ordinary_interactive_powershell": {
+    "source": "User-provided traceback after running the requested diagnostic",
+    "status": "failed",
+    "exception": "DLL load failed while importing _libsbml: An Application Control policy has blocked this file.",
+    "native_winerror_not_separately_captured": true,
+    "conclusion": "The observed import block is not specific to agent execution"
+  },
+  "policy_inventory_query": {
+    "command": "CiTool.exe -lp -json",
+    "operation_result": -2147024891,
+    "hresult": "0x80070005",
+    "status": "access_denied",
+    "read_only": true,
+    "administrator_execution_not_attempted": true,
+    "policy_changes": false
+  },
   "windows_evidence": {
     "provider": "Microsoft-Windows-CodeIntegrity",
     "event_ids": [

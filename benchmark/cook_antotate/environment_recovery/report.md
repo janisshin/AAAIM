@@ -33,13 +33,20 @@ checkpoint and private predictions, journals and reference review remain intact.
 | Mark-of-the-Web check | No Zone.Identifier stream found; no stream was changed or removed |
 | AppLocker | No matching libSBML event in the inspected recent EXE/DLL records; MSI/Script query found no events in the inspected two-day window |
 
-Both executions used the same interpreter, package path, version and native
+The user subsequently ran the minimal import command in ordinary PowerShell
+and supplied the same Application Control ImportError. The block is therefore
+**not specific to the agent**. The read-only policy-list query
+`CiTool.exe -lp -json` returned OperationResult -2147024891 (`0x80070005`,
+access denied). No administrator-run query or policy change was attempted.
+An elevated, read-only policy investigation requires user approval before
+proceeding under the recovery instructions.
+
+Both agent executions used the same interpreter, package path, version and native
 binary hash. The outside-sandbox diagnostic was an import check only, not a
 way to run inference around the policy. No Windows policy was disabled or
-modified. An ordinary interactive PowerShell session has not yet been tested;
-both observed processes still originated from the agent. Thus the evidence
-rules out a restriction confined to the ordinary filesystem sandbox, but does
-not exclude an agent-lineage versus interactive-session policy difference.
+modified. The user's ordinary-session traceback independently confirms the same
+import failure outside agent-originated processes; it does not separately capture
+the native loader's numeric WinError or hash the binary again.
 
 The Code Integrity log directly identifies the installed native extension,
 rather than a missing dependent DLL. No missing-dependency error 126 or
@@ -65,8 +72,8 @@ Torch, Transformers, Antimony, NumPy, pandas, OpenAI and libSBML. Runtime and
 checkpoint manifest files were hashed without loading Qwen. This does not
 reapprove the runtime or establish successful native loading. The immediate
 blocker is confirmed application-control/signing enforcement. Why the policy
-began blocking a formerly successful binary, and whether the ordinary user
-session is also affected, remain unresolved.
+began blocking a formerly successful binary remains unresolved. The ordinary
+user session is also affected, as confirmed by the user-provided traceback.
 
 A same-version reinstall is **not recommended as an assumed fix**: the current
 binary matches RECORD, and reinstalling identical unsigned bytes may leave
@@ -131,11 +138,13 @@ Run this in an ordinary PowerShell window, without changing policy/settings:
 & 'C:\Users\janis\Documents\software_projects\janisshin\AAAIM\aaaim\Scripts\python.exe' -c "import libsbml, libsbml._libsbml; print(libsbml.getLibSBMLDottedVersion()); print(libsbml._libsbml.__file__)"
 ```
 
-Please provide the result. If it also fails, the next step is review of the
-application-control block by the system/security owner before proposing a
-concrete remediation. If it succeeds, compare the interactive and agent
-execution contexts before requesting approval for any different formal execution
-context. Neither outcome authorizes bypassing an enforced policy.
+The user provided this command's result: the same Application Control import
+failure. The next proposed diagnostic is administrator/security-owner execution
+of the read-only policy listing (`CiTool.exe -lp -json`) to identify the enforcing
+policy from the Code Integrity evidence. The unprivileged query was denied.
+Approval is required before elevated inspection; no policy modification,
+protection disabling or package reinstallation is proposed. Any concrete
+remediation requires a separate decision after that review.
 
 `diagnose_libsbml.py` reproduces the detailed read-only import check;
 `--metadata-only` avoids native loading. `snapshot_metadata.py` records package

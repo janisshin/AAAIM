@@ -11,6 +11,11 @@ for evidence, limitations, the ordinary-PowerShell diagnostic and approval gate.
 Fresh production preflight and the full staged suite remain required; archived
 checks below are historical evidence only.
 
+The user also confirmed the same failure in ordinary PowerShell. A read-only
+CiTool policy listing was access-denied; elevated policy inspection awaits
+explicit approval. The restriction is not agent-specific. No remediation or
+formal execution has occurred.
+
 **Blocked before formal inference.** Windows Application Control denied loading
 the installed `libsbml._libsbml` native extension in the required `aaaim`
 environment. The production context could not be rebuilt, and the staged suite

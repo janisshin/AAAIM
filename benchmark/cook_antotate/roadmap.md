@@ -11,6 +11,11 @@ production preflight and the complete staged regression suite are still required
 before the approved identity-only run can resume. No qualifier/reaction run is
 authorized.
 
+Recovery follow-up: the user reproduced the same import block in ordinary
+PowerShell. It is not specific to agent execution. `CiTool.exe -lp -json`
+returned access denied; administrator-run read-only policy identification
+requires explicit approval. No reinstall or security-policy change is proposed.
+
 Prompt 10A completed [exact-ID species ranking](staged/species_ranking_report.md):
 45 Qwen selections and 11 approved single-candidate bypasses are frozen as
 **provisional**, not accepted annotations. The candidate-blind offline
