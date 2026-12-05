@@ -1,0 +1,531 @@
+{
+  "baseline": {
+    "species": 101,
+    "initial_batches": 5,
+    "attempts": [
+      {
+        "batch": 1,
+        "repair": false,
+        "stop": "eos",
+        "schema_valid": true,
+        "original_schema_valid": true,
+        "semantic_valid": true,
+        "missing": 0,
+        "unexpected": 0,
+        "duplicated": 0,
+        "exact_id_set_once": true,
+        "ordered_exact_ids": true,
+        "input": 2138,
+        "output": 1593,
+        "grammar_seconds": null,
+        "prefill_seconds": 1.6556,
+        "decode_seconds": 104.4253,
+        "generation_seconds": 106.0809,
+        "seconds": 115.3323,
+        "peak_allocated": 3293.15,
+        "peak_reserved": 4296.0,
+        "free_before_mib": 4494.0,
+        "free_after_mib": 2774.0
+      },
+      {
+        "batch": 2,
+        "repair": false,
+        "stop": "eos",
+        "schema_valid": true,
+        "original_schema_valid": true,
+        "semantic_valid": true,
+        "missing": 0,
+        "unexpected": 0,
+        "duplicated": 0,
+        "exact_id_set_once": true,
+        "ordered_exact_ids": true,
+        "input": 2559,
+        "output": 1437,
+        "grammar_seconds": null,
+        "prefill_seconds": 0.9908,
+        "decode_seconds": 98.5134,
+        "generation_seconds": 99.5042,
+        "seconds": 99.5122,
+        "peak_allocated": 3347.22,
+        "peak_reserved": 4674.0,
+        "free_before_mib": 2774.0,
+        "free_after_mib": 2396.0
+      },
+      {
+        "batch": 3,
+        "repair": false,
+        "stop": "eos",
+        "schema_valid": true,
+        "original_schema_valid": true,
+        "semantic_valid": false,
+        "missing": 0,
+        "unexpected": 17,
+        "duplicated": 1,
+        "exact_id_set_once": false,
+        "ordered_exact_ids": false,
+        "input": 2502,
+        "output": 2993,
+        "grammar_seconds": null,
+        "prefill_seconds": 1.0457,
+        "decode_seconds": 240.3321,
+        "generation_seconds": 241.3778,
+        "seconds": 241.3872,
+        "peak_allocated": 3638.12,
+        "peak_reserved": 7182.0,
+        "free_before_mib": 2396.0,
+        "free_after_mib": 0.0
+      },
+      {
+        "batch": 3,
+        "repair": true,
+        "stop": "eos",
+        "schema_valid": true,
+        "original_schema_valid": true,
+        "semantic_valid": false,
+        "missing": 4,
+        "unexpected": 16,
+        "duplicated": 0,
+        "exact_id_set_once": false,
+        "ordered_exact_ids": false,
+        "input": 2689,
+        "output": 1706,
+        "grammar_seconds": null,
+        "prefill_seconds": 1.1553,
+        "decode_seconds": 129.3788,
+        "generation_seconds": 130.5341,
+        "seconds": 130.5425,
+        "peak_allocated": 3422.65,
+        "peak_reserved": 7182.0,
+        "free_before_mib": 0.0,
+        "free_after_mib": 0.0
+      },
+      {
+        "batch": 4,
+        "repair": false,
+        "stop": "eos",
+        "schema_valid": true,
+        "original_schema_valid": true,
+        "semantic_valid": false,
+        "missing": 4,
+        "unexpected": 0,
+        "duplicated": 0,
+        "exact_id_set_once": false,
+        "ordered_exact_ids": false,
+        "input": 2107,
+        "output": 1513,
+        "grammar_seconds": null,
+        "prefill_seconds": 0.8845,
+        "decode_seconds": 97.6602,
+        "generation_seconds": 98.5447,
+        "seconds": 98.5523,
+        "peak_allocated": 3271.16,
+        "peak_reserved": 7182.0,
+        "free_before_mib": 0.0,
+        "free_after_mib": 0.0
+      },
+      {
+        "batch": 4,
+        "repair": true,
+        "stop": "eos",
+        "schema_valid": true,
+        "original_schema_valid": true,
+        "semantic_valid": false,
+        "missing": 4,
+        "unexpected": 0,
+        "duplicated": 1,
+        "exact_id_set_once": false,
+        "ordered_exact_ids": false,
+        "input": 2169,
+        "output": 2062,
+        "grammar_seconds": null,
+        "prefill_seconds": 0.8877,
+        "decode_seconds": 144.7774,
+        "generation_seconds": 145.6651,
+        "seconds": 145.6732,
+        "peak_allocated": 3393.62,
+        "peak_reserved": 7182.0,
+        "free_before_mib": 0.0,
+        "free_after_mib": 0.0
+      },
+      {
+        "batch": 5,
+        "repair": false,
+        "stop": "eos",
+        "schema_valid": true,
+        "original_schema_valid": true,
+        "semantic_valid": true,
+        "missing": 0,
+        "unexpected": 0,
+        "duplicated": 0,
+        "exact_id_set_once": true,
+        "ordered_exact_ids": true,
+        "input": 727,
+        "output": 306,
+        "grammar_seconds": null,
+        "prefill_seconds": 0.3281,
+        "decode_seconds": 17.4306,
+        "generation_seconds": 17.7588,
+        "seconds": 17.7643,
+        "peak_allocated": 2766.79,
+        "peak_reserved": 7182.0,
+        "free_before_mib": 0.0,
+        "free_after_mib": 0.0
+      }
+    ],
+    "input_tokens": 14891,
+    "output_tokens": 11610,
+    "schema_valid": {
+      "n": 7,
+      "denominator": 7,
+      "percent": 100.0
+    },
+    "semantic_initial": {
+      "n": 3,
+      "denominator": 5,
+      "percent": 60.0
+    },
+    "semantic_all_attempts": {
+      "n": 3,
+      "denominator": 7,
+      "percent": 42.86
+    },
+    "post_repair_batches_accepted": {
+      "n": 3,
+      "denominator": 5,
+      "percent": 60.0
+    },
+    "initial_accepted_coverage": {
+      "n": 51,
+      "denominator": 101,
+      "percent": 50.5
+    },
+    "post_repair_accepted_coverage": {
+      "n": 51,
+      "denominator": 101,
+      "percent": 50.5
+    },
+    "known_type_coverage": {
+      "n": 50,
+      "denominator": 101,
+      "percent": 49.5
+    },
+    "failed_rows": 50,
+    "accepted_types": {
+      "chemical": 48,
+      "protein": 2,
+      "gene": 0,
+      "complex": 0,
+      "unknown": 1
+    },
+    "repairs": 2,
+    "incomplete": 0,
+    "operational": 0,
+    "initial_id_compliance": {
+      "n": 3,
+      "denominator": 5,
+      "percent": 60.0
+    },
+    "all_id_compliance": {
+      "n": 3,
+      "denominator": 7,
+      "percent": 42.86
+    },
+    "all_unordered_exact_id_compliance": {
+      "n": 3,
+      "denominator": 7,
+      "percent": 42.86
+    },
+    "id_error_totals_completed": {
+      "missing": 12,
+      "unexpected": 33,
+      "duplicated": 2
+    },
+    "peak_allocated_mib": 3638.12,
+    "peak_reserved_mib": 7182.0,
+    "load_seconds": 9.1,
+    "load_free_before_mib": 7114.0,
+    "load_free_after_mib": 4494.0,
+    "wall_seconds": 868,
+    "reaction_exposure": {
+      "represented": 94,
+      "with_failed_participant": 93,
+      "with_any_unknown_participant": 93
+    }
+  },
+  "exact_id": {
+    "species": 101,
+    "initial_batches": 5,
+    "attempts": [
+      {
+        "batch": 1,
+        "repair": false,
+        "stop": "eos",
+        "schema_valid": true,
+        "original_schema_valid": true,
+        "semantic_valid": true,
+        "missing": 0,
+        "unexpected": 0,
+        "duplicated": 0,
+        "exact_id_set_once": true,
+        "ordered_exact_ids": true,
+        "input": 2138,
+        "output": 1593,
+        "grammar_seconds": 0.0483,
+        "prefill_seconds": 1.5032,
+        "decode_seconds": 100.3086,
+        "generation_seconds": 101.8118,
+        "seconds": 110.9861,
+        "peak_allocated": 3293.15,
+        "peak_reserved": 4296.0,
+        "free_before_mib": 4494.0,
+        "free_after_mib": 2774.0
+      },
+      {
+        "batch": 2,
+        "repair": false,
+        "stop": "eos",
+        "schema_valid": true,
+        "original_schema_valid": true,
+        "semantic_valid": true,
+        "missing": 0,
+        "unexpected": 0,
+        "duplicated": 0,
+        "exact_id_set_once": true,
+        "ordered_exact_ids": true,
+        "input": 2559,
+        "output": 1437,
+        "grammar_seconds": 0.0487,
+        "prefill_seconds": 0.9888,
+        "decode_seconds": 97.0923,
+        "generation_seconds": 98.0811,
+        "seconds": 98.1352,
+        "peak_allocated": 3347.22,
+        "peak_reserved": 4674.0,
+        "free_before_mib": 2774.0,
+        "free_after_mib": 2396.0
+      },
+      {
+        "batch": 3,
+        "repair": false,
+        "stop": "eos",
+        "schema_valid": true,
+        "original_schema_valid": true,
+        "semantic_valid": true,
+        "missing": 0,
+        "unexpected": 0,
+        "duplicated": 0,
+        "exact_id_set_once": true,
+        "ordered_exact_ids": true,
+        "input": 2502,
+        "output": 1824,
+        "grammar_seconds": 0.047,
+        "prefill_seconds": 0.9861,
+        "decode_seconds": 127.6479,
+        "generation_seconds": 128.634,
+        "seconds": 128.6866,
+        "peak_allocated": 3410.85,
+        "peak_reserved": 5076.0,
+        "free_before_mib": 2396.0,
+        "free_after_mib": 1994.0
+      },
+      {
+        "batch": 4,
+        "repair": false,
+        "stop": "eos",
+        "schema_valid": true,
+        "original_schema_valid": true,
+        "semantic_valid": true,
+        "missing": 0,
+        "unexpected": 0,
+        "duplicated": 0,
+        "exact_id_set_once": true,
+        "ordered_exact_ids": true,
+        "input": 2107,
+        "output": 1749,
+        "grammar_seconds": 0.0471,
+        "prefill_seconds": 0.8577,
+        "decode_seconds": 109.7883,
+        "generation_seconds": 110.646,
+        "seconds": 110.6981,
+        "peak_allocated": 3317.29,
+        "peak_reserved": 5076.0,
+        "free_before_mib": 1994.0,
+        "free_after_mib": 1994.0
+      },
+      {
+        "batch": 5,
+        "repair": false,
+        "stop": "eos",
+        "schema_valid": true,
+        "original_schema_valid": true,
+        "semantic_valid": true,
+        "missing": 0,
+        "unexpected": 0,
+        "duplicated": 0,
+        "exact_id_set_once": true,
+        "ordered_exact_ids": true,
+        "input": 727,
+        "output": 306,
+        "grammar_seconds": 0.0032,
+        "prefill_seconds": 0.3196,
+        "decode_seconds": 16.6422,
+        "generation_seconds": 16.9618,
+        "seconds": 16.9676,
+        "peak_allocated": 2766.79,
+        "peak_reserved": 5076.0,
+        "free_before_mib": 1994.0,
+        "free_after_mib": 1994.0
+      }
+    ],
+    "input_tokens": 10033,
+    "output_tokens": 6909,
+    "schema_valid": {
+      "n": 5,
+      "denominator": 5,
+      "percent": 100.0
+    },
+    "semantic_initial": {
+      "n": 5,
+      "denominator": 5,
+      "percent": 100.0
+    },
+    "semantic_all_attempts": {
+      "n": 5,
+      "denominator": 5,
+      "percent": 100.0
+    },
+    "post_repair_batches_accepted": {
+      "n": 5,
+      "denominator": 5,
+      "percent": 100.0
+    },
+    "initial_accepted_coverage": {
+      "n": 101,
+      "denominator": 101,
+      "percent": 100.0
+    },
+    "post_repair_accepted_coverage": {
+      "n": 101,
+      "denominator": 101,
+      "percent": 100.0
+    },
+    "known_type_coverage": {
+      "n": 100,
+      "denominator": 101,
+      "percent": 99.01
+    },
+    "failed_rows": 0,
+    "accepted_types": {
+      "chemical": 61,
+      "protein": 36,
+      "gene": 3,
+      "complex": 0,
+      "unknown": 1
+    },
+    "repairs": 0,
+    "incomplete": 0,
+    "operational": 0,
+    "initial_id_compliance": {
+      "n": 5,
+      "denominator": 5,
+      "percent": 100.0
+    },
+    "all_id_compliance": {
+      "n": 5,
+      "denominator": 5,
+      "percent": 100.0
+    },
+    "all_unordered_exact_id_compliance": {
+      "n": 5,
+      "denominator": 5,
+      "percent": 100.0
+    },
+    "id_error_totals_completed": {
+      "missing": 0,
+      "unexpected": 0,
+      "duplicated": 0
+    },
+    "peak_allocated_mib": 3410.85,
+    "peak_reserved_mib": 5076.0,
+    "load_seconds": 8.95,
+    "load_free_before_mib": 7114.0,
+    "load_free_after_mib": 4494.0,
+    "wall_seconds": 487.843,
+    "reaction_exposure": {
+      "represented": 94,
+      "with_failed_participant": 0,
+      "with_any_unknown_participant": 0
+    }
+  },
+  "agreement": {
+    "both_accepted": {
+      "n": 51,
+      "denominator": 51,
+      "percent": 100.0
+    },
+    "baseline_only": 0,
+    "raw_type_equal": {
+      "n": 51,
+      "denominator": 51,
+      "percent": 100.0
+    },
+    "effective_type_equal": {
+      "n": 51,
+      "denominator": 51,
+      "percent": 100.0
+    },
+    "primary_equal": {
+      "n": 51,
+      "denominator": 51,
+      "percent": 100.0
+    },
+    "primary_case_space_equal": {
+      "n": 51,
+      "denominator": 51,
+      "percent": 100.0
+    },
+    "exact_synonyms_equal": {
+      "n": 51,
+      "denominator": 51,
+      "percent": 100.0
+    },
+    "component_agreement": {
+      "n": 0,
+      "denominator": 0,
+      "percent": null
+    },
+    "synonym_overlap_nonempty": {
+      "n": 51,
+      "denominator": 51,
+      "percent": 100.0
+    },
+    "synonym_jaccard_mean": 1.0,
+    "synonym_jaccard_median": 1.0,
+    "effective_type_transitions": {
+      "chemical -> chemical": 48,
+      "protein -> protein": 2,
+      "unknown -> unknown": 1
+    },
+    "known_to_unknown": 0,
+    "unknown_to_known": 0,
+    "formerly_failed_now_accepted": {
+      "n": 50,
+      "denominator": 50,
+      "percent": 100.0
+    },
+    "formerly_failed_now_known": {
+      "n": 50,
+      "denominator": 50,
+      "percent": 100.0
+    },
+    "byte_identical_accepted_responses": {
+      "n": 3,
+      "denominator": 3,
+      "percent": 100.0
+    }
+  },
+  "baseline_seal": "ae16fc8a9f2cb061493c9e019b787bc9ac581ae1e2b9307ab4d5cd7c5dab4e33",
+  "experiment_seal": "1f21fdd6b17b47a6229b2fece58681cec0b0f2df0eeae62fac2686a7ba754830",
+  "experiment_file_sha256": "c73bcf2d7ea866c57b31d3ed0727bd2025f86c5519b00bff0deda681a71f5873",
+  "experiment_csv_sha256": "d7201c416ee7a701d34079c671ce9d06d9a5c80e1234a75e1c4344e28b9f4045"
+}

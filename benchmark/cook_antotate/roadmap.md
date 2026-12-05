@@ -1,10 +1,16 @@
 ﻿# Cook–Antotate roadmap — revised execution gates
 
+Prompt 8 completed the separately sealed [fixed-order exact-ID normalization
+experiment](staged/exact_id_normalization_report.md). All 101 S001 rows passed
+application validation; 100 have known types. The 51 jointly accepted rows
+matched Prompt 6, whose seal and raw artifacts are unchanged. The exact-ID
+condition is recommended for species retrieval, but it is not designated the
+new primary condition and **no retrieval or selection is authorized**.
+
 Prompt 7 completed the [offline normalization failure audit](staged/normalization_failure_audit.md).
 The Prompt 6 seal is unchanged. All seven responses were structurally valid;
-four failed exact-ID application validation. Preserve the formal baseline and
-stop for review: neither retrieval on that baseline nor a separate exact-ID
-decoding experiment is authorized yet.
+four failed exact-ID application validation. This decision point preceded the
+separate Prompt 8 authorization above.
 
 Prompt 6 (December 4, 2026): the user approved one final plain-Qwen **NF4**
 configuration for the formal pipeline and authorized a fresh run of
@@ -73,7 +79,8 @@ are not annotations and must not be promoted by top-rank fallback.
 | Preparation — complete | Staged runner, all-101 AUTO normalization plan, taxonomy/selection guards, isolated evaluation and synthetic tests | No actual inference/retrieval; no models approved |
 | Local feasibility and integration — complete | Verified checkpoint and isolated runtime; implemented and software-tested strict local Qwen interfaces; compared NF4 and INT8 on hardware only | Prompt 6 approved final NF4, not downstream execution |
 | 2A normalization — complete | Prompt 6 sealed all 101 S001 rows: 51 accepted, 50 failed/unknown | Review semantic failure coverage before authorizing retrieval |
-| 2A normalization failure audit — complete | Prompt 7 verified and replayed all seven attempts offline; documented ID errors, repair limits, whole-batch losses and downstream exposure | Decide whether to authorize retrieval on the seal or a separate exact-ID experiment; no implementation or execution approved |
+| 2A normalization failure audit — complete | Prompt 7 verified and replayed all seven attempts offline; documented ID errors, repair limits, whole-batch losses and downstream exposure | Historical review gate; Prompt 8 authorized only the exact-ID experiment |
+| 2A exact-ID experiment — complete | Separate seal: 101 accepted, 100 known type, five initial successes, no repairs; baseline unchanged | Review condition choice and explicitly authorize species retrieval before execution |
 | 2A retrieval | Independent species top-10 retrieval and lossless candidate freeze | Separate execution authorization required; no selection |
 | 2B | Review frozen species retrieval, exact downstream prompt sizes and local configuration | STOP for retrieval review and explicit species selection model/configuration approval |
 | 2C | Approved species selection and associated identity support/qualifiers on frozen candidates; preserve abstentions, invalid/fallback cases and evidence | No top-rank substitution; STOP for species annotation and automated handoff review |

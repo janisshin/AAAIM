@@ -114,7 +114,7 @@
   "roadmap": {
     "source": "User Amendment to Prompt 2, December 4, 2026",
     "copy": "roadmap.md",
-    "sha256": "e271dedf7d0dca33ce088022514f786476643273299d493f243c16be1e851ba2",
+    "sha256": "acbbdf1f723288c68c21eeb651fc3491b636878ce6b08cbd6e7c4252b45912fc",
     "original_source_roadmap": {
       "path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\case_studies\\cook_antotate\\cook_antotate_roadmap.md",
       "exists": true,
@@ -124,8 +124,8 @@
     "original_preserved_copy": "roadmap_phase0.md",
     "original_copy_sha256": "1234d81be19f640ab740d660ad3ae77c7fe8fedafa68d03bd5bde109eb2d63f7",
     "source_vs_original_copy_byte_identical": true,
-    "substantive_changes": "Record completed offline Prompt 7 failure audit; preserve Prompt 6 normalization seal and stop before either retrieval or remedial inference",
-    "current_authority": "User Prompt 7: retrospective failure audit and publication only",
+    "substantive_changes": "Record separately sealed Prompt 8 exact-ID normalization experiment, preserve the Prompt 6 baseline, and stop before species retrieval",
+    "current_authority": "User Prompt 8: fixed-order exact-ID S001 normalization experiment and comparison only",
     "historical_phase1_copy": "roadmap_phase1.md"
   },
   "state": "Formal NF4 normalization sealed all 101 S001 rows: 51 accepted, 50 failed/unknown. Stop for review before species retrieval.",
