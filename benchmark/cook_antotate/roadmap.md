@@ -1,12 +1,20 @@
 ﻿# Cook–Antotate roadmap — revised execution gates
 
+Prompt 10A completed [exact-ID species ranking](staged/species_ranking_report.md):
+45 Qwen selections and 11 approved single-candidate bypasses are frozen as
+**provisional**, not accepted annotations. The candidate-blind offline
+reference reviewer is ready; equivalence decisions remain pending. The next
+gated inference stage is identity support. Its existing 20-unit batching
+does not fit the approved context for all requests; a measured smaller
+low-effort proposal requires approval. Qualifier assignment is a separate
+subsequent gate. No reaction stage is authorized.
+
 Prompt 9 designated Prompt 8 exact-ID normalization as the **primary
 condition**, preserving the Prompt 6 baseline. The [species retrieval
 report](staged/species_retrieval_report.md) records the verified top-10
 candidate freeze: 56 of 101 species have candidates, all ChEBI. Reference
 recall is unavailable pending independent cross-reference adjudication.
-Selection sizing is complete; **species selection is the next gated
-inference stage and is not authorized**.
+Selection sizing was completed before the separate Prompt 10A ranking approval.
 
 Prompt 8 completed the separately sealed [fixed-order exact-ID normalization
 experiment](staged/exact_id_normalization_report.md). All 101 S001 rows passed
@@ -72,10 +80,11 @@ Established external databases/catalogs remain permitted. Primary reaction
 evaluation uses actual AAAIM-selected species identities, with no manually
 corrected or ground-truth species substitutions.
 
-No species or reaction selection model is approved for execution. Explicit user approval
-of the exact model/configuration is required for paid/API and free/local
-models. Defaults and historical runs are not approval. Retrieval candidates
-are not annotations and must not be promoted by top-rank fallback.
+Prompt 10A approved local Qwen only for the completed ranking checkpoint.
+Explicit approval of each further execution and exact configuration is required
+for API and local models. Defaults and historical runs are not approval.
+Retrieval candidates and provisional ranking results are not annotations;
+retrieval-order fallback is diagnostic only.
 
 ## Phases
 
@@ -90,7 +99,9 @@ are not annotations and must not be promoted by top-rank fallback.
 | 2A exact-ID experiment — complete | Separate seal: 101 accepted, 100 known type, five initial successes, no repairs; baseline unchanged | Prompt 9 designated this the primary condition |
 | 2A retrieval — complete | Direct top-10 and verified lossless S001 candidate freeze; 56/101 candidate-bearing | No changes to taxonomy, retrieval, or frozen data |
 | 2B retrieval review — complete; reference adjudication pending | Candidate-blind queue; no accepted target equivalences; exact unbatched selection sizing | STOP for independent mapping review and explicit selection configuration/attempt/bypass approval |
-| 2C | Approved species selection and associated identity support/qualifiers on frozen candidates; preserve abstentions, invalid/fallback cases and evidence | No top-rank substitution; STOP for species annotation and automated handoff review |
+| 2C.1 species ranking — complete | Prompt 10A positional exact-ID ranking and frozen provisional choices; candidate-blind review evidence prepared independently | No accepted annotation, support or qualifier inference |
+| 2C.2 identity support — next, gated | Review measured effort/batch context limits and proposed low-effort five-unit exact-ID condition | Separate approval of effort, batching, exact schema, repair budgets and ranking parent required |
+| 2C.3 qualifier assignment — subsequent, gated | Use separately frozen identity support outcomes only | Separate approval; STOP before automated handoff and reaction retrieval |
 | 3A | Final Phase 3D P1/Q2 reaction retrieval using S001 and automated species selections; freeze candidates | Preserve the frozen fine-tuned bi-encoder; no reference corrections or curated-species arm; no selection |
 | 3B | Review frozen reaction retrieval and strict selector payload/context compatibility | STOP for retrieval review and explicit reaction selection model/configuration approval |
 | 3C | Approved reaction selection on frozen candidates | Approval required for local and API models |
@@ -118,7 +129,9 @@ Generalize fixed-order, exact-ID constrained decoding into a reusable AAAIM
 capability on a **separate implementation branch and pull request**. Propose
 a reusable dynamic schema-generation utility and exact-ID constraints for
 species normalization. Investigate existing array formats for species
-ranking, identity support and qualifier assignment. Verify backend-specific
+ranking, identity support and qualifier assignment. Prompt 10A's case-study
+ranking is initial evidence; the reusable production feature is not
+implemented. Verify backend-specific
 schema compatibility, handle unsupported constraints explicitly, and retain
 independent structural and semantic checks. Add regression tests and evaluate
 on additional existing benchmark inputs while preserving historical run

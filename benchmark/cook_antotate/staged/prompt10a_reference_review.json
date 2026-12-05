@@ -1,0 +1,17 @@
+{
+  "reference_entries": 63,
+  "statuses": {
+    "ambiguous": 15,
+    "namespace_unsupported": 12,
+    "unavailable": 1,
+    "unique_unverified": 35
+  },
+  "carrier_or_granularity_review": 3,
+  "option_instances": 65,
+  "options_with_label": 65,
+  "options_with_synonyms": 65,
+  "options_with_formula_snapshot": 65,
+  "options_with_structure": 61,
+  "accepted_equivalences": 0,
+  "rows_sha256": "45321275d80a4000ab2c40d416664d033e96af561be26e9d5f273a2b0d85716d"
+}

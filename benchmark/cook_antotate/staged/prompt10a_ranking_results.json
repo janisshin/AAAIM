@@ -1,0 +1,274 @@
+{
+  "ranking": {
+    "freeze": {
+      "canonical_seal": "c5c54ce12ffe5d3333a52f1e953912740a9f7137681dad8997b1c96b742b92f5",
+      "serialized_sha256": "6ce999020d2890de669987fe3dca5da91886c863ffcac7b32f389fd22d0832fa",
+      "review_sha256": "acebf16545de07d464d22d1dede436018858823bd1a42c416f2b3e152f2095e6",
+      "wall_seconds": 154.822
+    },
+    "species": 101,
+    "candidate_bearing": 56,
+    "ordinary_ranking_units": 45,
+    "scientific_user_prompt_sha256": "46ddd9fc2e80b81025943eec0cb84df97b2dc3db1783243a8dc00bf1f9b498ea",
+    "outcomes": {
+      "attempted_no_candidates": 5,
+      "llm_selected": 45,
+      "single_candidate_bypass": 11,
+      "taxonomy_blocked": 39,
+      "unknown_classification": 1
+    },
+    "provisional_eligible": 56,
+    "unresolved": 45,
+    "llm_coverage_all": {
+      "n": 45,
+      "denominator": 101,
+      "percent": 44.55
+    },
+    "llm_coverage_ranked": {
+      "n": 45,
+      "denominator": 45,
+      "percent": 100.0
+    },
+    "provisional_coverage": {
+      "n": 56,
+      "denominator": 101,
+      "percent": 55.45
+    },
+    "selected_original_retrieval_rank": {
+      "1": 40,
+      "2": 4,
+      "3": 0,
+      "4\u20135": 1,
+      "6\u201310": 0
+    },
+    "llm_selected_not_first_retrieved": {
+      "n": 5,
+      "denominator": 45,
+      "percent": 11.11
+    },
+    "tied_top_score": {
+      "all": 28,
+      "llm_ranked": 28,
+      "deterministic_bypass": 0,
+      "llm_selected": 28,
+      "explicit_abstention": 0,
+      "llm_selected_at_tied_top_score": 28,
+      "llm_selected_not_first": {
+        "n": 4,
+        "denominator": 28,
+        "percent": 14.29
+      }
+    },
+    "diagnostic_fallback_rows": 0,
+    "schema_valid_responses": 1,
+    "application_valid_responses": 1,
+    "attempts": [
+      {
+        "logical_attempt": 1,
+        "repair": false,
+        "messages_sha256": "4024bd5bceacbc14bcf44458bb7676b4780744d0a482d7e3416ddbac275aca60",
+        "rendered_sha256": "553e158798d32365f26ee2ca28e8a74ff9435a05d40dc130d023aeae5db057df",
+        "input_tokens": 3648,
+        "max_output_tokens": 4096,
+        "full_budget": 7744,
+        "schema_sha256": "7c593cfadcda86df50a15b0d458182168ce736dfbd9c2ac7d388d4b02cd23ea3",
+        "status": "eos",
+        "original_schema_valid": true,
+        "strengthened_schema_valid": true,
+        "matcher_seconds": 0.043457300000227406,
+        "actual_output_tokens": 1465,
+        "exact_ordered_ids": true,
+        "prefill_seconds": 2.157933200000116,
+        "decode_seconds": 125.81322959999852,
+        "generation_seconds": 127.97116279999864,
+        "seconds": 137.25401910000073,
+        "memory_before": {
+          "free": 4494.0,
+          "total": 8191.5,
+          "allocated": 2554.4609375,
+          "reserved": 2594.0,
+          "peak_allocated": 2554.4609375,
+          "peak_reserved": 2594.0
+        },
+        "memory_after": {
+          "free": 1022.5078125,
+          "total": 8191.5,
+          "allocated": 2562.62548828125,
+          "reserved": 5874.0,
+          "peak_allocated": 3563.52587890625,
+          "peak_reserved": 5874.0
+        }
+      }
+    ],
+    "load_seconds": 9.06708769999932,
+    "load_memory_before": {
+      "free": 7114.0,
+      "total": 8191.5,
+      "allocated": 0.0,
+      "reserved": 0.0,
+      "peak_allocated": 0.0,
+      "peak_reserved": 0.0
+    },
+    "load_memory_after": {
+      "free": 4494.0,
+      "total": 8191.5,
+      "allocated": 2554.4052734375,
+      "reserved": 2594.0,
+      "peak_allocated": 2591.48828125,
+      "peak_reserved": 2594.0
+    }
+  },
+  "identity_support_tokenizer_only": [
+    {
+      "effort": "low",
+      "provisional_identities": 56,
+      "llm_assessment_units": 46,
+      "pending_origins": {
+        "llm_selected": 37,
+        "single_candidate_bypass": 9
+      },
+      "deterministic_statuses": {
+        "supported": 10
+      },
+      "deterministic_reasons": {
+        "Selected label matches the original SBML species label.": 10
+      },
+      "batches": [
+        {
+          "batch": 1,
+          "units": 20,
+          "input_tokens": 7024,
+          "max_output_tokens": 4096,
+          "combined_budget": 11120,
+          "remaining_headroom": -2928,
+          "fits": false,
+          "ordered_units_sha256": "634b98a8697f463ebd10e5197d72172413052b531083784099266260bff8cb27",
+          "messages_sha256": "e07bb26f16aa059830e3decbb17d73124eb0aff482adf8507ae01b7e137a5441",
+          "rendered_sha256": "a402ed60c413e07abba85388cb5fd89ec5d8d1bb32b4a36346b21404b870dc19",
+          "schema_sha256": "fb80e9d0aced5507da331f176ceaab5447e4ae08c10719e7fc1b2fd5e035d37d",
+          "origin_counts": {
+            "single_candidate_bypass": 8,
+            "llm_selected": 12
+          }
+        },
+        {
+          "batch": 2,
+          "units": 20,
+          "input_tokens": 9348,
+          "max_output_tokens": 4096,
+          "combined_budget": 13444,
+          "remaining_headroom": -5252,
+          "fits": false,
+          "ordered_units_sha256": "1b5ddae6bc6cc2afe367264f6383b81ae4f03702f578506532a62c7f5d156478",
+          "messages_sha256": "cc6e8a32bb242d32160fd650dcdc2d968dd645f4b6126e60e6a790895a35863f",
+          "rendered_sha256": "dc97073a755b69340435758b76cd72986331731cdbd21dcb71acdc8e61d531de",
+          "schema_sha256": "fb80e9d0aced5507da331f176ceaab5447e4ae08c10719e7fc1b2fd5e035d37d",
+          "origin_counts": {
+            "llm_selected": 20
+          }
+        },
+        {
+          "batch": 3,
+          "units": 6,
+          "input_tokens": 1333,
+          "max_output_tokens": 4096,
+          "combined_budget": 5429,
+          "remaining_headroom": 2763,
+          "fits": true,
+          "ordered_units_sha256": "e4d7f2c14e84e7f84f5e41745d7248092441e4e00323a92fc79f67b8aaa4f08a",
+          "messages_sha256": "124a0faaee9264fd0c40de2a869c2a3e73d818c3020a6a9d204c3c2385e28d3a",
+          "rendered_sha256": "f064f10899c83a6c6d274c31915291dba88ef0a334103563c9ee4a6183c881ec",
+          "schema_sha256": "fb80e9d0aced5507da331f176ceaab5447e4ae08c10719e7fc1b2fd5e035d37d",
+          "origin_counts": {
+            "llm_selected": 5,
+            "single_candidate_bypass": 1
+          }
+        }
+      ],
+      "smaller_batch_planning_only": {
+        "proposed_fixed_batch_size": 5,
+        "input_tokens": [
+          1749,
+          1561,
+          1486,
+          2753,
+          2190,
+          3227,
+          2197,
+          2259,
+          1091,
+          416
+        ],
+        "output_allowance": 4096,
+        "max_combined_budget": 7323,
+        "minimum_initial_headroom": 869,
+        "status": "sizing-only; requires separate approval; measure any actual repair"
+      }
+    },
+    {
+      "effort": "high",
+      "provisional_identities": 56,
+      "llm_assessment_units": 56,
+      "pending_origins": {
+        "llm_selected": 45,
+        "single_candidate_bypass": 11
+      },
+      "deterministic_statuses": {},
+      "deterministic_reasons": {},
+      "batches": [
+        {
+          "batch": 1,
+          "units": 20,
+          "input_tokens": 6312,
+          "max_output_tokens": 4096,
+          "combined_budget": 10408,
+          "remaining_headroom": -2216,
+          "fits": false,
+          "ordered_units_sha256": "053d21d30ad6e28277c6adc46f41193062cb25cb36b851caa7938bc5589252fa",
+          "messages_sha256": "e791f2ce317b40c01a672cedaae7bb17fb6f1dffe7af6cb6dabf17f42a92fbb8",
+          "rendered_sha256": "f1ecbc0c9658762f72dd3580fa68b557f2bb78b74f366796b63310c214fad466",
+          "schema_sha256": "fb80e9d0aced5507da331f176ceaab5447e4ae08c10719e7fc1b2fd5e035d37d",
+          "origin_counts": {
+            "single_candidate_bypass": 8,
+            "llm_selected": 12
+          }
+        },
+        {
+          "batch": 2,
+          "units": 20,
+          "input_tokens": 9862,
+          "max_output_tokens": 4096,
+          "combined_budget": 13958,
+          "remaining_headroom": -5766,
+          "fits": false,
+          "ordered_units_sha256": "c33a39e69ec8528c88102210dea2e4f2dab36671d95f126dcfd5218c1dd63e20",
+          "messages_sha256": "3016dc823f72aa25ab4ceabba6c6952123b21fd16c1e493118d39991461f4ecf",
+          "rendered_sha256": "908747be25040a370e5a9f06ce459f630ec63fb914e38ef16111440e46ea1aac",
+          "schema_sha256": "fb80e9d0aced5507da331f176ceaab5447e4ae08c10719e7fc1b2fd5e035d37d",
+          "origin_counts": {
+            "llm_selected": 19,
+            "single_candidate_bypass": 1
+          }
+        },
+        {
+          "batch": 3,
+          "units": 16,
+          "input_tokens": 6720,
+          "max_output_tokens": 4096,
+          "combined_budget": 10816,
+          "remaining_headroom": -2624,
+          "fits": false,
+          "ordered_units_sha256": "9b691a4c8eaba30b1e7bb31c8a4165e993851d80814e08d61d304d62a8734c49",
+          "messages_sha256": "505c741f232d6337538b2f33d293b1a5a699932302f6134426b2387dba875606",
+          "rendered_sha256": "ff07df9ba2629d4c8057eadd5ac43b9b542f415051645957271143460aa17e60",
+          "schema_sha256": "fb80e9d0aced5507da331f176ceaab5447e4ae08c10719e7fc1b2fd5e035d37d",
+          "origin_counts": {
+            "llm_selected": 14,
+            "single_candidate_bypass": 2
+          }
+        }
+      ],
+      "smaller_batch_planning_only": null
+    }
+  ]
+}

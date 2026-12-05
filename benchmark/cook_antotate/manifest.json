@@ -114,7 +114,7 @@
   "roadmap": {
     "source": "User Amendment to Prompt 2, December 4, 2026",
     "copy": "roadmap.md",
-    "sha256": "0497a8f74e02f11c2dc32653b88b436f751b6b4b8ea5f88b04f492dd3281324f",
+    "sha256": "6be3515d50d232f9de813c12adf5e8e7c897424c7cb0111edac8f664b3472f0e",
     "original_source_roadmap": {
       "path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\case_studies\\cook_antotate\\cook_antotate_roadmap.md",
       "exists": true,
@@ -124,11 +124,11 @@
     "original_preserved_copy": "roadmap_phase0.md",
     "original_copy_sha256": "1234d81be19f640ab740d660ad3ae77c7fe8fedafa68d03bd5bde109eb2d63f7",
     "source_vs_original_copy_byte_identical": true,
-    "substantive_changes": "Designate Prompt 8 primary, record the Prompt 9 species candidate freeze and pending reference review, and stop before species selection",
-    "current_authority": "User Prompt 9: existing species retrieval, freeze, offline evaluation and tokenizer-only feasibility",
+    "substantive_changes": "Record completed exact-ID ranking, independent candidate-blind review, and separate identity-support and qualifier gates",
+    "current_authority": "User Prompt 10A: candidate ranking only, reference review preparation, and tokenizer-only identity feasibility",
     "historical_phase1_copy": "roadmap_phase1.md"
   },
-  "state": "Formal NF4 normalization sealed all 101 S001 rows: 51 accepted, 50 failed/unknown. Stop for review before species retrieval.",
+  "state": "Primary exact-ID normalization, species retrieval and provisional ranking are frozen. Identity support and qualifiers remain separately gated.",
   "local_qwen_feasibility_report": "local_qwen_feasibility/report.md",
   "local_qwen_integration": {
     "report": "staged/qwen_execution_report.md",
@@ -216,7 +216,7 @@
     }
   },
   "execution_plan": "roadmap.md",
-  "primary_condition": "S001 -> explicitly approved normalization/classification -> authorized species retrieval/freeze -> explicitly approved species selection -> final Phase 3D retrieval/freeze -> explicitly approved reaction selection",
+  "primary_condition": "S001 -> Prompt 8 exact-ID normalization -> Prompt 9 frozen retrieval -> Prompt 10A provisional ranking -> separately approved identity support and qualifiers -> separately approved Phase 3D retrieval and reaction selection",
   "approved_species_selection_model": null,
   "approved_reaction_selection_model": null,
   "selection_approval_required_for": [
