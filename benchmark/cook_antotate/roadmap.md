@@ -1,11 +1,18 @@
 ﻿# Cook–Antotate roadmap — revised execution gates
 
+Prompt 9 designated Prompt 8 exact-ID normalization as the **primary
+condition**, preserving the Prompt 6 baseline. The [species retrieval
+report](staged/species_retrieval_report.md) records the verified top-10
+candidate freeze: 56 of 101 species have candidates, all ChEBI. Reference
+recall is unavailable pending independent cross-reference adjudication.
+Selection sizing is complete; **species selection is the next gated
+inference stage and is not authorized**.
+
 Prompt 8 completed the separately sealed [fixed-order exact-ID normalization
 experiment](staged/exact_id_normalization_report.md). All 101 S001 rows passed
 application validation; 100 have known types. The 51 jointly accepted rows
-matched Prompt 6, whose seal and raw artifacts are unchanged. The exact-ID
-condition is recommended for species retrieval, but it is not designated the
-new primary condition and **no retrieval or selection is authorized**.
+matched Prompt 6, whose seal and raw artifacts are unchanged. The experiment
+itself did not authorize retrieval or selection.
 
 Prompt 7 completed the [offline normalization failure audit](staged/normalization_failure_audit.md).
 The Prompt 6 seal is unchanged. All seven responses were structurally valid;
@@ -80,9 +87,9 @@ are not annotations and must not be promoted by top-rank fallback.
 | Local feasibility and integration — complete | Verified checkpoint and isolated runtime; implemented and software-tested strict local Qwen interfaces; compared NF4 and INT8 on hardware only | Prompt 6 approved final NF4, not downstream execution |
 | 2A normalization — complete | Prompt 6 sealed all 101 S001 rows: 51 accepted, 50 failed/unknown | Review semantic failure coverage before authorizing retrieval |
 | 2A normalization failure audit — complete | Prompt 7 verified and replayed all seven attempts offline; documented ID errors, repair limits, whole-batch losses and downstream exposure | Historical review gate; Prompt 8 authorized only the exact-ID experiment |
-| 2A exact-ID experiment — complete | Separate seal: 101 accepted, 100 known type, five initial successes, no repairs; baseline unchanged | Review condition choice and explicitly authorize species retrieval before execution |
-| 2A retrieval | Independent species top-10 retrieval and lossless candidate freeze | Separate execution authorization required; no selection |
-| 2B | Review frozen species retrieval, exact downstream prompt sizes and local configuration | STOP for retrieval review and explicit species selection model/configuration approval |
+| 2A exact-ID experiment — complete | Separate seal: 101 accepted, 100 known type, five initial successes, no repairs; baseline unchanged | Prompt 9 designated this the primary condition |
+| 2A retrieval — complete | Direct top-10 and verified lossless S001 candidate freeze; 56/101 candidate-bearing | No changes to taxonomy, retrieval, or frozen data |
+| 2B retrieval review — complete; reference adjudication pending | Candidate-blind queue; no accepted target equivalences; exact unbatched selection sizing | STOP for independent mapping review and explicit selection configuration/attempt/bypass approval |
 | 2C | Approved species selection and associated identity support/qualifiers on frozen candidates; preserve abstentions, invalid/fallback cases and evidence | No top-rank substitution; STOP for species annotation and automated handoff review |
 | 3A | Final Phase 3D P1/Q2 reaction retrieval using S001 and automated species selections; freeze candidates | Preserve the frozen fine-tuned bi-encoder; no reference corrections or curated-species arm; no selection |
 | 3B | Review frozen reaction retrieval and strict selector payload/context compatibility | STOP for retrieval review and explicit reaction selection model/configuration approval |
@@ -104,3 +111,17 @@ pipeline modification requires a concrete proposal and approval first.
 Independent reaction ground-truth curation is deferred; absence of published
 reaction annotations does not prevent later annotation/operational reporting.
 Preparation does not authorize retrieval, normalization inference or selection.
+
+## Separate future production workstream: exact-ID decoding
+
+Generalize fixed-order, exact-ID constrained decoding into a reusable AAAIM
+capability on a **separate implementation branch and pull request**. Propose
+a reusable dynamic schema-generation utility and exact-ID constraints for
+species normalization. Investigate existing array formats for species
+ranking, identity support and qualifier assignment. Verify backend-specific
+schema compatibility, handle unsupported constraints explicitly, and retain
+independent structural and semantic checks. Add regression tests and evaluate
+on additional existing benchmark inputs while preserving historical run
+reproducibility. The long-term goal is default enforcement where technically
+supported and scientifically appropriate. This is planning only; Prompt 9
+does not authorize production implementation or a benchmark change.

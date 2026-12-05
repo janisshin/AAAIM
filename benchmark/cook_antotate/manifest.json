@@ -114,7 +114,7 @@
   "roadmap": {
     "source": "User Amendment to Prompt 2, December 4, 2026",
     "copy": "roadmap.md",
-    "sha256": "acbbdf1f723288c68c21eeb651fc3491b636878ce6b08cbd6e7c4252b45912fc",
+    "sha256": "0497a8f74e02f11c2dc32653b88b436f751b6b4b8ea5f88b04f492dd3281324f",
     "original_source_roadmap": {
       "path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\case_studies\\cook_antotate\\cook_antotate_roadmap.md",
       "exists": true,
@@ -124,8 +124,8 @@
     "original_preserved_copy": "roadmap_phase0.md",
     "original_copy_sha256": "1234d81be19f640ab740d660ad3ae77c7fe8fedafa68d03bd5bde109eb2d63f7",
     "source_vs_original_copy_byte_identical": true,
-    "substantive_changes": "Record separately sealed Prompt 8 exact-ID normalization experiment, preserve the Prompt 6 baseline, and stop before species retrieval",
-    "current_authority": "User Prompt 8: fixed-order exact-ID S001 normalization experiment and comparison only",
+    "substantive_changes": "Designate Prompt 8 primary, record the Prompt 9 species candidate freeze and pending reference review, and stop before species selection",
+    "current_authority": "User Prompt 9: existing species retrieval, freeze, offline evaluation and tokenizer-only feasibility",
     "historical_phase1_copy": "roadmap_phase1.md"
   },
   "state": "Formal NF4 normalization sealed all 101 S001 rows: 51 accepted, 50 failed/unknown. Stop for review before species retrieval.",

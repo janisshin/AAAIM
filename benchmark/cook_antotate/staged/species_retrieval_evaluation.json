@@ -1,0 +1,100 @@
+{
+  "freeze_seal": "b24195e007a5832dee9682a39460cacea77bd09968d06e5780fb699dc29535b4",
+  "all_species": 101,
+  "published_species": 63,
+  "no_published_species_reference": 38,
+  "secondary_agreement": 63,
+  "original_namespaces": {
+    "kegg.compound": 51,
+    "kegg.drug": 11,
+    "kegg.glycan": 1
+  },
+  "mapping_status_all": {
+    "ambiguous": 15,
+    "namespace_unsupported": 12,
+    "unavailable": 1,
+    "unique_unverified": 35
+  },
+  "mapping_status_phase1_eligible_chemical": {
+    "ambiguous": 15,
+    "namespace_unsupported": 12,
+    "unavailable": 1,
+    "unique_unverified": 32
+  },
+  "phase1_eligible_chemical": 60,
+  "independently_accepted_target_equivalences": 0,
+  "recall": {
+    "strict_same_namespace": {
+      "1": {
+        "n": 0,
+        "recall": null,
+        "status": "no_independently_accepted_reference_positives"
+      },
+      "3": {
+        "n": 0,
+        "recall": null,
+        "status": "no_independently_accepted_reference_positives"
+      },
+      "5": {
+        "n": 0,
+        "recall": null,
+        "status": "no_independently_accepted_reference_positives"
+      },
+      "10": {
+        "n": 0,
+        "recall": null,
+        "status": "no_independently_accepted_reference_positives"
+      }
+    },
+    "crossreference_population": {
+      "1": {
+        "n": 0,
+        "recall": null,
+        "status": "no_independently_accepted_reference_positives"
+      },
+      "3": {
+        "n": 0,
+        "recall": null,
+        "status": "no_independently_accepted_reference_positives"
+      },
+      "5": {
+        "n": 0,
+        "recall": null,
+        "status": "no_independently_accepted_reference_positives"
+      },
+      "10": {
+        "n": 0,
+        "recall": null,
+        "status": "no_independently_accepted_reference_positives"
+      }
+    },
+    "conditional_on_nonempty_candidates": {
+      "1": {
+        "n": 0,
+        "recall": null,
+        "status": "no_independently_accepted_reference_positives"
+      },
+      "3": {
+        "n": 0,
+        "recall": null,
+        "status": "no_independently_accepted_reference_positives"
+      },
+      "5": {
+        "n": 0,
+        "recall": null,
+        "status": "no_independently_accepted_reference_positives"
+      },
+      "10": {
+        "n": 0,
+        "recall": null,
+        "status": "no_independently_accepted_reference_positives"
+      }
+    }
+  },
+  "sources": {
+    "benchmark/cook_antotate/metadata_audit/reference_annotations.csv": "bb54abb106db3d6d54397db5d7ded34d66e7e039c72829c484a37474c2c08ba6",
+    "benchmark/cook_antotate/metadata_audit/evaluation_eligibility.csv": "481bac8c295ec0e95bfa7fd79715d50233b69b9be1e2ad04d070fb2ad73ea2bc",
+    "data/kegg/chebi_to_kegg_map.lzma": "5fad31bca2b45cdb6017836ac8c313d35f3d83e36db177a7b0b2b9ad2cb4528f"
+  },
+  "mapping_scope": "KEGG compound only; no drug/glycan reinterpretation"
+}
