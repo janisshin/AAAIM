@@ -1,0 +1,66 @@
+{
+  "status": "blocked_before_formal_inference",
+  "starting_commit": "352181403be47b27ea465e5f73c4d18b9b437001",
+  "blocker": "Windows Application Control denied loading libsbml._libsbml in the required aaaim environment.",
+  "inputs": {
+    "s001_sha256": "9d2369c316b64721f40579e0a3bf068a63d64376fc0653bb99e1778c6c25b5ff",
+    "normalization": {
+      "seal": "1f21fdd6b17b47a6229b2fece58681cec0b0f2df0eeae62fac2686a7ba754830",
+      "serialized_sha256": "c73bcf2d7ea866c57b31d3ed0727bd2025f86c5519b00bff0deda681a71f5873"
+    },
+    "frozen_retrieval": {
+      "seal": "b24195e007a5832dee9682a39460cacea77bd09968d06e5780fb699dc29535b4",
+      "serialized_sha256": "bdda206a2a19b6ac947dcc2a270434eb9c630f59a96ada224e36d3ceb5e93c51"
+    },
+    "provisional_ranking": {
+      "seal": "c5c54ce12ffe5d3333a52f1e953912740a9f7137681dad8997b1c96b742b92f5",
+      "serialized_sha256": "6ce999020d2890de669987fe3dca5da91886c863ffcac7b32f389fd22d0832fa"
+    }
+  },
+  "verified_ranking_population": {
+    "all_species": 101,
+    "provisional": 56,
+    "qwen_origin": 45,
+    "single_candidate_bypass": 11,
+    "no_provisional": 45
+  },
+  "archived_prompt10a_low_effort_population_not_reassessed": {
+    "qwen_origin": {"deterministic_clear_label": 8, "modeled": 37},
+    "single_candidate_bypass": {"deterministic_clear_label": 2, "modeled": 9}
+  },
+  "tokenizer_only_archived_repack": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "runtime_manifest": "qwen_runtime.json",
+    "checkpoint_manifest": "qwen_checkpoint.json",
+    "llguidance": "1.9.1",
+    "logical_batch_size": 5,
+    "inference_batch_size": 1,
+    "max_total_tokens": 8192,
+    "max_output_tokens": 4096,
+    "grammar_batches_passed": 10,
+    "maximum_combined_budget": 7323,
+    "minimum_initial_headroom": 869,
+    "batches": [
+      {"batch": 1, "units": 5, "input_tokens": 1749, "combined_budget": 5845, "headroom": 2347},
+      {"batch": 2, "units": 5, "input_tokens": 1561, "combined_budget": 5657, "headroom": 2535},
+      {"batch": 3, "units": 5, "input_tokens": 1486, "combined_budget": 5582, "headroom": 2610},
+      {"batch": 4, "units": 5, "input_tokens": 2753, "combined_budget": 6849, "headroom": 1343},
+      {"batch": 5, "units": 5, "input_tokens": 2190, "combined_budget": 6286, "headroom": 1906},
+      {"batch": 6, "units": 5, "input_tokens": 3227, "combined_budget": 7323, "headroom": 869},
+      {"batch": 7, "units": 5, "input_tokens": 2197, "combined_budget": 6293, "headroom": 1899},
+      {"batch": 8, "units": 5, "input_tokens": 2259, "combined_budget": 6355, "headroom": 1837},
+      {"batch": 9, "units": 5, "input_tokens": 1091, "combined_budget": 5187, "headroom": 3005},
+      {"batch": 10, "units": 1, "input_tokens": 416, "combined_budget": 4512, "headroom": 3680}
+    ]
+  },
+  "formal_execution": {
+    "initial_requests": 0,
+    "repair_requests": 0,
+    "identity_freeze": null,
+    "support_outcomes": null,
+    "qualifier_sizing": null,
+    "supported_reaction_participant_incidence": null
+  },
+  "reference_review": "independent_candidate_blind_adjudication_pending"
+}
