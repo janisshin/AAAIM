@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="5" failures="0" skipped="2" tests="60" time="27.951" timestamp="2026-12-04T21:33:04.841817-08:00" hostname="LOVELACE"><testcase classname="benchmark.cook_antotate.staged.test_runner" name="test_stage_independence_all_boundaries" time="1.916" /><testcase classname="benchmark.cook_antotate.staged.test_runner" name="test_unapproved_llm_stages_rejected_before_api[normalization]" time="0.000" /><testcase classname="benchmark.cook_antotate.staged.test_runner" name="test_unapproved_llm_stages_rejected_before_api[species_selection]" time="0.001" /><testcase classname="benchmark.cook_antotate.staged.test_runner" name="test_unapproved_llm_stages_rejected_before_api[reaction_selection]" time="0.000" /><testcase classname="benchmark.cook_antotate.staged.test_runner" name="test_model_config_input_code_approval_binding" time="0.001" /><testcase classname="benchmark.cook_antotate.staged.test_runner" name="test_lossless_freeze_checksum_immutable_write" time="0.004" /><testcase classname="benchmark.cook_antotate.staged.test_runner" name="test_candidate_table_freeze_preserves_float_precision" time="0.005" /><testcase classname="benchmark.cook_antotate.staged.test_runner" name="test_unaccepted_origins_never_feed_primary_handoff[retrieval_order_fallback]" time="0.001" /><testcase classname="benchmark.cook_antotate.staged.test_runner" name="test_unaccepted_origins_never_feed_primary_handoff[invalid_response]" time="0.001" /><testcase classname="benchmark.cook_antotate.staged.test_runner" name="test_unaccepted_origins_never_feed_primary_handoff[provider_runtime_failure]" time="0.001" /><testcase classname="benchmark.cook_antotate.staged.test_runner" name="test_unaccepted_origins_never_feed_primary_handoff[explicit_abstention]" time="0.001" /><testcase classname="benchmark.cook_antotate.staged.test_runner" name="test_unaccepted_origins_never_feed_primary_handoff[unsupported]" time="0.001" /><testcase classname="benchmark.cook_antotate.staged.test_runner" name="test_unaccepted_origins_never_feed_primary_handoff[deterministic_bypass]" time="0.001" /><testcase classname="benchmark.cook_antotate.staged.test_runner" name="test_explicitly_approved_bypass_stays_labeled" time="0.001" /><testcase classname="benchmark.cook_antotate.staged.test_runner" name="test_qualifier_failure_guard" time="0.001" /><testcase classname="benchmark.cook_antotate.staged.test_runner" name="test_reference_and_unfrozen_inputs_rejected" time="0.001" /><testcase classname="benchmark.cook_antotate.staged.test_runner" name="test_unchanged_production_normalization_schema_parser" time="0.048" /><testcase classname="benchmark.cook_antotate.staged.test_runner" name="test_real_production_ranker_observed_without_algorithm_copy[{&quot;units&quot;: [{&quot;id&quot;: &quot;A&quot;, &quot;selected_ids&quot;: [&quot;CHEBI:2&quot;]}]}-llm_selected]" time="0.049" /><testcase classname="benchmark.cook_antotate.staged.test_runner" name="test_real_production_ranker_observed_without_algorithm_copy[{&quot;units&quot;: [{&quot;id&quot;: &quot;A&quot;, &quot;selected_ids&quot;: []}]}-explicit_abstention]" time="0.048" /><testcase classname="benchmark.cook_antotate.staged.test_runner" name="test_real_production_ranker_observed_without_algorithm_copy[invalid json-retrieval_order_fallback]" time="0.049" /><testcase classname="benchmark.cook_antotate.staged.test_runner" name="test_real_production_bypass_no_provider" time="0.046" /><testcase classname="benchmark.cook_antotate.staged.test_runner" name="test_all_101_synthetic_species_normalized_in_five_chunks" time="0.039" /><testcase classname="benchmark.cook_antotate.staged.test_runner" name="test_normalization_failed_chunks_are_retained" time="0.040" /><testcase classname="benchmark.cook_antotate.staged.test_runner" name="test_unknown_taxonomy_blocks_search_not_species_representation" time="0.042" /><testcase classname="benchmark.cook_antotate.staged.test_runner" name="test_unchanged_chebi_search_accepts_top_ten" time="0.016" /><testcase classname="benchmark.cook_antotate.staged.test_runner" name="test_retrieval_boundaries_block_provider_and_restore" time="0.040" /><testcase classname="benchmark.cook_antotate.staged.test_runner" name="test_approval_cannot_silently_ignore_sdk_retry_configuration" time="0.041" /><testcase classname="benchmark.cook_antotate.staged.test_runner" name="test_production_provider_failure_retained_without_fallback_acceptance" time="0.049" /><testcase classname="benchmark.cook_antotate.staged.test_runner" name="test_public_cli_unapproved_plan_never_imports_or_runs_production" time="0.091" /><testcase classname="benchmark.cook_antotate.staged.test_runner" name="test_evaluation_crossreferences_are_never_automatic_truth" time="0.001" /><testcase classname="benchmark.cook_antotate.staged.test_runner" name="test_evaluation_mapping_preserves_namespaces_and_requires_adjudication" time="0.000" /><testcase classname="benchmark.cook_antotate.staged.test_runner" name="test_production_sources_equal_phase1_commit" time="0.093" /><testcase classname="benchmark.cook_antotate.staged.test_local_qwen" name="test_actual_schema_documents_and_mask" time="24.066"><error message="failed on setup with &quot;RuntimeError: The exact isolated LLGuidance distribution is required&quot;">@pytest.fixture(scope="module")
+    def session():
+        from transformers import AutoTokenizer
+    
+        checkpoint, runtime = q.manifests()
+        session = q.QwenSession(REPO, {
+            "model": q.MODEL, "local_qwen": q.contract_options("normalization"),
+        }, lambda *args, **kwargs: None, "normalization")
+        with q.offline():
+&gt;           session.ll, wrap = q.decoder(runtime)
+                               ^^^^^^^^^^^^^^^^^^
+
+benchmark\cook_antotate\staged\test_local_qwen.py:28: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+runtime = {'python': '3.12.10', 'platform': 'win32', 'packages': {'torch': '2.7.1+cu128', 'transformers': '5.17.0', 'bitsandbyte...9140543ccbd9d6b5136d0a1756a114af706cc50c1', 'schema_mode': 'exact_schema_token_mask_then_independent_validation'}, ...}
+
+    def decoder(runtime):
+        target = HERE / "_local_deps"
+        installed = list(metadata.distributions(name="llguidance", path=[str(target)]))
+        expected = runtime["decoding"]
+        if (len(installed) != 1 or installed[0].version != expected["version"]
+                or metadata.packages_distributions().get("llguidance")):
+&gt;           raise RuntimeError("The exact isolated LLGuidance distribution is required")
+E           RuntimeError: The exact isolated LLGuidance distribution is required
+
+benchmark\cook_antotate\staged\local_qwen.py:102: RuntimeError</error></testcase><testcase classname="benchmark.cook_antotate.staged.test_local_qwen" name="test_unchanged_chat_roles_and_limits" time="0.001"><error message="failed on setup with &quot;RuntimeError: The exact isolated LLGuidance distribution is required&quot;">@pytest.fixture(scope="module")
+    def session():
+        from transformers import AutoTokenizer
+    
+        checkpoint, runtime = q.manifests()
+        session = q.QwenSession(REPO, {
+            "model": q.MODEL, "local_qwen": q.contract_options("normalization"),
+        }, lambda *args, **kwargs: None, "normalization")
+        with q.offline():
+&gt;           session.ll, wrap = q.decoder(runtime)
+                               ^^^^^^^^^^^^^^^^^^
+
+benchmark\cook_antotate\staged\test_local_qwen.py:28: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+runtime = {'python': '3.12.10', 'platform': 'win32', 'packages': {'torch': '2.7.1+cu128', 'transformers': '5.17.0', 'bitsandbyte...9140543ccbd9d6b5136d0a1756a114af706cc50c1', 'schema_mode': 'exact_schema_token_mask_then_independent_validation'}, ...}
+
+    def decoder(runtime):
+        target = HERE / "_local_deps"
+        installed = list(metadata.distributions(name="llguidance", path=[str(target)]))
+        expected = runtime["decoding"]
+        if (len(installed) != 1 or installed[0].version != expected["version"]
+                or metadata.packages_distributions().get("llguidance")):
+&gt;           raise RuntimeError("The exact isolated LLGuidance distribution is required")
+E           RuntimeError: The exact isolated LLGuidance distribution is required
+
+benchmark\cook_antotate\staged\local_qwen.py:102: RuntimeError</error></testcase><testcase classname="benchmark.cook_antotate.staged.test_local_qwen" name="test_independent_json_validation[{&quot;x&quot;:1,&quot;x&quot;:1}]" time="0.001" /><testcase classname="benchmark.cook_antotate.staged.test_local_qwen" name="test_independent_json_validation[{&quot;x&quot;:NaN}]" time="0.001" /><testcase classname="benchmark.cook_antotate.staged.test_local_qwen" name="test_independent_json_validation[{&quot;x&quot;:1}text]" time="0.001" /><testcase classname="benchmark.cook_antotate.staged.test_local_qwen" name="test_independent_json_validation[{}]" time="0.001" /><testcase classname="benchmark.cook_antotate.staged.test_local_qwen" name="test_independent_json_validation[{&quot;x&quot;:1,&quot;y&quot;:1}]" time="0.001" /><testcase classname="benchmark.cook_antotate.staged.test_local_qwen" name="test_reaction_exact_prompt_limits_and_classification" time="0.603" /><testcase classname="benchmark.cook_antotate.staged.test_local_qwen" name="test_approval_scope_and_exact_config" time="0.003" /><testcase classname="benchmark.cook_antotate.staged.test_local_qwen" name="test_offline_denies_connection" time="0.001" /><testcase classname="benchmark.cook_antotate.staged.test_local_qwen" name="test_species_aliases_route_locally_and_retrieval_cannot_generate" time="0.001" /><testcase classname="benchmark.cook_antotate.staged.test_local_qwen" name="test_hardware_forecast_preserves_headroom" time="0.011" /><testcase classname="benchmark.cook_antotate.staged.test_exact_id_normalization" name="test_positional_schema_is_a_restriction" time="0.003"><error message="failed on setup with &quot;RuntimeError: The exact isolated LLGuidance distribution is required&quot;">@pytest.fixture(scope="module")
+    def session():
+        from transformers import AutoTokenizer
+    
+        checkpoint, runtime = q.manifests()
+        session = q.QwenSession(REPO, {
+            "model": q.MODEL, "local_qwen": q.contract_options("normalization"),
+        }, lambda *args, **kwargs: None, "normalization")
+        with q.offline():
+&gt;           session.ll, wrap = q.decoder(runtime)
+                               ^^^^^^^^^^^^^^^^^^
+
+benchmark\cook_antotate\staged\test_local_qwen.py:28: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+runtime = {'python': '3.12.10', 'platform': 'win32', 'packages': {'torch': '2.7.1+cu128', 'transformers': '5.17.0', 'bitsandbyte...9140543ccbd9d6b5136d0a1756a114af706cc50c1', 'schema_mode': 'exact_schema_token_mask_then_independent_validation'}, ...}
+
+    def decoder(runtime):
+        target = HERE / "_local_deps"
+        installed = list(metadata.distributions(name="llguidance", path=[str(target)]))
+        expected = runtime["decoding"]
+        if (len(installed) != 1 or installed[0].version != expected["version"]
+                or metadata.packages_distributions().get("llguidance")):
+&gt;           raise RuntimeError("The exact isolated LLGuidance distribution is required")
+E           RuntimeError: The exact isolated LLGuidance distribution is required
+
+benchmark\cook_antotate\staged\local_qwen.py:102: RuntimeError</error></testcase><testcase classname="benchmark.cook_antotate.staged.test_exact_id_normalization" name="test_component_and_unknown_policy_unchanged" time="0.001"><error message="failed on setup with &quot;RuntimeError: The exact isolated LLGuidance distribution is required&quot;">@pytest.fixture(scope="module")
+    def session():
+        from transformers import AutoTokenizer
+    
+        checkpoint, runtime = q.manifests()
+        session = q.QwenSession(REPO, {
+            "model": q.MODEL, "local_qwen": q.contract_options("normalization"),
+        }, lambda *args, **kwargs: None, "normalization")
+        with q.offline():
+&gt;           session.ll, wrap = q.decoder(runtime)
+                               ^^^^^^^^^^^^^^^^^^
+
+benchmark\cook_antotate\staged\test_local_qwen.py:28: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+runtime = {'python': '3.12.10', 'platform': 'win32', 'packages': {'torch': '2.7.1+cu128', 'transformers': '5.17.0', 'bitsandbyte...9140543ccbd9d6b5136d0a1756a114af706cc50c1', 'schema_mode': 'exact_schema_token_mask_then_independent_validation'}, ...}
+
+    def decoder(runtime):
+        target = HERE / "_local_deps"
+        installed = list(metadata.distributions(name="llguidance", path=[str(target)]))
+        expected = runtime["decoding"]
+        if (len(installed) != 1 or installed[0].version != expected["version"]
+                or metadata.packages_distributions().get("llguidance")):
+&gt;           raise RuntimeError("The exact isolated LLGuidance distribution is required")
+E           RuntimeError: The exact isolated LLGuidance distribution is required
+
+benchmark\cook_antotate\staged\local_qwen.py:102: RuntimeError</error></testcase><testcase classname="benchmark.cook_antotate.staged.test_exact_id_normalization" name="test_reject_invalid_approved_population[ids0]" time="0.001" /><testcase classname="benchmark.cook_antotate.staged.test_exact_id_normalization" name="test_reject_invalid_approved_population[ids1]" time="0.001" /><testcase classname="benchmark.cook_antotate.staged.test_exact_id_normalization" name="test_reject_invalid_approved_population[ids2]" time="0.000" /><testcase classname="benchmark.cook_antotate.staged.test_exact_id_normalization" name="test_experiment_approval_is_isolated" time="0.002" /><testcase classname="benchmark.cook_antotate.staged.test_prompt9" name="test_coverage_separates_primary_block_from_cross_route_attempt" time="0.001" /><testcase classname="benchmark.cook_antotate.staged.test_prompt9" name="test_reference_queue_keeps_namespaces_and_does_not_accept_unique_mapping" time="0.000" /><testcase classname="benchmark.cook_antotate.staged.test_prompt10a" name="test_positional_ranking_retains_original_chooser" time="0.002"><error message="failed on setup with &quot;RuntimeError: The exact isolated LLGuidance distribution is required&quot;">@pytest.fixture(scope="module")
+    def session():
+        from transformers import AutoTokenizer
+    
+        checkpoint, runtime = q.manifests()
+        session = q.QwenSession(REPO, {
+            "model": q.MODEL, "local_qwen": q.contract_options("normalization"),
+        }, lambda *args, **kwargs: None, "normalization")
+        with q.offline():
+&gt;           session.ll, wrap = q.decoder(runtime)
+                               ^^^^^^^^^^^^^^^^^^
+
+benchmark\cook_antotate\staged\test_local_qwen.py:28: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+runtime = {'python': '3.12.10', 'platform': 'win32', 'packages': {'torch': '2.7.1+cu128', 'transformers': '5.17.0', 'bitsandbyte...9140543ccbd9d6b5136d0a1756a114af706cc50c1', 'schema_mode': 'exact_schema_token_mask_then_independent_validation'}, ...}
+
+    def decoder(runtime):
+        target = HERE / "_local_deps"
+        installed = list(metadata.distributions(name="llguidance", path=[str(target)]))
+        expected = runtime["decoding"]
+        if (len(installed) != 1 or installed[0].version != expected["version"]
+                or metadata.packages_distributions().get("llguidance")):
+&gt;           raise RuntimeError("The exact isolated LLGuidance distribution is required")
+E           RuntimeError: The exact isolated LLGuidance distribution is required
+
+benchmark\cook_antotate\staged\local_qwen.py:102: RuntimeError</error></testcase><testcase classname="benchmark.cook_antotate.staged.test_prompt10a" name="test_production_repair_and_no_downstream" time="0.005" /><testcase classname="benchmark.cook_antotate.staged.test_prompt10a" name="test_transport_rejects_non_ranking_stage" time="0.001" /><testcase classname="benchmark.cook_antotate.staged.test_prompt10b_identity.IdentityTests" name="test_batch_adapter_does_not_change_default" time="0.001" /><testcase classname="benchmark.cook_antotate.staged.test_prompt10b_identity.IdentityTests" name="test_frozen_inputs" time="0.001"><skipped type="pytest.skip" message="Opt-in frozen inputs are private">C:\Users\janis\Documents\software_projects\janisshin\AAAIM\benchmark\integration_worktrees\cook_antotate\benchmark\cook_antotate\staged\test_prompt10b_identity.py:74: Opt-in frozen inputs are private</skipped></testcase><testcase classname="benchmark.cook_antotate.staged.test_prompt10b_identity.IdentityTests" name="test_grammar_against_archived_actual_order" time="0.000"><skipped type="pytest.skip" message="Opt-in pinned offline grammar check">C:\Users\janis\Documents\software_projects\janisshin\AAAIM\benchmark\integration_worktrees\cook_antotate\benchmark\cook_antotate\staged\test_prompt10b_identity.py:121: Opt-in pinned offline grammar check</skipped></testcase><testcase classname="benchmark.cook_antotate.staged.test_prompt10b_identity.IdentityTests" name="test_isolated_dispatch_and_bounded_repair" time="0.003" /><testcase classname="benchmark.cook_antotate.staged.test_prompt10b_identity.IdentityTests" name="test_original_schema_and_application_parser" time="0.003" /></testsuite></testsuites>

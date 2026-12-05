@@ -1,6 +1,29 @@
 ﻿# Cook–Antotate roadmap — revised execution gates
 
-Prompt 10B-R remains **blocked before formal inference**. Read-only diagnostics
+**Current checkpoint: Prompt 10B-R3 and identity-only Prompt 10B are complete.**
+After the user-reported manual disabling of Smart App Control, the same
+libSBML 5.21.1 binary loads and S001 parses. Dependencies, algorithm/checkpoint
+fingerprints and all frozen parents remain unchanged. Fresh actual production
+preflight matched all ten expected batches and budgets; all 60 unique staged
+tests passed across the full suite and opt-in Prompt 10B command. Ten formal
+requests completed, no repairs/failures: **54 supported provisional identities,
+two explicit unresolved, 45 without a provisional identity**, preserving all
+101 species and 94 reactions. The intermediate identity freeze is not a final
+accepted annotation or an automatic reaction handoff.
+
+See [identity results](staged/identity_support_report.md),
+[environment recovery](environment_recovery/resume_r3/report.md), and
+[post-run preservation](environment_recovery/resume_r3/completion_verification.json).
+Tokenizer-only qualifier sizing recommends low effort, logical batches 30 + 24,
+fixed-order exact row IDs, two initial / four total attempts, and explicit
+unavailable-response handling. This configuration and its guarded qualifier
+adapter require separate approval. **STOP before qualifier inference**; no
+reaction retrieval or selection is authorized. Independent reference review
+remains pending and no biological-accuracy claim is made.
+
+## Historical recovery gates through Prompt 10B-R2
+
+At the earlier checkpoint Prompt 10B-R remained **blocked before formal inference**. Read-only diagnostics
 found the same libSBML native failure inside and outside the agent sandbox:
 WinError 4551 and Code Integrity signing/policy events 3033/3077. Package versions
 and frozen parents remain unchanged. No remediation or inference was performed.
@@ -32,10 +55,10 @@ Prompt 10A completed [exact-ID species ranking](staged/species_ranking_report.md
 reference reviewer remains available independently; equivalence decisions
 are pending. Prompt 10B approved low-effort identity support with five-unit
 case-study batching and positional exact-ID decoding. The
-[identity support checkpoint](staged/identity_support_report.md) is blocked
-before inference by a Windows libSBML load restriction. Qualifier assignment
-is the next separately gated inference stage **after** identity support
-completion and freeze. No reaction stage is authorized.
+[identity support checkpoint](staged/identity_support_report.md) was blocked
+by a Windows libSBML load restriction until R3. Its execution and freeze are
+now complete as recorded above. Qualifier assignment remains the next
+separately gated inference stage. No reaction stage is authorized.
 
 Prompt 9 designated Prompt 8 exact-ID normalization as the **primary
 condition**, preserving the Prompt 6 baseline. The [species retrieval
@@ -128,7 +151,7 @@ retrieval-order fallback is diagnostic only.
 | 2A retrieval — complete | Direct top-10 and verified lossless S001 candidate freeze; 56/101 candidate-bearing | No changes to taxonomy, retrieval, or frozen data |
 | 2B retrieval review — complete; reference adjudication pending | Candidate-blind queue; no accepted target equivalences; exact unbatched selection sizing | STOP for independent mapping review and explicit selection configuration/attempt/bypass approval |
 | 2C.1 species ranking — complete | Prompt 10A positional exact-ID ranking and frozen provisional choices; candidate-blind review evidence prepared independently | No accepted annotation, support or qualifier inference |
-| 2C.2 identity support — approved, preflight blocked | Case-only low-effort five-unit batches and exact-ID adapter; archived grammar and sizing verified; no identity freeze | Restore required libSBML loading; pass fresh production preflight and staged suite before inference |
+| 2C.2 identity support — complete | R3 verified unchanged native/runtime/frozen inputs, passed fresh production preflight and all 60 unique tests; ten requests sealed 54 supported / two unresolved identities, preserving 45 missing identities | Intermediate freeze only; independent biological review pending; STOP before qualifiers |
 | 2C.3 qualifier assignment — subsequent, gated | Use separately frozen identity support outcomes only | Separate approval; STOP before automated handoff and reaction retrieval |
 | 3A | Final Phase 3D P1/Q2 reaction retrieval using S001 and automated species selections; freeze candidates | Preserve the frozen fine-tuned bi-encoder; no reference corrections or curated-species arm; no selection |
 | 3B | Review frozen reaction retrieval and strict selector payload/context compatibility | STOP for retrieval review and explicit reaction selection model/configuration approval |
@@ -158,8 +181,8 @@ capability on a **separate implementation branch and pull request**. Propose
 a reusable dynamic schema-generation utility and exact-ID constraints for
 species normalization. Investigate existing array formats for species
 ranking, identity support and qualifier assignment. Prompt 10A's case-study
-ranking and Prompt 10B's tokenizer-only identity schema checks are initial
-evidence; the reusable production feature is not implemented. Verify backend-specific
+ranking and Prompt 10B's completed identity run plus tokenizer-only qualifier
+schema probes are case-study evidence; the reusable production feature is not implemented. Verify backend-specific
 schema compatibility, handle unsupported constraints explicitly, and retain
 independent structural and semantic checks. Add regression tests and evaluate
 on additional existing benchmark inputs while preserving historical run

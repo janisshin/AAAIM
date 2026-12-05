@@ -1,0 +1,789 @@
+﻿{
+  "freeze": {
+    "canonical_seal": "e2125a5ce1c94a407956d79000ce8a9adcdb2c054b58ada601f9d8e8cb6e1fce",
+    "serialized_sha256": "c7a2883bdcad3cf1c21e5c1ea2fb19dbc2ad35aaa83069f9c77090cec3dd9915",
+    "review_sha256": "99a4b647b7abbc77213cea83a77fb0b4c5ddfa30c8b1885cda85bd1e0588a9c2",
+    "wall_seconds": 270.186
+  },
+  "all_species": {
+    "n": 101,
+    "support": {
+      "n": 54,
+      "denominator": 101,
+      "percent": 53.47
+    },
+    "unresolved": {
+      "n": 2,
+      "denominator": 101,
+      "percent": 1.98
+    },
+    "explicit_llm_unresolved": 2,
+    "deterministically_unresolved_or_excluded": 0,
+    "invalid_or_failed": 0,
+    "by_provenance": {
+      "deterministic_clear_label_supported": 10,
+      "explicit_llm_unresolved": 2,
+      "llm_supported": 44,
+      "no_provisional_identity": 45
+    }
+  },
+  "provisional": {
+    "n": 56,
+    "support": {
+      "n": 54,
+      "denominator": 56,
+      "percent": 96.43
+    },
+    "unresolved": {
+      "n": 2,
+      "denominator": 56,
+      "percent": 3.57
+    },
+    "explicit_llm_unresolved": 2,
+    "deterministically_unresolved_or_excluded": 0,
+    "invalid_or_failed": 0,
+    "by_provenance": {
+      "deterministic_clear_label_supported": 10,
+      "explicit_llm_unresolved": 2,
+      "llm_supported": 44
+    }
+  },
+  "modeled": {
+    "n": 46,
+    "support": {
+      "n": 44,
+      "denominator": 46,
+      "percent": 95.65
+    },
+    "unresolved": {
+      "n": 2,
+      "denominator": 46,
+      "percent": 4.35
+    },
+    "explicit_llm_unresolved": 2,
+    "deterministically_unresolved_or_excluded": 0,
+    "invalid_or_failed": 0,
+    "by_provenance": {
+      "explicit_llm_unresolved": 2,
+      "llm_supported": 44
+    }
+  },
+  "deterministic": {
+    "n": 10,
+    "support": {
+      "n": 10,
+      "denominator": 10,
+      "percent": 100.0
+    },
+    "unresolved": {
+      "n": 0,
+      "denominator": 10,
+      "percent": 0.0
+    },
+    "explicit_llm_unresolved": 0,
+    "deterministically_unresolved_or_excluded": 0,
+    "invalid_or_failed": 0,
+    "by_provenance": {
+      "deterministic_clear_label_supported": 10
+    }
+  },
+  "eligible_for_qualifier": 54,
+  "by_selection_origin": {
+    "attempted_no_candidates": {
+      "n": 5,
+      "support": {
+        "n": 0,
+        "denominator": 5,
+        "percent": 0.0
+      },
+      "unresolved": {
+        "n": 0,
+        "denominator": 5,
+        "percent": 0.0
+      },
+      "explicit_llm_unresolved": 0,
+      "deterministically_unresolved_or_excluded": 0,
+      "invalid_or_failed": 0,
+      "by_provenance": {
+        "no_provisional_identity": 5
+      }
+    },
+    "llm_selected": {
+      "n": 45,
+      "support": {
+        "n": 43,
+        "denominator": 45,
+        "percent": 95.56
+      },
+      "unresolved": {
+        "n": 2,
+        "denominator": 45,
+        "percent": 4.44
+      },
+      "explicit_llm_unresolved": 2,
+      "deterministically_unresolved_or_excluded": 0,
+      "invalid_or_failed": 0,
+      "by_provenance": {
+        "deterministic_clear_label_supported": 8,
+        "explicit_llm_unresolved": 2,
+        "llm_supported": 35
+      }
+    },
+    "single_candidate_bypass": {
+      "n": 11,
+      "support": {
+        "n": 11,
+        "denominator": 11,
+        "percent": 100.0
+      },
+      "unresolved": {
+        "n": 0,
+        "denominator": 11,
+        "percent": 0.0
+      },
+      "explicit_llm_unresolved": 0,
+      "deterministically_unresolved_or_excluded": 0,
+      "invalid_or_failed": 0,
+      "by_provenance": {
+        "deterministic_clear_label_supported": 2,
+        "llm_supported": 9
+      }
+    },
+    "taxonomy_blocked": {
+      "n": 39,
+      "support": {
+        "n": 0,
+        "denominator": 39,
+        "percent": 0.0
+      },
+      "unresolved": {
+        "n": 0,
+        "denominator": 39,
+        "percent": 0.0
+      },
+      "explicit_llm_unresolved": 0,
+      "deterministically_unresolved_or_excluded": 0,
+      "invalid_or_failed": 0,
+      "by_provenance": {
+        "no_provisional_identity": 39
+      }
+    },
+    "unknown_classification": {
+      "n": 1,
+      "support": {
+        "n": 0,
+        "denominator": 1,
+        "percent": 0.0
+      },
+      "unresolved": {
+        "n": 0,
+        "denominator": 1,
+        "percent": 0.0
+      },
+      "explicit_llm_unresolved": 0,
+      "deterministically_unresolved_or_excluded": 0,
+      "invalid_or_failed": 0,
+      "by_provenance": {
+        "no_provisional_identity": 1
+      }
+    }
+  },
+  "by_rank": {
+    "1": {
+      "n": 51,
+      "support": {
+        "n": 49,
+        "denominator": 51,
+        "percent": 96.08
+      },
+      "unresolved": {
+        "n": 2,
+        "denominator": 51,
+        "percent": 3.92
+      },
+      "explicit_llm_unresolved": 2,
+      "deterministically_unresolved_or_excluded": 0,
+      "invalid_or_failed": 0,
+      "by_provenance": {
+        "deterministic_clear_label_supported": 7,
+        "explicit_llm_unresolved": 2,
+        "llm_supported": 42
+      }
+    },
+    "2": {
+      "n": 4,
+      "support": {
+        "n": 4,
+        "denominator": 4,
+        "percent": 100.0
+      },
+      "unresolved": {
+        "n": 0,
+        "denominator": 4,
+        "percent": 0.0
+      },
+      "explicit_llm_unresolved": 0,
+      "deterministically_unresolved_or_excluded": 0,
+      "invalid_or_failed": 0,
+      "by_provenance": {
+        "deterministic_clear_label_supported": 3,
+        "llm_supported": 1
+      }
+    },
+    "4": {
+      "n": 1,
+      "support": {
+        "n": 1,
+        "denominator": 1,
+        "percent": 100.0
+      },
+      "unresolved": {
+        "n": 0,
+        "denominator": 1,
+        "percent": 0.0
+      },
+      "explicit_llm_unresolved": 0,
+      "deterministically_unresolved_or_excluded": 0,
+      "invalid_or_failed": 0,
+      "by_provenance": {
+        "llm_supported": 1
+      }
+    }
+  },
+  "first_rank": {
+    "n": 51,
+    "support": {
+      "n": 49,
+      "denominator": 51,
+      "percent": 96.08
+    },
+    "unresolved": {
+      "n": 2,
+      "denominator": 51,
+      "percent": 3.92
+    },
+    "explicit_llm_unresolved": 2,
+    "deterministically_unresolved_or_excluded": 0,
+    "invalid_or_failed": 0,
+    "by_provenance": {
+      "deterministic_clear_label_supported": 7,
+      "explicit_llm_unresolved": 2,
+      "llm_supported": 42
+    }
+  },
+  "alternative_rank": {
+    "n": 5,
+    "support": {
+      "n": 5,
+      "denominator": 5,
+      "percent": 100.0
+    },
+    "unresolved": {
+      "n": 0,
+      "denominator": 5,
+      "percent": 0.0
+    },
+    "explicit_llm_unresolved": 0,
+    "deterministically_unresolved_or_excluded": 0,
+    "invalid_or_failed": 0,
+    "by_provenance": {
+      "deterministic_clear_label_supported": 3,
+      "llm_supported": 2
+    }
+  },
+  "top_score_tied": {
+    "n": 28,
+    "support": {
+      "n": 27,
+      "denominator": 28,
+      "percent": 96.43
+    },
+    "unresolved": {
+      "n": 1,
+      "denominator": 28,
+      "percent": 3.57
+    },
+    "explicit_llm_unresolved": 1,
+    "deterministically_unresolved_or_excluded": 0,
+    "invalid_or_failed": 0,
+    "by_provenance": {
+      "deterministic_clear_label_supported": 5,
+      "explicit_llm_unresolved": 1,
+      "llm_supported": 22
+    }
+  },
+  "other_score_lists": {
+    "n": 28,
+    "support": {
+      "n": 27,
+      "denominator": 28,
+      "percent": 96.43
+    },
+    "unresolved": {
+      "n": 1,
+      "denominator": 28,
+      "percent": 3.57
+    },
+    "explicit_llm_unresolved": 1,
+    "deterministically_unresolved_or_excluded": 0,
+    "invalid_or_failed": 0,
+    "by_provenance": {
+      "deterministic_clear_label_supported": 5,
+      "explicit_llm_unresolved": 1,
+      "llm_supported": 22
+    }
+  },
+  "performance": {
+    "aggregate": {
+      "initial_generated": 10,
+      "repairs_generated": 0,
+      "input_tokens": 18929,
+      "output_tokens": 3999,
+      "load_seconds": 8.99190770000132,
+      "end_to_end_wall_seconds": 270.186,
+      "exact_id_compliance_completed": {
+        "n": 10,
+        "denominator": 10,
+        "percent": 100.0
+      },
+      "context_blocked_repairs": 0,
+      "operational_failures": 0,
+      "peak_allocated_mib": 3266.68896484375,
+      "peak_reserved_mib": 4236.0
+    },
+    "by_attempt": [
+      {
+        "batch": 1,
+        "units": 5,
+        "repair": false,
+        "messages_sha256": "7d90262560c71d3119d0c7ee88d590c9becb927cd0553e6828192738df16b72c",
+        "scientific_prompt_sha256": "6a20232b9a4ded31d7b955ce9e1f12ed124cac00d57cf6f9c9a30ce11acdae84",
+        "rendered_sha256": "e8d523d0f12f0183600d12326d893ae730b8550d08a1df1c2f0d8069fb844681",
+        "input_tokens": 1749,
+        "combined_budget": 5845,
+        "headroom": 2347,
+        "schema_sha256": "47a8b12fd3a875ba93db02f39a641cf3d3fbf3f88abf531287e31349dcd62ee6",
+        "generation_attempt": 1,
+        "application_valid": true,
+        "outcome": "eos",
+        "matcher_seconds": 0.006277699998463504,
+        "original_valid": true,
+        "strengthened_valid": true,
+        "output_tokens": 404,
+        "actual_total_tokens": 2153,
+        "exact_ordered_ids": true,
+        "prefill_seconds": 1.40427389999968,
+        "decode_seconds": 21.392642499999056,
+        "generation_seconds": 22.796916399998736,
+        "seconds": 31.95001609999963,
+        "memory_before": {
+          "free": 4494.0,
+          "total": 8191.5,
+          "allocated": 2554.4326171875,
+          "reserved": 2594.0,
+          "peak_allocated": 2554.4326171875,
+          "peak_reserved": 2594.0
+        },
+        "memory_after": {
+          "free": 3874.0,
+          "total": 8191.5,
+          "allocated": 2562.57470703125,
+          "reserved": 3196.0,
+          "peak_allocated": 2984.7890625,
+          "peak_reserved": 3196.0
+        }
+      },
+      {
+        "batch": 2,
+        "units": 5,
+        "repair": false,
+        "messages_sha256": "1bd70fa30482d167551714549b4d9dc541411a4d9f87e2a0aa1dffe5a589cd8b",
+        "scientific_prompt_sha256": "27d56c805d98ea501f11f67902cd3ba871e63dc136d96ddc0ed6fbbb4ed237de",
+        "rendered_sha256": "c44fcb85ca7afc8f68bc1812f4f67782d43284e91ab0e15ad99dc648d9aedfb5",
+        "input_tokens": 1561,
+        "combined_budget": 5657,
+        "headroom": 2535,
+        "schema_sha256": "1c2cd1b16d70096807ba98398125e8a4db1987235d96232e5f2ed2928a318456",
+        "generation_attempt": 2,
+        "application_valid": true,
+        "outcome": "eos",
+        "matcher_seconds": 0.005991099998936988,
+        "original_valid": true,
+        "strengthened_valid": true,
+        "output_tokens": 377,
+        "actual_total_tokens": 1938,
+        "exact_ordered_ids": true,
+        "prefill_seconds": 0.6471127000004344,
+        "decode_seconds": 21.302851699998428,
+        "generation_seconds": 21.949964399998862,
+        "seconds": 21.959112799999275,
+        "memory_before": {
+          "free": 3874.0,
+          "total": 8191.5,
+          "allocated": 2562.5546875,
+          "reserved": 3196.0,
+          "peak_allocated": 2562.5546875,
+          "peak_reserved": 3196.0
+        },
+        "memory_after": {
+          "free": 3874.0,
+          "total": 8191.5,
+          "allocated": 2562.5703125,
+          "reserved": 3196.0,
+          "peak_allocated": 2942.38720703125,
+          "peak_reserved": 3196.0
+        }
+      },
+      {
+        "batch": 3,
+        "units": 5,
+        "repair": false,
+        "messages_sha256": "cb93e8429f180dc4e9613c489a9c3be24c771811610522c96b01cb078427277d",
+        "scientific_prompt_sha256": "1e5a9248e2af3d02b6ff85f4a9eccebd623ec01285dca17d2f79dceaec9f9165",
+        "rendered_sha256": "172ac8bdb620b30ec206a96307e524da3606e134d7bc6a548f85ba598bbe02ac",
+        "input_tokens": 1486,
+        "combined_budget": 5582,
+        "headroom": 2610,
+        "schema_sha256": "186e9ec4bf166574c187afd3700e24c61aafe1ae433b8f08d335623dfadb172c",
+        "generation_attempt": 3,
+        "application_valid": true,
+        "outcome": "eos",
+        "matcher_seconds": 0.00590110000121058,
+        "original_valid": true,
+        "strengthened_valid": true,
+        "output_tokens": 423,
+        "actual_total_tokens": 1909,
+        "exact_ordered_ids": true,
+        "prefill_seconds": 0.571919700003491,
+        "decode_seconds": 28.436457599997084,
+        "generation_seconds": 29.008377300000575,
+        "seconds": 29.017492900002253,
+        "memory_before": {
+          "free": 3874.0,
+          "total": 8191.5,
+          "allocated": 2562.5537109375,
+          "reserved": 3196.0,
+          "peak_allocated": 2562.5537109375,
+          "peak_reserved": 3196.0
+        },
+        "memory_after": {
+          "free": 3874.0,
+          "total": 8191.5,
+          "allocated": 2562.56884765625,
+          "reserved": 3196.0,
+          "peak_allocated": 2937.36474609375,
+          "peak_reserved": 3196.0
+        }
+      },
+      {
+        "batch": 4,
+        "units": 5,
+        "repair": false,
+        "messages_sha256": "a9c3617951eee14b85c02aa9806a386e9e7cc7491ad9fbf9aa4c37dc65d21393",
+        "scientific_prompt_sha256": "a827dd7e40dffa1e8716cd93cb4727aeede4eecc1e22ce22fccd0c4545a30e09",
+        "rendered_sha256": "9b972f5f7ea2fe64968d2400a937d8a85bf3fdc04078bd4090cf30b24d2a6745",
+        "input_tokens": 2753,
+        "combined_budget": 6849,
+        "headroom": 1343,
+        "schema_sha256": "59f3d650ec78e8818b831fefd2a47a704c28aa1694bcff3b4d79a96a9b19c6b1",
+        "generation_attempt": 4,
+        "application_valid": true,
+        "outcome": "eos",
+        "matcher_seconds": 0.005605599999398692,
+        "original_valid": true,
+        "strengthened_valid": true,
+        "output_tokens": 406,
+        "actual_total_tokens": 3159,
+        "exact_ordered_ids": true,
+        "prefill_seconds": 1.1020368999998027,
+        "decode_seconds": 24.761539099999936,
+        "generation_seconds": 25.86357599999974,
+        "seconds": 25.873333300001832,
+        "memory_before": {
+          "free": 3874.0,
+          "total": 8191.5,
+          "allocated": 2562.5732421875,
+          "reserved": 3196.0,
+          "peak_allocated": 2562.5732421875,
+          "peak_reserved": 3196.0
+        },
+        "memory_after": {
+          "free": 3498.0,
+          "total": 8191.5,
+          "allocated": 2562.59814453125,
+          "reserved": 3572.0,
+          "peak_allocated": 3185.392578125,
+          "peak_reserved": 3572.0
+        }
+      },
+      {
+        "batch": 5,
+        "units": 5,
+        "repair": false,
+        "messages_sha256": "1dedf9f73e73ecad99f900a689f967d9933e971dce94dfe52440948578f12c30",
+        "scientific_prompt_sha256": "9d1728b1d859e83ab7855fd23978cc124264c4c821a3e9c2faa014d15948413b",
+        "rendered_sha256": "ec8e7bfea2f7c0e9d53ef671f644049a7f04296ff5331f2ea856510ac63fed81",
+        "input_tokens": 2190,
+        "combined_budget": 6286,
+        "headroom": 1906,
+        "schema_sha256": "f6f9cc66ab86c2c8ad5e63c02c32d5ae6ffe10918dfd6148cd1a9b59a3dec7c0",
+        "generation_attempt": 5,
+        "application_valid": true,
+        "outcome": "eos",
+        "matcher_seconds": 0.0057263999988208525,
+        "original_valid": true,
+        "strengthened_valid": true,
+        "output_tokens": 536,
+        "actual_total_tokens": 2726,
+        "exact_ordered_ids": true,
+        "prefill_seconds": 0.8909762000002956,
+        "decode_seconds": 29.02692019999813,
+        "generation_seconds": 29.917896399998426,
+        "seconds": 29.92765810000128,
+        "memory_before": {
+          "free": 3498.0,
+          "total": 8191.5,
+          "allocated": 2562.564453125,
+          "reserved": 3572.0,
+          "peak_allocated": 2562.564453125,
+          "peak_reserved": 3572.0
+        },
+        "memory_after": {
+          "free": 3498.0,
+          "total": 8191.5,
+          "allocated": 2562.5859375,
+          "reserved": 3572.0,
+          "peak_allocated": 3096.625,
+          "peak_reserved": 3572.0
+        }
+      },
+      {
+        "batch": 6,
+        "units": 5,
+        "repair": false,
+        "messages_sha256": "b6650928f4b35a056d0b067330afe7009ded7d4b85e22b81ac5179b7c499f6f5",
+        "scientific_prompt_sha256": "9c1b68981c011d16ed67ac6b7b767dbfb69a9944f82c94763e7e1240841ea635",
+        "rendered_sha256": "92e8ba89e9194a3d5828aeca509f183102bc5a54f8042e7fc4c30bcbe7b672fa",
+        "input_tokens": 3227,
+        "combined_budget": 7323,
+        "headroom": 869,
+        "schema_sha256": "20f5be4b57f8bb34a99d983d4cd2f9044d3d214ff63a680e1f1a670826384620",
+        "generation_attempt": 6,
+        "application_valid": true,
+        "outcome": "eos",
+        "matcher_seconds": 0.005749500000092667,
+        "original_valid": true,
+        "strengthened_valid": true,
+        "output_tokens": 370,
+        "actual_total_tokens": 3597,
+        "exact_ordered_ids": true,
+        "prefill_seconds": 1.3661075000018172,
+        "decode_seconds": 25.4545392,
+        "generation_seconds": 26.820646700001816,
+        "seconds": 26.83118470000045,
+        "memory_before": {
+          "free": 3498.0,
+          "total": 8191.5,
+          "allocated": 2562.580078125,
+          "reserved": 3572.0,
+          "peak_allocated": 2562.580078125,
+          "peak_reserved": 3572.0
+        },
+        "memory_after": {
+          "free": 2838.0,
+          "total": 8191.5,
+          "allocated": 2562.6083984375,
+          "reserved": 4232.0,
+          "peak_allocated": 3266.68896484375,
+          "peak_reserved": 4232.0
+        }
+      },
+      {
+        "batch": 7,
+        "units": 5,
+        "repair": false,
+        "messages_sha256": "27e355cd9a7e7184ef701a60e66ad6bf3ef0401537efa2b3b324185d4ef65f4f",
+        "scientific_prompt_sha256": "1d083d94006aa6f33750924ef693f26f61fb992f7be8497d65f64390a0d197ec",
+        "rendered_sha256": "0600066b0af21e48f9797ecbdc17190d666b8d5f98d117c69e8868c285d3f447",
+        "input_tokens": 2197,
+        "combined_budget": 6293,
+        "headroom": 1899,
+        "schema_sha256": "cc4e8015c97957c6c6121df849cb7135d9022e45d9675cf5aa97dfe2f64e4b20",
+        "generation_attempt": 7,
+        "application_valid": true,
+        "outcome": "eos",
+        "matcher_seconds": 0.00560580000092159,
+        "original_valid": true,
+        "strengthened_valid": true,
+        "output_tokens": 380,
+        "actual_total_tokens": 2577,
+        "exact_ordered_ids": true,
+        "prefill_seconds": 0.8892583000015293,
+        "decode_seconds": 24.53120779999881,
+        "generation_seconds": 25.42046610000034,
+        "seconds": 25.429776299999503,
+        "memory_before": {
+          "free": 2838.0,
+          "total": 8191.5,
+          "allocated": 2562.564453125,
+          "reserved": 4232.0,
+          "peak_allocated": 2562.564453125,
+          "peak_reserved": 4232.0
+        },
+        "memory_after": {
+          "free": 2838.0,
+          "total": 8191.5,
+          "allocated": 2562.5849609375,
+          "reserved": 4232.0,
+          "peak_allocated": 3067.298828125,
+          "peak_reserved": 4232.0
+        }
+      },
+      {
+        "batch": 8,
+        "units": 5,
+        "repair": false,
+        "messages_sha256": "6edc9ce084c6dcb847e6b373a4833e5341a39840ac88ce02c607f8177c8bcad0",
+        "scientific_prompt_sha256": "6962c702822660796d2a6ee210d2e2578ad9bb06fc776aa33806d99bcb06818b",
+        "rendered_sha256": "9698da9ff015cabba59ba26a033c8167cf47f74449b029b715c76c5e726cb801",
+        "input_tokens": 2259,
+        "combined_budget": 6355,
+        "headroom": 1837,
+        "schema_sha256": "1d66d107188b0164ebbbde8d212dea984a70241ac9488e27f1e2dfab5497f0bc",
+        "generation_attempt": 8,
+        "application_valid": true,
+        "outcome": "eos",
+        "matcher_seconds": 0.006090799997764407,
+        "original_valid": true,
+        "strengthened_valid": true,
+        "output_tokens": 471,
+        "actual_total_tokens": 2730,
+        "exact_ordered_ids": true,
+        "prefill_seconds": 0.8956115000000864,
+        "decode_seconds": 26.03230429999894,
+        "generation_seconds": 26.927915799999028,
+        "seconds": 26.937980000002426,
+        "memory_before": {
+          "free": 2838.0,
+          "total": 8191.5,
+          "allocated": 2562.5654296875,
+          "reserved": 4232.0,
+          "peak_allocated": 2562.5654296875,
+          "peak_reserved": 4232.0
+        },
+        "memory_after": {
+          "free": 2838.0,
+          "total": 8191.5,
+          "allocated": 2562.5869140625,
+          "reserved": 4232.0,
+          "peak_allocated": 3097.263671875,
+          "peak_reserved": 4232.0
+        }
+      },
+      {
+        "batch": 9,
+        "units": 5,
+        "repair": false,
+        "messages_sha256": "cbe29cabac9bf9a2442d5afc5fbad883758343fe009b87ff08439ea287009620",
+        "scientific_prompt_sha256": "53f9a2dd93209ec42b78e15d62f63a69392d2b884ec5bf89055e8f9d183088f1",
+        "rendered_sha256": "2c8963d7244edddc72e589002d12b060e8c5d7547304a6f1cc2f7b22391ae404",
+        "input_tokens": 1091,
+        "combined_budget": 5187,
+        "headroom": 3005,
+        "schema_sha256": "e5bb80316fc288540a2d8628f255f49eb287247fc427e6ce33ff6c73c889bc1a",
+        "generation_attempt": 9,
+        "application_valid": true,
+        "outcome": "eos",
+        "matcher_seconds": 0.0066087999985029455,
+        "original_valid": true,
+        "strengthened_valid": true,
+        "output_tokens": 516,
+        "actual_total_tokens": 1607,
+        "exact_ordered_ids": true,
+        "prefill_seconds": 0.4750653000010061,
+        "decode_seconds": 28.053747800000565,
+        "generation_seconds": 28.52881310000157,
+        "seconds": 28.538583800000197,
+        "memory_before": {
+          "free": 2838.0,
+          "total": 8191.5,
+          "allocated": 2562.5478515625,
+          "reserved": 4232.0,
+          "peak_allocated": 2562.5478515625,
+          "peak_reserved": 4232.0
+        },
+        "memory_after": {
+          "free": 2838.0,
+          "total": 8191.5,
+          "allocated": 2562.56103515625,
+          "reserved": 4232.0,
+          "peak_allocated": 2879.5478515625,
+          "peak_reserved": 4232.0
+        }
+      },
+      {
+        "batch": 10,
+        "units": 1,
+        "repair": false,
+        "messages_sha256": "7003066cde43f6a258ec9c04c2d681519439fe7a7388c7c85d2f4722c89fb9c2",
+        "scientific_prompt_sha256": "e92efd1188041078111567a5636dd800d4070cbcd33f1d16609ff033617ce94a",
+        "rendered_sha256": "7ef5645dab9f13f588beac1e52cc84aff1e14363385633a6da59eeef6d470bc0",
+        "input_tokens": 416,
+        "combined_budget": 4512,
+        "headroom": 3680,
+        "schema_sha256": "7ed670379059a583d4d445f047b1e422f06e8a11d9321f64aba156682d731877",
+        "generation_attempt": 10,
+        "application_valid": true,
+        "outcome": "eos",
+        "matcher_seconds": 0.0021239999987301417,
+        "original_valid": true,
+        "strengthened_valid": true,
+        "output_tokens": 116,
+        "actual_total_tokens": 532,
+        "exact_ordered_ids": true,
+        "prefill_seconds": 0.18726880000031088,
+        "decode_seconds": 6.628220300000976,
+        "generation_seconds": 6.815489100001287,
+        "seconds": 6.819811800000025,
+        "memory_before": {
+          "free": 2838.0,
+          "total": 8191.5,
+          "allocated": 2562.537109375,
+          "reserved": 4232.0,
+          "peak_allocated": 2562.537109375,
+          "peak_reserved": 4232.0
+        },
+        "memory_after": {
+          "free": 2834.0,
+          "total": 8191.5,
+          "allocated": 2562.5419921875,
+          "reserved": 4236.0,
+          "peak_allocated": 2709.7041015625,
+          "peak_reserved": 4236.0
+        }
+      }
+    ]
+  },
+  "reaction_incidence": {
+    "all_reactions": 94,
+    "participant_scope": "reactants/products (not modifiers)",
+    "normalization_type": {
+      "chemical_supported": 54,
+      "chemical_unresolved_provisional": 2,
+      "chemical_no_provisional": 5,
+      "reactions_with_supported_chemical": 57,
+      "reactions_with_unresolved_provisional_chemical": 3,
+      "reactions_with_unresolved_or_missing_chemical": 12,
+      "reactions_without_supported_chemical": 37
+    },
+    "effective_retrieval_type": {
+      "chemical_supported": 54,
+      "chemical_unresolved_provisional": 2,
+      "chemical_no_provisional": 5,
+      "reactions_with_supported_chemical": 57,
+      "reactions_with_unresolved_provisional_chemical": 3,
+      "reactions_with_unresolved_or_missing_chemical": 12,
+      "reactions_without_supported_chemical": 37
+    }
+  }
+}

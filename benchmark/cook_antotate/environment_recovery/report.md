@@ -1,5 +1,22 @@
 # Prompt 10B-R environment recovery checkpoint
 
+**Current status — Prompt 10B-R3 complete:** the user reports manually disabling
+Smart App Control. The unchanged libSBML 5.21.1 extension now imports and parses
+S001 (101 species / 94 reactions). No package/environment migration or Microsoft
+submission occurred. Fresh production preflight and all 60 unique applicable
+tests passed outside the agent sandbox after diagnosing a sandbox-only decoder
+metadata access failure. Ten approved identity-only requests completed and a
+54-supported / two-unresolved intermediate freeze was created; 45 species retain
+no provisional identity. All prior artifacts and runtime fingerprints remain
+unchanged. [R3 verification](resume_r3/report.md),
+[identity results](../staged/identity_support_report.md).
+No additional security setting was changed by the agent. Stop before qualifiers.
+
+## Historical R / R2 diagnostics and recommendations
+
+The records below describe the earlier blocked state and approval boundaries
+at that time. They do not describe the current execution status.
+
 **Prompt 10B-R2:** [supported remediation options](remediation_options/report.md)
 are now assessed. The installed extension matches the official PyPI wheel;
 eight inspected Windows artifacts are unsigned. A Microsoft Smart App Control

@@ -1,0 +1,3 @@
+*.json -text whitespace=cr-at-eol
+# Preserve pytest's captured stack traces, including their indentation-only lines.
+*.xml -text whitespace=-trailing-space,cr-at-eol

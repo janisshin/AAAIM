@@ -1,0 +1,31 @@
+{
+  "bound_utc": "2026-12-05T05:37:56.948996+00:00",
+  "authorization": "User Prompt 10B-R3 resumes the unchanged approved identity-only configuration after verification",
+  "fresh_production_context": "pass; real S001 context, original scientific prompts, exact ordered units, both schemas and LLGuidance probes",
+  "preflight_sha256": "a6acb809bb6821cddc4ae6514b652a0a627ea253f86ecab801c9c2c1a9c4941c",
+  "manifest_sha256": "a6f8cd38a42cdcdb5a855e36f0849f277b017ca65b6582c778dc22a055c80d5c",
+  "manifest_canonical_sha256": "31364830fe31fe13586d873af623e0847e8076eb53256b3a816a9146260e7e1b",
+  "full_suite": {
+    "tests": 60,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 2
+  },
+  "full_suite_passed": 58,
+  "optin_prompt10b": {
+    "tests": 5,
+    "passed": 5
+  },
+  "unique_tests_passed_across_both_runs": 60,
+  "prior_artifacts_preserved": 47,
+  "sandbox_attempt": {
+    "passed": 53,
+    "skipped": 2,
+    "errors": 5,
+    "cause": "Sandbox denied reading isolated LLGuidance METADATA; unchanged installation passes outside sandbox"
+  },
+  "execution_context": "Same primary aaaim interpreter outside agent sandbox; no UAC, ACL or package changes",
+  "pre_generation_model_requests": 0,
+  "qualifier_inference_authorized": false,
+  "reaction_inference_authorized": false
+}

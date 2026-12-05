@@ -1,0 +1,2 @@
+# The fresh identity contract has a published serialized-byte checksum.
+prompt10b_identity_config.json -text whitespace=cr-at-eol
