@@ -1,0 +1,26 @@
+{
+  "suite": {
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "2",
+    "tests": "240",
+    "time": "22.675",
+    "timestamp": "2026-12-06T06:51:10.379474-08:00",
+    "hostname": "LOVELACE"
+  },
+  "junit_sha256": "0c48222514648c7dca5fcf734405b7ca3ee15d8a599db127008de9843a1e0184",
+  "optin_passed": 5,
+  "optin_additional_unique": 2,
+  "unique_passed": 240,
+  "source_sha256": {
+    "prompt12b.py": "88e745808840a3e0dfb17f9fc55037028a2fe434e2d891241b4b91eec09a7a4c",
+    "prompt12b_persistence.py": "e5296828d49a08dce73ca0512753ab1006f9e4a3afb9fd242fa299cddf24a1e7",
+    "test_prompt12b.py": "1bdd40d257870a699f221bcc09759ae8503bddd092f5e6861b5cc25396f085ff",
+    "local_qwen.py": "951de5c776657562f44dd6daa75df2f3dc01b38e710e0e8a112f9b0052b37dbf",
+    "prompt12a.py": "67ed6239301170ea4d93db0da017591248f24d6ab071d9bc9379861d52783ded",
+    "prompt12a_persistence.py": "05711a10bac70bb3d55765604c846f914bc6c2c3f97552942b161184d23a68a1",
+    "prompt12a_support_probe.py": "2ecb1535039a462b785b5cb6e3e9c43f5325755cc00f1682920e91b9f3f6db7a"
+  },
+  "optional_cpu_encoder_and_full_catalog_excluded": true
+}

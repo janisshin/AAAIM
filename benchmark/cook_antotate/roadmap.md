@@ -1,6 +1,42 @@
 ﻿# Cook–Antotate roadmap — revised execution gates
 
-**Current checkpoint: Prompt 12A preparation verified; STOP before reaction selection.**
+**Current checkpoint: Prompt 12B complete; STOP before biological evaluation or another experiment.**
+The approved pinned local Qwen/NF4 positional-support condition completed once
+on all 94 frozen reactions, preserving source order and all ten candidates.
+There were **94 valid selections, zero abstentions, zero invalid responses,
+zero runtime failures and zero interrupted/unexecuted requests**: 57/57
+transformations and 37/37 degradation sinks selected. No repair, retry,
+fallback, retrieval recomputation, species rerun or annotated-model export
+occurred. This is automated selection coverage, not biological accuracy.
+
+The [reaction selection report](staged/reaction_selection_report.md) and
+[aggregate results](staged/prompt12b_evidence/results.json) record 240 unique
+software test passes, fresh matching tokenizer/grammar fingerprints, all 94
+independently verified raw/terminal checkpoints, and unchanged prior artifacts.
+The single execution segment took 36.90 minutes, with 293,238 input / 28,753
+output tokens and peak allocated/reserved GPU memory 3,570.08/5,614 MiB.
+Selections by RRF rank: 85 at rank 1, four at rank 2, three at rank 3, two at
+rank 5. All 37 sinks selected their respective top-ranked candidate; 23 chose
+the recurring retrieval top candidate. These are descriptive model behaviors.
+
+Local freeze:
+`staged/_prompt12b_private/formal/reaction-selection-frozen.json`.
+Canonical seal:
+`d8e523782aefe4c9a8cb24dbfa4146cc925d95725797784edc15b6ad5fca2c31`.
+Serialized SHA-256:
+`b3e43863187be6aaab8d2fcceba6531c37f2026c17b490f404aa9245382ccf43`.
+
+Prompt 12B adopted the tested positional-support grammar and authorized
+continuation only for untouched requests after verified interruption resolution.
+Completed or interrupted requests must never be regenerated automatically;
+persisted raw data and final aggregation can be recovered without inference.
+No continuation was needed. Independent species equivalences and accepted
+reaction positives remain zero; biological accuracy and reaction recall are
+unavailable. Next work requires explicit approval for independent reference
+preparation/evaluation, abstention adjudication and error attribution. Preserve
+the complete automated lineage; do not export an annotated model yet.
+
+### Completed Prompt 12A preparation
 The [reaction selection feasibility report](staged/reaction_selection_feasibility_report.md)
 records tokenizer-only verification of the full 94 frozen grounded requests.
 With production instructions and all ten candidates unchanged, inputs span
@@ -257,8 +293,8 @@ retrieval-order fallback is diagnostic only.
 | 2C.2 identity support — complete | R3 verified unchanged native/runtime/frozen inputs, passed fresh production preflight and all 60 unique tests; ten requests sealed 54 supported / two unresolved identities, preserving 45 missing identities | Intermediate freeze only; independent biological review pending; STOP before qualifiers |
 | 2C.3 qualifier assignment and authorized handoff — complete | Prompt 10C: 54 valid modeled `is` qualifiers, all 101 species sealed; Prompt 11: distinct accepted-species handoff activated with 47 explicitly unannotated | Automated validation acceptance only; independent biological review pending |
 | 3A — incomplete; final freeze failed | One final P1/Q2 CPU condition executed on all 94; journal reports ten candidates each; final guard rejected technical metadata and unpersisted candidate arrays were lost | STOP for approval of the concrete persistence patch and separately bound same-condition recovery; no selection |
-| 3B | Review frozen reaction retrieval and strict selector payload/context compatibility | STOP for retrieval review and explicit reaction selection model/configuration approval |
-| 3C | Approved reaction selection on frozen candidates | Approval required for local and API models |
+| 3B — complete | Prompt 12A verified all 94 frozen prompts, context limits, positional-support grammar and response persistence | Prompt 12B approved the pinned Qwen condition and interruption policy |
+| 3C — complete | Prompt 12B: 94/94 valid selections, frozen and independently verified; no repairs, retries or interruptions | STOP before new biological evaluation/experiments; no accuracy claim without independent references |
 | 4 | End-to-end performance evaluation with explicit denominators | Predictions required; report unavailable metrics for missing references |
 | 5 | Error analysis: retrieval, conditional selection, unknown references and legitimate no-match | Biological review; no pipeline optimization |
 | 6 | Annotated model copy, human-readable tables, structure/annotation validation and report | Preserve original and existing annotations; review additions/conflicts |
@@ -333,6 +369,18 @@ and abstention shape. Prompt 12A measured feasibility with no selection
 inference. Preserve all scientifically valid decisions and independent
 syntax, original schema and application checks. This is future work, not
 an upstream implementation or PR approval.
+
+**D. Candidate-specific positional-support proposal.** Prompt 12B
+adopted the case-study grammar that binds offered reaction IDs to evidence
+ranks and requires the selected evidence ID at any valid support-array
+position. It preserves the production seven-field wire format and all
+production-valid values in canonical field order. Generalizing this approach
+requires separate upstream review/approval, backend compatibility tests,
+prompt-preservation checks, valid selection/abstention representability and
+EOS tests. Keep strict parsing, original/strengthened schema validation and
+production application checks, including duplicate support and explanation
+semantics. Grammar compliance is not scientific correctness. No general
+production implementation or upstream PR was created in this checkpoint.
 
 ## Separate future production workstream: exact-ID decoding
 

@@ -1,0 +1,37 @@
+{
+  "status": "independently_verified_complete",
+  "freeze": {
+    "canonical_seal": "d8e523782aefe4c9a8cb24dbfa4146cc925d95725797784edc15b6ad5fca2c31",
+    "serialized_sha256": "b3e43863187be6aaab8d2fcceba6531c37f2026c17b490f404aa9245382ccf43",
+    "records": 94,
+    "ordered_checkpoint_digest": "24420cdbf62951b550d1bbfccaa02235393896ce05101cc44a6214c4bfa34fdb",
+    "completion": "complete"
+  },
+  "parent_retrieval_seal": "e7a9f14afa9b5fdb5cfb189a7bd0900b42de0abdb5ba417dddcd1d6bc4175c65",
+  "parent_retrieval_serialized_sha256": "b3dc5a5f2998e61a43b4dc705137c1fc0465c9d24f4e92009986d5beaf3422da",
+  "species_handoff": {
+    "seal": "5cb6c49b52759b1fbc56b4e0a60935a6b8ea3599ff90f47c52e33f79517fb87a",
+    "serialized_sha256": "6093a26bfd981420b89087948ed3afc8f7fcad4f7d445ab755ee2d8e9423b6c0"
+  },
+  "checkpoint_verification": {
+    "population": 94,
+    "terminal_records": 94,
+    "start_markers": 94,
+    "raw_records": 94,
+    "raw_proofs": 94,
+    "classified_records": 94,
+    "classified_proofs": 94,
+    "independent_classification_replay": true,
+    "canonical_and_serialized_checks_passed": true,
+    "ordered_checkpoint_digest": "24420cdbf62951b550d1bbfccaa02235393896ce05101cc44a6214c4bfa34fdb",
+    "review_serialized_sha256": "8ec60c3a68d23491538224bdf816a6b6543074e6d148c07742fa2a482ff35313"
+  },
+  "generation_calls": 94,
+  "protected_files_unchanged": 1394,
+  "protected_inventory_sha256": "7121f764434156e6f6479990d4dc09ceb3fdef7d384b85653dabcfea6eb5e3f5",
+  "model_and_runtime_fingerprints_unchanged": true,
+  "isolated_decoder_fingerprint_unchanged": true,
+  "production_source_unchanged": true,
+  "verification_model_loads": 0,
+  "verification_inference_calls": 0
+}

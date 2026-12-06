@@ -1,0 +1,737 @@
+{
+  "lineage": {
+    "handoff": {
+      "seal": "5cb6c49b52759b1fbc56b4e0a60935a6b8ea3599ff90f47c52e33f79517fb87a",
+      "serialized_sha256": "6093a26bfd981420b89087948ed3afc8f7fcad4f7d445ab755ee2d8e9423b6c0"
+    },
+    "retrieval": {
+      "seal": "e7a9f14afa9b5fdb5cfb189a7bd0900b42de0abdb5ba417dddcd1d6bc4175c65",
+      "serialized_sha256": "b3dc5a5f2998e61a43b4dc705137c1fc0465c9d24f4e92009986d5beaf3422da"
+    },
+    "species": 101,
+    "reactions": 94,
+    "checkpoint_proofs": 94,
+    "valid_evidence": 94,
+    "libsbml": "5.21.1",
+    "evaluation": {
+      "accepted_reaction_positive_denominator": 0,
+      "accepted_species_equivalences": 0,
+      "recall": {
+        "1": null,
+        "3": null,
+        "5": null,
+        "10": null
+      },
+      "protocol_sha256": "8230c2045d94cf244702125857e05324c2d54d770e657b2a6896f2aacb437f50"
+    }
+  },
+  "configuration": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "local_qwen": {
+      "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+      "checkpoint_sha256": "f81e0fda08ea6fe21f2016c7df3bbc8ecb1626c8939df8f13ce9772521f7132f",
+      "runtime_sha256": "c3e1ba9cb22c1084771a770b0a0a7097f2f14f9e6f9974047616ca9d095167d5",
+      "max_semantic_repairs": 0
+    },
+    "max_output_tokens": 2048,
+    "context": 8192,
+    "batch": 1,
+    "repairs": 0,
+    "retries": 0,
+    "execution_authorized": true,
+    "authorization": "Prompt 12B",
+    "grammar": "candidate-specific-positional-support",
+    "interruption_policy": {
+      "completed": "never_regenerate",
+      "interrupted": "separate_approval_required",
+      "untouched": "continuation_authorized_after_verified_resolution",
+      "persisted_raw": "recover_without_inference",
+      "final_seal": "reaggregate_without_inference"
+    }
+  },
+  "sizing": [
+    {
+      "ordinal": 1,
+      "stratum": "biochemical_transformation",
+      "input": 4045,
+      "combined": 6093,
+      "headroom": 2099
+    },
+    {
+      "ordinal": 2,
+      "stratum": "biochemical_transformation",
+      "input": 4022,
+      "combined": 6070,
+      "headroom": 2122
+    },
+    {
+      "ordinal": 3,
+      "stratum": "biochemical_transformation",
+      "input": 3632,
+      "combined": 5680,
+      "headroom": 2512
+    },
+    {
+      "ordinal": 4,
+      "stratum": "biochemical_transformation",
+      "input": 3449,
+      "combined": 5497,
+      "headroom": 2695
+    },
+    {
+      "ordinal": 5,
+      "stratum": "biochemical_transformation",
+      "input": 3377,
+      "combined": 5425,
+      "headroom": 2767
+    },
+    {
+      "ordinal": 6,
+      "stratum": "biochemical_transformation",
+      "input": 3709,
+      "combined": 5757,
+      "headroom": 2435
+    },
+    {
+      "ordinal": 7,
+      "stratum": "biochemical_transformation",
+      "input": 3570,
+      "combined": 5618,
+      "headroom": 2574
+    },
+    {
+      "ordinal": 8,
+      "stratum": "biochemical_transformation",
+      "input": 3527,
+      "combined": 5575,
+      "headroom": 2617
+    },
+    {
+      "ordinal": 9,
+      "stratum": "biochemical_transformation",
+      "input": 3270,
+      "combined": 5318,
+      "headroom": 2874
+    },
+    {
+      "ordinal": 10,
+      "stratum": "biochemical_transformation",
+      "input": 3190,
+      "combined": 5238,
+      "headroom": 2954
+    },
+    {
+      "ordinal": 11,
+      "stratum": "biochemical_transformation",
+      "input": 4373,
+      "combined": 6421,
+      "headroom": 1771
+    },
+    {
+      "ordinal": 12,
+      "stratum": "biochemical_transformation",
+      "input": 4369,
+      "combined": 6417,
+      "headroom": 1775
+    },
+    {
+      "ordinal": 13,
+      "stratum": "biochemical_transformation",
+      "input": 3818,
+      "combined": 5866,
+      "headroom": 2326
+    },
+    {
+      "ordinal": 14,
+      "stratum": "biochemical_transformation",
+      "input": 3833,
+      "combined": 5881,
+      "headroom": 2311
+    },
+    {
+      "ordinal": 15,
+      "stratum": "biochemical_transformation",
+      "input": 3835,
+      "combined": 5883,
+      "headroom": 2309
+    },
+    {
+      "ordinal": 16,
+      "stratum": "biochemical_transformation",
+      "input": 4164,
+      "combined": 6212,
+      "headroom": 1980
+    },
+    {
+      "ordinal": 17,
+      "stratum": "biochemical_transformation",
+      "input": 3980,
+      "combined": 6028,
+      "headroom": 2164
+    },
+    {
+      "ordinal": 18,
+      "stratum": "biochemical_transformation",
+      "input": 4388,
+      "combined": 6436,
+      "headroom": 1756
+    },
+    {
+      "ordinal": 19,
+      "stratum": "biochemical_transformation",
+      "input": 4475,
+      "combined": 6523,
+      "headroom": 1669
+    },
+    {
+      "ordinal": 20,
+      "stratum": "biochemical_transformation",
+      "input": 4168,
+      "combined": 6216,
+      "headroom": 1976
+    },
+    {
+      "ordinal": 21,
+      "stratum": "biochemical_transformation",
+      "input": 4391,
+      "combined": 6439,
+      "headroom": 1753
+    },
+    {
+      "ordinal": 22,
+      "stratum": "biochemical_transformation",
+      "input": 4481,
+      "combined": 6529,
+      "headroom": 1663
+    },
+    {
+      "ordinal": 23,
+      "stratum": "biochemical_transformation",
+      "input": 4110,
+      "combined": 6158,
+      "headroom": 2034
+    },
+    {
+      "ordinal": 24,
+      "stratum": "biochemical_transformation",
+      "input": 3204,
+      "combined": 5252,
+      "headroom": 2940
+    },
+    {
+      "ordinal": 25,
+      "stratum": "biochemical_transformation",
+      "input": 3426,
+      "combined": 5474,
+      "headroom": 2718
+    },
+    {
+      "ordinal": 26,
+      "stratum": "biochemical_transformation",
+      "input": 3895,
+      "combined": 5943,
+      "headroom": 2249
+    },
+    {
+      "ordinal": 27,
+      "stratum": "biochemical_transformation",
+      "input": 3532,
+      "combined": 5580,
+      "headroom": 2612
+    },
+    {
+      "ordinal": 28,
+      "stratum": "biochemical_transformation",
+      "input": 3642,
+      "combined": 5690,
+      "headroom": 2502
+    },
+    {
+      "ordinal": 29,
+      "stratum": "biochemical_transformation",
+      "input": 4816,
+      "combined": 6864,
+      "headroom": 1328
+    },
+    {
+      "ordinal": 30,
+      "stratum": "biochemical_transformation",
+      "input": 4000,
+      "combined": 6048,
+      "headroom": 2144
+    },
+    {
+      "ordinal": 31,
+      "stratum": "biochemical_transformation",
+      "input": 3420,
+      "combined": 5468,
+      "headroom": 2724
+    },
+    {
+      "ordinal": 32,
+      "stratum": "biochemical_transformation",
+      "input": 3943,
+      "combined": 5991,
+      "headroom": 2201
+    },
+    {
+      "ordinal": 33,
+      "stratum": "biochemical_transformation",
+      "input": 3421,
+      "combined": 5469,
+      "headroom": 2723
+    },
+    {
+      "ordinal": 34,
+      "stratum": "biochemical_transformation",
+      "input": 4388,
+      "combined": 6436,
+      "headroom": 1756
+    },
+    {
+      "ordinal": 35,
+      "stratum": "biochemical_transformation",
+      "input": 4475,
+      "combined": 6523,
+      "headroom": 1669
+    },
+    {
+      "ordinal": 36,
+      "stratum": "biochemical_transformation",
+      "input": 3653,
+      "combined": 5701,
+      "headroom": 2491
+    },
+    {
+      "ordinal": 37,
+      "stratum": "biochemical_transformation",
+      "input": 3855,
+      "combined": 5903,
+      "headroom": 2289
+    },
+    {
+      "ordinal": 38,
+      "stratum": "biochemical_transformation",
+      "input": 3707,
+      "combined": 5755,
+      "headroom": 2437
+    },
+    {
+      "ordinal": 39,
+      "stratum": "biochemical_transformation",
+      "input": 3366,
+      "combined": 5414,
+      "headroom": 2778
+    },
+    {
+      "ordinal": 40,
+      "stratum": "biochemical_transformation",
+      "input": 4164,
+      "combined": 6212,
+      "headroom": 1980
+    },
+    {
+      "ordinal": 41,
+      "stratum": "biochemical_transformation",
+      "input": 4366,
+      "combined": 6414,
+      "headroom": 1778
+    },
+    {
+      "ordinal": 42,
+      "stratum": "biochemical_transformation",
+      "input": 3686,
+      "combined": 5734,
+      "headroom": 2458
+    },
+    {
+      "ordinal": 43,
+      "stratum": "biochemical_transformation",
+      "input": 3367,
+      "combined": 5415,
+      "headroom": 2777
+    },
+    {
+      "ordinal": 44,
+      "stratum": "biochemical_transformation",
+      "input": 3528,
+      "combined": 5576,
+      "headroom": 2616
+    },
+    {
+      "ordinal": 45,
+      "stratum": "biochemical_transformation",
+      "input": 3302,
+      "combined": 5350,
+      "headroom": 2842
+    },
+    {
+      "ordinal": 46,
+      "stratum": "biochemical_transformation",
+      "input": 3114,
+      "combined": 5162,
+      "headroom": 3030
+    },
+    {
+      "ordinal": 47,
+      "stratum": "biochemical_transformation",
+      "input": 3674,
+      "combined": 5722,
+      "headroom": 2470
+    },
+    {
+      "ordinal": 48,
+      "stratum": "biochemical_transformation",
+      "input": 4816,
+      "combined": 6864,
+      "headroom": 1328
+    },
+    {
+      "ordinal": 49,
+      "stratum": "biochemical_transformation",
+      "input": 3609,
+      "combined": 5657,
+      "headroom": 2535
+    },
+    {
+      "ordinal": 50,
+      "stratum": "biochemical_transformation",
+      "input": 3427,
+      "combined": 5475,
+      "headroom": 2717
+    },
+    {
+      "ordinal": 51,
+      "stratum": "biochemical_transformation",
+      "input": 3535,
+      "combined": 5583,
+      "headroom": 2609
+    },
+    {
+      "ordinal": 52,
+      "stratum": "biochemical_transformation",
+      "input": 3791,
+      "combined": 5839,
+      "headroom": 2353
+    },
+    {
+      "ordinal": 53,
+      "stratum": "biochemical_transformation",
+      "input": 3808,
+      "combined": 5856,
+      "headroom": 2336
+    },
+    {
+      "ordinal": 54,
+      "stratum": "biochemical_transformation",
+      "input": 3723,
+      "combined": 5771,
+      "headroom": 2421
+    },
+    {
+      "ordinal": 55,
+      "stratum": "biochemical_transformation",
+      "input": 3445,
+      "combined": 5493,
+      "headroom": 2699
+    },
+    {
+      "ordinal": 56,
+      "stratum": "biochemical_transformation",
+      "input": 3626,
+      "combined": 5674,
+      "headroom": 2518
+    },
+    {
+      "ordinal": 57,
+      "stratum": "biochemical_transformation",
+      "input": 3634,
+      "combined": 5682,
+      "headroom": 2510
+    },
+    {
+      "ordinal": 58,
+      "stratum": "enzyme_degradation_sink",
+      "input": 2305,
+      "combined": 4353,
+      "headroom": 3839
+    },
+    {
+      "ordinal": 59,
+      "stratum": "enzyme_degradation_sink",
+      "input": 2576,
+      "combined": 4624,
+      "headroom": 3568
+    },
+    {
+      "ordinal": 60,
+      "stratum": "enzyme_degradation_sink",
+      "input": 1738,
+      "combined": 3786,
+      "headroom": 4406
+    },
+    {
+      "ordinal": 61,
+      "stratum": "enzyme_degradation_sink",
+      "input": 1982,
+      "combined": 4030,
+      "headroom": 4162
+    },
+    {
+      "ordinal": 62,
+      "stratum": "enzyme_degradation_sink",
+      "input": 1601,
+      "combined": 3649,
+      "headroom": 4543
+    },
+    {
+      "ordinal": 63,
+      "stratum": "enzyme_degradation_sink",
+      "input": 1603,
+      "combined": 3651,
+      "headroom": 4541
+    },
+    {
+      "ordinal": 64,
+      "stratum": "enzyme_degradation_sink",
+      "input": 1703,
+      "combined": 3751,
+      "headroom": 4441
+    },
+    {
+      "ordinal": 65,
+      "stratum": "enzyme_degradation_sink",
+      "input": 2200,
+      "combined": 4248,
+      "headroom": 3944
+    },
+    {
+      "ordinal": 66,
+      "stratum": "enzyme_degradation_sink",
+      "input": 1955,
+      "combined": 4003,
+      "headroom": 4189
+    },
+    {
+      "ordinal": 67,
+      "stratum": "enzyme_degradation_sink",
+      "input": 2032,
+      "combined": 4080,
+      "headroom": 4112
+    },
+    {
+      "ordinal": 68,
+      "stratum": "enzyme_degradation_sink",
+      "input": 1738,
+      "combined": 3786,
+      "headroom": 4406
+    },
+    {
+      "ordinal": 69,
+      "stratum": "enzyme_degradation_sink",
+      "input": 1792,
+      "combined": 3840,
+      "headroom": 4352
+    },
+    {
+      "ordinal": 70,
+      "stratum": "enzyme_degradation_sink",
+      "input": 1664,
+      "combined": 3712,
+      "headroom": 4480
+    },
+    {
+      "ordinal": 71,
+      "stratum": "enzyme_degradation_sink",
+      "input": 2088,
+      "combined": 4136,
+      "headroom": 4056
+    },
+    {
+      "ordinal": 72,
+      "stratum": "enzyme_degradation_sink",
+      "input": 2108,
+      "combined": 4156,
+      "headroom": 4036
+    },
+    {
+      "ordinal": 73,
+      "stratum": "enzyme_degradation_sink",
+      "input": 2107,
+      "combined": 4155,
+      "headroom": 4037
+    },
+    {
+      "ordinal": 74,
+      "stratum": "enzyme_degradation_sink",
+      "input": 2051,
+      "combined": 4099,
+      "headroom": 4093
+    },
+    {
+      "ordinal": 75,
+      "stratum": "enzyme_degradation_sink",
+      "input": 1746,
+      "combined": 3794,
+      "headroom": 4398
+    },
+    {
+      "ordinal": 76,
+      "stratum": "enzyme_degradation_sink",
+      "input": 1903,
+      "combined": 3951,
+      "headroom": 4241
+    },
+    {
+      "ordinal": 77,
+      "stratum": "enzyme_degradation_sink",
+      "input": 1694,
+      "combined": 3742,
+      "headroom": 4450
+    },
+    {
+      "ordinal": 78,
+      "stratum": "enzyme_degradation_sink",
+      "input": 2296,
+      "combined": 4344,
+      "headroom": 3848
+    },
+    {
+      "ordinal": 79,
+      "stratum": "enzyme_degradation_sink",
+      "input": 2169,
+      "combined": 4217,
+      "headroom": 3975
+    },
+    {
+      "ordinal": 80,
+      "stratum": "enzyme_degradation_sink",
+      "input": 2137,
+      "combined": 4185,
+      "headroom": 4007
+    },
+    {
+      "ordinal": 81,
+      "stratum": "enzyme_degradation_sink",
+      "input": 2296,
+      "combined": 4344,
+      "headroom": 3848
+    },
+    {
+      "ordinal": 82,
+      "stratum": "enzyme_degradation_sink",
+      "input": 2222,
+      "combined": 4270,
+      "headroom": 3922
+    },
+    {
+      "ordinal": 83,
+      "stratum": "enzyme_degradation_sink",
+      "input": 1925,
+      "combined": 3973,
+      "headroom": 4219
+    },
+    {
+      "ordinal": 84,
+      "stratum": "enzyme_degradation_sink",
+      "input": 2324,
+      "combined": 4372,
+      "headroom": 3820
+    },
+    {
+      "ordinal": 85,
+      "stratum": "enzyme_degradation_sink",
+      "input": 2452,
+      "combined": 4500,
+      "headroom": 3692
+    },
+    {
+      "ordinal": 86,
+      "stratum": "enzyme_degradation_sink",
+      "input": 2325,
+      "combined": 4373,
+      "headroom": 3819
+    },
+    {
+      "ordinal": 87,
+      "stratum": "enzyme_degradation_sink",
+      "input": 2625,
+      "combined": 4673,
+      "headroom": 3519
+    },
+    {
+      "ordinal": 88,
+      "stratum": "enzyme_degradation_sink",
+      "input": 2225,
+      "combined": 4273,
+      "headroom": 3919
+    },
+    {
+      "ordinal": 89,
+      "stratum": "enzyme_degradation_sink",
+      "input": 1682,
+      "combined": 3730,
+      "headroom": 4462
+    },
+    {
+      "ordinal": 90,
+      "stratum": "enzyme_degradation_sink",
+      "input": 1892,
+      "combined": 3940,
+      "headroom": 4252
+    },
+    {
+      "ordinal": 91,
+      "stratum": "enzyme_degradation_sink",
+      "input": 2321,
+      "combined": 4369,
+      "headroom": 3823
+    },
+    {
+      "ordinal": 92,
+      "stratum": "enzyme_degradation_sink",
+      "input": 1794,
+      "combined": 3842,
+      "headroom": 4350
+    },
+    {
+      "ordinal": 93,
+      "stratum": "enzyme_degradation_sink",
+      "input": 2267,
+      "combined": 4315,
+      "headroom": 3877
+    },
+    {
+      "ordinal": 94,
+      "stratum": "enzyme_degradation_sink",
+      "input": 2166,
+      "combined": 4214,
+      "headroom": 3978
+    }
+  ],
+  "total_input_tokens": 293238,
+  "maximum_combined": 6864,
+  "minimum_headroom": 1328,
+  "requests": 94,
+  "grammar_probes": {
+    "fixtures": 2820,
+    "strict_json_negative_probes": 376,
+    "field_order_restricted": 94
+  },
+  "ordered_request_bindings_sha256": "382d3bdaed7127f282773400328f8e0febfaa895e8717a71614da1c675cf90ed",
+  "protected_files": 1394,
+  "protected_inventory_sha256": "7121f764434156e6f6479990d4dc09ceb3fdef7d384b85653dabcfea6eb5e3f5",
+  "source_sha256": {
+    "prompt12b.py": "88e745808840a3e0dfb17f9fc55037028a2fe434e2d891241b4b91eec09a7a4c",
+    "prompt12b_persistence.py": "e5296828d49a08dce73ca0512753ab1006f9e4a3afb9fd242fa299cddf24a1e7",
+    "test_prompt12b.py": "1bdd40d257870a699f221bcc09759ae8503bddd092f5e6861b5cc25396f085ff",
+    "local_qwen.py": "951de5c776657562f44dd6daa75df2f3dc01b38e710e0e8a112f9b0052b37dbf",
+    "prompt12a.py": "67ed6239301170ea4d93db0da017591248f24d6ab071d9bc9379861d52783ded",
+    "prompt12a_persistence.py": "05711a10bac70bb3d55765604c846f914bc6c2c3f97552942b161184d23a68a1",
+    "prompt12a_support_probe.py": "2ecb1535039a462b785b5cb6e3e9c43f5325755cc00f1682920e91b9f3f6db7a"
+  },
+  "generations": 0,
+  "weights_loaded": false,
+  "qwen_checkpoint_sha256": "c2065f5fd21ca061ed495563acae9613e9b3d60322558a825b9f6b6501ef9790",
+  "qwen_runtime_sha256": "d24099b9f9c5ca2509e982bbd0ff34d179bccdc6ce1259179d23390982a7ba5e"
+}
