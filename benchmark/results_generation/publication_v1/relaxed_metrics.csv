@@ -1,0 +1,17 @@
+configuration,analysis,metric,numerator,denominator,value
+qwen_json,relaxed,conditional_selection_accuracy,896,950,0.9431578947368421
+qwen_json,relaxed,exact_match_accuracy,896,969,0.9246646026831785
+qwen_json,relaxed,precision,896,955,0.9382198952879581
+qwen_json,relaxed,coverage,955,969,0.9855521155830753
+qwen_json,relaxed,reference_present_abstention,0,950,0.0
+qwen_json,relaxed,reference_absent_abstention,0,19,0.0
+qwen_json,relaxed,technical_failure_rate,14,969,0.014447884416924664
+qwen_json,relaxed,valid_response_rate,955,969,0.9855521155830753
+metabolm_json,relaxed,conditional_selection_accuracy,908,950,0.9557894736842105
+metabolm_json,relaxed,exact_match_accuracy,908,969,0.9370485036119711
+metabolm_json,relaxed,precision,908,967,0.9389865563598759
+metabolm_json,relaxed,coverage,967,969,0.9979360165118679
+metabolm_json,relaxed,reference_present_abstention,0,950,0.0
+metabolm_json,relaxed,reference_absent_abstention,0,19,0.0
+metabolm_json,relaxed,technical_failure_rate,2,969,0.0020639834881320948
+metabolm_json,relaxed,valid_response_rate,967,969,0.9979360165118679

@@ -1,0 +1,887 @@
+{
+  "population": "validation_development",
+  "results": {
+    "metabolm_mcqa": {
+      "strict": {
+        "population": "validation_development",
+        "configuration_id": "metabolm_mcqa",
+        "analysis": "strict",
+        "run_identity": {
+          "configuration_id": "metabolm_mcqa",
+          "configuration_sha256": "3606e4e517e6c18e4ba19c97b7e5127efa6c8595ccb71e12d64aaae3524a2197",
+          "request_file_sha256": "f056f9349ce4b847a489a680bc1b4c009a7e772e68c24d2aebe5716e1da47062",
+          "n": 969,
+          "implementation_manifest_sha256": "ebc860f769ed049c4958885264f24717ca8a59814845aec9de824deb142a2ded"
+        },
+        "counts": {
+          "N": 969,
+          "H": 950,
+          "C": 904,
+          "A": 968,
+          "B_present": 1,
+          "B_absent": 0,
+          "F": 0,
+          "I": 64
+        },
+        "metrics": {
+          "conditional_selection_accuracy": {
+            "numerator": 904,
+            "denominator": 950,
+            "value": 0.9515789473684211
+          },
+          "exact_match_accuracy": {
+            "numerator": 904,
+            "denominator": 969,
+            "value": 0.932920536635707
+          },
+          "precision": {
+            "numerator": 904,
+            "denominator": 968,
+            "value": 0.9338842975206612
+          },
+          "coverage": {
+            "numerator": 968,
+            "denominator": 969,
+            "value": 0.9989680082559339
+          },
+          "reference_present_abstention": {
+            "numerator": 1,
+            "denominator": 950,
+            "value": 0.0010526315789473684
+          },
+          "reference_absent_abstention": {
+            "numerator": 0,
+            "denominator": 19,
+            "value": 0.0
+          },
+          "technical_failure_rate": {
+            "numerator": 0,
+            "denominator": 969,
+            "value": 0.0
+          },
+          "valid_response_rate": {
+            "numerator": 969,
+            "denominator": 969,
+            "value": 1.0
+          }
+        },
+        "primary_failure_counts": {
+          "generation": 0,
+          "parsing": 0,
+          "schema": 0,
+          "semantic": 0
+        },
+        "compliance": {
+          "generation_success": {
+            "passed": 969,
+            "eligible": 969,
+            "applicable": true,
+            "over_all": {
+              "numerator": 969,
+              "denominator": 969,
+              "value": 1.0
+            },
+            "conditional": {
+              "numerator": 969,
+              "denominator": 969,
+              "value": 1.0
+            }
+          },
+          "parsing_success": {
+            "passed": 969,
+            "eligible": 969,
+            "applicable": true,
+            "over_all": {
+              "numerator": 969,
+              "denominator": 969,
+              "value": 1.0
+            },
+            "conditional": {
+              "numerator": 969,
+              "denominator": 969,
+              "value": 1.0
+            }
+          },
+          "schema_compliant": {
+            "passed": 0,
+            "eligible": 0,
+            "applicable": false,
+            "over_all": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            },
+            "conditional": {
+              "numerator": 0,
+              "denominator": 0,
+              "value": null
+            }
+          },
+          "semantic_compliant": {
+            "passed": 969,
+            "eligible": 969,
+            "applicable": true,
+            "over_all": {
+              "numerator": 969,
+              "denominator": 969,
+              "value": 1.0
+            },
+            "conditional": {
+              "numerator": 969,
+              "denominator": 969,
+              "value": 1.0
+            }
+          }
+        },
+        "mcqa_compliance": {
+          "exact_single_letter": {
+            "numerator": 2,
+            "denominator": 969,
+            "value": 0.0020639834881320948
+          },
+          "optional_period_compliant": {
+            "numerator": 969,
+            "denominator": 969,
+            "value": 1.0
+          },
+          "punctuation_normalized": {
+            "numerator": 967,
+            "denominator": 969,
+            "value": 0.9979360165118679
+          }
+        },
+        "paired_top1": {
+          "table": {
+            "True": {
+              "valid_correct_selection": 878,
+              "valid_incorrect_selection": 1,
+              "valid_abstention": 0,
+              "technical_failure": 0
+            },
+            "False": {
+              "valid_correct_selection": 26,
+              "valid_incorrect_selection": 63,
+              "valid_abstention": 1,
+              "technical_failure": 0
+            }
+          },
+          "retrieval_top1_correct": 879,
+          "retrieval_top1_incorrect": 90,
+          "preservation": {
+            "numerator": 878,
+            "denominator": 879,
+            "value": 0.9988623435722411
+          },
+          "correction": {
+            "numerator": 26,
+            "denominator": 90,
+            "value": 0.28888888888888886
+          },
+          "introduced_incorrect_selection": {
+            "numerator": 1,
+            "denominator": 879,
+            "value": 0.0011376564277588168
+          },
+          "net_exact_match_accuracy_change": {
+            "numerator": 25,
+            "denominator": 969,
+            "value": 0.025799793601651185
+          }
+        },
+        "reference_absence_note": "Absence of an exact accepted reference is not proof no biologically defensible annotation exists."
+      }
+    },
+    "qwen_json": {
+      "strict": {
+        "population": "validation_development",
+        "configuration_id": "qwen_json",
+        "analysis": "strict",
+        "run_identity": {
+          "configuration_id": "qwen_json",
+          "configuration_sha256": "c4be282ed2228dd03c30c69063f9160c50d9f991e748052a61a43f06ef5dd76a",
+          "request_file_sha256": "b83c96425759052e14b0751e2f4756af25d56d83524b4b84e634adb5b5b6b645",
+          "n": 969,
+          "implementation_manifest_sha256": "ebc860f769ed049c4958885264f24717ca8a59814845aec9de824deb142a2ded"
+        },
+        "counts": {
+          "N": 969,
+          "H": 950,
+          "C": 889,
+          "A": 943,
+          "B_present": 0,
+          "B_absent": 0,
+          "F": 26,
+          "I": 54
+        },
+        "metrics": {
+          "conditional_selection_accuracy": {
+            "numerator": 889,
+            "denominator": 950,
+            "value": 0.9357894736842105
+          },
+          "exact_match_accuracy": {
+            "numerator": 889,
+            "denominator": 969,
+            "value": 0.9174406604747162
+          },
+          "precision": {
+            "numerator": 889,
+            "denominator": 943,
+            "value": 0.9427359490986215
+          },
+          "coverage": {
+            "numerator": 943,
+            "denominator": 969,
+            "value": 0.9731682146542827
+          },
+          "reference_present_abstention": {
+            "numerator": 0,
+            "denominator": 950,
+            "value": 0.0
+          },
+          "reference_absent_abstention": {
+            "numerator": 0,
+            "denominator": 19,
+            "value": 0.0
+          },
+          "technical_failure_rate": {
+            "numerator": 26,
+            "denominator": 969,
+            "value": 0.026831785345717233
+          },
+          "valid_response_rate": {
+            "numerator": 943,
+            "denominator": 969,
+            "value": 0.9731682146542827
+          }
+        },
+        "primary_failure_counts": {
+          "generation": 4,
+          "parsing": 0,
+          "schema": 0,
+          "semantic": 22
+        },
+        "compliance": {
+          "generation_success": {
+            "passed": 965,
+            "eligible": 969,
+            "applicable": true,
+            "over_all": {
+              "numerator": 965,
+              "denominator": 969,
+              "value": 0.9958720330237358
+            },
+            "conditional": {
+              "numerator": 965,
+              "denominator": 969,
+              "value": 0.9958720330237358
+            }
+          },
+          "parsing_success": {
+            "passed": 965,
+            "eligible": 965,
+            "applicable": true,
+            "over_all": {
+              "numerator": 965,
+              "denominator": 969,
+              "value": 0.9958720330237358
+            },
+            "conditional": {
+              "numerator": 965,
+              "denominator": 965,
+              "value": 1.0
+            }
+          },
+          "schema_compliant": {
+            "passed": 965,
+            "eligible": 965,
+            "applicable": true,
+            "over_all": {
+              "numerator": 965,
+              "denominator": 969,
+              "value": 0.9958720330237358
+            },
+            "conditional": {
+              "numerator": 965,
+              "denominator": 965,
+              "value": 1.0
+            }
+          },
+          "semantic_compliant": {
+            "passed": 943,
+            "eligible": 965,
+            "applicable": true,
+            "over_all": {
+              "numerator": 943,
+              "denominator": 969,
+              "value": 0.9731682146542827
+            },
+            "conditional": {
+              "numerator": 943,
+              "denominator": 965,
+              "value": 0.9772020725388602
+            }
+          }
+        },
+        "mcqa_compliance": null,
+        "paired_top1": {
+          "table": {
+            "True": {
+              "valid_correct_selection": 855,
+              "valid_incorrect_selection": 13,
+              "valid_abstention": 0,
+              "technical_failure": 11
+            },
+            "False": {
+              "valid_correct_selection": 34,
+              "valid_incorrect_selection": 41,
+              "valid_abstention": 0,
+              "technical_failure": 15
+            }
+          },
+          "retrieval_top1_correct": 879,
+          "retrieval_top1_incorrect": 90,
+          "preservation": {
+            "numerator": 855,
+            "denominator": 879,
+            "value": 0.9726962457337884
+          },
+          "correction": {
+            "numerator": 34,
+            "denominator": 90,
+            "value": 0.37777777777777777
+          },
+          "introduced_incorrect_selection": {
+            "numerator": 13,
+            "denominator": 879,
+            "value": 0.01478953356086462
+          },
+          "net_exact_match_accuracy_change": {
+            "numerator": 10,
+            "denominator": 969,
+            "value": 0.010319917440660475
+          }
+        },
+        "reference_absence_note": "Absence of an exact accepted reference is not proof no biologically defensible annotation exists."
+      },
+      "relaxed": {
+        "population": "validation_development",
+        "configuration_id": "qwen_json",
+        "analysis": "relaxed",
+        "run_identity": {
+          "configuration_id": "qwen_json",
+          "configuration_sha256": "c4be282ed2228dd03c30c69063f9160c50d9f991e748052a61a43f06ef5dd76a",
+          "request_file_sha256": "b83c96425759052e14b0751e2f4756af25d56d83524b4b84e634adb5b5b6b645",
+          "n": 969,
+          "implementation_manifest_sha256": "ebc860f769ed049c4958885264f24717ca8a59814845aec9de824deb142a2ded"
+        },
+        "counts": {
+          "N": 969,
+          "H": 950,
+          "C": 896,
+          "A": 955,
+          "B_present": 0,
+          "B_absent": 0,
+          "F": 14,
+          "I": 59
+        },
+        "metrics": {
+          "conditional_selection_accuracy": {
+            "numerator": 896,
+            "denominator": 950,
+            "value": 0.9431578947368421
+          },
+          "exact_match_accuracy": {
+            "numerator": 896,
+            "denominator": 969,
+            "value": 0.9246646026831785
+          },
+          "precision": {
+            "numerator": 896,
+            "denominator": 955,
+            "value": 0.9382198952879581
+          },
+          "coverage": {
+            "numerator": 955,
+            "denominator": 969,
+            "value": 0.9855521155830753
+          },
+          "reference_present_abstention": {
+            "numerator": 0,
+            "denominator": 950,
+            "value": 0.0
+          },
+          "reference_absent_abstention": {
+            "numerator": 0,
+            "denominator": 19,
+            "value": 0.0
+          },
+          "technical_failure_rate": {
+            "numerator": 14,
+            "denominator": 969,
+            "value": 0.014447884416924664
+          },
+          "valid_response_rate": {
+            "numerator": 955,
+            "denominator": 969,
+            "value": 0.9855521155830753
+          }
+        },
+        "primary_failure_counts": {
+          "generation": 4,
+          "parsing": 0,
+          "schema": 0,
+          "semantic": 10
+        },
+        "compliance": {
+          "generation_success": {
+            "passed": 965,
+            "eligible": 969,
+            "applicable": true,
+            "over_all": {
+              "numerator": 965,
+              "denominator": 969,
+              "value": 0.9958720330237358
+            },
+            "conditional": {
+              "numerator": 965,
+              "denominator": 969,
+              "value": 0.9958720330237358
+            }
+          },
+          "parsing_success": {
+            "passed": 965,
+            "eligible": 965,
+            "applicable": true,
+            "over_all": {
+              "numerator": 965,
+              "denominator": 969,
+              "value": 0.9958720330237358
+            },
+            "conditional": {
+              "numerator": 965,
+              "denominator": 965,
+              "value": 1.0
+            }
+          },
+          "schema_compliant": {
+            "passed": 965,
+            "eligible": 965,
+            "applicable": true,
+            "over_all": {
+              "numerator": 965,
+              "denominator": 969,
+              "value": 0.9958720330237358
+            },
+            "conditional": {
+              "numerator": 965,
+              "denominator": 965,
+              "value": 1.0
+            }
+          },
+          "semantic_compliant": {
+            "passed": 955,
+            "eligible": 965,
+            "applicable": true,
+            "over_all": {
+              "numerator": 955,
+              "denominator": 969,
+              "value": 0.9855521155830753
+            },
+            "conditional": {
+              "numerator": 955,
+              "denominator": 965,
+              "value": 0.9896373056994818
+            }
+          }
+        },
+        "mcqa_compliance": null,
+        "paired_top1": {
+          "table": {
+            "True": {
+              "valid_correct_selection": 859,
+              "valid_incorrect_selection": 14,
+              "valid_abstention": 0,
+              "technical_failure": 6
+            },
+            "False": {
+              "valid_correct_selection": 37,
+              "valid_incorrect_selection": 45,
+              "valid_abstention": 0,
+              "technical_failure": 8
+            }
+          },
+          "retrieval_top1_correct": 879,
+          "retrieval_top1_incorrect": 90,
+          "preservation": {
+            "numerator": 859,
+            "denominator": 879,
+            "value": 0.9772468714448237
+          },
+          "correction": {
+            "numerator": 37,
+            "denominator": 90,
+            "value": 0.4111111111111111
+          },
+          "introduced_incorrect_selection": {
+            "numerator": 14,
+            "denominator": 879,
+            "value": 0.015927189988623434
+          },
+          "net_exact_match_accuracy_change": {
+            "numerator": 17,
+            "denominator": 969,
+            "value": 0.017543859649122806
+          }
+        },
+        "reference_absence_note": "Absence of an exact accepted reference is not proof no biologically defensible annotation exists."
+      }
+    },
+    "metabolm_json": {
+      "strict": {
+        "population": "validation_development",
+        "configuration_id": "metabolm_json",
+        "analysis": "strict",
+        "run_identity": {
+          "configuration_id": "metabolm_json",
+          "configuration_sha256": "4005593c3bb8d7aca5edde3ba878fabad1846dd2e0b243e2622894e907529cdc",
+          "request_file_sha256": "9efd411149fc78d51530fc3c39ff04ff311d08dc78cf04ec738d45b4befde674",
+          "n": 969,
+          "implementation_manifest_sha256": "ebc860f769ed049c4958885264f24717ca8a59814845aec9de824deb142a2ded"
+        },
+        "counts": {
+          "N": 969,
+          "H": 950,
+          "C": 38,
+          "A": 42,
+          "B_present": 0,
+          "B_absent": 0,
+          "F": 927,
+          "I": 4
+        },
+        "metrics": {
+          "conditional_selection_accuracy": {
+            "numerator": 38,
+            "denominator": 950,
+            "value": 0.04
+          },
+          "exact_match_accuracy": {
+            "numerator": 38,
+            "denominator": 969,
+            "value": 0.0392156862745098
+          },
+          "precision": {
+            "numerator": 38,
+            "denominator": 42,
+            "value": 0.9047619047619048
+          },
+          "coverage": {
+            "numerator": 42,
+            "denominator": 969,
+            "value": 0.043343653250773995
+          },
+          "reference_present_abstention": {
+            "numerator": 0,
+            "denominator": 950,
+            "value": 0.0
+          },
+          "reference_absent_abstention": {
+            "numerator": 0,
+            "denominator": 19,
+            "value": 0.0
+          },
+          "technical_failure_rate": {
+            "numerator": 927,
+            "denominator": 969,
+            "value": 0.9566563467492261
+          },
+          "valid_response_rate": {
+            "numerator": 42,
+            "denominator": 969,
+            "value": 0.043343653250773995
+          }
+        },
+        "primary_failure_counts": {
+          "generation": 1,
+          "parsing": 0,
+          "schema": 921,
+          "semantic": 5
+        },
+        "compliance": {
+          "generation_success": {
+            "passed": 968,
+            "eligible": 969,
+            "applicable": true,
+            "over_all": {
+              "numerator": 968,
+              "denominator": 969,
+              "value": 0.9989680082559339
+            },
+            "conditional": {
+              "numerator": 968,
+              "denominator": 969,
+              "value": 0.9989680082559339
+            }
+          },
+          "parsing_success": {
+            "passed": 968,
+            "eligible": 968,
+            "applicable": true,
+            "over_all": {
+              "numerator": 968,
+              "denominator": 969,
+              "value": 0.9989680082559339
+            },
+            "conditional": {
+              "numerator": 968,
+              "denominator": 968,
+              "value": 1.0
+            }
+          },
+          "schema_compliant": {
+            "passed": 47,
+            "eligible": 968,
+            "applicable": true,
+            "over_all": {
+              "numerator": 47,
+              "denominator": 969,
+              "value": 0.048503611971104234
+            },
+            "conditional": {
+              "numerator": 47,
+              "denominator": 968,
+              "value": 0.04855371900826446
+            }
+          },
+          "semantic_compliant": {
+            "passed": 42,
+            "eligible": 47,
+            "applicable": true,
+            "over_all": {
+              "numerator": 42,
+              "denominator": 969,
+              "value": 0.043343653250773995
+            },
+            "conditional": {
+              "numerator": 42,
+              "denominator": 47,
+              "value": 0.8936170212765957
+            }
+          }
+        },
+        "mcqa_compliance": null,
+        "paired_top1": {
+          "table": {
+            "True": {
+              "valid_correct_selection": 37,
+              "valid_incorrect_selection": 1,
+              "valid_abstention": 0,
+              "technical_failure": 841
+            },
+            "False": {
+              "valid_correct_selection": 1,
+              "valid_incorrect_selection": 3,
+              "valid_abstention": 0,
+              "technical_failure": 86
+            }
+          },
+          "retrieval_top1_correct": 879,
+          "retrieval_top1_incorrect": 90,
+          "preservation": {
+            "numerator": 37,
+            "denominator": 879,
+            "value": 0.04209328782707622
+          },
+          "correction": {
+            "numerator": 1,
+            "denominator": 90,
+            "value": 0.011111111111111112
+          },
+          "introduced_incorrect_selection": {
+            "numerator": 1,
+            "denominator": 879,
+            "value": 0.0011376564277588168
+          },
+          "net_exact_match_accuracy_change": {
+            "numerator": -841,
+            "denominator": 969,
+            "value": -0.8679050567595459
+          }
+        },
+        "reference_absence_note": "Absence of an exact accepted reference is not proof no biologically defensible annotation exists."
+      },
+      "relaxed": {
+        "population": "validation_development",
+        "configuration_id": "metabolm_json",
+        "analysis": "relaxed",
+        "run_identity": {
+          "configuration_id": "metabolm_json",
+          "configuration_sha256": "4005593c3bb8d7aca5edde3ba878fabad1846dd2e0b243e2622894e907529cdc",
+          "request_file_sha256": "9efd411149fc78d51530fc3c39ff04ff311d08dc78cf04ec738d45b4befde674",
+          "n": 969,
+          "implementation_manifest_sha256": "ebc860f769ed049c4958885264f24717ca8a59814845aec9de824deb142a2ded"
+        },
+        "counts": {
+          "N": 969,
+          "H": 950,
+          "C": 908,
+          "A": 967,
+          "B_present": 0,
+          "B_absent": 0,
+          "F": 2,
+          "I": 59
+        },
+        "metrics": {
+          "conditional_selection_accuracy": {
+            "numerator": 908,
+            "denominator": 950,
+            "value": 0.9557894736842105
+          },
+          "exact_match_accuracy": {
+            "numerator": 908,
+            "denominator": 969,
+            "value": 0.9370485036119711
+          },
+          "precision": {
+            "numerator": 908,
+            "denominator": 967,
+            "value": 0.9389865563598759
+          },
+          "coverage": {
+            "numerator": 967,
+            "denominator": 969,
+            "value": 0.9979360165118679
+          },
+          "reference_present_abstention": {
+            "numerator": 0,
+            "denominator": 950,
+            "value": 0.0
+          },
+          "reference_absent_abstention": {
+            "numerator": 0,
+            "denominator": 19,
+            "value": 0.0
+          },
+          "technical_failure_rate": {
+            "numerator": 2,
+            "denominator": 969,
+            "value": 0.0020639834881320948
+          },
+          "valid_response_rate": {
+            "numerator": 967,
+            "denominator": 969,
+            "value": 0.9979360165118679
+          }
+        },
+        "primary_failure_counts": {
+          "generation": 1,
+          "parsing": 0,
+          "schema": 0,
+          "semantic": 1
+        },
+        "compliance": {
+          "generation_success": {
+            "passed": 968,
+            "eligible": 969,
+            "applicable": true,
+            "over_all": {
+              "numerator": 968,
+              "denominator": 969,
+              "value": 0.9989680082559339
+            },
+            "conditional": {
+              "numerator": 968,
+              "denominator": 969,
+              "value": 0.9989680082559339
+            }
+          },
+          "parsing_success": {
+            "passed": 968,
+            "eligible": 968,
+            "applicable": true,
+            "over_all": {
+              "numerator": 968,
+              "denominator": 969,
+              "value": 0.9989680082559339
+            },
+            "conditional": {
+              "numerator": 968,
+              "denominator": 968,
+              "value": 1.0
+            }
+          },
+          "schema_compliant": {
+            "passed": 968,
+            "eligible": 968,
+            "applicable": true,
+            "over_all": {
+              "numerator": 968,
+              "denominator": 969,
+              "value": 0.9989680082559339
+            },
+            "conditional": {
+              "numerator": 968,
+              "denominator": 968,
+              "value": 1.0
+            }
+          },
+          "semantic_compliant": {
+            "passed": 967,
+            "eligible": 968,
+            "applicable": true,
+            "over_all": {
+              "numerator": 967,
+              "denominator": 969,
+              "value": 0.9979360165118679
+            },
+            "conditional": {
+              "numerator": 967,
+              "denominator": 968,
+              "value": 0.9989669421487604
+            }
+          }
+        },
+        "mcqa_compliance": null,
+        "paired_top1": {
+          "table": {
+            "True": {
+              "valid_correct_selection": 876,
+              "valid_incorrect_selection": 2,
+              "valid_abstention": 0,
+              "technical_failure": 1
+            },
+            "False": {
+              "valid_correct_selection": 32,
+              "valid_incorrect_selection": 57,
+              "valid_abstention": 0,
+              "technical_failure": 1
+            }
+          },
+          "retrieval_top1_correct": 879,
+          "retrieval_top1_incorrect": 90,
+          "preservation": {
+            "numerator": 876,
+            "denominator": 879,
+            "value": 0.9965870307167235
+          },
+          "correction": {
+            "numerator": 32,
+            "denominator": 90,
+            "value": 0.35555555555555557
+          },
+          "introduced_incorrect_selection": {
+            "numerator": 2,
+            "denominator": 879,
+            "value": 0.0022753128555176336
+          },
+          "net_exact_match_accuracy_change": {
+            "numerator": 29,
+            "denominator": 969,
+            "value": 0.029927760577915376
+          }
+        },
+        "reference_absence_note": "Absence of an exact accepted reference is not proof no biologically defensible annotation exists."
+      }
+    }
+  }
+}

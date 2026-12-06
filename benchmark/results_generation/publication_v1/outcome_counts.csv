@@ -1,0 +1,6 @@
+configuration,analysis,N,H,C,A,B_present,B_absent,F,I
+metabolm_mcqa,strict,969,950,904,968,1,0,0,64
+qwen_json,strict,969,950,889,943,0,0,26,54
+qwen_json,relaxed,969,950,896,955,0,0,14,59
+metabolm_json,strict,969,950,38,42,0,0,927,4
+metabolm_json,relaxed,969,950,908,967,0,0,2,59

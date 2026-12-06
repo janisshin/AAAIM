@@ -1,0 +1,17 @@
+{
+  "algorithm": "sha256",
+  "path_base": "benchmark/results_generation",
+  "note": "Identity checksums only; source artifacts remain local and are not part of this publication.",
+  "files": {
+    "phase_d1_preflight_v1/validation_results.json": "add3393e562423aee9cbc3fd59fde0414dc4275f692c27fbfdbdbbf4689c5630",
+    "phase_d1_preflight_v1/completed_runs/metabolm_mcqa/manifest.json": "e83ed3e742993c5f43ba157827f62fca043e0328170a4f03fa143fcb5f4e43c8",
+    "selection_v1/manifests/metabolm_mcqa.config.json": "677fda5869c6be98caf4df2ea888738f750a34180ae6f963dd336cad530b9976",
+    "phase_d1_preflight_v1/completed_runs/qwen_json/manifest.json": "156da0017ed871c2d64f690268536aeb27a800aa9bcfdc8e20a74560926c2a12",
+    "selection_v1/manifests/qwen_json.config.json": "afa933e3aa1bedb91050a26760fa8c2ce4c724bb8759451bb07e542151c1af51",
+    "phase_d1_preflight_v1/completed_runs/qwen_json/relaxed_diagnostics.json": "2e083aec9e8b5361321d005c10bce76c5fd0dff223209cab86ed05654ba2549b",
+    "phase_d1_preflight_v1/completed_runs/metabolm_json/manifest.json": "7aefcc36edbe51d0e6978e1520137e69334038e3080e99039c801aa6ddda6fe2",
+    "selection_v1/manifests/metabolm_json.config.json": "cbcd50fc9cdad4649475c74c87b3ea0a0c17643994d4974592b6d0ccecbda6f0",
+    "phase_d1_preflight_v1/completed_runs/metabolm_json/relaxed_diagnostics.json": "de215c6fe6d943559d7a7c4747bb0308103ace139668734e801fc243e0507862",
+    "phase_d1_preflight_v1/VALIDATION_REPORT.md": "dba95895381f698a7b1268e021bf65caf627f30a7e9388052409dcadcc511b3b"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "aggregate_metrics.json": "2add93f68e4e2d415a6da4e283857f8b8c80a4d2d100fd541769bed639533b50",
+    "configurations.json": "1451ad0c11ba114d36b2262dc92513c6364327a6401a0d5fe471293bef1377f4",
+    "failure_breakdown.csv": "a67b7082dee9e1143698c010a7629aab140600c0d5accf1513f65cd93abdaa83",
+    "mcqa_compliance.csv": "620b86dae916f09181b200f28cdf1994362013a6664f5f69801e2e86077303a9",
+    "outcome_counts.csv": "cc1aec04be2c4e42ccd3ddbae3a2d91564d6f6c0fa708b35517e5247550bfa0a",
+    "paired_top1.csv": "0f15a1f233fc67e482dc02a7742982d4d2fadd566bbd7537db583db3422b0ad5",
+    "relaxed_metrics.csv": "03cd8158dd5b1dbff39524fe02069a61a863ec0bf4be0f2f691f619204a492de",
+    "relaxed_recovery_summary.json": "f4e0f3c95604d31902f6d33fbb97f9f1c25f1deb704ddb96ebb0ee608e06fd8c",
+    "runtime_resources.csv": "8b8bcf39a3c21bd56f66a27e9e13cb758ebf48a8a1f9983c23e0b8aab394be31",
+    "source_artifact_checksums.json": "956951fcd72ce6856248be63c019a3daab11737264396c66f175918b26e3b6c3",
+    "strict_metrics.csv": "b1f744866e5e2a2417a76c78ae191113835701cca418254d58274833d93e8e47",
+    "validation_compliance.csv": "474af4fd0b8ea2868d0c657659c627b738f6204412e2a8ad03024988595640c8",
+    "VALIDATION_REPORT.md": "37390ce6760f9855caae7b73e77b2e909d048302b53c9f79b0ac3bdf95e06a66"
+  }
+}

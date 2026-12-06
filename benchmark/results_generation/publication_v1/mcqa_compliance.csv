@@ -1,0 +1,4 @@
+configuration,analysis,metric,numerator,denominator,value
+metabolm_mcqa,strict,exact_single_letter,2,969,0.0020639834881320948
+metabolm_mcqa,strict,optional_period_compliant,969,969,1.0
+metabolm_mcqa,strict,punctuation_normalized,967,969,0.9979360165118679

@@ -1,0 +1,48 @@
+{
+  "qwen_json": {
+    "recoverable_responses": 12,
+    "unrecoverable_responses": 14,
+    "operations": {
+      "{\"after\": 0.0, \"before\": 0, \"field\": \"confidence\", \"operation\": \"historical_coercion\"}": 2,
+      "{\"after\": 1, \"before\": 2, \"operation\": \"historical_rank_repair_from_predicted_id_and_support\"}": 7,
+      "{\"after\": 4, \"before\": 5, \"operation\": \"historical_rank_repair_from_predicted_id_and_support\"}": 2,
+      "{\"after\": 7, \"before\": 1, \"operation\": \"historical_rank_repair_from_predicted_id_and_support\"}": 1,
+      "{\"after\": 10, \"before\": 1, \"operation\": \"historical_rank_repair_from_predicted_id_and_support\"}": 1,
+      "{\"after\": 2, \"before\": 4, \"operation\": \"historical_rank_repair_from_predicted_id_and_support\"}": 1,
+      "{\"after\": 6, \"before\": 4, \"operation\": \"historical_rank_repair_from_predicted_id_and_support\"}": 1,
+      "{\"after\": 5, \"before\": 3, \"operation\": \"historical_rank_repair_from_predicted_id_and_support\"}": 1
+    },
+    "status_transitions": {
+      "selected -> selected": 943,
+      "technical_failure -> technical_failure": 14,
+      "technical_failure -> selected": 12
+    },
+    "strict_C": 889,
+    "relaxed_C": 896
+  },
+  "metabolm_json": {
+    "recoverable_responses": 925,
+    "unrecoverable_responses": 2,
+    "operations": {
+      "{\"field\": \"abstention_reason\", \"operation\": \"historical_nullable_or_support_default\", \"value\": null}": 921,
+      "{\"field\": \"confidence\", \"operation\": \"historical_lenient_default\", \"value\": null}": 660,
+      "{\"after\": 2, \"before\": 1, \"operation\": \"historical_rank_repair_from_predicted_id_and_support\"}": 13,
+      "{\"after\": 1, \"before\": 2, \"operation\": \"historical_rank_repair_from_predicted_id_and_support\"}": 3,
+      "{\"after\": 6, \"before\": 1, \"operation\": \"historical_rank_repair_from_predicted_id_and_support\"}": 2,
+      "{\"after\": 2, \"before\": 10, \"operation\": \"historical_rank_repair_from_predicted_id_and_support\"}": 1,
+      "{\"after\": 3, \"before\": 1, \"operation\": \"historical_rank_repair_from_predicted_id_and_support\"}": 1,
+      "{\"after\": 7, \"before\": 1, \"operation\": \"historical_rank_repair_from_predicted_id_and_support\"}": 1,
+      "{\"after\": 3, \"before\": 2, \"operation\": \"historical_rank_repair_from_predicted_id_and_support\"}": 1,
+      "{\"after\": 10, \"before\": 1, \"operation\": \"historical_rank_repair_from_predicted_id_and_support\"}": 1,
+      "{\"after\": 4, \"before\": 1, \"operation\": \"historical_rank_repair_from_predicted_id_and_support\"}": 1,
+      "{\"after\": 1.0, \"before\": 1, \"field\": \"confidence\", \"operation\": \"historical_coercion\"}": 1
+    },
+    "status_transitions": {
+      "technical_failure -> selected": 925,
+      "selected -> selected": 42,
+      "technical_failure -> technical_failure": 2
+    },
+    "strict_C": 38,
+    "relaxed_C": 908
+  }
+}
