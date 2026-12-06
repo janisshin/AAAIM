@@ -2,6 +2,7 @@
 from copy import deepcopy
 from pathlib import Path
 import sys
+import subprocess
 
 import pytest
 
@@ -31,7 +32,7 @@ def test_current_resource_manifest_roundtrip_keeps_isolation_guard():
 
 
 def test_per_reaction_persistence_survives_final_seal_failure(tmp_path):
-    record = {'reaction_id': 'synthetic', 'status': 'successful_with_no_candidates', 'selection_candidates': []}
+    record = {'reaction_id': 'synthetic', 'status': 'successful_with_no_candidates', 'selection_candidates': [], 'bm25': [], 'dense': [], 'rrf': []}
     proof = checkpoint(tmp_path, 1, record)
     assert proof['ordinal'] == 1
     with pytest.raises(ValueError):
@@ -48,10 +49,11 @@ def test_checkpoint_rejects_evaluation_content(tmp_path):
 
 
 def test_proposed_patch_compiles_without_mutating_executed_adapter():
-    source = (HERE / 'prompt11_run.py').read_text(encoding='utf-8')
+    source = subprocess.check_output(['git', 'show', 'f56bc6715128762dee24cb6f42f6b7e041b90738:benchmark/cook_antotate/staged/prompt11_run.py']).decode('utf-8')
+    current = (HERE / 'prompt11_run.py').read_text(encoding='utf-8')
     proposed, patch = proposal(source)
     compile(proposed, 'proposed_prompt11_run.py', 'exec')
-    assert (HERE / 'prompt11_run.py').read_text(encoding='utf-8') == source
+    assert (HERE / 'prompt11_run.py').read_text(encoding='utf-8') == current
     assert "'resources': current_resources" in proposed and 'recovery-v1' in proposed
     assert patch.startswith('--- a/') and '@@ -' in patch
     assert "journal('reaction_checkpoint'" in proposed

@@ -1,12 +1,10 @@
-"""Proposed recovery persistence helpers. No retrieval or execution entry point.
-
-These helpers are tested with synthetic records only. Applying the associated
-patch and running a second Cook retrieval attempt require explicit approval.
-"""
+"""Prompt 11-R approved persistence helpers; no retrieval execution entry point."""
 from copy import deepcopy
 import difflib
+import hashlib
+import math
 
-from runner import no_evaluation_data, digest, file_sha, write_new
+from runner import no_evaluation_data, digest, file_sha, write_new, validate
 from audit_normalization import check, load_json
 
 CURRENT_RESOURCE_KEYS = ('selected_method', 'case_configuration', 'catalog_sha256', 'archive_sha256',
@@ -24,10 +22,82 @@ def prediction_resources(resources):
 def checkpoint(directory, ordinal, record):
     """Exclusive, immediate per-reaction persistence before final aggregation."""
     no_evaluation_data(record)
+    validate_record(record)
     path = directory / 'reaction-checkpoints' / f'{ordinal:03d}.json'
     write_new(path, record)
     check(digest(load_json(path)) == digest(record), 'Checkpoint serialization mismatch')
-    return {'ordinal': ordinal, 'record_sha256': digest(record), 'serialized_sha256': file_sha(path)}
+    proof = {'ordinal': ordinal, 'record_sha256': digest(record), 'serialized_sha256': file_sha(path)}
+    write_new(path.with_suffix('.proof.json'), proof)
+    check(hashlib.sha256(path.read_bytes()).hexdigest() == proof['serialized_sha256'], 'Independent checkpoint checksum mismatch')
+    return proof
+
+
+def validate_record(record):
+    """Validate persisted arrays/provenance, without invoking a retriever."""
+    from core.reaction.grounded import VISIBLE_FIELDS, validate_evidence
+    no_evaluation_data(record)
+    check(record['status'].startswith('successful_'), 'Only completed successful results may be checkpointed')
+    components = {}
+    for key in ('bm25', 'dense', 'rrf'):
+        rows = record[key]
+        check([r['rank'] for r in rows] == list(range(1, len(rows) + 1)), 'Invalid persisted ranks')
+        check(len({r['kegg_id'] for r in rows}) == len(rows), 'Duplicate persisted candidate')
+        check(all(isinstance(r['score'], (float, int)) and math.isfinite(r['score']) for r in rows), 'Nonfinite candidate score')
+        check(rows == sorted(rows, key=lambda r: (-r['score'], r['kegg_id'])), 'Persisted candidate order mismatch')
+        if key != 'rrf':
+            check(len(rows) <= 100, 'Component depth exceeded')
+        components[key] = {r['kegg_id']: r for r in rows}
+    bm, dense, fused = (components[k] for k in ('bm25', 'dense', 'rrf'))
+    check(set(fused) == set(bm) | set(dense), 'Incomplete fused candidate union')
+    for kid, row in fused.items():
+        br = bm[kid]['rank'] if kid in bm else None
+        dr = dense[kid]['rank'] if kid in dense else None
+        check((row['bm25_rank'], row['dense_rank']) == (br, dr), 'Component provenance mismatch')
+        score = (1 / (60 + br) if br else 0) + (1 / (60 + dr) if dr else 0)
+        check(row['score'] == score, 'RRF score provenance mismatch')
+    evidence = record['selection_candidates']
+    check([e['kegg_id'] for e in evidence] == [r['kegg_id'] for r in record['rrf'][:10]], 'Final candidate membership/order mismatch')
+    check(len(evidence) <= 10 and all(set(VISIBLE_FIELDS) <= set(e) for e in evidence), 'Incomplete persisted catalog evidence')
+    for i, row in enumerate(evidence, 1):
+        r = fused[row['kegg_id']]
+        check(row['fused_rank'] == i and row['evidence_id'] == f'E{i:02d}'
+              and row['bm25_rank'] == r['bm25_rank'] and row['trained_biencoder_rank'] == r['dense_rank']
+              and row['fused_score'] == round(r['score'], 12), 'Final candidate score/rank provenance mismatch')
+    if len(evidence) == 10:
+        validate_evidence(evidence)
+    expected_status = ('successful_with_candidates' if len(evidence) == 10 else
+                       'successful_with_short_list' if evidence else 'successful_with_no_candidates')
+    check(record['status'] == expected_status, 'Persisted result status mismatch')
+    if 'query_hashes' in record:
+        check(digest(record['query']) == record['query_hashes']['query_record_sha256'], 'Persisted query digest mismatch')
+    return True
+
+
+def read_checkpoints(directory, population):
+    result = []
+    root = directory / 'reaction-checkpoints'
+    expected = {name for i in range(1, len(population) + 1) for name in (f'{i:03d}.json', f'{i:03d}.proof.json')}
+    check({p.name for p in root.glob('*.json')} == expected, 'Checkpoint population incomplete or unexpected')
+    for ordinal, sid in enumerate(population, 1):
+        path = root / f'{ordinal:03d}.json'
+        proof = load_json(path.with_suffix('.proof.json'))
+        check(proof['ordinal'] == ordinal and file_sha(path) == proof['serialized_sha256'], 'Checkpoint serialized checksum mismatch')
+        record = load_json(path)
+        check(record['reaction_id'] == sid and digest(record) == proof['record_sha256'], 'Checkpoint identity/canonical digest mismatch')
+        validate_record(record)
+        result.append(record)
+    return result
+
+
+def read_frozen(path, *, model_sha256, algorithm_sha256, parent_sha256, serialized_sha256):
+    check(hashlib.sha256(path.read_bytes()).hexdigest() == serialized_sha256, 'Independent frozen checksum mismatch')
+    artifact = load_json(path)
+    payload = validate(artifact, 'reactions_frozen', model_sha256, algorithm_sha256)
+    check(artifact['parent_sha256'] == parent_sha256, 'Frozen parent lineage mismatch')
+    check(payload['population'] == [r['reaction_id'] for r in payload['reactions']], 'Frozen population/order mismatch')
+    for record in payload['reactions']:
+        validate_record(record)
+    return artifact, payload
 
 
 def proposal(source):

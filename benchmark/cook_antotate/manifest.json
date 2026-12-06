@@ -114,7 +114,7 @@
   "roadmap": {
     "source": "User Amendment to Prompt 2, December 4, 2026",
     "copy": "roadmap.md",
-    "sha256": "9136aded48429daa6b155285efa67fb35f0b74a84e770ebc97cdb6958fdbf913",
+    "sha256": "0dc1b15f39ed7c14d323b099af777098a188df3d780ae4aaeed0fea18fa5020c",
     "original_source_roadmap": {
       "path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\case_studies\\cook_antotate\\cook_antotate_roadmap.md",
       "exists": true,
@@ -124,11 +124,11 @@
     "original_preserved_copy": "roadmap_phase0.md",
     "original_copy_sha256": "1234d81be19f640ab740d660ad3ae77c7fe8fedafa68d03bd5bde109eb2d63f7",
     "source_vs_original_copy_byte_identical": true,
-    "substantive_changes": "Record completed exact-ID ranking, blocked Prompt 10B production preflight, independent candidate-blind review, and the separate qualifier gate",
-    "current_authority": "User Prompt 10A: candidate ranking only, reference review preparation, and tokenizer-only identity feasibility",
+    "substantive_changes": "Record the original Prompt 11 persistence failure, completed Prompt 11-R recovery, and separate reaction selection gate",
+    "current_authority": "User Prompt 11-R: one same-condition persistence recovery, with no reaction selection",
     "historical_phase1_copy": "roadmap_phase1.md"
   },
-  "state": "Primary exact-ID normalization, species retrieval and provisional ranking are frozen. Identity support and qualifiers remain separately gated.",
+  "state": "The accepted species handoff and all 94 recovered reaction retrieval records are frozen and verified. Reaction selection remains separately gated.",
   "local_qwen_feasibility_report": "local_qwen_feasibility/report.md",
   "local_qwen_integration": {
     "report": "staged/qwen_execution_report.md",

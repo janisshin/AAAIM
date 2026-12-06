@@ -1,6 +1,22 @@
 ﻿# Cook–Antotate roadmap — revised execution gates
 
-**Current checkpoint: Prompt 11 handoff complete; reaction freeze failed; STOP for recovery approval.**
+**Current checkpoint: Prompt 11-R recovery frozen and verified; STOP before reaction selection.**
+The single authorized recovery persisted and independently verified all 94
+reaction records (57 biochemical transformations, 37 degradation sinks).
+The [reaction retrieval recovery report](staged/reaction_retrieval_recovery_report.md)
+records the unchanged scientific configuration, 94 validated checkpoints,
+and seal `e7a9f14afa9b5fdb5cfb189a7bd0900b42de0abdb5ba417dddcd1d6bc4175c65`.
+All 94 records have ten usable grounded evidence entries; selection is not
+authorized. No further retrieval is authorized. The original Prompt 11
+attempt remains a computation with failed persistence, not a freeze.
+
+Persist validated intermediate results during expensive computations, and
+exercise final serialization and sealing during preflight. Computation alone
+is insufficient if the results cannot be recovered and verified. Prompt 11-R
+made these changes only in the case-study adapter and did not change science
+or the reference isolation guard.
+
+### Historical Prompt 11 attempt
 Prompt 11 superseded the historical handoff/retrieval stops below. All 101
 species were preserved and the 54 supported, qualifier-valid chemical
 identities activated. Handoff: `staged/_runs/prompt11-species-handoff/accepted-species-handoff.json`,
@@ -16,21 +32,21 @@ each, equal RRF k=60, final ten; all 94 reactions (57 transformations, 37 sinks)
 The journal reports ten candidates for each, but final sealing rejected the
 technical `resources.reference_runtime` key under the existing isolation guard.
 In-memory candidate arrays were not persisted and were lost on process exit.
-**There is no valid reaction freeze or reaction artifact seal.** No second
-retrieval has run. All 101 protected prior files and production source remain
+**The original run has no valid reaction freeze or reaction artifact seal.**
+All 101 protected prior files and production source remained
 unchanged. Five new persistence regressions pass (216 unique passed tests total).
 
 See the [handoff report](staged/species_handoff_report.md),
 [retrieval failure report](staged/reaction_retrieval_report.md) and
-[unapplied recovery proposal](staged/prompt11_recovery_proposal.md).
-Explicit approval is required for the concrete persistence patch and a new
-same-condition recovery attempt. Preserve the failed attempt, original contract
-and valid handoff. No generative inference, selection, annotation assignment,
+[historical recovery proposal](staged/prompt11_recovery_proposal.md).
+Prompt 11-R subsequently approved and applied the case-study persistence
+patch and ran the same condition once. The failed attempt, original contract
+and valid handoff were preserved. No generative inference, selection, annotation assignment,
 reference-assisted prediction, ablation or production changes occurred.
 Independent species and reaction adjudication remains pending; reaction
 Recall@1/3/5/10 is unavailable (accepted-positive denominator zero).
-Reaction selection stays blocked until a valid freeze exists, tokenizer-only
-context/schema/grammar assessment is complete, and configuration is explicitly
+The valid freeze now exists; reaction selection stays blocked until tokenizer-only
+context/schema/grammar assessment is complete and configuration is explicitly
 approved. Qwen is proposed, not approved. End-to-end evaluation and error
 analysis remain pending.
 
