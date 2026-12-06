@@ -1,0 +1,628 @@
+﻿{
+  "freeze": {
+    "canonical_seal": "eeb7ed1aa75cc4b1ea5467e586e91e3dadb0cb9c8319238637d505299926cb25",
+    "serialized_sha256": "ebefaaa39dcbd350c2b54e960f731b4efe4cd363410e3967e8006e33a9331d44",
+    "review_sha256": "60eecd8a3433411254ec9b8c7e5b5218aa9046222af09b859997a57c8805d5c3",
+    "wall_seconds": 172.823,
+    "protected_before_sha256": "b3b7ab37fbb30f0d7afe4aa120b87fe7a169b74c274cfd579dd999e4344ef17a",
+    "prior_artifacts_preserved": 95
+  },
+  "all_species": {
+    "n": 101,
+    "available": {
+      "n": 54,
+      "denominator": 101,
+      "percent": 53.47
+    },
+    "qualifiers": {
+      "is": {
+        "n": 54,
+        "denominator": 101,
+        "percent": 53.47
+      },
+      "isVersionOf": {
+        "n": 0,
+        "denominator": 101,
+        "percent": 0.0
+      },
+      "hasPart": {
+        "n": 0,
+        "denominator": 101,
+        "percent": 0.0
+      }
+    },
+    "unavailable_qualifier": {
+      "n": 0,
+      "denominator": 101,
+      "percent": 0.0
+    },
+    "unavailable_eligible": 0,
+    "by_status": {
+      "available": 54,
+      "no_upstream_provisional_identity": 45,
+      "upstream_identity_unresolved": 2
+    },
+    "by_provenance": {
+      "valid_llm_decision": 54,
+      "no_upstream_provisional_identity": 45,
+      "upstream_identity_unresolved": 2
+    },
+    "raw_valid_qualifiers": {
+      "is": 54
+    }
+  },
+  "eligible": {
+    "n": 54,
+    "available": {
+      "n": 54,
+      "denominator": 54,
+      "percent": 100.0
+    },
+    "qualifiers": {
+      "is": {
+        "n": 54,
+        "denominator": 54,
+        "percent": 100.0
+      },
+      "isVersionOf": {
+        "n": 0,
+        "denominator": 54,
+        "percent": 0.0
+      },
+      "hasPart": {
+        "n": 0,
+        "denominator": 54,
+        "percent": 0.0
+      }
+    },
+    "unavailable_qualifier": {
+      "n": 0,
+      "denominator": 54,
+      "percent": 0.0
+    },
+    "unavailable_eligible": 0,
+    "by_status": {
+      "available": 54
+    },
+    "by_provenance": {
+      "valid_llm_decision": 54
+    },
+    "raw_valid_qualifiers": {
+      "is": 54
+    }
+  },
+  "identity_unresolved": 2,
+  "no_provisional_identity": 45,
+  "future_handoff_eligible_not_authorized": 54,
+  "by_selection_origin": {
+    "llm_selected": {
+      "n": 43,
+      "available": {
+        "n": 43,
+        "denominator": 43,
+        "percent": 100.0
+      },
+      "qualifiers": {
+        "is": {
+          "n": 43,
+          "denominator": 43,
+          "percent": 100.0
+        },
+        "isVersionOf": {
+          "n": 0,
+          "denominator": 43,
+          "percent": 0.0
+        },
+        "hasPart": {
+          "n": 0,
+          "denominator": 43,
+          "percent": 0.0
+        }
+      },
+      "unavailable_qualifier": {
+        "n": 0,
+        "denominator": 43,
+        "percent": 0.0
+      },
+      "unavailable_eligible": 0,
+      "by_status": {
+        "available": 43
+      },
+      "by_provenance": {
+        "valid_llm_decision": 43
+      },
+      "raw_valid_qualifiers": {
+        "is": 43
+      }
+    },
+    "single_candidate_bypass": {
+      "n": 11,
+      "available": {
+        "n": 11,
+        "denominator": 11,
+        "percent": 100.0
+      },
+      "qualifiers": {
+        "is": {
+          "n": 11,
+          "denominator": 11,
+          "percent": 100.0
+        },
+        "isVersionOf": {
+          "n": 0,
+          "denominator": 11,
+          "percent": 0.0
+        },
+        "hasPart": {
+          "n": 0,
+          "denominator": 11,
+          "percent": 0.0
+        }
+      },
+      "unavailable_qualifier": {
+        "n": 0,
+        "denominator": 11,
+        "percent": 0.0
+      },
+      "unavailable_eligible": 0,
+      "by_status": {
+        "available": 11
+      },
+      "by_provenance": {
+        "valid_llm_decision": 11
+      },
+      "raw_valid_qualifiers": {
+        "is": 11
+      }
+    }
+  },
+  "by_identity_support_origin": {
+    "deterministic_clear_label_supported": {
+      "n": 10,
+      "available": {
+        "n": 10,
+        "denominator": 10,
+        "percent": 100.0
+      },
+      "qualifiers": {
+        "is": {
+          "n": 10,
+          "denominator": 10,
+          "percent": 100.0
+        },
+        "isVersionOf": {
+          "n": 0,
+          "denominator": 10,
+          "percent": 0.0
+        },
+        "hasPart": {
+          "n": 0,
+          "denominator": 10,
+          "percent": 0.0
+        }
+      },
+      "unavailable_qualifier": {
+        "n": 0,
+        "denominator": 10,
+        "percent": 0.0
+      },
+      "unavailable_eligible": 0,
+      "by_status": {
+        "available": 10
+      },
+      "by_provenance": {
+        "valid_llm_decision": 10
+      },
+      "raw_valid_qualifiers": {
+        "is": 10
+      }
+    },
+    "llm_supported": {
+      "n": 44,
+      "available": {
+        "n": 44,
+        "denominator": 44,
+        "percent": 100.0
+      },
+      "qualifiers": {
+        "is": {
+          "n": 44,
+          "denominator": 44,
+          "percent": 100.0
+        },
+        "isVersionOf": {
+          "n": 0,
+          "denominator": 44,
+          "percent": 0.0
+        },
+        "hasPart": {
+          "n": 0,
+          "denominator": 44,
+          "percent": 0.0
+        }
+      },
+      "unavailable_qualifier": {
+        "n": 0,
+        "denominator": 44,
+        "percent": 0.0
+      },
+      "unavailable_eligible": 0,
+      "by_status": {
+        "available": 44
+      },
+      "by_provenance": {
+        "valid_llm_decision": 44
+      },
+      "raw_valid_qualifiers": {
+        "is": 44
+      }
+    }
+  },
+  "by_retrieval_rank": {
+    "1": {
+      "n": 49,
+      "available": {
+        "n": 49,
+        "denominator": 49,
+        "percent": 100.0
+      },
+      "qualifiers": {
+        "is": {
+          "n": 49,
+          "denominator": 49,
+          "percent": 100.0
+        },
+        "isVersionOf": {
+          "n": 0,
+          "denominator": 49,
+          "percent": 0.0
+        },
+        "hasPart": {
+          "n": 0,
+          "denominator": 49,
+          "percent": 0.0
+        }
+      },
+      "unavailable_qualifier": {
+        "n": 0,
+        "denominator": 49,
+        "percent": 0.0
+      },
+      "unavailable_eligible": 0,
+      "by_status": {
+        "available": 49
+      },
+      "by_provenance": {
+        "valid_llm_decision": 49
+      },
+      "raw_valid_qualifiers": {
+        "is": 49
+      }
+    },
+    "2": {
+      "n": 4,
+      "available": {
+        "n": 4,
+        "denominator": 4,
+        "percent": 100.0
+      },
+      "qualifiers": {
+        "is": {
+          "n": 4,
+          "denominator": 4,
+          "percent": 100.0
+        },
+        "isVersionOf": {
+          "n": 0,
+          "denominator": 4,
+          "percent": 0.0
+        },
+        "hasPart": {
+          "n": 0,
+          "denominator": 4,
+          "percent": 0.0
+        }
+      },
+      "unavailable_qualifier": {
+        "n": 0,
+        "denominator": 4,
+        "percent": 0.0
+      },
+      "unavailable_eligible": 0,
+      "by_status": {
+        "available": 4
+      },
+      "by_provenance": {
+        "valid_llm_decision": 4
+      },
+      "raw_valid_qualifiers": {
+        "is": 4
+      }
+    },
+    "4": {
+      "n": 1,
+      "available": {
+        "n": 1,
+        "denominator": 1,
+        "percent": 100.0
+      },
+      "qualifiers": {
+        "is": {
+          "n": 1,
+          "denominator": 1,
+          "percent": 100.0
+        },
+        "isVersionOf": {
+          "n": 0,
+          "denominator": 1,
+          "percent": 0.0
+        },
+        "hasPart": {
+          "n": 0,
+          "denominator": 1,
+          "percent": 0.0
+        }
+      },
+      "unavailable_qualifier": {
+        "n": 0,
+        "denominator": 1,
+        "percent": 0.0
+      },
+      "unavailable_eligible": 0,
+      "by_status": {
+        "available": 1
+      },
+      "by_provenance": {
+        "valid_llm_decision": 1
+      },
+      "raw_valid_qualifiers": {
+        "is": 1
+      }
+    }
+  },
+  "by_entity_type": {
+    "chemical": {
+      "n": 54,
+      "available": {
+        "n": 54,
+        "denominator": 54,
+        "percent": 100.0
+      },
+      "qualifiers": {
+        "is": {
+          "n": 54,
+          "denominator": 54,
+          "percent": 100.0
+        },
+        "isVersionOf": {
+          "n": 0,
+          "denominator": 54,
+          "percent": 0.0
+        },
+        "hasPart": {
+          "n": 0,
+          "denominator": 54,
+          "percent": 0.0
+        }
+      },
+      "unavailable_qualifier": {
+        "n": 0,
+        "denominator": 54,
+        "percent": 0.0
+      },
+      "unavailable_eligible": 0,
+      "by_status": {
+        "available": 54
+      },
+      "by_provenance": {
+        "valid_llm_decision": 54
+      },
+      "raw_valid_qualifiers": {
+        "is": 54
+      }
+    }
+  },
+  "by_qualifier_provenance": {
+    "valid_llm_decision": {
+      "n": 54,
+      "available": {
+        "n": 54,
+        "denominator": 54,
+        "percent": 100.0
+      },
+      "qualifiers": {
+        "is": {
+          "n": 54,
+          "denominator": 54,
+          "percent": 100.0
+        },
+        "isVersionOf": {
+          "n": 0,
+          "denominator": 54,
+          "percent": 0.0
+        },
+        "hasPart": {
+          "n": 0,
+          "denominator": 54,
+          "percent": 0.0
+        }
+      },
+      "unavailable_qualifier": {
+        "n": 0,
+        "denominator": 54,
+        "percent": 0.0
+      },
+      "unavailable_eligible": 0,
+      "by_status": {
+        "available": 54
+      },
+      "by_provenance": {
+        "valid_llm_decision": 54
+      },
+      "raw_valid_qualifiers": {
+        "is": 54
+      }
+    }
+  },
+  "performance": {
+    "initial_requests": 2,
+    "semantic_repair_requests": 0,
+    "blocked_repairs": 0,
+    "generated_attempts": 2,
+    "successful_responses": 2,
+    "failed_generated_responses": 0,
+    "original_schema_valid": 2,
+    "exact_id_schema_valid": 2,
+    "application_valid": 2,
+    "input_tokens": 4872,
+    "output_tokens": 2250,
+    "load_seconds": 9.431302999990294,
+    "wall_seconds": 172.823,
+    "total_generation_seconds": 147.0944548000116,
+    "peak_allocated_mib": 3311.99072265625,
+    "peak_reserved_mib": 4376.0,
+    "attempts": [
+      {
+        "batch": 1,
+        "groups": 30,
+        "repair": false,
+        "input_tokens": 2699,
+        "combined_budget": 6795,
+        "headroom": 1397,
+        "messages_sha256": "751c0f189b31920865a3ed79f9dd35191f3c312430dc062ff46b68cb5c69e661",
+        "rendered_sha256": "0284230dea90663df6c133012980b05f19973ab044f846ec9c93d1bbd79c6a0e",
+        "schema_sha256": "a25c8ea6ff17075b856dd33a94b377be2b20f8dbe533783c16c4560e5b9d5c75",
+        "generation_attempt": 1,
+        "original_valid": true,
+        "strengthened_valid": true,
+        "application_valid": true,
+        "outcome": "eos",
+        "usage": {
+          "input_tokens": 2699,
+          "output_tokens": 1126
+        },
+        "seconds": 89.16802969999844,
+        "prefill_seconds": 1.91420859999198,
+        "decode_seconds": 77.61041260001366,
+        "generation_seconds": 79.52462120000564,
+        "memory_before": {
+          "free": 4494.0,
+          "total": 8191.5,
+          "allocated": 2554.447265625,
+          "reserved": 2594.0,
+          "peak_allocated": 2554.447265625,
+          "peak_reserved": 2594.0
+        },
+        "memory_after": {
+          "free": 2694.0,
+          "total": 8191.5,
+          "allocated": 2562.60205078125,
+          "reserved": 4376.0,
+          "peak_allocated": 3311.99072265625,
+          "peak_reserved": 4376.0
+        }
+      },
+      {
+        "batch": 2,
+        "groups": 24,
+        "repair": false,
+        "input_tokens": 2173,
+        "combined_budget": 6269,
+        "headroom": 1923,
+        "messages_sha256": "6f673d408938a04c5c7b4cec479491030c7e64026c580abf15bfd15766375718",
+        "rendered_sha256": "fda930d812e6eb3e93e1f97834a6ea5cc3f77021b50e499bca0370699f336ced",
+        "schema_sha256": "826a3cb004ec6eb59dcdb0a6ca8152c129f2459d9a38b3e66ba4bf3b12b43f97",
+        "generation_attempt": 2,
+        "original_valid": true,
+        "strengthened_valid": true,
+        "application_valid": true,
+        "outcome": "eos",
+        "usage": {
+          "input_tokens": 2173,
+          "output_tokens": 1124
+        },
+        "seconds": 67.59306990000186,
+        "prefill_seconds": 0.8749992999946699,
+        "decode_seconds": 66.69483430001128,
+        "generation_seconds": 67.56983360000595,
+        "memory_before": {
+          "free": 2694.0,
+          "total": 8191.5,
+          "allocated": 2562.5634765625,
+          "reserved": 4376.0,
+          "peak_allocated": 2562.5634765625,
+          "peak_reserved": 4376.0
+        },
+        "memory_after": {
+          "free": 2694.0,
+          "total": 8191.5,
+          "allocated": 2562.58935546875,
+          "reserved": 4376.0,
+          "peak_allocated": 3212.9677734375,
+          "peak_reserved": 4376.0
+        }
+      }
+    ]
+  },
+  "partial_response_recovery": {
+    "necessary": false,
+    "audits": [],
+    "primary_partial_acceptance": false
+  },
+  "potential_reaction_evidence": {
+    "scope": "Potential production whole-species chemical evidence; in-memory audit only; no queries or activated handoff",
+    "species_eligible": 54,
+    "species_excluded": 47,
+    "exclusion_reasons": {
+      "no_provisional_identity": 45,
+      "upstream_identity_unresolved": 2
+    },
+    "supported_species_excluded_by_qualifiers": 0,
+    "all_reactions": {
+      "reactions": 94,
+      "with_evidence": 57,
+      "without_evidence": 37,
+      "complete_participant_evidence": 0,
+      "participant_incidences": 380,
+      "eligible_participant_incidences": 272
+    },
+    "biochemical_transformations": {
+      "reactions": 57,
+      "with_evidence": 57,
+      "without_evidence": 0,
+      "complete_participant_evidence": 0,
+      "participant_incidences": 343,
+      "eligible_participant_incidences": 272
+    },
+    "enzyme_degradation_sinks": {
+      "reactions": 37,
+      "with_evidence": 0,
+      "without_evidence": 37,
+      "complete_participant_evidence": 0,
+      "participant_incidences": 37,
+      "eligible_participant_incidences": 0
+    },
+    "prompt10b_baseline": {
+      "supported_species": 54,
+      "with_identity_evidence": 57,
+      "without_identity_evidence": 37,
+      "complete_participant_evidence": 0,
+      "participant_incidences": 380,
+      "supported_participant_incidences": 272,
+      "unresolved_incidences": 3,
+      "no_provisional_incidences": 105
+    },
+    "qualifier_attributable_delta": {
+      "species": 0,
+      "reactions_with_evidence": 0,
+      "participant_incidences": 0
+    },
+    "unavailable_audit_mapping": "Stored unavailable status maps to production abstain for this read-only audit; identity support is preserved"
+  },
+  "independent_biological_accuracy": "unavailable; candidate-blind review remains pending",
+  "boundary": {
+    "high_effort_inference": false,
+    "reaction_execution": false,
+    "handoff_authorized": false
+  }
+}

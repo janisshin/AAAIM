@@ -1,0 +1,94 @@
+﻿{
+  "run_id": "prompt10c-qualifiers",
+  "config": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "local_qwen": {
+      "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+      "checkpoint_sha256": "f81e0fda08ea6fe21f2016c7df3bbc8ecb1626c8939df8f13ce9772521f7132f",
+      "runtime_sha256": "c3e1ba9cb22c1084771a770b0a0a7097f2f14f9e6f9974047616ca9d095167d5",
+      "max_semantic_repairs": 1
+    },
+    "effort": "low",
+    "logical_batch_size": 30,
+    "max_completion_tokens": 4096,
+    "max_initial_requests": 2,
+    "max_logical_requests": 4,
+    "semantic_repairs_per_batch": 1,
+    "provider_max_retries": 0,
+    "sdk_max_retries": 0,
+    "acceptance": "whole_batch_original_and_exact_schema_and_production_parser",
+    "unavailable_policy": "retain_supported_identity_no_qualifier_no_promotion",
+    "partial_response_promotion": false,
+    "handoff_authorized": false
+  },
+  "model_sha256": "9d2369c316b64721f40579e0a3bf068a63d64376fc0653bb99e1778c6c25b5ff",
+  "identity_parent_seal": "e2125a5ce1c94a407956d79000ce8a9adcdb2c054b58ada601f9d8e8cb6e1fce",
+  "identity_parent_serialized_sha256": "c7a2883bdcad3cf1c21e5c1ea2fb19dbc2ad35aaa83069f9c77090cec3dd9915",
+  "prior_parent_fingerprints": {
+    "primary_normalization_seal": "1f21fdd6b17b47a6229b2fece58681cec0b0f2df0eeae62fac2686a7ba754830",
+    "frozen_retrieval_seal": "b24195e007a5832dee9682a39460cacea77bd09968d06e5780fb699dc29535b4",
+    "primary_normalization_serialized_sha256": "c73bcf2d7ea866c57b31d3ed0727bd2025f86c5519b00bff0deda681a71f5873",
+    "frozen_retrieval_serialized_sha256": "bdda206a2a19b6ac947dcc2a270434eb9c630f59a96ada224e36d3ceb5e93c51",
+    "ranking_seal": "c5c54ce12ffe5d3333a52f1e953912740a9f7137681dad8997b1c96b742b92f5",
+    "ranking_serialized_sha256": "6ce999020d2890de669987fe3dca5da91886c863ffcac7b32f389fd22d0832fa"
+  },
+  "algorithm_sha256": "07acd05a70529e3fc4e30ca5dd5c4be28b09436533d454dcf66d73466edf97c8",
+  "eligible_population_sha256": "8a19f3eb027d114bdfbf1c081717d0c3d60a80f744bd94a8a75d37ee3bae8df6",
+  "protected_before_sha256": "b3b7ab37fbb30f0d7afe4aa120b87fe7a169b74c274cfd579dd999e4344ef17a",
+  "protected_before_count": 95,
+  "all_species": 101,
+  "supported_eligible": 54,
+  "unresolved": 2,
+  "no_provisional": 45,
+  "deterministic_qualifiers": 0,
+  "modeled_groups": 54,
+  "batches": [
+    {
+      "batch": 1,
+      "groups": 30,
+      "ordered_groups_sha256": "84ecc6746a42ad097f7207eef48e72591dc13ded8a5e92140fda1d7f6a14ff7c",
+      "ordered_row_ids_sha256": "82161a4a3c301bf0067b871adaf98f3cc8f88fa3bc0c510759bd2d74b6d1934a",
+      "scientific_prompt_sha256": "7855f405a7a56050ad52e87c7652c9ea282336f48246285972baea6662b07b99",
+      "messages_sha256": "751c0f189b31920865a3ed79f9dd35191f3c312430dc062ff46b68cb5c69e661",
+      "rendered_sha256": "0284230dea90663df6c133012980b05f19973ab044f846ec9c93d1bbd79c6a0e",
+      "original_schema_sha256": "be39dc8594b40a6c718fc26c8417bbf03c5194e78a9ed4b5a4be19eb86dcdff5",
+      "schema_sha256": "a25c8ea6ff17075b856dd33a94b377be2b20f8dbe533783c16c4560e5b9d5c75",
+      "input_tokens": 2699,
+      "max_output_tokens": 4096,
+      "combined_budget": 6795,
+      "headroom": 1397
+    },
+    {
+      "batch": 2,
+      "groups": 24,
+      "ordered_groups_sha256": "ede90726598d2ce1c9968e2aa645b22f22f97f291dc71e5c4b47894ce2ff0417",
+      "ordered_row_ids_sha256": "5a7f917fbb1bf253a74bc18e8454f4995b1342de23213d01bc34224a89af356e",
+      "scientific_prompt_sha256": "249fe209f455c86f518f1ab2e95fc754a4815f13a5ade6f98a6fe5045db4a87c",
+      "messages_sha256": "6f673d408938a04c5c7b4cec479491030c7e64026c580abf15bfd15766375718",
+      "rendered_sha256": "fda930d812e6eb3e93e1f97834a6ea5cc3f77021b50e499bca0370699f336ced",
+      "original_schema_sha256": "be39dc8594b40a6c718fc26c8417bbf03c5194e78a9ed4b5a4be19eb86dcdff5",
+      "schema_sha256": "826a3cb004ec6eb59dcdb0a6ca8152c129f2459d9a38b3e66ba4bf3b12b43f97",
+      "input_tokens": 2173,
+      "max_output_tokens": 4096,
+      "combined_budget": 6269,
+      "headroom": 1923
+    }
+  ],
+  "code_sha256": {
+    "prompt10c_qualifiers.py": "e78d98a154b24dfea0f20f5edcdddbc57e2b9aa554996afd4b6fca0b734edd33",
+    "prompt10c_analysis.py": "5374560e7f0f1b2c74e0a1fced13100dd7305680586ffb5cf662bd68738870e2",
+    "test_prompt10c.py": "96f16efe732efe71af04543377d3f8fdca3669937201e4b3c4f6408128280a10",
+    "local_qwen.py": "951de5c776657562f44dd6daa75df2f3dc01b38e710e0e8a112f9b0052b37dbf",
+    "prompt10b_identity.py": "0bd1aa99255cb5fd444ba103c493556bd4cb630264c2ff9fed966bb10148d048",
+    "prompt10b_analysis.py": "3636f197b606b74a3cdc9f5a9bd905753524c56d31903eea5709faa56aee0412",
+    "prompt10a_rank.py": "07c2b626306477a007d4c45df1e0b0da4897a8f36010c46b86b99ea18db57f81",
+    "runner.py": "733353c8f4cb57e60bc0a7a0e61dc0c286b48c5c627a752fc63bf61c75f86f3b"
+  },
+  "production_qualifier_sha256": "e65aa6403ce4c81e3a58a03b364f56ceb9cbfb23d2f91f76d9a69f567e7d1a60",
+  "boundary": {
+    "high_effort": false,
+    "partial_acceptance": false,
+    "handoff": false,
+    "reaction_execution": false
+  }
+}

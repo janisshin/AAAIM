@@ -1,2 +1,6 @@
 # The fresh identity contract has a published serialized-byte checksum.
 prompt10b_identity_config.json -text whitespace=cr-at-eol
+prompt10c_qualifier_config.json -text whitespace=cr-at-eol
+# Prompt 10C approval records exact bytes of these new case-study sources.
+prompt10c_*.py -text whitespace=cr-at-eol
+test_prompt10c.py -text whitespace=cr-at-eol

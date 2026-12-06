@@ -1,0 +1,49 @@
+{
+  "date_local": "2026-12-05",
+  "bound_utc": "2026-12-06T04:26:02.436021+00:00",
+  "starting_commit": "83e54fef2c8c9bd11fccb831b87c96c234ead38d",
+  "authorization": "User Prompt 10C: formal low-effort 30+24 qualifier inference after passing gates",
+  "libsbml": "5.21.1",
+  "native_sha256": "15f32998ec7285320b06d031be7586f969a78a22b2d5ede1161401e3837dd62a",
+  "identity_parent": "e2125a5ce1c94a407956d79000ce8a9adcdb2c054b58ada601f9d8e8cb6e1fce",
+  "identity_parent_serialized_sha256": "c7a2883bdcad3cf1c21e5c1ea2fb19dbc2ad35aaa83069f9c77090cec3dd9915",
+  "other_parent_fingerprints": {
+    "primary_normalization_seal": "1f21fdd6b17b47a6229b2fece58681cec0b0f2df0eeae62fac2686a7ba754830",
+    "frozen_retrieval_seal": "b24195e007a5832dee9682a39460cacea77bd09968d06e5780fb699dc29535b4",
+    "primary_normalization_serialized_sha256": "c73bcf2d7ea866c57b31d3ed0727bd2025f86c5519b00bff0deda681a71f5873",
+    "frozen_retrieval_serialized_sha256": "bdda206a2a19b6ac947dcc2a270434eb9c630f59a96ada224e36d3ceb5e93c51",
+    "ranking_seal": "c5c54ce12ffe5d3333a52f1e953912740a9f7137681dad8997b1c96b742b92f5",
+    "ranking_serialized_sha256": "6ce999020d2890de669987fe3dca5da91886c863ffcac7b32f389fd22d0832fa"
+  },
+  "population": {
+    "all_species": 101,
+    "supported": 54,
+    "unresolved": 2,
+    "no_provisional": 45,
+    "supported_qwen_origin": 43,
+    "supported_bypass_origin": 11
+  },
+  "full_regression": {
+    "tests": 83,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 2
+  },
+  "passed": 81,
+  "identity_optin_passed": 5,
+  "unique_tests_passed": 83,
+  "runtime_manifest_sha256": "d24099b9f9c5ca2509e982bbd0ff34d179bccdc6ce1259179d23390982a7ba5e",
+  "checkpoint_manifest_sha256": "c2065f5fd21ca061ed495563acae9613e9b3d60322558a825b9f6b6501ef9790",
+  "production_qualifier_sha256": "e65aa6403ce4c81e3a58a03b364f56ceb9cbfb23d2f91f76d9a69f567e7d1a60",
+  "preflight_sha256": "458b41d313f7998bc034fe1b41a683413e25559b90de9bded3be4d8c3f045760",
+  "configuration_serialized_sha256": "9abe16c90d5f0e689845430c1a4585a9d4ebf73a26ef7dcc586c8e82a3fa1b02",
+  "configuration_canonical_sha256": "c9ce3f3ff1be01b7a2f8a13904a9ae08dce959bdcf2aa54c19ea1ddcbbc4c3c2",
+  "prior_artifact_inventory_sha256": "b3b7ab37fbb30f0d7afe4aa120b87fe7a169b74c274cfd579dd999e4344ef17a",
+  "prior_artifact_inventory_count": 95,
+  "execution_context": "Same primary aaaim interpreter, outside agent sandbox for isolated LLGuidance access",
+  "package_or_environment_changes": false,
+  "preflight_model_generations": 0,
+  "high_effort_inference_authorized": false,
+  "reaction_execution_authorized": false,
+  "handoff_authorized": false
+}

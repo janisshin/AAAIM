@@ -1,6 +1,39 @@
 ﻿# Cook–Antotate roadmap — revised execution gates
 
-**Current checkpoint: Prompt 10B-R3 and identity-only Prompt 10B are complete.**
+**Current checkpoint: Prompt 10C qualifier assessment complete; STOP before handoff/reaction execution.**
+The guarded low-effort qualifier run completed after fresh production preflight
+and all 83 unique applicable tests passed. Two initial requests (30 + 24 groups)
+produced **54 valid LLM `is` assignments**, with no repairs, unavailable modeled
+decisions, failures or application adjustments. All 101 species remain:
+54 qualified supported identities, two identity-unresolved and 45 without a
+provisional identity. Production source and all 95 protected prior files are
+unchanged. The new assessment seal is
+`eeb7ed1aa75cc4b1ea5467e586e91e3dadb0cb9c8319238637d505299926cb25`.
+See the [qualifier report](staged/species_qualifier_report.md),
+[aggregate results](staged/prompt10c_evidence/results.json) and
+[completion verification](staged/prompt10c_evidence/completion.json).
+Potential production chemical evidence remains 54 species, 57/94 reactions
+with some evidence, 37/94 with none, 0/94 completely covered and 272/380
+participant incidences: no qualifier-attributable coverage change. These are
+read-only availability counts, not retrieval or biological accuracy results.
+Independent candidate-blind reference review remains pending; no high-effort
+inference, partial primary acceptance, upstream PR, handoff activation or
+reaction retrieval/selection occurred. The next checkpoint requires explicit
+handoff and retrieval approval.
+
+### Prompt 10C authorization and preserved primary condition
+The user approved only the 54 identity-supported provisional annotations, logical
+batches 30 + 24, existing pinned Qwen/NF4/BF16/LLGuidance runtime, 8,192 combined /
+4,096 output tokens, two initial / four total attempts, one existing semantic
+repair per batch and no backend retries. A case-study adapter will preserve
+production grouping, scientific instructions, rules and valid application
+adjustments, while marking failed modeled qualifiers unavailable separately
+from retained supported identities. Full preflight/regression must pass before
+model weights load. High-effort inference, primary partial-response recovery,
+general production changes, upstream PRs, final handoff and reaction execution
+remain unapproved. Independent biological review remains pending.
+
+Prompt 10B-R3 and identity-only Prompt 10B are complete.
 After the user-reported manual disabling of Smart App Control, the same
 libSBML 5.21.1 binary loads and S001 parses. Dependencies, algorithm/checkpoint
 fingerprints and all frozen parents remain unchanged. Fresh actual production
@@ -17,7 +50,8 @@ See [identity results](staged/identity_support_report.md),
 Tokenizer-only qualifier sizing recommends low effort, logical batches 30 + 24,
 fixed-order exact row IDs, two initial / four total attempts, and explicit
 unavailable-response handling. This configuration and its guarded qualifier
-adapter require separate approval. **STOP before qualifier inference**; no
+adapter received explicit approval in Prompt 10C subject to successful testing
+and preflight. **STOP after Prompt 10C before handoff**; no
 reaction retrieval or selection is authorized. Independent reference review
 remains pending and no biological-accuracy claim is made.
 
@@ -152,7 +186,7 @@ retrieval-order fallback is diagnostic only.
 | 2B retrieval review — complete; reference adjudication pending | Candidate-blind queue; no accepted target equivalences; exact unbatched selection sizing | STOP for independent mapping review and explicit selection configuration/attempt/bypass approval |
 | 2C.1 species ranking — complete | Prompt 10A positional exact-ID ranking and frozen provisional choices; candidate-blind review evidence prepared independently | No accepted annotation, support or qualifier inference |
 | 2C.2 identity support — complete | R3 verified unchanged native/runtime/frozen inputs, passed fresh production preflight and all 60 unique tests; ten requests sealed 54 supported / two unresolved identities, preserving 45 missing identities | Intermediate freeze only; independent biological review pending; STOP before qualifiers |
-| 2C.3 qualifier assignment — subsequent, gated | Use separately frozen identity support outcomes only | Separate approval; STOP before automated handoff and reaction retrieval |
+| 2C.3 qualifier assignment — complete | Guarded primary low effort, 54 valid modeled `is` qualifiers, all 101 species sealed; unavailable-response/partial-recovery safeguards tested; no failures or repairs | Completed assessment is not an active accepted-species handoff; STOP for explicit handoff/reaction approval |
 | 3A | Final Phase 3D P1/Q2 reaction retrieval using S001 and automated species selections; freeze candidates | Preserve the frozen fine-tuned bi-encoder; no reference corrections or curated-species arm; no selection |
 | 3B | Review frozen reaction retrieval and strict selector payload/context compatibility | STOP for retrieval review and explicit reaction selection model/configuration approval |
 | 3C | Approved reaction selection on frozen candidates | Approval required for local and API models |
@@ -173,6 +207,56 @@ pipeline modification requires a concrete proposal and approval first.
 Independent reaction ground-truth curation is deferred; absence of published
 reaction annotations does not prevent later annotation/operational reporting.
 Preparation does not authorize retrieval, normalization inference or selection.
+
+## Conditional high-effort qualifier experiment
+
+Low effort is the approved primary Prompt 10C condition. A future high-effort
+comparison requires independent biological evidence of qualifier-specific
+errors or limitations that added model/reaction context could plausibly address.
+Preserve the frozen low-effort baseline and use the same eligible population
+for a matched comparison; separate qualifier errors from upstream normalization,
+retrieval, ranking and identity-support errors. A diagnostically chosen subset
+is exploratory and cannot establish population performance. No high-effort
+inference is approved now; token fit alone is not a biological justification.
+
+## Potential Upstream Improvements — persistent future work
+
+**A. Exact-ID constrained decoding.** Generalize the case-study fixed-order
+positional schemas to applicable normalization, ranking, identity-support and
+qualifier stages. Motivation: avoid dropped, duplicated, reordered or invented
+entity IDs. Prior case-study evidence includes exact-ID normalization/ranking,
+the completed Prompt 10B run, qualifier schema probes and the completed
+Prompt 10C two-response / 54-group exact-ID qualifier run.
+Provider/backend support for prefixItems/const/cardinality/EOS must be tested;
+unsupported constraints must fail explicitly. Retain independent strict JSON,
+original schema and application validation, and test invalid IDs, duplicates,
+missing rows, ordering, malformed JSON, types/properties and premature EOS.
+
+**B. Explicit unavailable qualifier status.** The original production species
+annotation implementation was authored by Luna (`lunastarr`); preserve that
+attribution. Current behavior can set `is`, `default_is`, `predicted` when
+modeled responses fail, conflating missing inference with an established
+relationship. Proposed behavior retains supported identity separately and
+marks the qualifier unavailable, while preserving genuine deterministic rules
+and valid-response application adjustments. Prompt 10C implements this only
+in its case-study transport/acceptance guard by tracking successful whole-batch
+validation, not by matching the rule label alone. Potential downstream effects
+include reduced apparent coverage and exclusion of unavailable/component/non-
+identity evidence; production readers that default blank qualifiers to `is`
+need an explicit unavailable/abstention contract. Required tests cover rule and
+adjustment preservation, failed fallback suppression, identity retention,
+eligibility, bounded repair, batch continuation and downstream exclusions.
+Prepare the general behavior change for Luna's review in a **separate future
+PR**; no general implementation change or upstream PR is approved here.
+
+**C. Partial-response recovery.** Investigate reference-blind row-level recovery
+separately from the primary whole-batch policy. Require reliable strict parsing,
+unique expected IDs, independent row/schema/application validation, unambiguous
+entity association and distinct attempt/source provenance. Response-wide
+corruption or ambiguous IDs can prevent recovery; never splice initial and
+repair outputs silently. Prompt 10C may audit rejected responses but cannot
+promote their rows. Automatic recovery is a future methodological change
+requiring approval, regression tests and validation before comparing outcomes.
 
 ## Separate future production workstream: exact-ID decoding
 

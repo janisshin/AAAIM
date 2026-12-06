@@ -1,0 +1,30 @@
+{
+  "verified_utc": "2026-12-06T04:33:09.094032+00:00",
+  "status": "qualifier_assessment_complete_no_handoff_or_reaction_execution",
+  "prior_artifacts_preserved": 95,
+  "all_parent_identity_fields_unchanged": true,
+  "production_source_unchanged": true,
+  "configuration_canonical_sha256": "c9ce3f3ff1be01b7a2f8a13904a9ae08dce959bdcf2aa54c19ea1ddcbbc4c3c2",
+  "configuration_serialized_sha256": "9abe16c90d5f0e689845430c1a4585a9d4ebf73a26ef7dcc586c8e82a3fa1b02",
+  "approval_serialized_sha256": "ab04394d9c982bac16681852878ff860deba40a3f3af4d9a52940ad1c1960bab",
+  "journal_sha256": "861d5189870c5f57657c56665c85d14ea517284fa6d33b05a45287403610e611",
+  "freeze": {
+    "canonical_seal": "eeb7ed1aa75cc4b1ea5467e586e91e3dadb0cb9c8319238637d505299926cb25",
+    "serialized_sha256": "ebefaaa39dcbd350c2b54e960f731b4efe4cd363410e3967e8006e33a9331d44",
+    "review_sha256": "60eecd8a3433411254ec9b8c7e5b5218aa9046222af09b859997a57c8805d5c3",
+    "wall_seconds": 172.823,
+    "protected_before_sha256": "b3b7ab37fbb30f0d7afe4aa120b87fe7a169b74c274cfd579dd999e4344ef17a",
+    "prior_artifacts_preserved": 95
+  },
+  "population": {
+    "available": 54,
+    "no_upstream_provisional_identity": 45,
+    "upstream_identity_unresolved": 2
+  },
+  "formal_generation_count": 2,
+  "pre_load_free_mib": 7114.0,
+  "high_effort_inference": false,
+  "primary_partial_acceptance": false,
+  "reaction_execution": false,
+  "handoff_authorized": false
+}
