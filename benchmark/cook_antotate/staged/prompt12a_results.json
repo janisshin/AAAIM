@@ -1,0 +1,515 @@
+{
+  "condition": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "local_qwen": {
+      "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+      "checkpoint_sha256": "f81e0fda08ea6fe21f2016c7df3bbc8ecb1626c8939df8f13ce9772521f7132f",
+      "runtime_sha256": "c3e1ba9cb22c1084771a770b0a0a7097f2f14f9e6f9974047616ca9d095167d5",
+      "max_semantic_repairs": 0
+    },
+    "max_output_tokens": 2048,
+    "context": 8192,
+    "batch": 1,
+    "repairs": 0,
+    "retries": 0,
+    "execution_authorized": false
+  },
+  "lineage": {
+    "handoff": {
+      "seal": "5cb6c49b52759b1fbc56b4e0a60935a6b8ea3599ff90f47c52e33f79517fb87a",
+      "serialized_sha256": "6093a26bfd981420b89087948ed3afc8f7fcad4f7d445ab755ee2d8e9423b6c0"
+    },
+    "retrieval": {
+      "seal": "e7a9f14afa9b5fdb5cfb189a7bd0900b42de0abdb5ba417dddcd1d6bc4175c65",
+      "serialized_sha256": "b3dc5a5f2998e61a43b4dc705137c1fc0465c9d24f4e92009986d5beaf3422da"
+    },
+    "species": 101,
+    "reactions": 94,
+    "checkpoint_proofs": 94,
+    "valid_evidence": 94,
+    "libsbml": "5.21.1",
+    "evaluation": {
+      "accepted_reaction_positive_denominator": 0,
+      "accepted_species_equivalences": 0,
+      "recall": {
+        "1": null,
+        "3": null,
+        "5": null,
+        "10": null
+      },
+      "protocol_sha256": "8230c2045d94cf244702125857e05324c2d54d770e657b2a6896f2aacb437f50"
+    }
+  },
+  "protected_files": 1162,
+  "protected_inventory_sha256": "e3b52ccec0205d724d098f75e9c5f42cf3055e8aed2e57b0c232b16da1cdbb71",
+  "fingerprint_verification": {
+    "checkpoint": {
+      "file_linkage": {
+        "config.json": "verified_snapshot_file",
+        "generation_config.json": "verified_snapshot_file",
+        "merges.txt": "verified_snapshot_file",
+        "model-00001-of-00003.safetensors": "verified_snapshot_file",
+        "model-00002-of-00003.safetensors": "verified_snapshot_file",
+        "model-00003-of-00003.safetensors": "verified_snapshot_file",
+        "model.safetensors.index.json": "verified_snapshot_file",
+        "tokenizer.json": "verified_snapshot_file",
+        "tokenizer_config.json": "verified_snapshot_file",
+        "vocab.json": "verified_snapshot_file"
+      },
+      "tensor_count": 398,
+      "stored_tensor_bytes": 8044936192,
+      "header_bytes": 45808,
+      "index_tensor_bytes": 8045591552
+    },
+    "runtime": {
+      "python": "3.12.10",
+      "platform": "win32",
+      "packages": {
+        "torch": "2.7.1+cu128",
+        "transformers": "5.17.0",
+        "bitsandbytes": "0.48.1",
+        "accelerate": "1.10.1",
+        "safetensors": "0.8.0",
+        "tokenizers": "0.23.1",
+        "huggingface-hub": "1.29.0",
+        "jinja2": "3.1.6",
+        "jsonschema": "4.26.0",
+        "pydantic": "2.13.5",
+        "openai": "3.7.0",
+        "numpy": "2.5.2",
+        "pandas": "3.0.5",
+        "antimony": "3.1.3",
+        "python-libsbml": "5.21.1"
+      },
+      "decoding": {
+        "backend": "llguidance",
+        "version": "1.9.1",
+        "wheel_sha256": "8aaa55958adb4871016700e9140543ccbd9d6b5136d0a1756a114af706cc50c1",
+        "schema_mode": "exact_schema_token_mask_then_independent_validation"
+      },
+      "inference": {
+        "quantization": "nf4",
+        "load_in_4bit": true,
+        "double_quantization": true,
+        "compute_dtype": "bfloat16",
+        "kv_dtype": "bfloat16",
+        "device": "cuda:0",
+        "gpu": "NVIDIA GeForce RTX 3070",
+        "driver_observed": "610.88",
+        "batch_size": 1,
+        "attention": "sdpa",
+        "prefill_chunk_size": 512,
+        "do_sample": false,
+        "use_cache": true,
+        "eos_token_ids": [
+          151645,
+          151643
+        ],
+        "pad_token_id": 151643,
+        "truncate": false,
+        "offload": false,
+        "context_policy": "fail_closed_full_input_plus_output",
+        "max_total_tokens": 8192,
+        "minimum_free_before_load_mib": 6144
+      }
+    },
+    "contract": {
+      "model": "Qwen/Qwen3-4B-Instruct-2507",
+      "local_qwen": {
+        "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+        "checkpoint_sha256": "f81e0fda08ea6fe21f2016c7df3bbc8ecb1626c8939df8f13ce9772521f7132f",
+        "runtime_sha256": "c3e1ba9cb22c1084771a770b0a0a7097f2f14f9e6f9974047616ca9d095167d5",
+        "max_semantic_repairs": 0
+      },
+      "max_output_tokens": 2048,
+      "context": 8192,
+      "batch": 1,
+      "repairs": 0,
+      "retries": 0,
+      "execution_authorized": false
+    }
+  },
+  "distributions": {
+    "all": {
+      "population": 94,
+      "fits": 94,
+      "over": 0,
+      "minimum_headroom": 1328,
+      "total_input_tokens": 293238,
+      "input": {
+        "min": 1601,
+        "max": 4816,
+        "mean": 3119.553191489362,
+        "median": 3423.5,
+        "p90": 4368.1,
+        "p95": 4420.4
+      },
+      "combined": {
+        "min": 3649,
+        "max": 6864,
+        "mean": 5167.553191489362,
+        "median": 5471.5,
+        "p90": 6416.1,
+        "p95": 6468.4
+      },
+      "instruction": {
+        "min": 91,
+        "max": 91,
+        "mean": 91,
+        "median": 91.0,
+        "p90": 91.0,
+        "p95": 91.0
+      },
+      "reaction_context": {
+        "min": 36,
+        "max": 238,
+        "mean": 116.52127659574468,
+        "median": 133.5,
+        "p90": 209.0,
+        "p95": 213.0
+      },
+      "candidate_evidence": {
+        "min": 1462,
+        "max": 4553,
+        "mean": 2900.031914893617,
+        "median": 3195.5,
+        "p90": 4054.7,
+        "p95": 4137.65
+      },
+      "template_overhead_and_token_boundaries": {
+        "min": 12,
+        "max": 12,
+        "mean": 12,
+        "median": 12.0,
+        "p90": 12.0,
+        "p95": 12.0
+      }
+    },
+    "biochemical_transformation": {
+      "population": 57,
+      "fits": 57,
+      "over": 0,
+      "minimum_headroom": 1328,
+      "total_input_tokens": 217534,
+      "input": {
+        "min": 3114,
+        "max": 4816,
+        "mean": 3816.3859649122805,
+        "median": 3709,
+        "p90": 4389.2,
+        "p95": 4476.2
+      },
+      "combined": {
+        "min": 5162,
+        "max": 6864,
+        "mean": 5864.3859649122805,
+        "median": 5757,
+        "p90": 6437.2,
+        "p95": 6524.2
+      },
+      "instruction": {
+        "min": 91,
+        "max": 91,
+        "mean": 91,
+        "median": 91,
+        "p90": 91.0,
+        "p95": 91.0
+      },
+      "reaction_context": {
+        "min": 83,
+        "max": 238,
+        "mean": 168,
+        "median": 167,
+        "p90": 212.4,
+        "p95": 230.0
+      },
+      "candidate_evidence": {
+        "min": 2895,
+        "max": 4553,
+        "mean": 3545.3859649122805,
+        "median": 3436,
+        "p90": 4114.4,
+        "p95": 4163.4
+      },
+      "template_overhead_and_token_boundaries": {
+        "min": 12,
+        "max": 12,
+        "mean": 12,
+        "median": 12,
+        "p90": 12.0,
+        "p95": 12.0
+      }
+    },
+    "enzyme_degradation_sink": {
+      "population": 37,
+      "fits": 37,
+      "over": 0,
+      "minimum_headroom": 3519,
+      "total_input_tokens": 75704,
+      "input": {
+        "min": 1601,
+        "max": 2625,
+        "mean": 2046.054054054054,
+        "median": 2088,
+        "p90": 2324.4,
+        "p95": 2476.8
+      },
+      "combined": {
+        "min": 3649,
+        "max": 4673,
+        "mean": 4094.054054054054,
+        "median": 4136,
+        "p90": 4372.4,
+        "p95": 4524.8
+      },
+      "instruction": {
+        "min": 91,
+        "max": 91,
+        "mean": 91,
+        "median": 91,
+        "p90": 91.0,
+        "p95": 91.0
+      },
+      "reaction_context": {
+        "min": 36,
+        "max": 39,
+        "mean": 37.21621621621622,
+        "median": 36,
+        "p90": 39.0,
+        "p95": 39.0
+      },
+      "candidate_evidence": {
+        "min": 1462,
+        "max": 2483,
+        "mean": 1905.837837837838,
+        "median": 1949,
+        "p90": 2183.8,
+        "p95": 2335.4
+      },
+      "template_overhead_and_token_boundaries": {
+        "min": 12,
+        "max": 12,
+        "mean": 12,
+        "median": 12,
+        "p90": 12.0,
+        "p95": 12.0
+      }
+    }
+  },
+  "longest_anonymous": [
+    {
+      "ordinal": 29,
+      "stratum": "biochemical_transformation",
+      "instruction": 91,
+      "reaction_context": 160,
+      "candidate_evidence": 4553,
+      "template_overhead_and_token_boundaries": 12,
+      "input": 4816,
+      "output_reserve": 2048,
+      "combined": 6864,
+      "headroom": 1328,
+      "compile_seconds": {
+        "A": 0.0031737999961478636,
+        "B": 0.03660710000258405
+      },
+      "candidate_schema_bytes": 9886,
+      "candidate_schema_sha256": "b2049ab180672981cb10efe716ee05ea9d7b22c9fa117e905d48623d72c5d0bf"
+    },
+    {
+      "ordinal": 48,
+      "stratum": "biochemical_transformation",
+      "instruction": 91,
+      "reaction_context": 160,
+      "candidate_evidence": 4553,
+      "template_overhead_and_token_boundaries": 12,
+      "input": 4816,
+      "output_reserve": 2048,
+      "combined": 6864,
+      "headroom": 1328,
+      "compile_seconds": {
+        "A": 0.003900900002918206,
+        "B": 0.045272499992279336
+      },
+      "candidate_schema_bytes": 9886,
+      "candidate_schema_sha256": "aee3a1746915180425b5245a468c1b8ca836d39ae1d4cdaac3c96f7d1fa06051"
+    },
+    {
+      "ordinal": 22,
+      "stratum": "biochemical_transformation",
+      "instruction": 91,
+      "reaction_context": 213,
+      "candidate_evidence": 4165,
+      "template_overhead_and_token_boundaries": 12,
+      "input": 4481,
+      "output_reserve": 2048,
+      "combined": 6529,
+      "headroom": 1663,
+      "compile_seconds": {
+        "A": 0.003535399999236688,
+        "B": 0.036678599994047545
+      },
+      "candidate_schema_bytes": 9886,
+      "candidate_schema_sha256": "4bb1404b38151f487cd3f435cb042d848632109f9957c1d9f3c5eff232568bec"
+    },
+    {
+      "ordinal": 19,
+      "stratum": "biochemical_transformation",
+      "instruction": 91,
+      "reaction_context": 209,
+      "candidate_evidence": 4163,
+      "template_overhead_and_token_boundaries": 12,
+      "input": 4475,
+      "output_reserve": 2048,
+      "combined": 6523,
+      "headroom": 1669,
+      "compile_seconds": {
+        "A": 0.003810399997746572,
+        "B": 0.042044200003147125
+      },
+      "candidate_schema_bytes": 9886,
+      "candidate_schema_sha256": "d1eac18b90d533614ac258792932bbca6afffb238cbbb860d35e757fd733b34f"
+    },
+    {
+      "ordinal": 35,
+      "stratum": "biochemical_transformation",
+      "instruction": 91,
+      "reaction_context": 209,
+      "candidate_evidence": 4163,
+      "template_overhead_and_token_boundaries": 12,
+      "input": 4475,
+      "output_reserve": 2048,
+      "combined": 6523,
+      "headroom": 1669,
+      "compile_seconds": {
+        "A": 0.0032719000009819865,
+        "B": 0.038778799993451685
+      },
+      "candidate_schema_bytes": 9886,
+      "candidate_schema_sha256": "1aad728ddcf6b1801ce1bf08028a5c24caf8545f999842b5329dcc70fab0830b"
+    }
+  ],
+  "grammar_fixtures": {
+    "A": {
+      "fixtures": 2820,
+      "strict_json_negative_probes": 376,
+      "field_order_restricted": 94
+    },
+    "B": {
+      "fixtures": 2820,
+      "strict_json_negative_probes": 376,
+      "field_order_restricted": 94
+    }
+  },
+  "expanded_constructs": {
+    "contains": "rejected: RuntimeError",
+    "uniqueItems": "rejected: RuntimeError",
+    "combined": "rejected: RuntimeError"
+  },
+  "grammar_setup_seconds": {
+    "A": {
+      "min": 0.0031737999961478636,
+      "max": 0.008138099990901537,
+      "mean": 0.004970580850142064,
+      "median": 0.004805600001418497,
+      "p90": 0.00706408999976702,
+      "p95": 0.007520050003950019
+    },
+    "B": {
+      "min": 0.028007800006889738,
+      "max": 0.050101200002245605,
+      "mean": 0.038430894681368954,
+      "median": 0.038702049998391885,
+      "p90": 0.04432435000926489,
+      "p95": 0.046721395002532515
+    }
+  },
+  "candidate_schema_bytes": {
+    "min": 9886,
+    "max": 9886,
+    "mean": 9886,
+    "median": 9886.0,
+    "p90": 9886.0,
+    "p95": 9886.0
+  },
+  "ordered_candidate_schema_hashes_sha256": "9e3a139949ff32fe38221738ae9b5d62b69ecc72e0eb6719f8f263da631a4e15",
+  "original_schema": {
+    "additionalProperties": false,
+    "description": "Strict provider schema; semantic evidence rules are checked afterward.",
+    "properties": {
+      "abstain": {
+        "title": "Abstain",
+        "type": "boolean"
+      },
+      "predicted_kegg_id": {
+        "anyOf": [
+          {
+            "pattern": "^R[0-9]{5}$",
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Predicted Kegg Id"
+      },
+      "selected_evidence_rank": {
+        "anyOf": [
+          {
+            "maximum": 10,
+            "minimum": 1,
+            "type": "integer"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Selected Evidence Rank"
+      },
+      "supporting_evidence_ids": {
+        "items": {
+          "type": "string"
+        },
+        "maxItems": 10,
+        "title": "Supporting Evidence Ids",
+        "type": "array"
+      },
+      "confidence": {
+        "maximum": 1,
+        "minimum": 0,
+        "title": "Confidence",
+        "type": "number"
+      },
+      "reasoning_summary": {
+        "title": "Reasoning Summary",
+        "type": "string"
+      },
+      "abstention_reason": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Abstention Reason"
+      }
+    },
+    "required": [
+      "abstain",
+      "predicted_kegg_id",
+      "selected_evidence_rank",
+      "supporting_evidence_ids",
+      "confidence",
+      "reasoning_summary",
+      "abstention_reason"
+    ],
+    "title": "GroundedAnnotation",
+    "type": "object"
+  },
+  "original_schema_sha256": "2dff72eb8951eb97bf6b4969626d89c850a7bf670edd2bac9a72157c6e0c39f7",
+  "prompt_manifest_sha256": "d639402c468da1a774c4623c2abac3692d25033f91723820734d78aab53b94a8",
+  "maximum_generated_tokens": 192512,
+  "generative_calls": 0,
+  "qwen_weights_loaded": false
+}

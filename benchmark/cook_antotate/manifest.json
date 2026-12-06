@@ -114,7 +114,7 @@
   "roadmap": {
     "source": "User Amendment to Prompt 2, December 4, 2026",
     "copy": "roadmap.md",
-    "sha256": "0dc1b15f39ed7c14d323b099af777098a188df3d780ae4aaeed0fea18fa5020c",
+    "sha256": "32c674b144146309ea3030639ac8de781c61b6a731c20766cb7c2150b6603837",
     "original_source_roadmap": {
       "path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\case_studies\\cook_antotate\\cook_antotate_roadmap.md",
       "exists": true,
@@ -124,11 +124,11 @@
     "original_preserved_copy": "roadmap_phase0.md",
     "original_copy_sha256": "1234d81be19f640ab740d660ad3ae77c7fe8fedafa68d03bd5bde109eb2d63f7",
     "source_vs_original_copy_byte_identical": true,
-    "substantive_changes": "Record the original Prompt 11 persistence failure, completed Prompt 11-R recovery, and separate reaction selection gate",
-    "current_authority": "User Prompt 11-R: one same-condition persistence recovery, with no reaction selection",
+    "substantive_changes": "Record Prompt 11-R completion and verified Prompt 12A frozen-candidate transport, context, grammar and checkpoint feasibility",
+    "current_authority": "User Prompt 12A: preparation only; no Qwen load, selection, or adoption of a candidate-specific schema",
     "historical_phase1_copy": "roadmap_phase1.md"
   },
-  "state": "The accepted species handoff and all 94 recovered reaction retrieval records are frozen and verified. Reaction selection remains separately gated.",
+  "state": "The species handoff and 94 reaction retrieval records are verified. Prompt 12A preparation is complete; formal reaction selection remains separately gated.",
   "local_qwen_feasibility_report": "local_qwen_feasibility/report.md",
   "local_qwen_integration": {
     "report": "staged/qwen_execution_report.md",

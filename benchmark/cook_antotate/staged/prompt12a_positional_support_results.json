@@ -1,0 +1,28 @@
+{
+  "compiled": 94,
+  "fixtures": 2820,
+  "mask_mismatches": {},
+  "strict_json_negative_probes": 376,
+  "field_order_restricted": 94,
+  "first_failure": null,
+  "population": 94,
+  "setup_seconds": {
+    "min": 0.20339039999817032,
+    "max": 0.2866331999975955,
+    "mean": 0.246951518085862,
+    "median": 0.24648534999869298,
+    "p90": 0.2706939000068814,
+    "p95": 0.27891717000238714
+  },
+  "schema_bytes": {
+    "min": 66136,
+    "max": 66136,
+    "mean": 66136,
+    "median": 66136.0,
+    "p90": 66136.0,
+    "p95": 66136.0
+  },
+  "ordered_schema_digest": "2a9e1776c12cc775d5a24f85eb8bf2828d698e8df8070e15287592ff8ccddfe5",
+  "generations": 0,
+  "adopted": false
+}

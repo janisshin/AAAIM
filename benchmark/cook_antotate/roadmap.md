@@ -1,11 +1,30 @@
 ﻿# Cook–Antotate roadmap — revised execution gates
 
-**Current checkpoint: Prompt 11-R recovery frozen and verified; STOP before reaction selection.**
+**Current checkpoint: Prompt 12A preparation verified; STOP before reaction selection.**
+The [reaction selection feasibility report](staged/reaction_selection_feasibility_report.md)
+records tokenizer-only verification of the full 94 frozen grounded requests.
+With production instructions and all ten candidates unchanged, inputs span
+1,601–4,816 tokens; the 2,048 output reserve yields 3,649–6,864 combined,
+with at least 1,328 tokens of headroom under 8,192. An isolated adapter
+renders requests without retrieval. Original and candidate-specific
+LLGuidance grammars retain valid selection and abstention. Exclusive
+response checkpoints and readback after induced sealing failure were
+verified on software fixtures. Recommend Prompt 12B use the verified plain
+Qwen/NF4 profile, one frozen reaction per request, 8,192/2,048 limits,
+and zero repairs or retries. The recommended positional-support grammar
+matches offered ID/rank pairs and requires the selected evidence in any
+support-array position. Adoption, interruption policy, and execution
+require explicit approval. Independent reaction recall remains unavailable;
+formal selection, reference evaluation and error analysis are pending.
+
+### Completed Prompt 11-R recovery
 The single authorized recovery persisted and independently verified all 94
 reaction records (57 biochemical transformations, 37 degradation sinks).
 The [reaction retrieval recovery report](staged/reaction_retrieval_recovery_report.md)
 records the unchanged scientific configuration, 94 validated checkpoints,
 and seal `e7a9f14afa9b5fdb5cfb189a7bd0900b42de0abdb5ba417dddcd1d6bc4175c65`.
+The local freeze is `staged/_runs/prompt11-reaction-retrieval-recovery-v1/reactions-frozen.json`;
+serialized SHA-256 `b3dc5a5f2998e61a43b4dc705137c1fc0465c9d24f4e92009986d5beaf3422da`.
 All 94 records have ten usable grounded evidence entries; selection is not
 authorized. No further retrieval is authorized. The original Prompt 11
 attempt remains a computation with failed persistence, not a freeze.
@@ -307,6 +326,13 @@ corruption or ambiguous IDs can prevent recovery; never splice initial and
 repair outputs silently. Prompt 10C may audit rejected responses but cannot
 promote their rows. Automatic recovery is a future methodological change
 requiring approval, regression tests and validation before comparing outcomes.
+
+**D. Candidate-bound grounded reaction decoding.** Separately review a
+reusable schema builder for the supplied candidate/rank pairs, support IDs
+and abstention shape. Prompt 12A measured feasibility with no selection
+inference. Preserve all scientifically valid decisions and independent
+syntax, original schema and application checks. This is future work, not
+an upstream implementation or PR approval.
 
 ## Separate future production workstream: exact-ID decoding
 
