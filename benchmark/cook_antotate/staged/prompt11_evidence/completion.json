@@ -1,0 +1,55 @@
+{
+  "status": "incomplete_waiting_for_explicit_persistence_recovery_approval",
+  "python": {
+    "version": "3.12.10",
+    "architecture_bits": 64,
+    "machine": "AMD64",
+    "interpreter": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\aaaim\\Scripts\\python.exe"
+  },
+  "libsbml_version": "5.21.1",
+  "s001_population": {
+    "species": 101,
+    "reactions": 94,
+    "compartments": 1
+  },
+  "prior_files_unchanged": 101,
+  "prior_inventory_sha256": "9347345a078c831e21de99967d43010393dc8536da3218d4b912f9272c8c2662",
+  "handoff_seal": "5cb6c49b52759b1fbc56b4e0a60935a6b8ea3599ff90f47c52e33f79517fb87a",
+  "handoff_serialized_sha256": "6093a26bfd981420b89087948ed3afc8f7fcad4f7d445ab755ee2d8e9423b6c0",
+  "formal_attempt_count": 1,
+  "formal_reactions_journaled": 94,
+  "reaction_freeze_exists": false,
+  "reaction_seal": null,
+  "reaction_serialized_sha256": null,
+  "original_journal_sha256": "3f4267dceac56c6012510448fe04ab4c37f62d4e5dd8a876a11f68d2666102de",
+  "retrieval_contract_sha256": "546b9db3f4219d479940c8a5140acfc0c060684cc101c5fd714f77a4a6ebe369",
+  "resources_runtime_unchanged": true,
+  "main_regression": {
+    "passed": 209,
+    "skipped": 3,
+    "junit_sha256": "c2931335b7592a968ccfb613460e39d275e75b4cfd5919bd9cd24bde4f148db1"
+  },
+  "identity_optin": {
+    "passed": 5,
+    "additional_unique_cases": 2,
+    "command": "test_prompt10b_identity.py --archived-grammar -v"
+  },
+  "final_prompt11_retest": {
+    "passed": 21,
+    "additional_unique_cases": 0
+  },
+  "recovery_regression": {
+    "passed": 5,
+    "junit_sha256": "0f5f9ba64fd4ddf21d1397bdc366b8d5fe483229eb9ec4f93a0bfa55dadec11a"
+  },
+  "unique_passed_tests": 216,
+  "recovery_applied": false,
+  "recovery_attempts": 0,
+  "recovery_proposal_sha256": "4ded8390f70daa961106e28e1ade33219f16f2f2640cb6b6750d04e1afd4ba49",
+  "generative_calls": 0,
+  "qwen_weights_loaded": false,
+  "selection_executed": false,
+  "production_source_changed": false,
+  "recovery_approval_required": true,
+  "completion_source_sha256": "2997bca65c137c5dd8b738e1fff2094fced0e151b053c7097d65924fd3f02f66"
+}

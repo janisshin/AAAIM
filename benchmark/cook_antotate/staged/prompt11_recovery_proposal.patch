@@ -1,0 +1,77 @@
+--- a/benchmark/cook_antotate/staged/prompt11_run.py
++++ b/benchmark/cook_antotate/staged/prompt11_run.py
+@@ -13,13 +13,14 @@
+ from local_qwen import Journal
+ import prompt11_handoff as handoff
+ import prompt11_retrieval as audit
+-from runner import HERE, REPO, MODEL_SHA256, digest, file_sha, seal, validate, write_new
+-
+-RUN = HERE / '_runs/prompt11-reaction-retrieval'
++from runner import HERE, REPO, MODEL_SHA256, digest, file_sha, seal, validate, write_new, no_evaluation_data
++from prompt11_recovery import prediction_resources, checkpoint
++
++RUN = HERE / '_runs/prompt11-reaction-retrieval-recovery-v1'
+ OUT = RUN / 'reactions-frozen.json'
+-APPROVAL = HERE / '_approvals/reaction-retrieval.prompt11.json'
+-MANIFEST = HERE / 'prompt11_retrieval_config.json'
+-QUERY_DIR = HERE / '_runs/prompt11-query-preflight'
++APPROVAL = HERE / '_approvals/prompt11-recovery-v1.reaction-retrieval.json'
++MANIFEST = HERE / 'prompt11_retrieval_recovery_v1_config.json'
++QUERY_DIR = HERE / '_runs/prompt11-query-preflight-recovery-v1'
+ 
+ 
+ def require_parity(report):
+@@ -133,6 +134,7 @@
+             _, _, doc, inventory = handoff.source()
+             handoff.evidence_check(doc.getModel(), data)
+             resources = audit.source_resources()
++            current_resources = prediction_resources(resources)
+             parity = load_json(audit.EVIDENCE / 'cpu_parity.json')
+             require_parity(parity)
+             check(parity['resource_manifest'] == resources, 'Parity/current retrieval resources differ')
+@@ -146,14 +148,14 @@
+                 'resource_identity': resources, 'cpu_parity_sha256': file_sha(audit.EVIDENCE / 'cpu_parity.json'),
+                 'document_matrix_sha256': initialization['fresh_matrix_sha256'],
+                 'queries': public, 'query_manifest_sha256': digest(public),
+-                'code_sha256': {p: file_sha(HERE / p) for p in ('prompt11_run.py', 'prompt11_retrieval.py', 'prompt11_handoff.py', 'test_prompt11.py')},
++                'code_sha256': {p: file_sha(HERE / p) for p in ('prompt11_run.py', 'prompt11_retrieval.py', 'prompt11_handoff.py', 'test_prompt11.py', 'prompt11_recovery.py', 'test_prompt11_recovery.py')},
+                 'prior_inventory_sha256': digest(before), 'prior_files': len(before),
+                 'processing_order': 'S001/inventory order; unchanged production build_queries serialization is keyed by reaction ID',
+                 'generative_calls_authorized': 0, 'reaction_selection_authorized': False, 'selection_handoff_authorized': False}
+             if not call:
+                 check(not QUERY_DIR.exists(), 'Refusing query-preflight overwrite')
+                 write_new(QUERY_DIR / 'queries.private.json', queries)
+-                write_new(audit.EVIDENCE / 'retrieval_preflight.json', manifest)
++                write_new(audit.EVIDENCE / 'retrieval_recovery_v1_preflight.json', manifest)
+                 print(json.dumps(manifest, indent=2))
+                 return
+             check(load_json(MANIFEST) == manifest, 'Retrieval approval/preflight drift')
+@@ -164,9 +166,10 @@
+             journal = Journal(RUN / 'journal.jsonl')
+             journal('retrieval_approved', contract_sha256=digest(manifest), initialization=initialization, query_construction_s=query_seconds)
+             records = [{**item, 'reaction_id': item['query']['reaction_id'], 'status': 'unexecuted', 'warnings': []} for item in queries]
++            no_evaluation_data({'resources': current_resources, 'reactions': records})
+             complete = True
+             index = {kid: i for i, kid in enumerate(worker.ids)}
+-            for record in records:
++            for ordinal, record in enumerate(records, 1):
+                 q = record['query']['query_enrichment']
+                 journal('reaction_started', reaction_id=record['reaction_id'])
+                 attempt_start = perf_counter()
+@@ -185,6 +188,7 @@
+                     record['dense_truncated'] = record['diagnostics']['dense_truncated']
+                     record['warnings'] = ['dense_truncated_at_production_256_limit'] if record['dense_truncated'] else []
+                     record['original_source_reaction_xml'] = doc.getModel().getReaction(record['reaction_id']).toSBML()
++                    journal('reaction_checkpoint', **checkpoint(RUN, ordinal, record))
+                     journal('reaction_completed', reaction_id=record['reaction_id'], status=record['status'],
+                             candidates=len(record['selection_candidates']), timing=record['timing'])
+                 except Exception as exc:
+@@ -195,7 +199,7 @@
+                     break
+             payload = {'population': [r['reaction_id'] for r in records], 'reactions': records,
+                        'status': 'complete' if complete else 'systemic_stopped', 'approval_sha256': digest(manifest),
+-                       'resources': resources, 'initialization': initialization, 'query_construction_s': query_seconds,
++                       'resources': current_resources, 'initialization': initialization, 'query_construction_s': query_seconds,
+                        'selection_handoff_authorized': False, 'generative_calls': 0,
+                        'peak_process_working_set_bytes': audit.memory_peak()}
+             artifact = seal('reactions_frozen', MODEL_SHA256, payload, parent_sha256=parent['sha256'], algorithm_sha256=parent['algorithm_sha256'])

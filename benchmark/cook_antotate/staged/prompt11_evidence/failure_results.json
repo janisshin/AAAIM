@@ -1,0 +1,398 @@
+{
+  "status": "formal_retrieval_executed_but_freeze_failed_no_rerun",
+  "failure": {
+    "phase": "final_artifact_seal",
+    "exception": "ValueError: Evaluation-only data is forbidden in prediction artifacts",
+    "triggering_key": "payload.resources.reference_runtime",
+    "meaning": "historical CPU runtime metadata key rejected by the existing prefix guard; no Cook ground-truth ingestion detected",
+    "persistence_defect": "candidate rankings/scores existed in process memory only; process exited without saving them"
+  },
+  "handoff": {
+    "canonical_seal": "5cb6c49b52759b1fbc56b4e0a60935a6b8ea3599ff90f47c52e33f79517fb87a",
+    "serialized_sha256": "6093a26bfd981420b89087948ed3afc8f7fcad4f7d445ab755ee2d8e9423b6c0",
+    "review_sha256": "8339d19c5d87c631c1cad5839fc390af46b3afe520d9ea2e279c1a6fb0697f27",
+    "configuration_sha256": "981627c9414808cb72bb24553498296f3ee3a72d95fe691c22484a7dc83296de"
+  },
+  "retrieval_contract_sha256": "546b9db3f4219d479940c8a5140acfc0c060684cc101c5fd714f77a4a6ebe369",
+  "retrieval_journal_sha256": "3f4267dceac56c6012510448fe04ab4c37f62d4e5dd8a876a11f68d2666102de",
+  "reaction_artifact_path": "benchmark/cook_antotate/staged/_runs/prompt11-reaction-retrieval/reactions-frozen.json",
+  "reaction_artifact_exists": false,
+  "reaction_artifact_seal": null,
+  "reaction_serialized_sha256": null,
+  "queries_private_sha256": "471723218092b05b8b8a749e16ae5b0f4754a9a5dcacc61dcbfeffed3bc2c323",
+  "population_summaries": {
+    "all": {
+      "denominator": 94,
+      "journal_reported_successful_with_ten": 94,
+      "frozen_candidate_records_available": 0,
+      "bm25_dense_nonempty_and_overlap": null,
+      "fused_component_contributions": null,
+      "ranking_ties_and_scores": null,
+      "sink_candidate_repetition_and_catalog_patterns": null,
+      "candidate_analysis_status": "unavailable_candidates_not_persisted_before_seal_failure",
+      "reactions_some_chemical_evidence": 57,
+      "reactions_no_chemical_evidence": 37,
+      "complete_chemical_evidence": 0,
+      "participant_incidences": 380,
+      "eligible_participant_incidences": 272,
+      "query_diagnostics": {
+        "sparse_chars": {
+          "n": 94,
+          "min": 62,
+          "median": 419.0,
+          "mean": 355.8936170212766,
+          "max": 780
+        },
+        "sparse_terms": {
+          "n": 94,
+          "min": 6,
+          "median": 48.0,
+          "mean": 43.07446808510638,
+          "max": 102
+        },
+        "dense_chars": {
+          "n": 94,
+          "min": 62,
+          "median": 212.5,
+          "mean": 194.0744680851064,
+          "max": 389
+        },
+        "dense_tokens_untruncated": {
+          "n": 94,
+          "min": 25,
+          "median": 97.5,
+          "mean": 88.80851063829788,
+          "max": 179
+        },
+        "dense_tokens_used": {
+          "n": 94,
+          "min": 25,
+          "median": 97.5,
+          "mean": 88.80851063829788,
+          "max": 179
+        }
+      },
+      "dense_truncated": 0,
+      "canonical_enriched_reactions": 57,
+      "canonical_participant_incidences": 203,
+      "compound_enriched_reactions": 55,
+      "compound_participant_incidences": 219,
+      "ec_claims": 0,
+      "ec_eligible_claims": 0,
+      "timing_seconds": {
+        "bm25_s": {
+          "sum": 1.8659628000750672,
+          "n": 94,
+          "min": 0.012390300005790778,
+          "median": 0.022876650000398513,
+          "mean": 0.01985066808590497,
+          "max": 0.029099100007442757
+        },
+        "dense_encode_s": {
+          "sum": 1.851436299897614,
+          "n": 94,
+          "min": 0.010688399997889064,
+          "median": 0.021137950003321748,
+          "mean": 0.019696130849974618,
+          "max": 0.04083879999234341
+        },
+        "dense_rank_s": {
+          "sum": 0.7033866001002025,
+          "n": 94,
+          "min": 0.007018200005404651,
+          "median": 0.007471300006727688,
+          "mean": 0.0074828361712787495,
+          "max": 0.008213399996748194
+        },
+        "fusion_s": {
+          "sum": 0.5718914999306435,
+          "n": 94,
+          "min": 0.005860899997060187,
+          "median": 0.0060686500000883825,
+          "mean": 0.006083952126921739,
+          "max": 0.006385100001352839
+        },
+        "total_s": {
+          "sum": 5.132895100003225,
+          "n": 94,
+          "min": 0.037988900003256276,
+          "median": 0.0603664000009303,
+          "mean": 0.0546052670213109,
+          "max": 0.07936460000928491
+        }
+      }
+    },
+    "biochemical_transformation": {
+      "denominator": 57,
+      "journal_reported_successful_with_ten": 57,
+      "frozen_candidate_records_available": 0,
+      "bm25_dense_nonempty_and_overlap": null,
+      "fused_component_contributions": null,
+      "ranking_ties_and_scores": null,
+      "sink_candidate_repetition_and_catalog_patterns": null,
+      "candidate_analysis_status": "unavailable_candidates_not_persisted_before_seal_failure",
+      "reactions_some_chemical_evidence": 57,
+      "reactions_no_chemical_evidence": 0,
+      "complete_chemical_evidence": 0,
+      "participant_incidences": 343,
+      "eligible_participant_incidences": 272,
+      "query_diagnostics": {
+        "sparse_chars": {
+          "n": 57,
+          "min": 172,
+          "median": 545,
+          "mean": 545.8771929824561,
+          "max": 780
+        },
+        "sparse_terms": {
+          "n": 57,
+          "min": 19,
+          "median": 68,
+          "mean": 67.14035087719299,
+          "max": 102
+        },
+        "dense_chars": {
+          "n": 57,
+          "min": 132,
+          "median": 286,
+          "mean": 279.0175438596491,
+          "max": 389
+        },
+        "dense_tokens_untruncated": {
+          "n": 57,
+          "min": 55,
+          "median": 132,
+          "mean": 129.2280701754386,
+          "max": 179
+        },
+        "dense_tokens_used": {
+          "n": 57,
+          "min": 55,
+          "median": 132,
+          "mean": 129.2280701754386,
+          "max": 179
+        }
+      },
+      "dense_truncated": 0,
+      "canonical_enriched_reactions": 57,
+      "canonical_participant_incidences": 203,
+      "compound_enriched_reactions": 55,
+      "compound_participant_incidences": 219,
+      "ec_claims": 0,
+      "ec_eligible_claims": 0,
+      "timing_seconds": {
+        "bm25_s": {
+          "sum": 1.3938707000925206,
+          "n": 57,
+          "min": 0.018570800006273203,
+          "median": 0.02439040000899695,
+          "mean": 0.02445387193144773,
+          "max": 0.029099100007442757
+        },
+        "dense_encode_s": {
+          "sum": 1.4169761999073671,
+          "n": 57,
+          "min": 0.013872800001990981,
+          "median": 0.02494130001286976,
+          "mean": 0.02485923157732223,
+          "max": 0.04083879999234341
+        },
+        "dense_rank_s": {
+          "sum": 0.43305000009422656,
+          "n": 57,
+          "min": 0.007288900000276044,
+          "median": 0.007580299992696382,
+          "mean": 0.007597368422705729,
+          "max": 0.008213399996748194
+        },
+        "fusion_s": {
+          "sum": 0.3472278999397531,
+          "n": 57,
+          "min": 0.005860899997060187,
+          "median": 0.006082099993363954,
+          "mean": 0.0060917175428026864,
+          "max": 0.006385100001352839
+        },
+        "total_s": {
+          "sum": 3.675711800038698,
+          "n": 57,
+          "min": 0.047735300002386793,
+          "median": 0.06471459999738727,
+          "mean": 0.06448617193050347,
+          "max": 0.07936460000928491
+        }
+      }
+    },
+    "enzyme_degradation_sink": {
+      "denominator": 37,
+      "journal_reported_successful_with_ten": 37,
+      "frozen_candidate_records_available": 0,
+      "bm25_dense_nonempty_and_overlap": null,
+      "fused_component_contributions": null,
+      "ranking_ties_and_scores": null,
+      "sink_candidate_repetition_and_catalog_patterns": null,
+      "candidate_analysis_status": "unavailable_candidates_not_persisted_before_seal_failure",
+      "reactions_some_chemical_evidence": 0,
+      "reactions_no_chemical_evidence": 37,
+      "complete_chemical_evidence": 0,
+      "participant_incidences": 37,
+      "eligible_participant_incidences": 0,
+      "query_diagnostics": {
+        "sparse_chars": {
+          "n": 37,
+          "min": 62,
+          "median": 62,
+          "mean": 63.21621621621622,
+          "max": 65
+        },
+        "sparse_terms": {
+          "n": 37,
+          "min": 6,
+          "median": 6,
+          "mean": 6,
+          "max": 6
+        },
+        "dense_chars": {
+          "n": 37,
+          "min": 62,
+          "median": 62,
+          "mean": 63.21621621621622,
+          "max": 65
+        },
+        "dense_tokens_untruncated": {
+          "n": 37,
+          "min": 25,
+          "median": 28,
+          "mean": 26.54054054054054,
+          "max": 28
+        },
+        "dense_tokens_used": {
+          "n": 37,
+          "min": 25,
+          "median": 28,
+          "mean": 26.54054054054054,
+          "max": 28
+        }
+      },
+      "dense_truncated": 0,
+      "canonical_enriched_reactions": 0,
+      "canonical_participant_incidences": 0,
+      "compound_enriched_reactions": 0,
+      "compound_participant_incidences": 0,
+      "ec_claims": 0,
+      "ec_eligible_claims": 0,
+      "timing_seconds": {
+        "bm25_s": {
+          "sum": 0.47209209998254664,
+          "n": 37,
+          "min": 0.012390300005790778,
+          "median": 0.012751200003549457,
+          "mean": 0.012759245945474234,
+          "max": 0.013253299999632873
+        },
+        "dense_encode_s": {
+          "sum": 0.4344600999902468,
+          "n": 37,
+          "min": 0.010688399997889064,
+          "median": 0.011668699997244403,
+          "mean": 0.011742164864601265,
+          "max": 0.013103000004775822
+        },
+        "dense_rank_s": {
+          "sum": 0.2703366000059759,
+          "n": 37,
+          "min": 0.007018200005404651,
+          "median": 0.007259999998495914,
+          "mean": 0.007306394594756106,
+          "max": 0.007946700003230944
+        },
+        "fusion_s": {
+          "sum": 0.22466359999089036,
+          "n": 37,
+          "min": 0.005936799992923625,
+          "median": 0.006051500007743016,
+          "mean": 0.006071989188942983,
+          "max": 0.006265400006668642
+        },
+        "total_s": {
+          "sum": 1.4571832999645267,
+          "n": 37,
+          "min": 0.037988900003256276,
+          "median": 0.039386099990224466,
+          "mean": 0.0393833324314737,
+          "max": 0.04127879999577999
+        }
+      }
+    }
+  },
+  "parity": {
+    "passed": true,
+    "report_sha256": "c1bc8482fe276e9ae778e00805738d8d33803a6671ec81cfcb935efcd59763a4"
+  },
+  "performance": {
+    "initialization": {
+      "initialization_s": 1.5728510999906575,
+      "encoder_load_s": 0.6914789000002202,
+      "fresh_matrix_sha256": "a92a6b38e33280009b7dce9871d522d2c3a27324061089f5fdff2048cb449393",
+      "bm25_corpus_sha256": "cac4d29fbaedb7fca6352c6089f708037799b8d3a2fe997b734bb08302b62e36",
+      "bm25_index_sha256": "e2f8d2dc8be372c3352ef4e9752ddc209a61be8d7887b0f57866b63fa288e182",
+      "fresh_production_matrix_reused": true
+    },
+    "query_construction_s": 0.09212780000234488,
+    "fresh_encoding_and_parity_seconds": 367.34915520000504,
+    "formal_peak_memory": null,
+    "formal_total_wall_seconds": null
+  },
+  "evaluation": {
+    "accepted_reaction_positive_denominator": 0,
+    "accepted_species_equivalences": 0,
+    "recall": {
+      "1": {
+        "value": null,
+        "denominator": 0,
+        "reason": "no_independently_accepted_positive_references"
+      },
+      "3": {
+        "value": null,
+        "denominator": 0,
+        "reason": "no_independently_accepted_positive_references"
+      },
+      "5": {
+        "value": null,
+        "denominator": 0,
+        "reason": "no_independently_accepted_positive_references"
+      },
+      "10": {
+        "value": null,
+        "denominator": 0,
+        "reason": "no_independently_accepted_positive_references"
+      }
+    },
+    "sinks_are_not_verified_negatives": true,
+    "protocol_sha256": "8230c2045d94cf244702125857e05324c2d54d770e657b2a6896f2aacb437f50"
+  },
+  "selection_readiness": {
+    "blocked": true,
+    "reason": "no sealed candidate artifact",
+    "proposed_model": "same local Qwen; no selection approval",
+    "qwen_weights_loaded": false,
+    "generative_calls": 0,
+    "selection_handoff_active": false,
+    "existing_grounded_validator_requires_exactly_ten": true,
+    "remaining": [
+      "approved retrieval recovery and successful freeze",
+      "tokenizer-only full context sizing",
+      "grounded schema and exact-ID/evidence-rank grammar validation",
+      "frozen-candidate transport and prompt mapping approval",
+      "execution, tokens, batching, effort, quantization, repair and abstention decisions"
+    ]
+  },
+  "prior_files_preserved": 101,
+  "prior_inventory_sha256": "9347345a078c831e21de99967d43010393dc8536da3218d4b912f9272c8c2662",
+  "production_source_changed": false,
+  "rerun_executed": false,
+  "generative_calls": 0,
+  "recovery_implementation_applied": false,
+  "recovery_approval_required": true,
+  "analysis_source_sha256": "fc6a78b2d08c38b2452d542df5c029cedb0215d8a4bbe1570fa8364321912340"
+}

@@ -1,6 +1,40 @@
 ﻿# Cook–Antotate roadmap — revised execution gates
 
-**Current checkpoint: Prompt 10C qualifier assessment complete; STOP before handoff/reaction execution.**
+**Current checkpoint: Prompt 11 handoff complete; reaction freeze failed; STOP for recovery approval.**
+Prompt 11 superseded the historical handoff/retrieval stops below. All 101
+species were preserved and the 54 supported, qualifier-valid chemical
+identities activated. Handoff: `staged/_runs/prompt11-species-handoff/accepted-species-handoff.json`,
+seal `5cb6c49b52759b1fbc56b4e0a60935a6b8ea3599ff90f47c52e33f79517fb87a`.
+The full evidence accounting matched: 57 reactions with some evidence, 37
+without, 0 complete, 272/380 participant incidences (272/343 transformations).
+
+Fresh exact-ranking parity passed both synthetic fixtures and all 22 existing
+May verification Top-100 BM25/dense/RRF orders. Main and opt-in tests covered
+211 unique passed cases. The final production P1 BM25 + Q2 epoch-1 BGE-small
+CPU float32 condition ran once: batch maximum 64, max 256 CLS/L2, depth 100
+each, equal RRF k=60, final ten; all 94 reactions (57 transformations, 37 sinks).
+The journal reports ten candidates for each, but final sealing rejected the
+technical `resources.reference_runtime` key under the existing isolation guard.
+In-memory candidate arrays were not persisted and were lost on process exit.
+**There is no valid reaction freeze or reaction artifact seal.** No second
+retrieval has run. All 101 protected prior files and production source remain
+unchanged. Five new persistence regressions pass (216 unique passed tests total).
+
+See the [handoff report](staged/species_handoff_report.md),
+[retrieval failure report](staged/reaction_retrieval_report.md) and
+[unapplied recovery proposal](staged/prompt11_recovery_proposal.md).
+Explicit approval is required for the concrete persistence patch and a new
+same-condition recovery attempt. Preserve the failed attempt, original contract
+and valid handoff. No generative inference, selection, annotation assignment,
+reference-assisted prediction, ablation or production changes occurred.
+Independent species and reaction adjudication remains pending; reaction
+Recall@1/3/5/10 is unavailable (accepted-positive denominator zero).
+Reaction selection stays blocked until a valid freeze exists, tokenizer-only
+context/schema/grammar assessment is complete, and configuration is explicitly
+approved. Qwen is proposed, not approved. End-to-end evaluation and error
+analysis remain pending.
+
+### Completed Prompt 10C checkpoint
 The guarded low-effort qualifier run completed after fresh production preflight
 and all 83 unique applicable tests passed. Two initial requests (30 + 24 groups)
 produced **54 valid LLM `is` assignments**, with no repairs, unavailable modeled
@@ -186,8 +220,8 @@ retrieval-order fallback is diagnostic only.
 | 2B retrieval review — complete; reference adjudication pending | Candidate-blind queue; no accepted target equivalences; exact unbatched selection sizing | STOP for independent mapping review and explicit selection configuration/attempt/bypass approval |
 | 2C.1 species ranking — complete | Prompt 10A positional exact-ID ranking and frozen provisional choices; candidate-blind review evidence prepared independently | No accepted annotation, support or qualifier inference |
 | 2C.2 identity support — complete | R3 verified unchanged native/runtime/frozen inputs, passed fresh production preflight and all 60 unique tests; ten requests sealed 54 supported / two unresolved identities, preserving 45 missing identities | Intermediate freeze only; independent biological review pending; STOP before qualifiers |
-| 2C.3 qualifier assignment — complete | Guarded primary low effort, 54 valid modeled `is` qualifiers, all 101 species sealed; unavailable-response/partial-recovery safeguards tested; no failures or repairs | Completed assessment is not an active accepted-species handoff; STOP for explicit handoff/reaction approval |
-| 3A | Final Phase 3D P1/Q2 reaction retrieval using S001 and automated species selections; freeze candidates | Preserve the frozen fine-tuned bi-encoder; no reference corrections or curated-species arm; no selection |
+| 2C.3 qualifier assignment and authorized handoff — complete | Prompt 10C: 54 valid modeled `is` qualifiers, all 101 species sealed; Prompt 11: distinct accepted-species handoff activated with 47 explicitly unannotated | Automated validation acceptance only; independent biological review pending |
+| 3A — incomplete; final freeze failed | One final P1/Q2 CPU condition executed on all 94; journal reports ten candidates each; final guard rejected technical metadata and unpersisted candidate arrays were lost | STOP for approval of the concrete persistence patch and separately bound same-condition recovery; no selection |
 | 3B | Review frozen reaction retrieval and strict selector payload/context compatibility | STOP for retrieval review and explicit reaction selection model/configuration approval |
 | 3C | Approved reaction selection on frozen candidates | Approval required for local and API models |
 | 4 | End-to-end performance evaluation with explicit denominators | Predictions required; report unavailable metrics for missing references |

@@ -1,0 +1,50 @@
+{
+  "configuration": {
+    "stage": "accepted_species_handoff",
+    "source_sha256": "9d2369c316b64721f40579e0a3bf068a63d64376fc0653bb99e1778c6c25b5ff",
+    "parent_seal": "eeb7ed1aa75cc4b1ea5467e586e91e3dadb0cb9c8319238637d505299926cb25",
+    "parent_serialized_sha256": "ebefaaa39dcbd350c2b54e960f731b4efe4cd363410e3967e8006e33a9331d44",
+    "population_sha256": "3e09d7ff2930569359505cdc8e98bba738b6200c4ee41f9ea800818cd8695b2c",
+    "handoff_rows_sha256": "69a4f5f160562101a91f0926077f1d169ef01178f1b969a2d280447e10b1a85a",
+    "automated_policy_acceptance_only": true,
+    "accepted_count": 54,
+    "unannotated_count": 47,
+    "production_evidence_sha256": "8bb27030ec941c5eb9d946222ed62efffae54b0252a9ed3cada163d16cd85f8a",
+    "code_sha256": "177b2fe73f86d653999d6d6cef4db43aadfdb675148800d5080002dcab62dfb1",
+    "test_sha256": "a362c7a262b9bf4a434e96181d010757c0852572567450e4a098f736744e6ce6"
+  },
+  "population": {
+    "accepted_supported_chemical_is": 54,
+    "chemical_retrieval_miss": 5,
+    "unknown_classification": 1,
+    "taxonomy_blocked": 39,
+    "identity_unresolved": 2
+  },
+  "evidence": {
+    "eligible_species": 54,
+    "reactions": 94,
+    "reactions_with_evidence": 57,
+    "reactions_without_evidence": 37,
+    "complete_reactions": 0,
+    "participant_incidences": 380,
+    "eligible_participant_incidences": 272
+  },
+  "prior_files": 101,
+  "prior_inventory_sha256": "9347345a078c831e21de99967d43010393dc8536da3218d4b912f9272c8c2662",
+  "reaction_inventory_sha256": "9131d465c1d5b2bdfeb86d1cd3ab0ff729e24341b53222143dd378c1911cbaf8",
+  "reaction_source_order_sha256": "fb7a1fa79136bd7994c3f753385379d9f2a26cf7c8d72de2c83955fb5d6e3b1d",
+  "reaction_strata": {
+    "biochemical_transformation": 57,
+    "enzyme_degradation_sink": 37
+  },
+  "generative_calls": 0,
+  "species_prediction_stages_rerun": false,
+  "original_model_overwritten": false,
+  "independent_biological_accuracy": "unavailable",
+  "freeze": {
+    "canonical_seal": "5cb6c49b52759b1fbc56b4e0a60935a6b8ea3599ff90f47c52e33f79517fb87a",
+    "serialized_sha256": "6093a26bfd981420b89087948ed3afc8f7fcad4f7d445ab755ee2d8e9423b6c0",
+    "review_sha256": "8339d19c5d87c631c1cad5839fc390af46b3afe520d9ea2e279c1a6fb0697f27",
+    "configuration_sha256": "981627c9414808cb72bb24553498296f3ee3a72d95fe691c22484a7dc83296de"
+  }
+}
