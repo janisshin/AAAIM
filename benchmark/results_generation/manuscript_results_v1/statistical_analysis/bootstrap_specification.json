@@ -1,0 +1,14 @@
+{
+  "seed": 20260902,
+  "replicates": 10000,
+  "order": [
+    "heldout",
+    "validation"
+  ],
+  "cluster_order": "lexicographic",
+  "estimator": "reaction-weighted ratio of sums; whole clusters sampled with replacement",
+  "interval": "pointwise 95% percentile, numpy linear percentile",
+  "undefined_policy": "zero denominator -> undefined; percentiles over finite replicates, report count; all undefined -> null",
+  "paired": "identical draws reused for all methods within population",
+  "hypothesis_tests": null
+}

@@ -1,0 +1,15 @@
+% Long tables may require landscape or supplementary placement.
+\begin{tabular}{lllllllllllllllllll}
+population & method & analysis & N & H & C & A & I & F & B\_present & B\_absent & absent\_incorrect & absent\_failures & present\_incorrect & present\_failures & ceiling & ceiling\_gap & absent\_abstention\_rate & present\_abstention\_rate \\
+\hline
+validation & qwen\_json & strict & 969 & 950 & 889 & 943 & 54 & 26 & 0 & 0 & 11 & 8 & 43 & 18 & 0.980392156863 & 0.062951496388 & 0 & 0 \\
+validation & qwen\_json & relaxed & 969 & 950 & 896 & 955 & 59 & 14 & 0 & 0 & 13 & 6 & 46 & 8 & 0.980392156863 & 0.0557275541796 & 0 & 0 \\
+validation & metabolm\_json & strict & 969 & 950 & 38 & 42 & 4 & 927 & 0 & 0 & 2 & 17 & 2 & 910 & 0.980392156863 & 0.941176470588 & 0 & 0 \\
+validation & metabolm\_json & relaxed & 969 & 950 & 908 & 967 & 59 & 2 & 0 & 0 & 19 & 0 & 40 & 2 & 0.980392156863 & 0.0433436532508 & 0 & 0 \\
+validation & metabolm\_mcqa & strict & 969 & 950 & 904 & 968 & 64 & 0 & 1 & 0 & 19 & 0 & 45 & 0 & 0.980392156863 & 0.047471620227 & 0 & 0.00105263157895 \\
+heldout & qwen\_json & strict & 1350 & 1290 & 1199 & 1319 & 120 & 29 & 2 & 0 & 51 & 9 & 69 & 20 & 0.955555555556 & 0.0674074074074 & 0 & 0.0015503875969 \\
+heldout & qwen\_json & relaxed & 1350 & 1290 & 1209 & 1334 & 125 & 14 & 2 & 0 & 52 & 8 & 73 & 6 & 0.955555555556 & 0.06 & 0 & 0.0015503875969 \\
+heldout & metabolm\_json & strict & 1350 & 1290 & 68 & 79 & 11 & 1271 & 0 & 0 & 7 & 53 & 4 & 1218 & 0.955555555556 & 0.905185185185 & 0 & 0 \\
+heldout & metabolm\_json & relaxed & 1350 & 1290 & 1229 & 1348 & 119 & 2 & 0 & 0 & 60 & 0 & 59 & 2 & 0.955555555556 & 0.0451851851852 & 0 & 0 \\
+heldout & metabolm\_mcqa & strict & 1350 & 1290 & 1212 & 1340 & 128 & 1 & 4 & 5 & 55 & 0 & 73 & 1 & 0.955555555556 & 0.0577777777778 & 0.0833333333333 & 0.0031007751938 \\
+\end{tabular}

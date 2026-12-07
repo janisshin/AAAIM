@@ -1,0 +1,9 @@
+# Publication review
+
+Prompt11 authorizes only this sanitized aggregate package on `janisshin/AAAIM`, branch `results/reaction-annotation-manuscript`, based on verified fork main `eccd71efb1987700d98da22069df7c86125db63f`.
+
+The original Prompt10 candidate and authoritative experiment files are preserved unchanged. This release omits234 anonymous per-group records from the aggregate JSON and removes their individual plotted points. S1 instead uses existing aggregate improving/unchanged/worsening counts. All other aggregate fields are exactly equal to the original. All scientific data tables are byte-identical; only the provenance table's PDF-QC description changed. The other13 PNGs are byte-identical. PDF/SVG exports and their hashes were regenerated with unchanged scientific inputs. A package-local `.gitattributes` preserves exact file bytes and checksum validity under Windows automatic newline conversion.
+
+The package contains no individual reference labels, evidence payloads, reaction-level outcomes, raw requests/responses, checkpoints, weights, environments, credentials, personal absolute paths, or individual model/cluster records. Cross-group counts, macro/micro summaries and concentration measures remain. Source registry entries contain repository-relative identities and hashes only, not private source content. PDF metadata, SVG text, scripts, Markdown targets and JSON keys were inspected. No local archive/cleanup inventory is included in publication.
+
+GPT remains deferred. The historical exposure, outcome-informed split, accepted runtime deviation and strict/relaxed caveats remain in the methodology and limitations. No inference, retrieval execution, pipeline optimization or scoring-policy changes occurred. This publication does not merge into main and does not create a PR.

@@ -1,0 +1,13 @@
+population,method,group_type,groups,macro_accuracy,reaction_micro_accuracy,improving_groups,worsening_groups,unchanged_groups,largest3_share_of_positive_net_counts
+validation,qwen_json,cluster_id,12,0.677481672788,0.917440660475,4,2,6,0.95
+validation,qwen_json,model_id,18,0.639910604325,0.917440660475,4,5,9,0.95
+validation,metabolm_json,cluster_id,12,0.0408231974055,0.0392156862745,0,11,1,NA
+validation,metabolm_json,model_id,18,0.0435022645571,0.0392156862745,0,17,1,NA
+validation,metabolm_mcqa,cluster_id,12,0.706493031567,0.932920536636,4,0,8,0.96
+validation,metabolm_mcqa,model_id,18,0.68623115821,0.932920536636,4,0,14,0.96
+heldout,qwen_json,cluster_id,21,0.595824601521,0.888148148148,6,4,11,0.942307692308
+heldout,qwen_json,model_id,27,0.510993729609,0.888148148148,6,4,17,0.942307692308
+heldout,metabolm_json,cluster_id,21,0.0573409886373,0.0503703703704,0,16,5,NA
+heldout,metabolm_json,model_id,27,0.0536870678632,0.0503703703704,0,20,7,NA
+heldout,metabolm_mcqa,cluster_id,21,0.693403129477,0.897777777778,7,0,14,0.83606557377
+heldout,metabolm_mcqa,model_id,27,0.608983643897,0.897777777778,11,0,16,0.83606557377

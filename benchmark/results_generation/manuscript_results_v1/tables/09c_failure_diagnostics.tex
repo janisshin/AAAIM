@@ -1,0 +1,16 @@
+% Long tables may require landscape or supplementary placement.
+\begin{tabular}{lllllll}
+population & method & stage & field & reason & occurrences & overlapping \\
+\hline
+validation & qwen\_json & semantic & cross\_field & selection does not match supplied evidence/rank/support & 18 & True \\
+validation & qwen\_json & semantic & cross\_field & selection has abstention reason & 9 & True \\
+validation & metabolm\_json & schema & abstention\_reason & missing & 921 & True \\
+validation & metabolm\_json & schema & confidence & missing & 660 & True \\
+validation & metabolm\_json & semantic & cross\_field & selection does not match supplied evidence/rank/support & 5 & True \\
+heldout & qwen\_json & semantic & cross\_field & selection does not match supplied evidence/rank/support & 24 & True \\
+heldout & qwen\_json & semantic & cross\_field & selection has abstention reason & 13 & True \\
+heldout & metabolm\_json & schema & confidence & missing & 924 & True \\
+heldout & metabolm\_json & schema & abstention\_reason & missing & 1267 & True \\
+heldout & metabolm\_json & schema & supporting\_evidence\_ids & too\_long & 1 & True \\
+heldout & metabolm\_json & semantic & cross\_field & selection does not match supplied evidence/rank/support & 4 & True \\
+\end{tabular}

@@ -1,0 +1,55 @@
+% Long tables may require landscape or supplementary placement.
+\begin{tabular}{lllllllllll}
+population & method & analysis & metric & numerator & denominator & value & ci\_low & ci\_high & defined\_replicates & undefined\_replicates \\
+\hline
+validation & R8 & strict & exact\_match\_accuracy & 879 & 969 & 0.907120743034 & 0.63218198593 & 0.947186738902 & 10000 & 0 \\
+validation & qwen\_json & strict & exact\_match\_accuracy & 889 & 969 & 0.917440660475 & 0.668083383582 & 0.955350570673 & 10000 & 0 \\
+validation & qwen\_json & strict & conditional\_selection\_accuracy & 889 & 950 & 0.935789473684 & 0.712598425197 & 0.974423148434 & 10000 & 0 \\
+validation & qwen\_json & strict & precision & 889 & 943 & 0.942735949099 & 0.716655405405 & 0.976831091181 & 10000 & 0 \\
+validation & qwen\_json & strict & coverage & 943 & 969 & 0.973168214654 & 0.92916511194 & 0.982021113565 & 10000 & 0 \\
+validation & qwen\_json & strict & reference\_present\_abstention & 0 & 950 & 0 & 0 & 0 & 10000 & 0 \\
+validation & qwen\_json & strict & reference\_absent\_abstention & 0 & 19 & 0 & 0 & 0 & 10000 & 0 \\
+validation & qwen\_json & strict & technical\_failure\_rate & 26 & 969 & 0.0268317853457 & 0.0179788864354 & 0.0708348880597 & 10000 & 0 \\
+validation & qwen\_json & strict & valid\_response\_rate & 943 & 969 & 0.973168214654 & 0.92916511194 & 0.982021113565 & 10000 & 0 \\
+validation & metabolm\_json & strict & exact\_match\_accuracy & 38 & 969 & 0.0392156862745 & 0.0238568588469 & 0.066486611265 & 10000 & 0 \\
+validation & metabolm\_json & strict & conditional\_selection\_accuracy & 38 & 950 & 0.04 & 0.0241779497099 & 0.0705898337596 & 10000 & 0 \\
+validation & metabolm\_json & strict & precision & 38 & 42 & 0.904761904762 & 0.571428571429 & 1 & 10000 & 0 \\
+validation & metabolm\_json & strict & coverage & 42 & 969 & 0.0433436532508 & 0.0277357979426 & 0.098271369767 & 10000 & 0 \\
+validation & metabolm\_json & strict & reference\_present\_abstention & 0 & 950 & 0 & 0 & 0 & 10000 & 0 \\
+validation & metabolm\_json & strict & reference\_absent\_abstention & 0 & 19 & 0 & 0 & 0 & 10000 & 0 \\
+validation & metabolm\_json & strict & technical\_failure\_rate & 927 & 969 & 0.956656346749 & 0.901728630233 & 0.972264202057 & 10000 & 0 \\
+validation & metabolm\_json & strict & valid\_response\_rate & 42 & 969 & 0.0433436532508 & 0.0277357979426 & 0.098271369767 & 10000 & 0 \\
+validation & metabolm\_mcqa & strict & exact\_match\_accuracy & 904 & 969 & 0.932920536636 & 0.731510821984 & 0.964706049751 & 10000 & 0 \\
+validation & metabolm\_mcqa & strict & conditional\_selection\_accuracy & 904 & 950 & 0.951578947368 & 0.781690140845 & 0.978709697041 & 10000 & 0 \\
+validation & metabolm\_mcqa & strict & precision & 904 & 968 & 0.933884297521 & 0.735849056604 & 0.965375413209 & 10000 & 0 \\
+validation & metabolm\_mcqa & strict & coverage & 968 & 969 & 0.998968008256 & 0.990196078431 & 1 & 10000 & 0 \\
+validation & metabolm\_mcqa & strict & reference\_present\_abstention & 1 & 950 & 0.00105263157895 & 0 & 0.0104712041885 & 10000 & 0 \\
+validation & metabolm\_mcqa & strict & reference\_absent\_abstention & 0 & 19 & 0 & 0 & 0 & 10000 & 0 \\
+validation & metabolm\_mcqa & strict & technical\_failure\_rate & 0 & 969 & 0 & 0 & 0 & 10000 & 0 \\
+validation & metabolm\_mcqa & strict & valid\_response\_rate & 969 & 969 & 1 & 1 & 1 & 10000 & 0 \\
+heldout & R8 & strict & exact\_match\_accuracy & 1151 & 1350 & 0.852592592593 & 0.370211590455 & 0.893617021277 & 10000 & 0 \\
+heldout & qwen\_json & strict & exact\_match\_accuracy & 1199 & 1350 & 0.888148148148 & 0.411501624286 & 0.926108719887 & 10000 & 0 \\
+heldout & qwen\_json & strict & conditional\_selection\_accuracy & 1199 & 1290 & 0.929457364341 & 0.534649197678 & 0.952518014077 & 10000 & 0 \\
+heldout & qwen\_json & strict & precision & 1199 & 1319 & 0.909021986353 & 0.455113636364 & 0.94293487952 & 10000 & 0 \\
+heldout & qwen\_json & strict & coverage & 1319 & 1350 & 0.977037037037 & 0.84301910299 & 0.986888122908 & 10000 & 0 \\
+heldout & qwen\_json & strict & reference\_present\_abstention & 2 & 1290 & 0.0015503875969 & 0 & 0.0384615384615 & 10000 & 0 \\
+heldout & qwen\_json & strict & reference\_absent\_abstention & 0 & 60 & 0 & 0 & 0 & 10000 & 0 \\
+heldout & qwen\_json & strict & technical\_failure\_rate & 29 & 1350 & 0.0214814814815 & 0.0123381311572 & 0.134035487708 & 10000 & 0 \\
+heldout & qwen\_json & strict & valid\_response\_rate & 1321 & 1350 & 0.978518518519 & 0.865964512292 & 0.987661868843 & 10000 & 0 \\
+heldout & metabolm\_json & strict & exact\_match\_accuracy & 68 & 1350 & 0.0503703703704 & 0.0293499865128 & 0.0823559733172 & 10000 & 0 \\
+heldout & metabolm\_json & strict & conditional\_selection\_accuracy & 68 & 1290 & 0.0527131782946 & 0.0310557588134 & 0.10377664788 & 10000 & 0 \\
+heldout & metabolm\_json & strict & precision & 68 & 79 & 0.860759493671 & 0.355555555556 & 0.981308411215 & 9997 & 3 \\
+heldout & metabolm\_json & strict & coverage & 79 & 1350 & 0.0585185185185 & 0.037710234595 & 0.145041245999 & 10000 & 0 \\
+heldout & metabolm\_json & strict & reference\_present\_abstention & 0 & 1290 & 0 & 0 & 0 & 10000 & 0 \\
+heldout & metabolm\_json & strict & reference\_absent\_abstention & 0 & 60 & 0 & 0 & 0 & 10000 & 0 \\
+heldout & metabolm\_json & strict & technical\_failure\_rate & 1271 & 1350 & 0.941481481481 & 0.854958754001 & 0.962289765405 & 10000 & 0 \\
+heldout & metabolm\_json & strict & valid\_response\_rate & 79 & 1350 & 0.0585185185185 & 0.037710234595 & 0.145041245999 & 10000 & 0 \\
+heldout & metabolm\_mcqa & strict & exact\_match\_accuracy & 1212 & 1350 & 0.897777777778 & 0.514491706459 & 0.929778419575 & 10000 & 0 \\
+heldout & metabolm\_mcqa & strict & conditional\_selection\_accuracy & 1212 & 1290 & 0.939534883721 & 0.673262566641 & 0.95596353451 & 10000 & 0 \\
+heldout & metabolm\_mcqa & strict & precision & 1212 & 1340 & 0.90447761194 & 0.548770653029 & 0.935649771747 & 10000 & 0 \\
+heldout & metabolm\_mcqa & strict & coverage & 1340 & 1350 & 0.992592592593 & 0.89472614463 & 0.999193247453 & 10000 & 0 \\
+heldout & metabolm\_mcqa & strict & reference\_present\_abstention & 4 & 1290 & 0.0031007751938 & 0 & 0.070799598318 & 10000 & 0 \\
+heldout & metabolm\_mcqa & strict & reference\_absent\_abstention & 5 & 60 & 0.0833333333333 & 0 & 0.310344827586 & 10000 & 0 \\
+heldout & metabolm\_mcqa & strict & technical\_failure\_rate & 1 & 1350 & 0.000740740740741 & 0 & 0.0128205128205 & 10000 & 0 \\
+heldout & metabolm\_mcqa & strict & valid\_response\_rate & 1349 & 1350 & 0.999259259259 & 0.987179487179 & 1 & 10000 & 0 \\
+\end{tabular}

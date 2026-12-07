@@ -1,0 +1,18 @@
+{
+  "status": "publication_quality_control_passed",
+  "offline_tests_passed": 16,
+  "independent_checks": {
+    "source_hashes": 254,
+    "bootstrap_intervals": 250,
+    "table_records": 178,
+    "published_metrics": 40
+  },
+  "original_sources_unchanged": true,
+  "inference_executed": false,
+  "retrieval_executed": false,
+  "GPT": "deferred",
+  "pdf_raster_review": "all14 final PDFs rendered and visually inspected with existing LibreOffice PDFium",
+  "publication_authorized_by": "Prompt11",
+  "individual_group_records_withheld": 234,
+  "scientific_aggregate_fields_unchanged": true
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "figure": "figure_01_retrieval",
+    "pdf": "figures/figure_01_retrieval.pdf",
+    "svg": "figures/figure_01_retrieval.svg",
+    "png": "figures/figure_01_retrieval.png"
+  },
+  {
+    "figure": "figure_02_retrieval_ablations",
+    "pdf": "figures/figure_02_retrieval_ablations.pdf",
+    "svg": "figures/figure_02_retrieval_ablations.svg",
+    "png": "figures/figure_02_retrieval_ablations.png"
+  },
+  {
+    "figure": "figure_03_strict_accuracy",
+    "pdf": "figures/figure_03_strict_accuracy.pdf",
+    "svg": "figures/figure_03_strict_accuracy.svg",
+    "png": "figures/figure_03_strict_accuracy.png"
+  },
+  {
+    "figure": "figure_04_precision_coverage",
+    "pdf": "figures/figure_04_precision_coverage.pdf",
+    "svg": "figures/figure_04_precision_coverage.svg",
+    "png": "figures/figure_04_precision_coverage.png"
+  },
+  {
+    "figure": "figure_05_output_reliability",
+    "pdf": "figures/figure_05_output_reliability.pdf",
+    "svg": "figures/figure_05_output_reliability.svg",
+    "png": "figures/figure_05_output_reliability.png"
+  },
+  {
+    "figure": "figure_06_paired_outcomes",
+    "pdf": "figures/figure_06_paired_outcomes.pdf",
+    "svg": "figures/figure_06_paired_outcomes.svg",
+    "png": "figures/figure_06_paired_outcomes.png"
+  },
+  {
+    "figure": "figure_07_opportunity_outcomes",
+    "pdf": "figures/figure_07_opportunity_outcomes.pdf",
+    "svg": "figures/figure_07_opportunity_outcomes.svg",
+    "png": "figures/figure_07_opportunity_outcomes.png"
+  },
+  {
+    "figure": "figure_08_efficiency",
+    "pdf": "figures/figure_08_efficiency.pdf",
+    "svg": "figures/figure_08_efficiency.svg",
+    "png": "figures/figure_08_efficiency.png"
+  },
+  {
+    "figure": "supplement_S1_heterogeneity",
+    "pdf": "figures/supplement_S1_heterogeneity.pdf",
+    "svg": "figures/supplement_S1_heterogeneity.svg",
+    "png": "figures/supplement_S1_heterogeneity.png"
+  },
+  {
+    "figure": "supplement_S2_abstention",
+    "pdf": "figures/supplement_S2_abstention.pdf",
+    "svg": "figures/supplement_S2_abstention.svg",
+    "png": "figures/supplement_S2_abstention.png"
+  },
+  {
+    "figure": "supplement_S3_failure_diagnostics",
+    "pdf": "figures/supplement_S3_failure_diagnostics.pdf",
+    "svg": "figures/supplement_S3_failure_diagnostics.svg",
+    "png": "figures/supplement_S3_failure_diagnostics.png"
+  },
+  {
+    "figure": "supplement_S4_mcqa_compliance",
+    "pdf": "figures/supplement_S4_mcqa_compliance.pdf",
+    "svg": "figures/supplement_S4_mcqa_compliance.svg",
+    "png": "figures/supplement_S4_mcqa_compliance.png"
+  },
+  {
+    "figure": "supplement_S5_fusion_all_metrics",
+    "pdf": "figures/supplement_S5_fusion_all_metrics.pdf",
+    "svg": "figures/supplement_S5_fusion_all_metrics.svg",
+    "png": "figures/supplement_S5_fusion_all_metrics.png"
+  },
+  {
+    "figure": "supplement_S6_relaxed_paired",
+    "pdf": "figures/supplement_S6_relaxed_paired.pdf",
+    "svg": "figures/supplement_S6_relaxed_paired.svg",
+    "png": "figures/supplement_S6_relaxed_paired.png"
+  }
+]

@@ -1,0 +1,11 @@
+% Long tables may require landscape or supplementary placement.
+\begin{tabular}{lllllllllllllll}
+population & method & requests & wall\_seconds & generation\_seconds & mean\_latency\_seconds & median\_latency\_seconds & p95\_latency\_seconds & input\_tokens & output\_tokens & peak\_allocated\_bytes & peak\_reserved\_bytes & annotations\_per\_hour & strict\_correct\_per\_hour & output\_allowance \\
+\hline
+validation & qwen\_json & 969 & 31514.8081419 & 31439.0351832 & 32.4448247505 & 29.8692116 & 46.0946356 & 4331870 & 312075 & 4733743616 & 8799649792 & 110.690821416 & 101.552260308 & 2048 \\
+validation & metabolm\_json & 969 & 33690.6231384 & 33635.7836926 & 34.711851076 & 34.0450898 & 47.58170206 & 4331870 & 241827 & 4724108288 & 8151629824 & 103.542163221 & 4.06047698904 & 2048 \\
+validation & metabolm\_mcqa & 969 & 2593.61101055 & 2564.8296235 & 2.64688299639 & 2.5268351 & 3.88780414 & 4068302 & 2905 & 4621687296 & 5205131264 & 1344.99737463 & 1254.77567251 & 16 \\
+heldout & qwen\_json & 1350 & 38431.4240339 & 38322.585671 & 28.387100497 & 27.5709056 & 38.174464775 & 5828144 & 422181 & 4437586432 & 5934940160 & 126.459014262 & 112.314339333 & 2048 \\
+heldout & metabolm\_json & 1350 & 38562.8447938 & 38485.8949057 & 28.5080703005 & 27.55129365 & 36.07103236 & 5828144 & 326947 & 4425518080 & 5695864832 & 126.028046582 & 6.34807938338 & 2048 \\
+heldout & metabolm\_mcqa & 1350 & 3232.41432214 & 3192.1472695 & 2.36455353296 & 2.30034835001 & 2.88202873999 & 5460944 & 4054 & 4305233920 & 4758437888 & 1503.52012943 & 1349.82696065 & 16 \\
+\end{tabular}

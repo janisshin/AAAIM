@@ -1,0 +1,21 @@
+# Limitations
+
+The original Phase 2 evaluation used the full corpus. Original cluster-aware splits were subsequently outcome-informed. The final held-out execution was prospective relative to freeze v3, but this is not a historically untouched test set; split construction and prior development exposure can influence results. Validation selected epoch 1 and other pipeline decisions. Training partition membership is 3,497, while the original usable training-example count was 3,466. One selected training run does not quantify seed variability.
+
+P1 uses mapped compounds and complete EC information as soft lexical evidence. Historical EC annotation provenance is uncertain; annotation-derived information and prior curation can contribute to apparent enrichment gains. R4 versus R7 also changes historical CUDA FP16/batching to CPU FP32/query-batch1. R5 versus R8 changes both query representations and dense execution. These are configuration comparisons, not isolated causal mechanisms. Different pretrained architectures (R2 versus R3) are not a fine-tuning comparison.
+
+The accepted runtime differs from the archived environment: Torch 2.7.1+cu128 and Transformers 5.17.0 versus archived Torch 2.13.0+cpu and Transformers 5.16.1. Validation parity preserved all 40 aggregate metrics and all R8 top-ten candidate identities/orderings, but deeper component rankings and one downstream evidence payload differed. Accepted equivalence was empirical and validation-only, not exact byte reproduction or a guarantee for new data. See Table 11 and the immutable freeze v3 report. Retrieval stayed on CPU.
+
+Exact KEGG reference matching may penalize biologically defensible alternatives and cannot adjudicate chemistry beyond the existing references. Multiple accepted IDs count, and catalog/reference absence does not remove a reaction from primary denominators. The top-ten ceiling is an exact-reference ceiling under frozen R8, not an upper bound on general biochemical annotation quality. Reference-absent abstention is not independently adjudicated biological correctness.
+
+MetaboLLM may have encountered KEGG records during its prior training; exact exposure is not ruled out. Qwen versus MetaboLLM does not disentangle continued pretraining from supervised fine-tuning. MCQA changes prompt, response contract, and output allowance; its operational benefit does not prove improved intrinsic biochemical reasoning. Qwen MCQA was not evaluated, so MCQA cannot be claimed uniquely beneficial to MetaboLLM.
+
+Strict production scoring is primary. Historical deterministic relaxed scoring on the same responses is supplementary, can repair schema/semantic fields, and is not an estimate of strict deployable performance. A malformed response is a failure rather than an abstention.
+
+There are only 12 validation and 21 held-out clusters, with strongly unequal sizes. Whole-cluster bootstrap intervals can be wide and asymmetric; finite-cluster percentile coverage is approximate. Conditional intervals exclude explicitly counted zero-denominator replicates. Pointwise intervals are not simultaneous. No formal hypothesis tests or multiplicity-adjusted significance claims are made. Improvements can be concentrated in a few groups; model/cluster macro summaries are descriptive and do not replace reaction-weighted metrics.
+
+Measured runtimes come from one machine and execution order, without repeat-run timing uncertainty. Selection elapsed time excludes model loading; generation sums and elapsed run time have different scopes. Cached retrieval-stage runtimes exclude document encoding and are not complete system cost or a controlled comparison across execution eras. Allocator reservation is not physical VRAM occupancy. GPT costs, latency and performance are unknown.
+
+GPT remains deferred; this is not the complete originally planned comparator study. R6's higher held-out retrieval point estimates do not authorize retrospective replacement of frozen R8. No subgroup or held-out analysis was used to tune or rerun the evaluated pipeline.
+
+PDF and SVG were exported from the same Matplotlib figures as their 300-dpi PNGs. Prompt11 completed independent PDF raster inspection with the pre-existing LibreOffice PDFium renderer, including the privacy-hardened supplementary figure. No dependencies were installed.
