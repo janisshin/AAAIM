@@ -1,0 +1,4410 @@
+{
+  "metric_interpretation": "database cross-reference agreement; not adjudicated biological precision/recall/accuracy",
+  "evaluation_results_sha256": "cf049cad72a7d7477edc2726376c623b502f0a480f94e5fd6200a3fd3b93ffb8",
+  "all_species_funnel": [
+    {
+      "stage": "input",
+      "numerator": 101,
+      "denominator": 101,
+      "proportion": 1.0,
+      "percent": 100.0
+    },
+    {
+      "stage": "normalization_output",
+      "numerator": 101,
+      "denominator": 101,
+      "proportion": 1.0,
+      "percent": 100.0
+    },
+    {
+      "stage": "retrieval_candidate_bearing",
+      "numerator": 56,
+      "denominator": 101,
+      "proportion": 0.5544554455445545,
+      "percent": 55.4455
+    },
+    {
+      "stage": "provisional_selection",
+      "numerator": 56,
+      "denominator": 101,
+      "proportion": 0.5544554455445545,
+      "percent": 55.4455
+    },
+    {
+      "stage": "identity_supported",
+      "numerator": 54,
+      "denominator": 101,
+      "proportion": 0.5346534653465347,
+      "percent": 53.4653
+    },
+    {
+      "stage": "qualifier_assessed",
+      "numerator": 54,
+      "denominator": 101,
+      "proportion": 0.5346534653465347,
+      "percent": 53.4653
+    },
+    {
+      "stage": "activated_annotation",
+      "numerator": 54,
+      "denominator": 101,
+      "proportion": 0.5346534653465347,
+      "percent": 53.4653
+    }
+  ],
+  "conditions": {
+    "A_unique_all": {
+      "population": 35,
+      "retrieval": {
+        "population": 35,
+        "with_candidates": 29,
+        "empty_candidates": 6,
+        "recall": {
+          "1": {
+            "numerator": 17,
+            "denominator": 35,
+            "proportion": 0.4857142857142857,
+            "percent": 48.5714
+          },
+          "3": {
+            "numerator": 23,
+            "denominator": 35,
+            "proportion": 0.6571428571428571,
+            "percent": 65.7143
+          },
+          "5": {
+            "numerator": 23,
+            "denominator": 35,
+            "proportion": 0.6571428571428571,
+            "percent": 65.7143
+          },
+          "10": {
+            "numerator": 23,
+            "denominator": 35,
+            "proportion": 0.6571428571428571,
+            "percent": 65.7143
+          }
+        },
+        "conditional_recall": {
+          "1": {
+            "numerator": 17,
+            "denominator": 29,
+            "proportion": 0.5862068965517241,
+            "percent": 58.6207
+          },
+          "3": {
+            "numerator": 23,
+            "denominator": 29,
+            "proportion": 0.7931034482758621,
+            "percent": 79.3103
+          },
+          "5": {
+            "numerator": 23,
+            "denominator": 29,
+            "proportion": 0.7931034482758621,
+            "percent": 79.3103
+          },
+          "10": {
+            "numerator": 23,
+            "denominator": 29,
+            "proportion": 0.7931034482758621,
+            "percent": 79.3103
+          }
+        },
+        "matching_anywhere_top10": 23,
+        "first_matching_rank": {
+          "1": 17,
+          "2": 5,
+          "3": 1,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "no_match_top10": 12
+      },
+      "rank_one": {
+        "population": 35,
+        "with_output": 29,
+        "agreement": 17,
+        "disagreement": 12,
+        "missing_output": 6,
+        "agreement_among_outputs": {
+          "numerator": 17,
+          "denominator": 29,
+          "proportion": 0.5862068965517241,
+          "percent": 58.6207
+        },
+        "full_population_recovery": {
+          "numerator": 17,
+          "denominator": 35,
+          "proportion": 0.4857142857142857,
+          "percent": 48.5714
+        },
+        "coverage": {
+          "numerator": 29,
+          "denominator": 35,
+          "proportion": 0.8285714285714286,
+          "percent": 82.8571
+        }
+      },
+      "ranking": {
+        "population": 35,
+        "with_output": 29,
+        "agreement": 18,
+        "disagreement": 11,
+        "missing_output": 6,
+        "agreement_among_outputs": {
+          "numerator": 18,
+          "denominator": 29,
+          "proportion": 0.6206896551724138,
+          "percent": 62.069
+        },
+        "full_population_recovery": {
+          "numerator": 18,
+          "denominator": 35,
+          "proportion": 0.5142857142857142,
+          "percent": 51.4286
+        },
+        "coverage": {
+          "numerator": 29,
+          "denominator": 35,
+          "proportion": 0.8285714285714286,
+          "percent": 82.8571
+        }
+      },
+      "ranking_origins": {
+        "llm_selected": {
+          "population": 22,
+          "with_output": 22,
+          "agreement": 12,
+          "disagreement": 10,
+          "missing_output": 0,
+          "agreement_among_outputs": {
+            "numerator": 12,
+            "denominator": 22,
+            "proportion": 0.5454545454545454,
+            "percent": 54.5455
+          },
+          "full_population_recovery": {
+            "numerator": 12,
+            "denominator": 22,
+            "proportion": 0.5454545454545454,
+            "percent": 54.5455
+          },
+          "coverage": {
+            "numerator": 22,
+            "denominator": 22,
+            "proportion": 1.0,
+            "percent": 100.0
+          }
+        },
+        "single_candidate_bypass": {
+          "population": 7,
+          "with_output": 7,
+          "agreement": 6,
+          "disagreement": 1,
+          "missing_output": 0,
+          "agreement_among_outputs": {
+            "numerator": 6,
+            "denominator": 7,
+            "proportion": 0.8571428571428571,
+            "percent": 85.7143
+          },
+          "full_population_recovery": {
+            "numerator": 6,
+            "denominator": 7,
+            "proportion": 0.8571428571428571,
+            "percent": 85.7143
+          },
+          "coverage": {
+            "numerator": 7,
+            "denominator": 7,
+            "proportion": 1.0,
+            "percent": 100.0
+          }
+        }
+      },
+      "conditional_selection_when_reference_retrieved": {
+        "population": 23,
+        "with_output": 23,
+        "agreement": 18,
+        "disagreement": 5,
+        "missing_output": 0,
+        "agreement_among_outputs": {
+          "numerator": 18,
+          "denominator": 23,
+          "proportion": 0.782608695652174,
+          "percent": 78.2609
+        },
+        "full_population_recovery": {
+          "numerator": 18,
+          "denominator": 23,
+          "proportion": 0.782608695652174,
+          "percent": 78.2609
+        },
+        "coverage": {
+          "numerator": 23,
+          "denominator": 23,
+          "proportion": 1.0,
+          "percent": 100.0
+        }
+      },
+      "paired_with_bypasses": {
+        "both_agree": 17,
+        "provisional_only_agrees": 1,
+        "rank_one_only_agrees": 0,
+        "neither_agrees": 11,
+        "population": 35,
+        "paired_species": 29,
+        "rank_one_agreement": {
+          "numerator": 17,
+          "denominator": 29,
+          "proportion": 0.5862068965517241,
+          "percent": 58.6207
+        },
+        "provisional_agreement": {
+          "numerator": 18,
+          "denominator": 29,
+          "proportion": 0.6206896551724138,
+          "percent": 62.069
+        },
+        "improved_cases": 1,
+        "worsened_cases": 0,
+        "net_agreement_change": 1,
+        "net_change_percentage_points": 3.4482758620689653
+      },
+      "paired_llm_only": {
+        "both_agree": 11,
+        "provisional_only_agrees": 1,
+        "rank_one_only_agrees": 0,
+        "neither_agrees": 10,
+        "population": 22,
+        "paired_species": 22,
+        "rank_one_agreement": {
+          "numerator": 11,
+          "denominator": 22,
+          "proportion": 0.5,
+          "percent": 50.0
+        },
+        "provisional_agreement": {
+          "numerator": 12,
+          "denominator": 22,
+          "proportion": 0.5454545454545454,
+          "percent": 54.5455
+        },
+        "improved_cases": 1,
+        "worsened_cases": 0,
+        "net_agreement_change": 1,
+        "net_change_percentage_points": 4.545454545454546
+      },
+      "identity_support": {
+        "before": {
+          "population": 35,
+          "with_output": 29,
+          "agreement": 18,
+          "disagreement": 11,
+          "missing_output": 6,
+          "agreement_among_outputs": {
+            "numerator": 18,
+            "denominator": 29,
+            "proportion": 0.6206896551724138,
+            "percent": 62.069
+          },
+          "full_population_recovery": {
+            "numerator": 18,
+            "denominator": 35,
+            "proportion": 0.5142857142857142,
+            "percent": 51.4286
+          },
+          "coverage": {
+            "numerator": 29,
+            "denominator": 35,
+            "proportion": 0.8285714285714286,
+            "percent": 82.8571
+          }
+        },
+        "after": {
+          "population": 35,
+          "with_output": 27,
+          "agreement": 18,
+          "disagreement": 9,
+          "missing_output": 8,
+          "agreement_among_outputs": {
+            "numerator": 18,
+            "denominator": 27,
+            "proportion": 0.6666666666666666,
+            "percent": 66.6667
+          },
+          "full_population_recovery": {
+            "numerator": 18,
+            "denominator": 35,
+            "proportion": 0.5142857142857142,
+            "percent": 51.4286
+          },
+          "coverage": {
+            "numerator": 27,
+            "denominator": 35,
+            "proportion": 0.7714285714285715,
+            "percent": 77.1429
+          }
+        },
+        "unresolved": 2,
+        "removed_agreeing": 0,
+        "removed_disagreeing": 2,
+        "by_provenance": {
+          "deterministic": {
+            "population": 4,
+            "before": {
+              "population": 4,
+              "with_output": 4,
+              "agreement": 4,
+              "disagreement": 0,
+              "missing_output": 0,
+              "agreement_among_outputs": {
+                "numerator": 4,
+                "denominator": 4,
+                "proportion": 1.0,
+                "percent": 100.0
+              },
+              "full_population_recovery": {
+                "numerator": 4,
+                "denominator": 4,
+                "proportion": 1.0,
+                "percent": 100.0
+              },
+              "coverage": {
+                "numerator": 4,
+                "denominator": 4,
+                "proportion": 1.0,
+                "percent": 100.0
+              }
+            },
+            "after": {
+              "population": 4,
+              "with_output": 4,
+              "agreement": 4,
+              "disagreement": 0,
+              "missing_output": 0,
+              "agreement_among_outputs": {
+                "numerator": 4,
+                "denominator": 4,
+                "proportion": 1.0,
+                "percent": 100.0
+              },
+              "full_population_recovery": {
+                "numerator": 4,
+                "denominator": 4,
+                "proportion": 1.0,
+                "percent": 100.0
+              },
+              "coverage": {
+                "numerator": 4,
+                "denominator": 4,
+                "proportion": 1.0,
+                "percent": 100.0
+              }
+            }
+          },
+          "modeled": {
+            "population": 25,
+            "before": {
+              "population": 25,
+              "with_output": 25,
+              "agreement": 14,
+              "disagreement": 11,
+              "missing_output": 0,
+              "agreement_among_outputs": {
+                "numerator": 14,
+                "denominator": 25,
+                "proportion": 0.56,
+                "percent": 56.0
+              },
+              "full_population_recovery": {
+                "numerator": 14,
+                "denominator": 25,
+                "proportion": 0.56,
+                "percent": 56.0
+              },
+              "coverage": {
+                "numerator": 25,
+                "denominator": 25,
+                "proportion": 1.0,
+                "percent": 100.0
+              }
+            },
+            "after": {
+              "population": 25,
+              "with_output": 23,
+              "agreement": 14,
+              "disagreement": 9,
+              "missing_output": 2,
+              "agreement_among_outputs": {
+                "numerator": 14,
+                "denominator": 23,
+                "proportion": 0.6086956521739131,
+                "percent": 60.8696
+              },
+              "full_population_recovery": {
+                "numerator": 14,
+                "denominator": 25,
+                "proportion": 0.56,
+                "percent": 56.0
+              },
+              "coverage": {
+                "numerator": 23,
+                "denominator": 25,
+                "proportion": 0.92,
+                "percent": 92.0
+              }
+            }
+          }
+        }
+      },
+      "qualifiers": {
+        "population": 35,
+        "with_output": 27,
+        "agreement": 18,
+        "disagreement": 9,
+        "missing_output": 8,
+        "agreement_among_outputs": {
+          "numerator": 18,
+          "denominator": 27,
+          "proportion": 0.6666666666666666,
+          "percent": 66.6667
+        },
+        "full_population_recovery": {
+          "numerator": 18,
+          "denominator": 35,
+          "proportion": 0.5142857142857142,
+          "percent": 51.4286
+        },
+        "coverage": {
+          "numerator": 27,
+          "denominator": 35,
+          "proportion": 0.7714285714285715,
+          "percent": 77.1429
+        }
+      },
+      "final": {
+        "population": 35,
+        "with_output": 27,
+        "agreement": 18,
+        "disagreement": 9,
+        "missing_output": 8,
+        "agreement_among_outputs": {
+          "numerator": 18,
+          "denominator": 27,
+          "proportion": 0.6666666666666666,
+          "percent": 66.6667
+        },
+        "full_population_recovery": {
+          "numerator": 18,
+          "denominator": 35,
+          "proportion": 0.5142857142857142,
+          "percent": 51.4286
+        },
+        "coverage": {
+          "numerator": 27,
+          "denominator": 35,
+          "proportion": 0.7714285714285715,
+          "percent": 77.1429
+        }
+      },
+      "normalization_type_diagnostics": {
+        "chemical": 33,
+        "unknown": 1,
+        "protein": 1
+      },
+      "funnel": [
+        {
+          "stage": "normalization",
+          "population": 35,
+          "with_output": 35,
+          "agreement": null,
+          "disagreement": null,
+          "missing_output": 0,
+          "semantics": "name/type output; database identifier agreement not applicable",
+          "output_availability": {
+            "numerator": 35,
+            "denominator": 35,
+            "proportion": 1.0,
+            "percent": 100.0
+          },
+          "agreement_over_population": null
+        },
+        {
+          "stage": "retrieval_top10",
+          "population": 35,
+          "with_output": 29,
+          "agreement": 23,
+          "disagreement": 6,
+          "missing_output": 6,
+          "semantics": "species-level reference hit in list, not selected identity",
+          "output_availability": {
+            "numerator": 29,
+            "denominator": 35,
+            "proportion": 0.8285714285714286,
+            "percent": 82.8571
+          },
+          "agreement_over_population": {
+            "numerator": 23,
+            "denominator": 35,
+            "proportion": 0.6571428571428571,
+            "percent": 65.7143
+          }
+        },
+        {
+          "stage": "retrieval_rank_one",
+          "population": 35,
+          "with_output": 29,
+          "agreement": 17,
+          "disagreement": 12,
+          "missing_output": 6,
+          "agreement_among_outputs": {
+            "numerator": 17,
+            "denominator": 29,
+            "proportion": 0.5862068965517241,
+            "percent": 58.6207
+          },
+          "full_population_recovery": {
+            "numerator": 17,
+            "denominator": 35,
+            "proportion": 0.4857142857142857,
+            "percent": 48.5714
+          },
+          "coverage": {
+            "numerator": 29,
+            "denominator": 35,
+            "proportion": 0.8285714285714286,
+            "percent": 82.8571
+          },
+          "semantics": "single identity cross-reference agreement",
+          "output_availability": {
+            "numerator": 29,
+            "denominator": 35,
+            "proportion": 0.8285714285714286,
+            "percent": 82.8571
+          },
+          "agreement_over_population": {
+            "numerator": 17,
+            "denominator": 35,
+            "proportion": 0.4857142857142857,
+            "percent": 48.5714
+          }
+        },
+        {
+          "stage": "provisional_ranking",
+          "population": 35,
+          "with_output": 29,
+          "agreement": 18,
+          "disagreement": 11,
+          "missing_output": 6,
+          "agreement_among_outputs": {
+            "numerator": 18,
+            "denominator": 29,
+            "proportion": 0.6206896551724138,
+            "percent": 62.069
+          },
+          "full_population_recovery": {
+            "numerator": 18,
+            "denominator": 35,
+            "proportion": 0.5142857142857142,
+            "percent": 51.4286
+          },
+          "coverage": {
+            "numerator": 29,
+            "denominator": 35,
+            "proportion": 0.8285714285714286,
+            "percent": 82.8571
+          },
+          "semantics": "single identity cross-reference agreement",
+          "output_availability": {
+            "numerator": 29,
+            "denominator": 35,
+            "proportion": 0.8285714285714286,
+            "percent": 82.8571
+          },
+          "agreement_over_population": {
+            "numerator": 18,
+            "denominator": 35,
+            "proportion": 0.5142857142857142,
+            "percent": 51.4286
+          }
+        },
+        {
+          "stage": "identity_support",
+          "population": 35,
+          "with_output": 27,
+          "agreement": 18,
+          "disagreement": 9,
+          "missing_output": 8,
+          "agreement_among_outputs": {
+            "numerator": 18,
+            "denominator": 27,
+            "proportion": 0.6666666666666666,
+            "percent": 66.6667
+          },
+          "full_population_recovery": {
+            "numerator": 18,
+            "denominator": 35,
+            "proportion": 0.5142857142857142,
+            "percent": 51.4286
+          },
+          "coverage": {
+            "numerator": 27,
+            "denominator": 35,
+            "proportion": 0.7714285714285715,
+            "percent": 77.1429
+          },
+          "semantics": "single identity cross-reference agreement",
+          "output_availability": {
+            "numerator": 27,
+            "denominator": 35,
+            "proportion": 0.7714285714285715,
+            "percent": 77.1429
+          },
+          "agreement_over_population": {
+            "numerator": 18,
+            "denominator": 35,
+            "proportion": 0.5142857142857142,
+            "percent": 51.4286
+          }
+        },
+        {
+          "stage": "qualifier_assessment",
+          "population": 35,
+          "with_output": 27,
+          "agreement": 18,
+          "disagreement": 9,
+          "missing_output": 8,
+          "agreement_among_outputs": {
+            "numerator": 18,
+            "denominator": 27,
+            "proportion": 0.6666666666666666,
+            "percent": 66.6667
+          },
+          "full_population_recovery": {
+            "numerator": 18,
+            "denominator": 35,
+            "proportion": 0.5142857142857142,
+            "percent": 51.4286
+          },
+          "coverage": {
+            "numerator": 27,
+            "denominator": 35,
+            "proportion": 0.7714285714285715,
+            "percent": 77.1429
+          },
+          "semantics": "single identity cross-reference agreement",
+          "output_availability": {
+            "numerator": 27,
+            "denominator": 35,
+            "proportion": 0.7714285714285715,
+            "percent": 77.1429
+          },
+          "agreement_over_population": {
+            "numerator": 18,
+            "denominator": 35,
+            "proportion": 0.5142857142857142,
+            "percent": 51.4286
+          }
+        },
+        {
+          "stage": "final_activated",
+          "population": 35,
+          "with_output": 27,
+          "agreement": 18,
+          "disagreement": 9,
+          "missing_output": 8,
+          "agreement_among_outputs": {
+            "numerator": 18,
+            "denominator": 27,
+            "proportion": 0.6666666666666666,
+            "percent": 66.6667
+          },
+          "full_population_recovery": {
+            "numerator": 18,
+            "denominator": 35,
+            "proportion": 0.5142857142857142,
+            "percent": 51.4286
+          },
+          "coverage": {
+            "numerator": 27,
+            "denominator": 35,
+            "proportion": 0.7714285714285715,
+            "percent": 77.1429
+          },
+          "semantics": "single identity cross-reference agreement",
+          "output_availability": {
+            "numerator": 27,
+            "denominator": 35,
+            "proportion": 0.7714285714285715,
+            "percent": 77.1429
+          },
+          "agreement_over_population": {
+            "numerator": 18,
+            "denominator": 35,
+            "proportion": 0.5142857142857142,
+            "percent": 51.4286
+          }
+        }
+      ],
+      "failure_attribution": {
+        "denominator": 17,
+        "categories": {
+          "retrieval_returned_no_candidates": 4,
+          "no_supported_retrieval_route": 1,
+          "mapped_identity_retrieved_not_selected": 5,
+          "mapped_identity_absent_from_top10": 6,
+          "primary_route_taxonomy_blocked": 1
+        },
+        "meaning": "mutually exclusive observable proxy failure stage; not established biological error/causation"
+      },
+      "overlapping_flags": {
+        "name_or_database_coverage_requires_review_not_established_cause": 10,
+        "reference_chemical_like_predicted_nonchemical_possible_contributor": 1,
+        "unknown_normalization_type": 1,
+        "carrier_bound_granularity_requires_separate_interpretation": 3
+      },
+      "eligibility": {
+        "definition": "A_unique_all",
+        "source": "published references and established Phase 1 eligibility, not predicted type",
+        "included": 35,
+        "excluded": 66,
+        "exclusion_reasons": {
+          "multiple": 15,
+          "unsupported_namespace": 12,
+          "unmapped_compound": 1,
+          "missing_reference": 38
+        }
+      }
+    },
+    "B_any_all": {
+      "population": 50,
+      "retrieval": {
+        "population": 50,
+        "with_candidates": 43,
+        "empty_candidates": 7,
+        "recall": {
+          "1": {
+            "numerator": 29,
+            "denominator": 50,
+            "proportion": 0.58,
+            "percent": 58.0
+          },
+          "3": {
+            "numerator": 37,
+            "denominator": 50,
+            "proportion": 0.74,
+            "percent": 74.0
+          },
+          "5": {
+            "numerator": 37,
+            "denominator": 50,
+            "proportion": 0.74,
+            "percent": 74.0
+          },
+          "10": {
+            "numerator": 37,
+            "denominator": 50,
+            "proportion": 0.74,
+            "percent": 74.0
+          }
+        },
+        "conditional_recall": {
+          "1": {
+            "numerator": 29,
+            "denominator": 43,
+            "proportion": 0.6744186046511628,
+            "percent": 67.4419
+          },
+          "3": {
+            "numerator": 37,
+            "denominator": 43,
+            "proportion": 0.8604651162790697,
+            "percent": 86.0465
+          },
+          "5": {
+            "numerator": 37,
+            "denominator": 43,
+            "proportion": 0.8604651162790697,
+            "percent": 86.0465
+          },
+          "10": {
+            "numerator": 37,
+            "denominator": 43,
+            "proportion": 0.8604651162790697,
+            "percent": 86.0465
+          }
+        },
+        "matching_anywhere_top10": 37,
+        "first_matching_rank": {
+          "1": 29,
+          "2": 7,
+          "3": 1,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "no_match_top10": 13
+      },
+      "rank_one": {
+        "population": 50,
+        "with_output": 43,
+        "agreement": 29,
+        "disagreement": 14,
+        "missing_output": 7,
+        "agreement_among_outputs": {
+          "numerator": 29,
+          "denominator": 43,
+          "proportion": 0.6744186046511628,
+          "percent": 67.4419
+        },
+        "full_population_recovery": {
+          "numerator": 29,
+          "denominator": 50,
+          "proportion": 0.58,
+          "percent": 58.0
+        },
+        "coverage": {
+          "numerator": 43,
+          "denominator": 50,
+          "proportion": 0.86,
+          "percent": 86.0
+        }
+      },
+      "ranking": {
+        "population": 50,
+        "with_output": 43,
+        "agreement": 30,
+        "disagreement": 13,
+        "missing_output": 7,
+        "agreement_among_outputs": {
+          "numerator": 30,
+          "denominator": 43,
+          "proportion": 0.6976744186046512,
+          "percent": 69.7674
+        },
+        "full_population_recovery": {
+          "numerator": 30,
+          "denominator": 50,
+          "proportion": 0.6,
+          "percent": 60.0
+        },
+        "coverage": {
+          "numerator": 43,
+          "denominator": 50,
+          "proportion": 0.86,
+          "percent": 86.0
+        }
+      },
+      "ranking_origins": {
+        "llm_selected": {
+          "population": 33,
+          "with_output": 33,
+          "agreement": 21,
+          "disagreement": 12,
+          "missing_output": 0,
+          "agreement_among_outputs": {
+            "numerator": 21,
+            "denominator": 33,
+            "proportion": 0.6363636363636364,
+            "percent": 63.6364
+          },
+          "full_population_recovery": {
+            "numerator": 21,
+            "denominator": 33,
+            "proportion": 0.6363636363636364,
+            "percent": 63.6364
+          },
+          "coverage": {
+            "numerator": 33,
+            "denominator": 33,
+            "proportion": 1.0,
+            "percent": 100.0
+          }
+        },
+        "single_candidate_bypass": {
+          "population": 10,
+          "with_output": 10,
+          "agreement": 9,
+          "disagreement": 1,
+          "missing_output": 0,
+          "agreement_among_outputs": {
+            "numerator": 9,
+            "denominator": 10,
+            "proportion": 0.9,
+            "percent": 90.0
+          },
+          "full_population_recovery": {
+            "numerator": 9,
+            "denominator": 10,
+            "proportion": 0.9,
+            "percent": 90.0
+          },
+          "coverage": {
+            "numerator": 10,
+            "denominator": 10,
+            "proportion": 1.0,
+            "percent": 100.0
+          }
+        }
+      },
+      "conditional_selection_when_reference_retrieved": {
+        "population": 37,
+        "with_output": 37,
+        "agreement": 30,
+        "disagreement": 7,
+        "missing_output": 0,
+        "agreement_among_outputs": {
+          "numerator": 30,
+          "denominator": 37,
+          "proportion": 0.8108108108108109,
+          "percent": 81.0811
+        },
+        "full_population_recovery": {
+          "numerator": 30,
+          "denominator": 37,
+          "proportion": 0.8108108108108109,
+          "percent": 81.0811
+        },
+        "coverage": {
+          "numerator": 37,
+          "denominator": 37,
+          "proportion": 1.0,
+          "percent": 100.0
+        }
+      },
+      "paired_with_bypasses": {
+        "both_agree": 28,
+        "provisional_only_agrees": 2,
+        "rank_one_only_agrees": 1,
+        "neither_agrees": 12,
+        "population": 50,
+        "paired_species": 43,
+        "rank_one_agreement": {
+          "numerator": 29,
+          "denominator": 43,
+          "proportion": 0.6744186046511628,
+          "percent": 67.4419
+        },
+        "provisional_agreement": {
+          "numerator": 30,
+          "denominator": 43,
+          "proportion": 0.6976744186046512,
+          "percent": 69.7674
+        },
+        "improved_cases": 2,
+        "worsened_cases": 1,
+        "net_agreement_change": 1,
+        "net_change_percentage_points": 2.3255813953488373
+      },
+      "paired_llm_only": {
+        "both_agree": 19,
+        "provisional_only_agrees": 2,
+        "rank_one_only_agrees": 1,
+        "neither_agrees": 11,
+        "population": 33,
+        "paired_species": 33,
+        "rank_one_agreement": {
+          "numerator": 20,
+          "denominator": 33,
+          "proportion": 0.6060606060606061,
+          "percent": 60.6061
+        },
+        "provisional_agreement": {
+          "numerator": 21,
+          "denominator": 33,
+          "proportion": 0.6363636363636364,
+          "percent": 63.6364
+        },
+        "improved_cases": 2,
+        "worsened_cases": 1,
+        "net_agreement_change": 1,
+        "net_change_percentage_points": 3.0303030303030303
+      },
+      "identity_support": {
+        "before": {
+          "population": 50,
+          "with_output": 43,
+          "agreement": 30,
+          "disagreement": 13,
+          "missing_output": 7,
+          "agreement_among_outputs": {
+            "numerator": 30,
+            "denominator": 43,
+            "proportion": 0.6976744186046512,
+            "percent": 69.7674
+          },
+          "full_population_recovery": {
+            "numerator": 30,
+            "denominator": 50,
+            "proportion": 0.6,
+            "percent": 60.0
+          },
+          "coverage": {
+            "numerator": 43,
+            "denominator": 50,
+            "proportion": 0.86,
+            "percent": 86.0
+          }
+        },
+        "after": {
+          "population": 50,
+          "with_output": 41,
+          "agreement": 30,
+          "disagreement": 11,
+          "missing_output": 9,
+          "agreement_among_outputs": {
+            "numerator": 30,
+            "denominator": 41,
+            "proportion": 0.7317073170731707,
+            "percent": 73.1707
+          },
+          "full_population_recovery": {
+            "numerator": 30,
+            "denominator": 50,
+            "proportion": 0.6,
+            "percent": 60.0
+          },
+          "coverage": {
+            "numerator": 41,
+            "denominator": 50,
+            "proportion": 0.82,
+            "percent": 82.0
+          }
+        },
+        "unresolved": 2,
+        "removed_agreeing": 0,
+        "removed_disagreeing": 2,
+        "by_provenance": {
+          "deterministic": {
+            "population": 5,
+            "before": {
+              "population": 5,
+              "with_output": 5,
+              "agreement": 5,
+              "disagreement": 0,
+              "missing_output": 0,
+              "agreement_among_outputs": {
+                "numerator": 5,
+                "denominator": 5,
+                "proportion": 1.0,
+                "percent": 100.0
+              },
+              "full_population_recovery": {
+                "numerator": 5,
+                "denominator": 5,
+                "proportion": 1.0,
+                "percent": 100.0
+              },
+              "coverage": {
+                "numerator": 5,
+                "denominator": 5,
+                "proportion": 1.0,
+                "percent": 100.0
+              }
+            },
+            "after": {
+              "population": 5,
+              "with_output": 5,
+              "agreement": 5,
+              "disagreement": 0,
+              "missing_output": 0,
+              "agreement_among_outputs": {
+                "numerator": 5,
+                "denominator": 5,
+                "proportion": 1.0,
+                "percent": 100.0
+              },
+              "full_population_recovery": {
+                "numerator": 5,
+                "denominator": 5,
+                "proportion": 1.0,
+                "percent": 100.0
+              },
+              "coverage": {
+                "numerator": 5,
+                "denominator": 5,
+                "proportion": 1.0,
+                "percent": 100.0
+              }
+            }
+          },
+          "modeled": {
+            "population": 38,
+            "before": {
+              "population": 38,
+              "with_output": 38,
+              "agreement": 25,
+              "disagreement": 13,
+              "missing_output": 0,
+              "agreement_among_outputs": {
+                "numerator": 25,
+                "denominator": 38,
+                "proportion": 0.6578947368421053,
+                "percent": 65.7895
+              },
+              "full_population_recovery": {
+                "numerator": 25,
+                "denominator": 38,
+                "proportion": 0.6578947368421053,
+                "percent": 65.7895
+              },
+              "coverage": {
+                "numerator": 38,
+                "denominator": 38,
+                "proportion": 1.0,
+                "percent": 100.0
+              }
+            },
+            "after": {
+              "population": 38,
+              "with_output": 36,
+              "agreement": 25,
+              "disagreement": 11,
+              "missing_output": 2,
+              "agreement_among_outputs": {
+                "numerator": 25,
+                "denominator": 36,
+                "proportion": 0.6944444444444444,
+                "percent": 69.4444
+              },
+              "full_population_recovery": {
+                "numerator": 25,
+                "denominator": 38,
+                "proportion": 0.6578947368421053,
+                "percent": 65.7895
+              },
+              "coverage": {
+                "numerator": 36,
+                "denominator": 38,
+                "proportion": 0.9473684210526315,
+                "percent": 94.7368
+              }
+            }
+          }
+        }
+      },
+      "qualifiers": {
+        "population": 50,
+        "with_output": 41,
+        "agreement": 30,
+        "disagreement": 11,
+        "missing_output": 9,
+        "agreement_among_outputs": {
+          "numerator": 30,
+          "denominator": 41,
+          "proportion": 0.7317073170731707,
+          "percent": 73.1707
+        },
+        "full_population_recovery": {
+          "numerator": 30,
+          "denominator": 50,
+          "proportion": 0.6,
+          "percent": 60.0
+        },
+        "coverage": {
+          "numerator": 41,
+          "denominator": 50,
+          "proportion": 0.82,
+          "percent": 82.0
+        }
+      },
+      "final": {
+        "population": 50,
+        "with_output": 41,
+        "agreement": 30,
+        "disagreement": 11,
+        "missing_output": 9,
+        "agreement_among_outputs": {
+          "numerator": 30,
+          "denominator": 41,
+          "proportion": 0.7317073170731707,
+          "percent": 73.1707
+        },
+        "full_population_recovery": {
+          "numerator": 30,
+          "denominator": 50,
+          "proportion": 0.6,
+          "percent": 60.0
+        },
+        "coverage": {
+          "numerator": 41,
+          "denominator": 50,
+          "proportion": 0.82,
+          "percent": 82.0
+        }
+      },
+      "normalization_type_diagnostics": {
+        "chemical": 48,
+        "unknown": 1,
+        "protein": 1
+      },
+      "funnel": [
+        {
+          "stage": "normalization",
+          "population": 50,
+          "with_output": 50,
+          "agreement": null,
+          "disagreement": null,
+          "missing_output": 0,
+          "semantics": "name/type output; database identifier agreement not applicable",
+          "output_availability": {
+            "numerator": 50,
+            "denominator": 50,
+            "proportion": 1.0,
+            "percent": 100.0
+          },
+          "agreement_over_population": null
+        },
+        {
+          "stage": "retrieval_top10",
+          "population": 50,
+          "with_output": 43,
+          "agreement": 37,
+          "disagreement": 6,
+          "missing_output": 7,
+          "semantics": "species-level reference hit in list, not selected identity",
+          "output_availability": {
+            "numerator": 43,
+            "denominator": 50,
+            "proportion": 0.86,
+            "percent": 86.0
+          },
+          "agreement_over_population": {
+            "numerator": 37,
+            "denominator": 50,
+            "proportion": 0.74,
+            "percent": 74.0
+          }
+        },
+        {
+          "stage": "retrieval_rank_one",
+          "population": 50,
+          "with_output": 43,
+          "agreement": 29,
+          "disagreement": 14,
+          "missing_output": 7,
+          "agreement_among_outputs": {
+            "numerator": 29,
+            "denominator": 43,
+            "proportion": 0.6744186046511628,
+            "percent": 67.4419
+          },
+          "full_population_recovery": {
+            "numerator": 29,
+            "denominator": 50,
+            "proportion": 0.58,
+            "percent": 58.0
+          },
+          "coverage": {
+            "numerator": 43,
+            "denominator": 50,
+            "proportion": 0.86,
+            "percent": 86.0
+          },
+          "semantics": "single identity cross-reference agreement",
+          "output_availability": {
+            "numerator": 43,
+            "denominator": 50,
+            "proportion": 0.86,
+            "percent": 86.0
+          },
+          "agreement_over_population": {
+            "numerator": 29,
+            "denominator": 50,
+            "proportion": 0.58,
+            "percent": 58.0
+          }
+        },
+        {
+          "stage": "provisional_ranking",
+          "population": 50,
+          "with_output": 43,
+          "agreement": 30,
+          "disagreement": 13,
+          "missing_output": 7,
+          "agreement_among_outputs": {
+            "numerator": 30,
+            "denominator": 43,
+            "proportion": 0.6976744186046512,
+            "percent": 69.7674
+          },
+          "full_population_recovery": {
+            "numerator": 30,
+            "denominator": 50,
+            "proportion": 0.6,
+            "percent": 60.0
+          },
+          "coverage": {
+            "numerator": 43,
+            "denominator": 50,
+            "proportion": 0.86,
+            "percent": 86.0
+          },
+          "semantics": "single identity cross-reference agreement",
+          "output_availability": {
+            "numerator": 43,
+            "denominator": 50,
+            "proportion": 0.86,
+            "percent": 86.0
+          },
+          "agreement_over_population": {
+            "numerator": 30,
+            "denominator": 50,
+            "proportion": 0.6,
+            "percent": 60.0
+          }
+        },
+        {
+          "stage": "identity_support",
+          "population": 50,
+          "with_output": 41,
+          "agreement": 30,
+          "disagreement": 11,
+          "missing_output": 9,
+          "agreement_among_outputs": {
+            "numerator": 30,
+            "denominator": 41,
+            "proportion": 0.7317073170731707,
+            "percent": 73.1707
+          },
+          "full_population_recovery": {
+            "numerator": 30,
+            "denominator": 50,
+            "proportion": 0.6,
+            "percent": 60.0
+          },
+          "coverage": {
+            "numerator": 41,
+            "denominator": 50,
+            "proportion": 0.82,
+            "percent": 82.0
+          },
+          "semantics": "single identity cross-reference agreement",
+          "output_availability": {
+            "numerator": 41,
+            "denominator": 50,
+            "proportion": 0.82,
+            "percent": 82.0
+          },
+          "agreement_over_population": {
+            "numerator": 30,
+            "denominator": 50,
+            "proportion": 0.6,
+            "percent": 60.0
+          }
+        },
+        {
+          "stage": "qualifier_assessment",
+          "population": 50,
+          "with_output": 41,
+          "agreement": 30,
+          "disagreement": 11,
+          "missing_output": 9,
+          "agreement_among_outputs": {
+            "numerator": 30,
+            "denominator": 41,
+            "proportion": 0.7317073170731707,
+            "percent": 73.1707
+          },
+          "full_population_recovery": {
+            "numerator": 30,
+            "denominator": 50,
+            "proportion": 0.6,
+            "percent": 60.0
+          },
+          "coverage": {
+            "numerator": 41,
+            "denominator": 50,
+            "proportion": 0.82,
+            "percent": 82.0
+          },
+          "semantics": "single identity cross-reference agreement",
+          "output_availability": {
+            "numerator": 41,
+            "denominator": 50,
+            "proportion": 0.82,
+            "percent": 82.0
+          },
+          "agreement_over_population": {
+            "numerator": 30,
+            "denominator": 50,
+            "proportion": 0.6,
+            "percent": 60.0
+          }
+        },
+        {
+          "stage": "final_activated",
+          "population": 50,
+          "with_output": 41,
+          "agreement": 30,
+          "disagreement": 11,
+          "missing_output": 9,
+          "agreement_among_outputs": {
+            "numerator": 30,
+            "denominator": 41,
+            "proportion": 0.7317073170731707,
+            "percent": 73.1707
+          },
+          "full_population_recovery": {
+            "numerator": 30,
+            "denominator": 50,
+            "proportion": 0.6,
+            "percent": 60.0
+          },
+          "coverage": {
+            "numerator": 41,
+            "denominator": 50,
+            "proportion": 0.82,
+            "percent": 82.0
+          },
+          "semantics": "single identity cross-reference agreement",
+          "output_availability": {
+            "numerator": 41,
+            "denominator": 50,
+            "proportion": 0.82,
+            "percent": 82.0
+          },
+          "agreement_over_population": {
+            "numerator": 30,
+            "denominator": 50,
+            "proportion": 0.6,
+            "percent": 60.0
+          }
+        }
+      ],
+      "failure_attribution": {
+        "denominator": 20,
+        "categories": {
+          "retrieval_returned_no_candidates": 5,
+          "no_supported_retrieval_route": 1,
+          "mapped_identity_retrieved_not_selected": 7,
+          "mapped_identity_absent_from_top10": 6,
+          "primary_route_taxonomy_blocked": 1
+        },
+        "meaning": "mutually exclusive observable proxy failure stage; not established biological error/causation"
+      },
+      "overlapping_flags": {
+        "name_or_database_coverage_requires_review_not_established_cause": 11,
+        "reference_chemical_like_predicted_nonchemical_possible_contributor": 1,
+        "unknown_normalization_type": 1,
+        "carrier_bound_granularity_requires_separate_interpretation": 3
+      },
+      "eligibility": {
+        "definition": "B_any_all",
+        "source": "published references and established Phase 1 eligibility, not predicted type",
+        "included": 50,
+        "excluded": 51,
+        "exclusion_reasons": {
+          "unsupported_namespace": 12,
+          "unmapped_compound": 1,
+          "missing_reference": 38
+        }
+      }
+    },
+    "A_unique_chemical": {
+      "population": 32,
+      "retrieval": {
+        "population": 32,
+        "with_candidates": 28,
+        "empty_candidates": 4,
+        "recall": {
+          "1": {
+            "numerator": 17,
+            "denominator": 32,
+            "proportion": 0.53125,
+            "percent": 53.125
+          },
+          "3": {
+            "numerator": 23,
+            "denominator": 32,
+            "proportion": 0.71875,
+            "percent": 71.875
+          },
+          "5": {
+            "numerator": 23,
+            "denominator": 32,
+            "proportion": 0.71875,
+            "percent": 71.875
+          },
+          "10": {
+            "numerator": 23,
+            "denominator": 32,
+            "proportion": 0.71875,
+            "percent": 71.875
+          }
+        },
+        "conditional_recall": {
+          "1": {
+            "numerator": 17,
+            "denominator": 28,
+            "proportion": 0.6071428571428571,
+            "percent": 60.7143
+          },
+          "3": {
+            "numerator": 23,
+            "denominator": 28,
+            "proportion": 0.8214285714285714,
+            "percent": 82.1429
+          },
+          "5": {
+            "numerator": 23,
+            "denominator": 28,
+            "proportion": 0.8214285714285714,
+            "percent": 82.1429
+          },
+          "10": {
+            "numerator": 23,
+            "denominator": 28,
+            "proportion": 0.8214285714285714,
+            "percent": 82.1429
+          }
+        },
+        "matching_anywhere_top10": 23,
+        "first_matching_rank": {
+          "1": 17,
+          "2": 5,
+          "3": 1,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "no_match_top10": 9
+      },
+      "rank_one": {
+        "population": 32,
+        "with_output": 28,
+        "agreement": 17,
+        "disagreement": 11,
+        "missing_output": 4,
+        "agreement_among_outputs": {
+          "numerator": 17,
+          "denominator": 28,
+          "proportion": 0.6071428571428571,
+          "percent": 60.7143
+        },
+        "full_population_recovery": {
+          "numerator": 17,
+          "denominator": 32,
+          "proportion": 0.53125,
+          "percent": 53.125
+        },
+        "coverage": {
+          "numerator": 28,
+          "denominator": 32,
+          "proportion": 0.875,
+          "percent": 87.5
+        }
+      },
+      "ranking": {
+        "population": 32,
+        "with_output": 28,
+        "agreement": 18,
+        "disagreement": 10,
+        "missing_output": 4,
+        "agreement_among_outputs": {
+          "numerator": 18,
+          "denominator": 28,
+          "proportion": 0.6428571428571429,
+          "percent": 64.2857
+        },
+        "full_population_recovery": {
+          "numerator": 18,
+          "denominator": 32,
+          "proportion": 0.5625,
+          "percent": 56.25
+        },
+        "coverage": {
+          "numerator": 28,
+          "denominator": 32,
+          "proportion": 0.875,
+          "percent": 87.5
+        }
+      },
+      "ranking_origins": {
+        "llm_selected": {
+          "population": 21,
+          "with_output": 21,
+          "agreement": 12,
+          "disagreement": 9,
+          "missing_output": 0,
+          "agreement_among_outputs": {
+            "numerator": 12,
+            "denominator": 21,
+            "proportion": 0.5714285714285714,
+            "percent": 57.1429
+          },
+          "full_population_recovery": {
+            "numerator": 12,
+            "denominator": 21,
+            "proportion": 0.5714285714285714,
+            "percent": 57.1429
+          },
+          "coverage": {
+            "numerator": 21,
+            "denominator": 21,
+            "proportion": 1.0,
+            "percent": 100.0
+          }
+        },
+        "single_candidate_bypass": {
+          "population": 7,
+          "with_output": 7,
+          "agreement": 6,
+          "disagreement": 1,
+          "missing_output": 0,
+          "agreement_among_outputs": {
+            "numerator": 6,
+            "denominator": 7,
+            "proportion": 0.8571428571428571,
+            "percent": 85.7143
+          },
+          "full_population_recovery": {
+            "numerator": 6,
+            "denominator": 7,
+            "proportion": 0.8571428571428571,
+            "percent": 85.7143
+          },
+          "coverage": {
+            "numerator": 7,
+            "denominator": 7,
+            "proportion": 1.0,
+            "percent": 100.0
+          }
+        }
+      },
+      "conditional_selection_when_reference_retrieved": {
+        "population": 23,
+        "with_output": 23,
+        "agreement": 18,
+        "disagreement": 5,
+        "missing_output": 0,
+        "agreement_among_outputs": {
+          "numerator": 18,
+          "denominator": 23,
+          "proportion": 0.782608695652174,
+          "percent": 78.2609
+        },
+        "full_population_recovery": {
+          "numerator": 18,
+          "denominator": 23,
+          "proportion": 0.782608695652174,
+          "percent": 78.2609
+        },
+        "coverage": {
+          "numerator": 23,
+          "denominator": 23,
+          "proportion": 1.0,
+          "percent": 100.0
+        }
+      },
+      "paired_with_bypasses": {
+        "both_agree": 17,
+        "provisional_only_agrees": 1,
+        "rank_one_only_agrees": 0,
+        "neither_agrees": 10,
+        "population": 32,
+        "paired_species": 28,
+        "rank_one_agreement": {
+          "numerator": 17,
+          "denominator": 28,
+          "proportion": 0.6071428571428571,
+          "percent": 60.7143
+        },
+        "provisional_agreement": {
+          "numerator": 18,
+          "denominator": 28,
+          "proportion": 0.6428571428571429,
+          "percent": 64.2857
+        },
+        "improved_cases": 1,
+        "worsened_cases": 0,
+        "net_agreement_change": 1,
+        "net_change_percentage_points": 3.5714285714285716
+      },
+      "paired_llm_only": {
+        "both_agree": 11,
+        "provisional_only_agrees": 1,
+        "rank_one_only_agrees": 0,
+        "neither_agrees": 9,
+        "population": 21,
+        "paired_species": 21,
+        "rank_one_agreement": {
+          "numerator": 11,
+          "denominator": 21,
+          "proportion": 0.5238095238095238,
+          "percent": 52.381
+        },
+        "provisional_agreement": {
+          "numerator": 12,
+          "denominator": 21,
+          "proportion": 0.5714285714285714,
+          "percent": 57.1429
+        },
+        "improved_cases": 1,
+        "worsened_cases": 0,
+        "net_agreement_change": 1,
+        "net_change_percentage_points": 4.761904761904762
+      },
+      "identity_support": {
+        "before": {
+          "population": 32,
+          "with_output": 28,
+          "agreement": 18,
+          "disagreement": 10,
+          "missing_output": 4,
+          "agreement_among_outputs": {
+            "numerator": 18,
+            "denominator": 28,
+            "proportion": 0.6428571428571429,
+            "percent": 64.2857
+          },
+          "full_population_recovery": {
+            "numerator": 18,
+            "denominator": 32,
+            "proportion": 0.5625,
+            "percent": 56.25
+          },
+          "coverage": {
+            "numerator": 28,
+            "denominator": 32,
+            "proportion": 0.875,
+            "percent": 87.5
+          }
+        },
+        "after": {
+          "population": 32,
+          "with_output": 27,
+          "agreement": 18,
+          "disagreement": 9,
+          "missing_output": 5,
+          "agreement_among_outputs": {
+            "numerator": 18,
+            "denominator": 27,
+            "proportion": 0.6666666666666666,
+            "percent": 66.6667
+          },
+          "full_population_recovery": {
+            "numerator": 18,
+            "denominator": 32,
+            "proportion": 0.5625,
+            "percent": 56.25
+          },
+          "coverage": {
+            "numerator": 27,
+            "denominator": 32,
+            "proportion": 0.84375,
+            "percent": 84.375
+          }
+        },
+        "unresolved": 1,
+        "removed_agreeing": 0,
+        "removed_disagreeing": 1,
+        "by_provenance": {
+          "deterministic": {
+            "population": 4,
+            "before": {
+              "population": 4,
+              "with_output": 4,
+              "agreement": 4,
+              "disagreement": 0,
+              "missing_output": 0,
+              "agreement_among_outputs": {
+                "numerator": 4,
+                "denominator": 4,
+                "proportion": 1.0,
+                "percent": 100.0
+              },
+              "full_population_recovery": {
+                "numerator": 4,
+                "denominator": 4,
+                "proportion": 1.0,
+                "percent": 100.0
+              },
+              "coverage": {
+                "numerator": 4,
+                "denominator": 4,
+                "proportion": 1.0,
+                "percent": 100.0
+              }
+            },
+            "after": {
+              "population": 4,
+              "with_output": 4,
+              "agreement": 4,
+              "disagreement": 0,
+              "missing_output": 0,
+              "agreement_among_outputs": {
+                "numerator": 4,
+                "denominator": 4,
+                "proportion": 1.0,
+                "percent": 100.0
+              },
+              "full_population_recovery": {
+                "numerator": 4,
+                "denominator": 4,
+                "proportion": 1.0,
+                "percent": 100.0
+              },
+              "coverage": {
+                "numerator": 4,
+                "denominator": 4,
+                "proportion": 1.0,
+                "percent": 100.0
+              }
+            }
+          },
+          "modeled": {
+            "population": 24,
+            "before": {
+              "population": 24,
+              "with_output": 24,
+              "agreement": 14,
+              "disagreement": 10,
+              "missing_output": 0,
+              "agreement_among_outputs": {
+                "numerator": 14,
+                "denominator": 24,
+                "proportion": 0.5833333333333334,
+                "percent": 58.3333
+              },
+              "full_population_recovery": {
+                "numerator": 14,
+                "denominator": 24,
+                "proportion": 0.5833333333333334,
+                "percent": 58.3333
+              },
+              "coverage": {
+                "numerator": 24,
+                "denominator": 24,
+                "proportion": 1.0,
+                "percent": 100.0
+              }
+            },
+            "after": {
+              "population": 24,
+              "with_output": 23,
+              "agreement": 14,
+              "disagreement": 9,
+              "missing_output": 1,
+              "agreement_among_outputs": {
+                "numerator": 14,
+                "denominator": 23,
+                "proportion": 0.6086956521739131,
+                "percent": 60.8696
+              },
+              "full_population_recovery": {
+                "numerator": 14,
+                "denominator": 24,
+                "proportion": 0.5833333333333334,
+                "percent": 58.3333
+              },
+              "coverage": {
+                "numerator": 23,
+                "denominator": 24,
+                "proportion": 0.9583333333333334,
+                "percent": 95.8333
+              }
+            }
+          }
+        }
+      },
+      "qualifiers": {
+        "population": 32,
+        "with_output": 27,
+        "agreement": 18,
+        "disagreement": 9,
+        "missing_output": 5,
+        "agreement_among_outputs": {
+          "numerator": 18,
+          "denominator": 27,
+          "proportion": 0.6666666666666666,
+          "percent": 66.6667
+        },
+        "full_population_recovery": {
+          "numerator": 18,
+          "denominator": 32,
+          "proportion": 0.5625,
+          "percent": 56.25
+        },
+        "coverage": {
+          "numerator": 27,
+          "denominator": 32,
+          "proportion": 0.84375,
+          "percent": 84.375
+        }
+      },
+      "final": {
+        "population": 32,
+        "with_output": 27,
+        "agreement": 18,
+        "disagreement": 9,
+        "missing_output": 5,
+        "agreement_among_outputs": {
+          "numerator": 18,
+          "denominator": 27,
+          "proportion": 0.6666666666666666,
+          "percent": 66.6667
+        },
+        "full_population_recovery": {
+          "numerator": 18,
+          "denominator": 32,
+          "proportion": 0.5625,
+          "percent": 56.25
+        },
+        "coverage": {
+          "numerator": 27,
+          "denominator": 32,
+          "proportion": 0.84375,
+          "percent": 84.375
+        }
+      },
+      "normalization_type_diagnostics": {
+        "chemical": 31,
+        "unknown": 1
+      },
+      "funnel": [
+        {
+          "stage": "normalization",
+          "population": 32,
+          "with_output": 32,
+          "agreement": null,
+          "disagreement": null,
+          "missing_output": 0,
+          "semantics": "name/type output; database identifier agreement not applicable",
+          "output_availability": {
+            "numerator": 32,
+            "denominator": 32,
+            "proportion": 1.0,
+            "percent": 100.0
+          },
+          "agreement_over_population": null
+        },
+        {
+          "stage": "retrieval_top10",
+          "population": 32,
+          "with_output": 28,
+          "agreement": 23,
+          "disagreement": 5,
+          "missing_output": 4,
+          "semantics": "species-level reference hit in list, not selected identity",
+          "output_availability": {
+            "numerator": 28,
+            "denominator": 32,
+            "proportion": 0.875,
+            "percent": 87.5
+          },
+          "agreement_over_population": {
+            "numerator": 23,
+            "denominator": 32,
+            "proportion": 0.71875,
+            "percent": 71.875
+          }
+        },
+        {
+          "stage": "retrieval_rank_one",
+          "population": 32,
+          "with_output": 28,
+          "agreement": 17,
+          "disagreement": 11,
+          "missing_output": 4,
+          "agreement_among_outputs": {
+            "numerator": 17,
+            "denominator": 28,
+            "proportion": 0.6071428571428571,
+            "percent": 60.7143
+          },
+          "full_population_recovery": {
+            "numerator": 17,
+            "denominator": 32,
+            "proportion": 0.53125,
+            "percent": 53.125
+          },
+          "coverage": {
+            "numerator": 28,
+            "denominator": 32,
+            "proportion": 0.875,
+            "percent": 87.5
+          },
+          "semantics": "single identity cross-reference agreement",
+          "output_availability": {
+            "numerator": 28,
+            "denominator": 32,
+            "proportion": 0.875,
+            "percent": 87.5
+          },
+          "agreement_over_population": {
+            "numerator": 17,
+            "denominator": 32,
+            "proportion": 0.53125,
+            "percent": 53.125
+          }
+        },
+        {
+          "stage": "provisional_ranking",
+          "population": 32,
+          "with_output": 28,
+          "agreement": 18,
+          "disagreement": 10,
+          "missing_output": 4,
+          "agreement_among_outputs": {
+            "numerator": 18,
+            "denominator": 28,
+            "proportion": 0.6428571428571429,
+            "percent": 64.2857
+          },
+          "full_population_recovery": {
+            "numerator": 18,
+            "denominator": 32,
+            "proportion": 0.5625,
+            "percent": 56.25
+          },
+          "coverage": {
+            "numerator": 28,
+            "denominator": 32,
+            "proportion": 0.875,
+            "percent": 87.5
+          },
+          "semantics": "single identity cross-reference agreement",
+          "output_availability": {
+            "numerator": 28,
+            "denominator": 32,
+            "proportion": 0.875,
+            "percent": 87.5
+          },
+          "agreement_over_population": {
+            "numerator": 18,
+            "denominator": 32,
+            "proportion": 0.5625,
+            "percent": 56.25
+          }
+        },
+        {
+          "stage": "identity_support",
+          "population": 32,
+          "with_output": 27,
+          "agreement": 18,
+          "disagreement": 9,
+          "missing_output": 5,
+          "agreement_among_outputs": {
+            "numerator": 18,
+            "denominator": 27,
+            "proportion": 0.6666666666666666,
+            "percent": 66.6667
+          },
+          "full_population_recovery": {
+            "numerator": 18,
+            "denominator": 32,
+            "proportion": 0.5625,
+            "percent": 56.25
+          },
+          "coverage": {
+            "numerator": 27,
+            "denominator": 32,
+            "proportion": 0.84375,
+            "percent": 84.375
+          },
+          "semantics": "single identity cross-reference agreement",
+          "output_availability": {
+            "numerator": 27,
+            "denominator": 32,
+            "proportion": 0.84375,
+            "percent": 84.375
+          },
+          "agreement_over_population": {
+            "numerator": 18,
+            "denominator": 32,
+            "proportion": 0.5625,
+            "percent": 56.25
+          }
+        },
+        {
+          "stage": "qualifier_assessment",
+          "population": 32,
+          "with_output": 27,
+          "agreement": 18,
+          "disagreement": 9,
+          "missing_output": 5,
+          "agreement_among_outputs": {
+            "numerator": 18,
+            "denominator": 27,
+            "proportion": 0.6666666666666666,
+            "percent": 66.6667
+          },
+          "full_population_recovery": {
+            "numerator": 18,
+            "denominator": 32,
+            "proportion": 0.5625,
+            "percent": 56.25
+          },
+          "coverage": {
+            "numerator": 27,
+            "denominator": 32,
+            "proportion": 0.84375,
+            "percent": 84.375
+          },
+          "semantics": "single identity cross-reference agreement",
+          "output_availability": {
+            "numerator": 27,
+            "denominator": 32,
+            "proportion": 0.84375,
+            "percent": 84.375
+          },
+          "agreement_over_population": {
+            "numerator": 18,
+            "denominator": 32,
+            "proportion": 0.5625,
+            "percent": 56.25
+          }
+        },
+        {
+          "stage": "final_activated",
+          "population": 32,
+          "with_output": 27,
+          "agreement": 18,
+          "disagreement": 9,
+          "missing_output": 5,
+          "agreement_among_outputs": {
+            "numerator": 18,
+            "denominator": 27,
+            "proportion": 0.6666666666666666,
+            "percent": 66.6667
+          },
+          "full_population_recovery": {
+            "numerator": 18,
+            "denominator": 32,
+            "proportion": 0.5625,
+            "percent": 56.25
+          },
+          "coverage": {
+            "numerator": 27,
+            "denominator": 32,
+            "proportion": 0.84375,
+            "percent": 84.375
+          },
+          "semantics": "single identity cross-reference agreement",
+          "output_availability": {
+            "numerator": 27,
+            "denominator": 32,
+            "proportion": 0.84375,
+            "percent": 84.375
+          },
+          "agreement_over_population": {
+            "numerator": 18,
+            "denominator": 32,
+            "proportion": 0.5625,
+            "percent": 56.25
+          }
+        }
+      ],
+      "failure_attribution": {
+        "denominator": 14,
+        "categories": {
+          "retrieval_returned_no_candidates": 3,
+          "no_supported_retrieval_route": 1,
+          "mapped_identity_retrieved_not_selected": 5,
+          "mapped_identity_absent_from_top10": 5
+        },
+        "meaning": "mutually exclusive observable proxy failure stage; not established biological error/causation"
+      },
+      "overlapping_flags": {
+        "name_or_database_coverage_requires_review_not_established_cause": 8,
+        "reference_chemical_like_predicted_nonchemical_possible_contributor": 1,
+        "unknown_normalization_type": 1
+      },
+      "eligibility": {
+        "definition": "A_unique_chemical",
+        "source": "published references and established Phase 1 eligibility, not predicted type",
+        "included": 32,
+        "excluded": 69,
+        "exclusion_reasons": {
+          "multiple": 15,
+          "unsupported_namespace": 12,
+          "outside_established_chemical_like_population": 41,
+          "unmapped_compound": 1
+        }
+      }
+    },
+    "B_any_chemical": {
+      "population": 47,
+      "retrieval": {
+        "population": 47,
+        "with_candidates": 42,
+        "empty_candidates": 5,
+        "recall": {
+          "1": {
+            "numerator": 29,
+            "denominator": 47,
+            "proportion": 0.6170212765957447,
+            "percent": 61.7021
+          },
+          "3": {
+            "numerator": 37,
+            "denominator": 47,
+            "proportion": 0.7872340425531915,
+            "percent": 78.7234
+          },
+          "5": {
+            "numerator": 37,
+            "denominator": 47,
+            "proportion": 0.7872340425531915,
+            "percent": 78.7234
+          },
+          "10": {
+            "numerator": 37,
+            "denominator": 47,
+            "proportion": 0.7872340425531915,
+            "percent": 78.7234
+          }
+        },
+        "conditional_recall": {
+          "1": {
+            "numerator": 29,
+            "denominator": 42,
+            "proportion": 0.6904761904761905,
+            "percent": 69.0476
+          },
+          "3": {
+            "numerator": 37,
+            "denominator": 42,
+            "proportion": 0.8809523809523809,
+            "percent": 88.0952
+          },
+          "5": {
+            "numerator": 37,
+            "denominator": 42,
+            "proportion": 0.8809523809523809,
+            "percent": 88.0952
+          },
+          "10": {
+            "numerator": 37,
+            "denominator": 42,
+            "proportion": 0.8809523809523809,
+            "percent": 88.0952
+          }
+        },
+        "matching_anywhere_top10": 37,
+        "first_matching_rank": {
+          "1": 29,
+          "2": 7,
+          "3": 1,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "no_match_top10": 10
+      },
+      "rank_one": {
+        "population": 47,
+        "with_output": 42,
+        "agreement": 29,
+        "disagreement": 13,
+        "missing_output": 5,
+        "agreement_among_outputs": {
+          "numerator": 29,
+          "denominator": 42,
+          "proportion": 0.6904761904761905,
+          "percent": 69.0476
+        },
+        "full_population_recovery": {
+          "numerator": 29,
+          "denominator": 47,
+          "proportion": 0.6170212765957447,
+          "percent": 61.7021
+        },
+        "coverage": {
+          "numerator": 42,
+          "denominator": 47,
+          "proportion": 0.8936170212765957,
+          "percent": 89.3617
+        }
+      },
+      "ranking": {
+        "population": 47,
+        "with_output": 42,
+        "agreement": 30,
+        "disagreement": 12,
+        "missing_output": 5,
+        "agreement_among_outputs": {
+          "numerator": 30,
+          "denominator": 42,
+          "proportion": 0.7142857142857143,
+          "percent": 71.4286
+        },
+        "full_population_recovery": {
+          "numerator": 30,
+          "denominator": 47,
+          "proportion": 0.6382978723404256,
+          "percent": 63.8298
+        },
+        "coverage": {
+          "numerator": 42,
+          "denominator": 47,
+          "proportion": 0.8936170212765957,
+          "percent": 89.3617
+        }
+      },
+      "ranking_origins": {
+        "llm_selected": {
+          "population": 32,
+          "with_output": 32,
+          "agreement": 21,
+          "disagreement": 11,
+          "missing_output": 0,
+          "agreement_among_outputs": {
+            "numerator": 21,
+            "denominator": 32,
+            "proportion": 0.65625,
+            "percent": 65.625
+          },
+          "full_population_recovery": {
+            "numerator": 21,
+            "denominator": 32,
+            "proportion": 0.65625,
+            "percent": 65.625
+          },
+          "coverage": {
+            "numerator": 32,
+            "denominator": 32,
+            "proportion": 1.0,
+            "percent": 100.0
+          }
+        },
+        "single_candidate_bypass": {
+          "population": 10,
+          "with_output": 10,
+          "agreement": 9,
+          "disagreement": 1,
+          "missing_output": 0,
+          "agreement_among_outputs": {
+            "numerator": 9,
+            "denominator": 10,
+            "proportion": 0.9,
+            "percent": 90.0
+          },
+          "full_population_recovery": {
+            "numerator": 9,
+            "denominator": 10,
+            "proportion": 0.9,
+            "percent": 90.0
+          },
+          "coverage": {
+            "numerator": 10,
+            "denominator": 10,
+            "proportion": 1.0,
+            "percent": 100.0
+          }
+        }
+      },
+      "conditional_selection_when_reference_retrieved": {
+        "population": 37,
+        "with_output": 37,
+        "agreement": 30,
+        "disagreement": 7,
+        "missing_output": 0,
+        "agreement_among_outputs": {
+          "numerator": 30,
+          "denominator": 37,
+          "proportion": 0.8108108108108109,
+          "percent": 81.0811
+        },
+        "full_population_recovery": {
+          "numerator": 30,
+          "denominator": 37,
+          "proportion": 0.8108108108108109,
+          "percent": 81.0811
+        },
+        "coverage": {
+          "numerator": 37,
+          "denominator": 37,
+          "proportion": 1.0,
+          "percent": 100.0
+        }
+      },
+      "paired_with_bypasses": {
+        "both_agree": 28,
+        "provisional_only_agrees": 2,
+        "rank_one_only_agrees": 1,
+        "neither_agrees": 11,
+        "population": 47,
+        "paired_species": 42,
+        "rank_one_agreement": {
+          "numerator": 29,
+          "denominator": 42,
+          "proportion": 0.6904761904761905,
+          "percent": 69.0476
+        },
+        "provisional_agreement": {
+          "numerator": 30,
+          "denominator": 42,
+          "proportion": 0.7142857142857143,
+          "percent": 71.4286
+        },
+        "improved_cases": 2,
+        "worsened_cases": 1,
+        "net_agreement_change": 1,
+        "net_change_percentage_points": 2.380952380952381
+      },
+      "paired_llm_only": {
+        "both_agree": 19,
+        "provisional_only_agrees": 2,
+        "rank_one_only_agrees": 1,
+        "neither_agrees": 10,
+        "population": 32,
+        "paired_species": 32,
+        "rank_one_agreement": {
+          "numerator": 20,
+          "denominator": 32,
+          "proportion": 0.625,
+          "percent": 62.5
+        },
+        "provisional_agreement": {
+          "numerator": 21,
+          "denominator": 32,
+          "proportion": 0.65625,
+          "percent": 65.625
+        },
+        "improved_cases": 2,
+        "worsened_cases": 1,
+        "net_agreement_change": 1,
+        "net_change_percentage_points": 3.125
+      },
+      "identity_support": {
+        "before": {
+          "population": 47,
+          "with_output": 42,
+          "agreement": 30,
+          "disagreement": 12,
+          "missing_output": 5,
+          "agreement_among_outputs": {
+            "numerator": 30,
+            "denominator": 42,
+            "proportion": 0.7142857142857143,
+            "percent": 71.4286
+          },
+          "full_population_recovery": {
+            "numerator": 30,
+            "denominator": 47,
+            "proportion": 0.6382978723404256,
+            "percent": 63.8298
+          },
+          "coverage": {
+            "numerator": 42,
+            "denominator": 47,
+            "proportion": 0.8936170212765957,
+            "percent": 89.3617
+          }
+        },
+        "after": {
+          "population": 47,
+          "with_output": 41,
+          "agreement": 30,
+          "disagreement": 11,
+          "missing_output": 6,
+          "agreement_among_outputs": {
+            "numerator": 30,
+            "denominator": 41,
+            "proportion": 0.7317073170731707,
+            "percent": 73.1707
+          },
+          "full_population_recovery": {
+            "numerator": 30,
+            "denominator": 47,
+            "proportion": 0.6382978723404256,
+            "percent": 63.8298
+          },
+          "coverage": {
+            "numerator": 41,
+            "denominator": 47,
+            "proportion": 0.8723404255319149,
+            "percent": 87.234
+          }
+        },
+        "unresolved": 1,
+        "removed_agreeing": 0,
+        "removed_disagreeing": 1,
+        "by_provenance": {
+          "deterministic": {
+            "population": 5,
+            "before": {
+              "population": 5,
+              "with_output": 5,
+              "agreement": 5,
+              "disagreement": 0,
+              "missing_output": 0,
+              "agreement_among_outputs": {
+                "numerator": 5,
+                "denominator": 5,
+                "proportion": 1.0,
+                "percent": 100.0
+              },
+              "full_population_recovery": {
+                "numerator": 5,
+                "denominator": 5,
+                "proportion": 1.0,
+                "percent": 100.0
+              },
+              "coverage": {
+                "numerator": 5,
+                "denominator": 5,
+                "proportion": 1.0,
+                "percent": 100.0
+              }
+            },
+            "after": {
+              "population": 5,
+              "with_output": 5,
+              "agreement": 5,
+              "disagreement": 0,
+              "missing_output": 0,
+              "agreement_among_outputs": {
+                "numerator": 5,
+                "denominator": 5,
+                "proportion": 1.0,
+                "percent": 100.0
+              },
+              "full_population_recovery": {
+                "numerator": 5,
+                "denominator": 5,
+                "proportion": 1.0,
+                "percent": 100.0
+              },
+              "coverage": {
+                "numerator": 5,
+                "denominator": 5,
+                "proportion": 1.0,
+                "percent": 100.0
+              }
+            }
+          },
+          "modeled": {
+            "population": 37,
+            "before": {
+              "population": 37,
+              "with_output": 37,
+              "agreement": 25,
+              "disagreement": 12,
+              "missing_output": 0,
+              "agreement_among_outputs": {
+                "numerator": 25,
+                "denominator": 37,
+                "proportion": 0.6756756756756757,
+                "percent": 67.5676
+              },
+              "full_population_recovery": {
+                "numerator": 25,
+                "denominator": 37,
+                "proportion": 0.6756756756756757,
+                "percent": 67.5676
+              },
+              "coverage": {
+                "numerator": 37,
+                "denominator": 37,
+                "proportion": 1.0,
+                "percent": 100.0
+              }
+            },
+            "after": {
+              "population": 37,
+              "with_output": 36,
+              "agreement": 25,
+              "disagreement": 11,
+              "missing_output": 1,
+              "agreement_among_outputs": {
+                "numerator": 25,
+                "denominator": 36,
+                "proportion": 0.6944444444444444,
+                "percent": 69.4444
+              },
+              "full_population_recovery": {
+                "numerator": 25,
+                "denominator": 37,
+                "proportion": 0.6756756756756757,
+                "percent": 67.5676
+              },
+              "coverage": {
+                "numerator": 36,
+                "denominator": 37,
+                "proportion": 0.972972972972973,
+                "percent": 97.2973
+              }
+            }
+          }
+        }
+      },
+      "qualifiers": {
+        "population": 47,
+        "with_output": 41,
+        "agreement": 30,
+        "disagreement": 11,
+        "missing_output": 6,
+        "agreement_among_outputs": {
+          "numerator": 30,
+          "denominator": 41,
+          "proportion": 0.7317073170731707,
+          "percent": 73.1707
+        },
+        "full_population_recovery": {
+          "numerator": 30,
+          "denominator": 47,
+          "proportion": 0.6382978723404256,
+          "percent": 63.8298
+        },
+        "coverage": {
+          "numerator": 41,
+          "denominator": 47,
+          "proportion": 0.8723404255319149,
+          "percent": 87.234
+        }
+      },
+      "final": {
+        "population": 47,
+        "with_output": 41,
+        "agreement": 30,
+        "disagreement": 11,
+        "missing_output": 6,
+        "agreement_among_outputs": {
+          "numerator": 30,
+          "denominator": 41,
+          "proportion": 0.7317073170731707,
+          "percent": 73.1707
+        },
+        "full_population_recovery": {
+          "numerator": 30,
+          "denominator": 47,
+          "proportion": 0.6382978723404256,
+          "percent": 63.8298
+        },
+        "coverage": {
+          "numerator": 41,
+          "denominator": 47,
+          "proportion": 0.8723404255319149,
+          "percent": 87.234
+        }
+      },
+      "normalization_type_diagnostics": {
+        "chemical": 46,
+        "unknown": 1
+      },
+      "funnel": [
+        {
+          "stage": "normalization",
+          "population": 47,
+          "with_output": 47,
+          "agreement": null,
+          "disagreement": null,
+          "missing_output": 0,
+          "semantics": "name/type output; database identifier agreement not applicable",
+          "output_availability": {
+            "numerator": 47,
+            "denominator": 47,
+            "proportion": 1.0,
+            "percent": 100.0
+          },
+          "agreement_over_population": null
+        },
+        {
+          "stage": "retrieval_top10",
+          "population": 47,
+          "with_output": 42,
+          "agreement": 37,
+          "disagreement": 5,
+          "missing_output": 5,
+          "semantics": "species-level reference hit in list, not selected identity",
+          "output_availability": {
+            "numerator": 42,
+            "denominator": 47,
+            "proportion": 0.8936170212765957,
+            "percent": 89.3617
+          },
+          "agreement_over_population": {
+            "numerator": 37,
+            "denominator": 47,
+            "proportion": 0.7872340425531915,
+            "percent": 78.7234
+          }
+        },
+        {
+          "stage": "retrieval_rank_one",
+          "population": 47,
+          "with_output": 42,
+          "agreement": 29,
+          "disagreement": 13,
+          "missing_output": 5,
+          "agreement_among_outputs": {
+            "numerator": 29,
+            "denominator": 42,
+            "proportion": 0.6904761904761905,
+            "percent": 69.0476
+          },
+          "full_population_recovery": {
+            "numerator": 29,
+            "denominator": 47,
+            "proportion": 0.6170212765957447,
+            "percent": 61.7021
+          },
+          "coverage": {
+            "numerator": 42,
+            "denominator": 47,
+            "proportion": 0.8936170212765957,
+            "percent": 89.3617
+          },
+          "semantics": "single identity cross-reference agreement",
+          "output_availability": {
+            "numerator": 42,
+            "denominator": 47,
+            "proportion": 0.8936170212765957,
+            "percent": 89.3617
+          },
+          "agreement_over_population": {
+            "numerator": 29,
+            "denominator": 47,
+            "proportion": 0.6170212765957447,
+            "percent": 61.7021
+          }
+        },
+        {
+          "stage": "provisional_ranking",
+          "population": 47,
+          "with_output": 42,
+          "agreement": 30,
+          "disagreement": 12,
+          "missing_output": 5,
+          "agreement_among_outputs": {
+            "numerator": 30,
+            "denominator": 42,
+            "proportion": 0.7142857142857143,
+            "percent": 71.4286
+          },
+          "full_population_recovery": {
+            "numerator": 30,
+            "denominator": 47,
+            "proportion": 0.6382978723404256,
+            "percent": 63.8298
+          },
+          "coverage": {
+            "numerator": 42,
+            "denominator": 47,
+            "proportion": 0.8936170212765957,
+            "percent": 89.3617
+          },
+          "semantics": "single identity cross-reference agreement",
+          "output_availability": {
+            "numerator": 42,
+            "denominator": 47,
+            "proportion": 0.8936170212765957,
+            "percent": 89.3617
+          },
+          "agreement_over_population": {
+            "numerator": 30,
+            "denominator": 47,
+            "proportion": 0.6382978723404256,
+            "percent": 63.8298
+          }
+        },
+        {
+          "stage": "identity_support",
+          "population": 47,
+          "with_output": 41,
+          "agreement": 30,
+          "disagreement": 11,
+          "missing_output": 6,
+          "agreement_among_outputs": {
+            "numerator": 30,
+            "denominator": 41,
+            "proportion": 0.7317073170731707,
+            "percent": 73.1707
+          },
+          "full_population_recovery": {
+            "numerator": 30,
+            "denominator": 47,
+            "proportion": 0.6382978723404256,
+            "percent": 63.8298
+          },
+          "coverage": {
+            "numerator": 41,
+            "denominator": 47,
+            "proportion": 0.8723404255319149,
+            "percent": 87.234
+          },
+          "semantics": "single identity cross-reference agreement",
+          "output_availability": {
+            "numerator": 41,
+            "denominator": 47,
+            "proportion": 0.8723404255319149,
+            "percent": 87.234
+          },
+          "agreement_over_population": {
+            "numerator": 30,
+            "denominator": 47,
+            "proportion": 0.6382978723404256,
+            "percent": 63.8298
+          }
+        },
+        {
+          "stage": "qualifier_assessment",
+          "population": 47,
+          "with_output": 41,
+          "agreement": 30,
+          "disagreement": 11,
+          "missing_output": 6,
+          "agreement_among_outputs": {
+            "numerator": 30,
+            "denominator": 41,
+            "proportion": 0.7317073170731707,
+            "percent": 73.1707
+          },
+          "full_population_recovery": {
+            "numerator": 30,
+            "denominator": 47,
+            "proportion": 0.6382978723404256,
+            "percent": 63.8298
+          },
+          "coverage": {
+            "numerator": 41,
+            "denominator": 47,
+            "proportion": 0.8723404255319149,
+            "percent": 87.234
+          },
+          "semantics": "single identity cross-reference agreement",
+          "output_availability": {
+            "numerator": 41,
+            "denominator": 47,
+            "proportion": 0.8723404255319149,
+            "percent": 87.234
+          },
+          "agreement_over_population": {
+            "numerator": 30,
+            "denominator": 47,
+            "proportion": 0.6382978723404256,
+            "percent": 63.8298
+          }
+        },
+        {
+          "stage": "final_activated",
+          "population": 47,
+          "with_output": 41,
+          "agreement": 30,
+          "disagreement": 11,
+          "missing_output": 6,
+          "agreement_among_outputs": {
+            "numerator": 30,
+            "denominator": 41,
+            "proportion": 0.7317073170731707,
+            "percent": 73.1707
+          },
+          "full_population_recovery": {
+            "numerator": 30,
+            "denominator": 47,
+            "proportion": 0.6382978723404256,
+            "percent": 63.8298
+          },
+          "coverage": {
+            "numerator": 41,
+            "denominator": 47,
+            "proportion": 0.8723404255319149,
+            "percent": 87.234
+          },
+          "semantics": "single identity cross-reference agreement",
+          "output_availability": {
+            "numerator": 41,
+            "denominator": 47,
+            "proportion": 0.8723404255319149,
+            "percent": 87.234
+          },
+          "agreement_over_population": {
+            "numerator": 30,
+            "denominator": 47,
+            "proportion": 0.6382978723404256,
+            "percent": 63.8298
+          }
+        }
+      ],
+      "failure_attribution": {
+        "denominator": 17,
+        "categories": {
+          "retrieval_returned_no_candidates": 4,
+          "no_supported_retrieval_route": 1,
+          "mapped_identity_retrieved_not_selected": 7,
+          "mapped_identity_absent_from_top10": 5
+        },
+        "meaning": "mutually exclusive observable proxy failure stage; not established biological error/causation"
+      },
+      "overlapping_flags": {
+        "name_or_database_coverage_requires_review_not_established_cause": 9,
+        "reference_chemical_like_predicted_nonchemical_possible_contributor": 1,
+        "unknown_normalization_type": 1
+      },
+      "eligibility": {
+        "definition": "B_any_chemical",
+        "source": "published references and established Phase 1 eligibility, not predicted type",
+        "included": 47,
+        "excluded": 54,
+        "exclusion_reasons": {
+          "unsupported_namespace": 12,
+          "outside_established_chemical_like_population": 41,
+          "unmapped_compound": 1
+        }
+      }
+    },
+    "multiple_mappings": {
+      "population": 15,
+      "retrieval": {
+        "population": 15,
+        "with_candidates": 14,
+        "empty_candidates": 1,
+        "recall": {
+          "1": {
+            "numerator": 12,
+            "denominator": 15,
+            "proportion": 0.8,
+            "percent": 80.0
+          },
+          "3": {
+            "numerator": 14,
+            "denominator": 15,
+            "proportion": 0.9333333333333333,
+            "percent": 93.3333
+          },
+          "5": {
+            "numerator": 14,
+            "denominator": 15,
+            "proportion": 0.9333333333333333,
+            "percent": 93.3333
+          },
+          "10": {
+            "numerator": 14,
+            "denominator": 15,
+            "proportion": 0.9333333333333333,
+            "percent": 93.3333
+          }
+        },
+        "conditional_recall": {
+          "1": {
+            "numerator": 12,
+            "denominator": 14,
+            "proportion": 0.8571428571428571,
+            "percent": 85.7143
+          },
+          "3": {
+            "numerator": 14,
+            "denominator": 14,
+            "proportion": 1.0,
+            "percent": 100.0
+          },
+          "5": {
+            "numerator": 14,
+            "denominator": 14,
+            "proportion": 1.0,
+            "percent": 100.0
+          },
+          "10": {
+            "numerator": 14,
+            "denominator": 14,
+            "proportion": 1.0,
+            "percent": 100.0
+          }
+        },
+        "matching_anywhere_top10": 14,
+        "first_matching_rank": {
+          "1": 12,
+          "2": 2,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "no_match_top10": 1
+      },
+      "rank_one": {
+        "population": 15,
+        "with_output": 14,
+        "agreement": 12,
+        "disagreement": 2,
+        "missing_output": 1,
+        "agreement_among_outputs": {
+          "numerator": 12,
+          "denominator": 14,
+          "proportion": 0.8571428571428571,
+          "percent": 85.7143
+        },
+        "full_population_recovery": {
+          "numerator": 12,
+          "denominator": 15,
+          "proportion": 0.8,
+          "percent": 80.0
+        },
+        "coverage": {
+          "numerator": 14,
+          "denominator": 15,
+          "proportion": 0.9333333333333333,
+          "percent": 93.3333
+        }
+      },
+      "ranking": {
+        "population": 15,
+        "with_output": 14,
+        "agreement": 12,
+        "disagreement": 2,
+        "missing_output": 1,
+        "agreement_among_outputs": {
+          "numerator": 12,
+          "denominator": 14,
+          "proportion": 0.8571428571428571,
+          "percent": 85.7143
+        },
+        "full_population_recovery": {
+          "numerator": 12,
+          "denominator": 15,
+          "proportion": 0.8,
+          "percent": 80.0
+        },
+        "coverage": {
+          "numerator": 14,
+          "denominator": 15,
+          "proportion": 0.9333333333333333,
+          "percent": 93.3333
+        }
+      },
+      "ranking_origins": {
+        "llm_selected": {
+          "population": 11,
+          "with_output": 11,
+          "agreement": 9,
+          "disagreement": 2,
+          "missing_output": 0,
+          "agreement_among_outputs": {
+            "numerator": 9,
+            "denominator": 11,
+            "proportion": 0.8181818181818182,
+            "percent": 81.8182
+          },
+          "full_population_recovery": {
+            "numerator": 9,
+            "denominator": 11,
+            "proportion": 0.8181818181818182,
+            "percent": 81.8182
+          },
+          "coverage": {
+            "numerator": 11,
+            "denominator": 11,
+            "proportion": 1.0,
+            "percent": 100.0
+          }
+        },
+        "single_candidate_bypass": {
+          "population": 3,
+          "with_output": 3,
+          "agreement": 3,
+          "disagreement": 0,
+          "missing_output": 0,
+          "agreement_among_outputs": {
+            "numerator": 3,
+            "denominator": 3,
+            "proportion": 1.0,
+            "percent": 100.0
+          },
+          "full_population_recovery": {
+            "numerator": 3,
+            "denominator": 3,
+            "proportion": 1.0,
+            "percent": 100.0
+          },
+          "coverage": {
+            "numerator": 3,
+            "denominator": 3,
+            "proportion": 1.0,
+            "percent": 100.0
+          }
+        }
+      },
+      "conditional_selection_when_reference_retrieved": {
+        "population": 14,
+        "with_output": 14,
+        "agreement": 12,
+        "disagreement": 2,
+        "missing_output": 0,
+        "agreement_among_outputs": {
+          "numerator": 12,
+          "denominator": 14,
+          "proportion": 0.8571428571428571,
+          "percent": 85.7143
+        },
+        "full_population_recovery": {
+          "numerator": 12,
+          "denominator": 14,
+          "proportion": 0.8571428571428571,
+          "percent": 85.7143
+        },
+        "coverage": {
+          "numerator": 14,
+          "denominator": 14,
+          "proportion": 1.0,
+          "percent": 100.0
+        }
+      },
+      "paired_with_bypasses": {
+        "both_agree": 11,
+        "provisional_only_agrees": 1,
+        "rank_one_only_agrees": 1,
+        "neither_agrees": 1,
+        "population": 15,
+        "paired_species": 14,
+        "rank_one_agreement": {
+          "numerator": 12,
+          "denominator": 14,
+          "proportion": 0.8571428571428571,
+          "percent": 85.7143
+        },
+        "provisional_agreement": {
+          "numerator": 12,
+          "denominator": 14,
+          "proportion": 0.8571428571428571,
+          "percent": 85.7143
+        },
+        "improved_cases": 1,
+        "worsened_cases": 1,
+        "net_agreement_change": 0,
+        "net_change_percentage_points": 0.0
+      },
+      "paired_llm_only": {
+        "both_agree": 8,
+        "provisional_only_agrees": 1,
+        "rank_one_only_agrees": 1,
+        "neither_agrees": 1,
+        "population": 11,
+        "paired_species": 11,
+        "rank_one_agreement": {
+          "numerator": 9,
+          "denominator": 11,
+          "proportion": 0.8181818181818182,
+          "percent": 81.8182
+        },
+        "provisional_agreement": {
+          "numerator": 9,
+          "denominator": 11,
+          "proportion": 0.8181818181818182,
+          "percent": 81.8182
+        },
+        "improved_cases": 1,
+        "worsened_cases": 1,
+        "net_agreement_change": 0,
+        "net_change_percentage_points": 0.0
+      },
+      "identity_support": {
+        "before": {
+          "population": 15,
+          "with_output": 14,
+          "agreement": 12,
+          "disagreement": 2,
+          "missing_output": 1,
+          "agreement_among_outputs": {
+            "numerator": 12,
+            "denominator": 14,
+            "proportion": 0.8571428571428571,
+            "percent": 85.7143
+          },
+          "full_population_recovery": {
+            "numerator": 12,
+            "denominator": 15,
+            "proportion": 0.8,
+            "percent": 80.0
+          },
+          "coverage": {
+            "numerator": 14,
+            "denominator": 15,
+            "proportion": 0.9333333333333333,
+            "percent": 93.3333
+          }
+        },
+        "after": {
+          "population": 15,
+          "with_output": 14,
+          "agreement": 12,
+          "disagreement": 2,
+          "missing_output": 1,
+          "agreement_among_outputs": {
+            "numerator": 12,
+            "denominator": 14,
+            "proportion": 0.8571428571428571,
+            "percent": 85.7143
+          },
+          "full_population_recovery": {
+            "numerator": 12,
+            "denominator": 15,
+            "proportion": 0.8,
+            "percent": 80.0
+          },
+          "coverage": {
+            "numerator": 14,
+            "denominator": 15,
+            "proportion": 0.9333333333333333,
+            "percent": 93.3333
+          }
+        },
+        "unresolved": 0,
+        "removed_agreeing": 0,
+        "removed_disagreeing": 0,
+        "by_provenance": {
+          "deterministic": {
+            "population": 1,
+            "before": {
+              "population": 1,
+              "with_output": 1,
+              "agreement": 1,
+              "disagreement": 0,
+              "missing_output": 0,
+              "agreement_among_outputs": {
+                "numerator": 1,
+                "denominator": 1,
+                "proportion": 1.0,
+                "percent": 100.0
+              },
+              "full_population_recovery": {
+                "numerator": 1,
+                "denominator": 1,
+                "proportion": 1.0,
+                "percent": 100.0
+              },
+              "coverage": {
+                "numerator": 1,
+                "denominator": 1,
+                "proportion": 1.0,
+                "percent": 100.0
+              }
+            },
+            "after": {
+              "population": 1,
+              "with_output": 1,
+              "agreement": 1,
+              "disagreement": 0,
+              "missing_output": 0,
+              "agreement_among_outputs": {
+                "numerator": 1,
+                "denominator": 1,
+                "proportion": 1.0,
+                "percent": 100.0
+              },
+              "full_population_recovery": {
+                "numerator": 1,
+                "denominator": 1,
+                "proportion": 1.0,
+                "percent": 100.0
+              },
+              "coverage": {
+                "numerator": 1,
+                "denominator": 1,
+                "proportion": 1.0,
+                "percent": 100.0
+              }
+            }
+          },
+          "modeled": {
+            "population": 13,
+            "before": {
+              "population": 13,
+              "with_output": 13,
+              "agreement": 11,
+              "disagreement": 2,
+              "missing_output": 0,
+              "agreement_among_outputs": {
+                "numerator": 11,
+                "denominator": 13,
+                "proportion": 0.8461538461538461,
+                "percent": 84.6154
+              },
+              "full_population_recovery": {
+                "numerator": 11,
+                "denominator": 13,
+                "proportion": 0.8461538461538461,
+                "percent": 84.6154
+              },
+              "coverage": {
+                "numerator": 13,
+                "denominator": 13,
+                "proportion": 1.0,
+                "percent": 100.0
+              }
+            },
+            "after": {
+              "population": 13,
+              "with_output": 13,
+              "agreement": 11,
+              "disagreement": 2,
+              "missing_output": 0,
+              "agreement_among_outputs": {
+                "numerator": 11,
+                "denominator": 13,
+                "proportion": 0.8461538461538461,
+                "percent": 84.6154
+              },
+              "full_population_recovery": {
+                "numerator": 11,
+                "denominator": 13,
+                "proportion": 0.8461538461538461,
+                "percent": 84.6154
+              },
+              "coverage": {
+                "numerator": 13,
+                "denominator": 13,
+                "proportion": 1.0,
+                "percent": 100.0
+              }
+            }
+          }
+        }
+      },
+      "qualifiers": {
+        "population": 15,
+        "with_output": 14,
+        "agreement": 12,
+        "disagreement": 2,
+        "missing_output": 1,
+        "agreement_among_outputs": {
+          "numerator": 12,
+          "denominator": 14,
+          "proportion": 0.8571428571428571,
+          "percent": 85.7143
+        },
+        "full_population_recovery": {
+          "numerator": 12,
+          "denominator": 15,
+          "proportion": 0.8,
+          "percent": 80.0
+        },
+        "coverage": {
+          "numerator": 14,
+          "denominator": 15,
+          "proportion": 0.9333333333333333,
+          "percent": 93.3333
+        }
+      },
+      "final": {
+        "population": 15,
+        "with_output": 14,
+        "agreement": 12,
+        "disagreement": 2,
+        "missing_output": 1,
+        "agreement_among_outputs": {
+          "numerator": 12,
+          "denominator": 14,
+          "proportion": 0.8571428571428571,
+          "percent": 85.7143
+        },
+        "full_population_recovery": {
+          "numerator": 12,
+          "denominator": 15,
+          "proportion": 0.8,
+          "percent": 80.0
+        },
+        "coverage": {
+          "numerator": 14,
+          "denominator": 15,
+          "proportion": 0.9333333333333333,
+          "percent": 93.3333
+        }
+      },
+      "normalization_type_diagnostics": {
+        "chemical": 15
+      },
+      "funnel": [
+        {
+          "stage": "normalization",
+          "population": 15,
+          "with_output": 15,
+          "agreement": null,
+          "disagreement": null,
+          "missing_output": 0,
+          "semantics": "name/type output; database identifier agreement not applicable",
+          "output_availability": {
+            "numerator": 15,
+            "denominator": 15,
+            "proportion": 1.0,
+            "percent": 100.0
+          },
+          "agreement_over_population": null
+        },
+        {
+          "stage": "retrieval_top10",
+          "population": 15,
+          "with_output": 14,
+          "agreement": 14,
+          "disagreement": 0,
+          "missing_output": 1,
+          "semantics": "species-level reference hit in list, not selected identity",
+          "output_availability": {
+            "numerator": 14,
+            "denominator": 15,
+            "proportion": 0.9333333333333333,
+            "percent": 93.3333
+          },
+          "agreement_over_population": {
+            "numerator": 14,
+            "denominator": 15,
+            "proportion": 0.9333333333333333,
+            "percent": 93.3333
+          }
+        },
+        {
+          "stage": "retrieval_rank_one",
+          "population": 15,
+          "with_output": 14,
+          "agreement": 12,
+          "disagreement": 2,
+          "missing_output": 1,
+          "agreement_among_outputs": {
+            "numerator": 12,
+            "denominator": 14,
+            "proportion": 0.8571428571428571,
+            "percent": 85.7143
+          },
+          "full_population_recovery": {
+            "numerator": 12,
+            "denominator": 15,
+            "proportion": 0.8,
+            "percent": 80.0
+          },
+          "coverage": {
+            "numerator": 14,
+            "denominator": 15,
+            "proportion": 0.9333333333333333,
+            "percent": 93.3333
+          },
+          "semantics": "single identity cross-reference agreement",
+          "output_availability": {
+            "numerator": 14,
+            "denominator": 15,
+            "proportion": 0.9333333333333333,
+            "percent": 93.3333
+          },
+          "agreement_over_population": {
+            "numerator": 12,
+            "denominator": 15,
+            "proportion": 0.8,
+            "percent": 80.0
+          }
+        },
+        {
+          "stage": "provisional_ranking",
+          "population": 15,
+          "with_output": 14,
+          "agreement": 12,
+          "disagreement": 2,
+          "missing_output": 1,
+          "agreement_among_outputs": {
+            "numerator": 12,
+            "denominator": 14,
+            "proportion": 0.8571428571428571,
+            "percent": 85.7143
+          },
+          "full_population_recovery": {
+            "numerator": 12,
+            "denominator": 15,
+            "proportion": 0.8,
+            "percent": 80.0
+          },
+          "coverage": {
+            "numerator": 14,
+            "denominator": 15,
+            "proportion": 0.9333333333333333,
+            "percent": 93.3333
+          },
+          "semantics": "single identity cross-reference agreement",
+          "output_availability": {
+            "numerator": 14,
+            "denominator": 15,
+            "proportion": 0.9333333333333333,
+            "percent": 93.3333
+          },
+          "agreement_over_population": {
+            "numerator": 12,
+            "denominator": 15,
+            "proportion": 0.8,
+            "percent": 80.0
+          }
+        },
+        {
+          "stage": "identity_support",
+          "population": 15,
+          "with_output": 14,
+          "agreement": 12,
+          "disagreement": 2,
+          "missing_output": 1,
+          "agreement_among_outputs": {
+            "numerator": 12,
+            "denominator": 14,
+            "proportion": 0.8571428571428571,
+            "percent": 85.7143
+          },
+          "full_population_recovery": {
+            "numerator": 12,
+            "denominator": 15,
+            "proportion": 0.8,
+            "percent": 80.0
+          },
+          "coverage": {
+            "numerator": 14,
+            "denominator": 15,
+            "proportion": 0.9333333333333333,
+            "percent": 93.3333
+          },
+          "semantics": "single identity cross-reference agreement",
+          "output_availability": {
+            "numerator": 14,
+            "denominator": 15,
+            "proportion": 0.9333333333333333,
+            "percent": 93.3333
+          },
+          "agreement_over_population": {
+            "numerator": 12,
+            "denominator": 15,
+            "proportion": 0.8,
+            "percent": 80.0
+          }
+        },
+        {
+          "stage": "qualifier_assessment",
+          "population": 15,
+          "with_output": 14,
+          "agreement": 12,
+          "disagreement": 2,
+          "missing_output": 1,
+          "agreement_among_outputs": {
+            "numerator": 12,
+            "denominator": 14,
+            "proportion": 0.8571428571428571,
+            "percent": 85.7143
+          },
+          "full_population_recovery": {
+            "numerator": 12,
+            "denominator": 15,
+            "proportion": 0.8,
+            "percent": 80.0
+          },
+          "coverage": {
+            "numerator": 14,
+            "denominator": 15,
+            "proportion": 0.9333333333333333,
+            "percent": 93.3333
+          },
+          "semantics": "single identity cross-reference agreement",
+          "output_availability": {
+            "numerator": 14,
+            "denominator": 15,
+            "proportion": 0.9333333333333333,
+            "percent": 93.3333
+          },
+          "agreement_over_population": {
+            "numerator": 12,
+            "denominator": 15,
+            "proportion": 0.8,
+            "percent": 80.0
+          }
+        },
+        {
+          "stage": "final_activated",
+          "population": 15,
+          "with_output": 14,
+          "agreement": 12,
+          "disagreement": 2,
+          "missing_output": 1,
+          "agreement_among_outputs": {
+            "numerator": 12,
+            "denominator": 14,
+            "proportion": 0.8571428571428571,
+            "percent": 85.7143
+          },
+          "full_population_recovery": {
+            "numerator": 12,
+            "denominator": 15,
+            "proportion": 0.8,
+            "percent": 80.0
+          },
+          "coverage": {
+            "numerator": 14,
+            "denominator": 15,
+            "proportion": 0.9333333333333333,
+            "percent": 93.3333
+          },
+          "semantics": "single identity cross-reference agreement",
+          "output_availability": {
+            "numerator": 14,
+            "denominator": 15,
+            "proportion": 0.9333333333333333,
+            "percent": 93.3333
+          },
+          "agreement_over_population": {
+            "numerator": 12,
+            "denominator": 15,
+            "proportion": 0.8,
+            "percent": 80.0
+          }
+        }
+      ],
+      "failure_attribution": {
+        "denominator": 3,
+        "categories": {
+          "retrieval_returned_no_candidates": 1,
+          "mapped_identity_retrieved_not_selected": 2
+        },
+        "meaning": "mutually exclusive observable proxy failure stage; not established biological error/causation"
+      },
+      "overlapping_flags": {
+        "name_or_database_coverage_requires_review_not_established_cause": 1
+      },
+      "eligibility": {
+        "definition": "multiple_mappings",
+        "source": "published references and established Phase 1 eligibility, not predicted type",
+        "included": 15,
+        "excluded": 86,
+        "exclusion_reasons": {
+          "outside_named_reference_stratum": 86
+        }
+      }
+    },
+    "carrier_bound_mapped": {
+      "population": 3,
+      "retrieval": {
+        "population": 3,
+        "with_candidates": 1,
+        "empty_candidates": 2,
+        "recall": {
+          "1": {
+            "numerator": 0,
+            "denominator": 3,
+            "proportion": 0.0,
+            "percent": 0.0
+          },
+          "3": {
+            "numerator": 0,
+            "denominator": 3,
+            "proportion": 0.0,
+            "percent": 0.0
+          },
+          "5": {
+            "numerator": 0,
+            "denominator": 3,
+            "proportion": 0.0,
+            "percent": 0.0
+          },
+          "10": {
+            "numerator": 0,
+            "denominator": 3,
+            "proportion": 0.0,
+            "percent": 0.0
+          }
+        },
+        "conditional_recall": {
+          "1": {
+            "numerator": 0,
+            "denominator": 1,
+            "proportion": 0.0,
+            "percent": 0.0
+          },
+          "3": {
+            "numerator": 0,
+            "denominator": 1,
+            "proportion": 0.0,
+            "percent": 0.0
+          },
+          "5": {
+            "numerator": 0,
+            "denominator": 1,
+            "proportion": 0.0,
+            "percent": 0.0
+          },
+          "10": {
+            "numerator": 0,
+            "denominator": 1,
+            "proportion": 0.0,
+            "percent": 0.0
+          }
+        },
+        "matching_anywhere_top10": 0,
+        "first_matching_rank": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0
+        },
+        "no_match_top10": 3
+      },
+      "rank_one": {
+        "population": 3,
+        "with_output": 1,
+        "agreement": 0,
+        "disagreement": 1,
+        "missing_output": 2,
+        "agreement_among_outputs": {
+          "numerator": 0,
+          "denominator": 1,
+          "proportion": 0.0,
+          "percent": 0.0
+        },
+        "full_population_recovery": {
+          "numerator": 0,
+          "denominator": 3,
+          "proportion": 0.0,
+          "percent": 0.0
+        },
+        "coverage": {
+          "numerator": 1,
+          "denominator": 3,
+          "proportion": 0.3333333333333333,
+          "percent": 33.3333
+        }
+      },
+      "ranking": {
+        "population": 3,
+        "with_output": 1,
+        "agreement": 0,
+        "disagreement": 1,
+        "missing_output": 2,
+        "agreement_among_outputs": {
+          "numerator": 0,
+          "denominator": 1,
+          "proportion": 0.0,
+          "percent": 0.0
+        },
+        "full_population_recovery": {
+          "numerator": 0,
+          "denominator": 3,
+          "proportion": 0.0,
+          "percent": 0.0
+        },
+        "coverage": {
+          "numerator": 1,
+          "denominator": 3,
+          "proportion": 0.3333333333333333,
+          "percent": 33.3333
+        }
+      },
+      "ranking_origins": {
+        "llm_selected": {
+          "population": 1,
+          "with_output": 1,
+          "agreement": 0,
+          "disagreement": 1,
+          "missing_output": 0,
+          "agreement_among_outputs": {
+            "numerator": 0,
+            "denominator": 1,
+            "proportion": 0.0,
+            "percent": 0.0
+          },
+          "full_population_recovery": {
+            "numerator": 0,
+            "denominator": 1,
+            "proportion": 0.0,
+            "percent": 0.0
+          },
+          "coverage": {
+            "numerator": 1,
+            "denominator": 1,
+            "proportion": 1.0,
+            "percent": 100.0
+          }
+        },
+        "single_candidate_bypass": {
+          "population": 0,
+          "with_output": 0,
+          "agreement": 0,
+          "disagreement": 0,
+          "missing_output": 0,
+          "agreement_among_outputs": {
+            "numerator": 0,
+            "denominator": 0,
+            "proportion": null,
+            "percent": null
+          },
+          "full_population_recovery": {
+            "numerator": 0,
+            "denominator": 0,
+            "proportion": null,
+            "percent": null
+          },
+          "coverage": {
+            "numerator": 0,
+            "denominator": 0,
+            "proportion": null,
+            "percent": null
+          }
+        }
+      },
+      "conditional_selection_when_reference_retrieved": {
+        "population": 0,
+        "with_output": 0,
+        "agreement": 0,
+        "disagreement": 0,
+        "missing_output": 0,
+        "agreement_among_outputs": {
+          "numerator": 0,
+          "denominator": 0,
+          "proportion": null,
+          "percent": null
+        },
+        "full_population_recovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "proportion": null,
+          "percent": null
+        },
+        "coverage": {
+          "numerator": 0,
+          "denominator": 0,
+          "proportion": null,
+          "percent": null
+        }
+      },
+      "paired_with_bypasses": {
+        "both_agree": 0,
+        "provisional_only_agrees": 0,
+        "rank_one_only_agrees": 0,
+        "neither_agrees": 1,
+        "population": 3,
+        "paired_species": 1,
+        "rank_one_agreement": {
+          "numerator": 0,
+          "denominator": 1,
+          "proportion": 0.0,
+          "percent": 0.0
+        },
+        "provisional_agreement": {
+          "numerator": 0,
+          "denominator": 1,
+          "proportion": 0.0,
+          "percent": 0.0
+        },
+        "improved_cases": 0,
+        "worsened_cases": 0,
+        "net_agreement_change": 0,
+        "net_change_percentage_points": 0.0
+      },
+      "paired_llm_only": {
+        "both_agree": 0,
+        "provisional_only_agrees": 0,
+        "rank_one_only_agrees": 0,
+        "neither_agrees": 1,
+        "population": 1,
+        "paired_species": 1,
+        "rank_one_agreement": {
+          "numerator": 0,
+          "denominator": 1,
+          "proportion": 0.0,
+          "percent": 0.0
+        },
+        "provisional_agreement": {
+          "numerator": 0,
+          "denominator": 1,
+          "proportion": 0.0,
+          "percent": 0.0
+        },
+        "improved_cases": 0,
+        "worsened_cases": 0,
+        "net_agreement_change": 0,
+        "net_change_percentage_points": 0.0
+      },
+      "identity_support": {
+        "before": {
+          "population": 3,
+          "with_output": 1,
+          "agreement": 0,
+          "disagreement": 1,
+          "missing_output": 2,
+          "agreement_among_outputs": {
+            "numerator": 0,
+            "denominator": 1,
+            "proportion": 0.0,
+            "percent": 0.0
+          },
+          "full_population_recovery": {
+            "numerator": 0,
+            "denominator": 3,
+            "proportion": 0.0,
+            "percent": 0.0
+          },
+          "coverage": {
+            "numerator": 1,
+            "denominator": 3,
+            "proportion": 0.3333333333333333,
+            "percent": 33.3333
+          }
+        },
+        "after": {
+          "population": 3,
+          "with_output": 0,
+          "agreement": 0,
+          "disagreement": 0,
+          "missing_output": 3,
+          "agreement_among_outputs": {
+            "numerator": 0,
+            "denominator": 0,
+            "proportion": null,
+            "percent": null
+          },
+          "full_population_recovery": {
+            "numerator": 0,
+            "denominator": 3,
+            "proportion": 0.0,
+            "percent": 0.0
+          },
+          "coverage": {
+            "numerator": 0,
+            "denominator": 3,
+            "proportion": 0.0,
+            "percent": 0.0
+          }
+        },
+        "unresolved": 1,
+        "removed_agreeing": 0,
+        "removed_disagreeing": 1,
+        "by_provenance": {
+          "deterministic": {
+            "population": 0,
+            "before": {
+              "population": 0,
+              "with_output": 0,
+              "agreement": 0,
+              "disagreement": 0,
+              "missing_output": 0,
+              "agreement_among_outputs": {
+                "numerator": 0,
+                "denominator": 0,
+                "proportion": null,
+                "percent": null
+              },
+              "full_population_recovery": {
+                "numerator": 0,
+                "denominator": 0,
+                "proportion": null,
+                "percent": null
+              },
+              "coverage": {
+                "numerator": 0,
+                "denominator": 0,
+                "proportion": null,
+                "percent": null
+              }
+            },
+            "after": {
+              "population": 0,
+              "with_output": 0,
+              "agreement": 0,
+              "disagreement": 0,
+              "missing_output": 0,
+              "agreement_among_outputs": {
+                "numerator": 0,
+                "denominator": 0,
+                "proportion": null,
+                "percent": null
+              },
+              "full_population_recovery": {
+                "numerator": 0,
+                "denominator": 0,
+                "proportion": null,
+                "percent": null
+              },
+              "coverage": {
+                "numerator": 0,
+                "denominator": 0,
+                "proportion": null,
+                "percent": null
+              }
+            }
+          },
+          "modeled": {
+            "population": 1,
+            "before": {
+              "population": 1,
+              "with_output": 1,
+              "agreement": 0,
+              "disagreement": 1,
+              "missing_output": 0,
+              "agreement_among_outputs": {
+                "numerator": 0,
+                "denominator": 1,
+                "proportion": 0.0,
+                "percent": 0.0
+              },
+              "full_population_recovery": {
+                "numerator": 0,
+                "denominator": 1,
+                "proportion": 0.0,
+                "percent": 0.0
+              },
+              "coverage": {
+                "numerator": 1,
+                "denominator": 1,
+                "proportion": 1.0,
+                "percent": 100.0
+              }
+            },
+            "after": {
+              "population": 1,
+              "with_output": 0,
+              "agreement": 0,
+              "disagreement": 0,
+              "missing_output": 1,
+              "agreement_among_outputs": {
+                "numerator": 0,
+                "denominator": 0,
+                "proportion": null,
+                "percent": null
+              },
+              "full_population_recovery": {
+                "numerator": 0,
+                "denominator": 1,
+                "proportion": 0.0,
+                "percent": 0.0
+              },
+              "coverage": {
+                "numerator": 0,
+                "denominator": 1,
+                "proportion": 0.0,
+                "percent": 0.0
+              }
+            }
+          }
+        }
+      },
+      "qualifiers": {
+        "population": 3,
+        "with_output": 0,
+        "agreement": 0,
+        "disagreement": 0,
+        "missing_output": 3,
+        "agreement_among_outputs": {
+          "numerator": 0,
+          "denominator": 0,
+          "proportion": null,
+          "percent": null
+        },
+        "full_population_recovery": {
+          "numerator": 0,
+          "denominator": 3,
+          "proportion": 0.0,
+          "percent": 0.0
+        },
+        "coverage": {
+          "numerator": 0,
+          "denominator": 3,
+          "proportion": 0.0,
+          "percent": 0.0
+        }
+      },
+      "final": {
+        "population": 3,
+        "with_output": 0,
+        "agreement": 0,
+        "disagreement": 0,
+        "missing_output": 3,
+        "agreement_among_outputs": {
+          "numerator": 0,
+          "denominator": 0,
+          "proportion": null,
+          "percent": null
+        },
+        "full_population_recovery": {
+          "numerator": 0,
+          "denominator": 3,
+          "proportion": 0.0,
+          "percent": 0.0
+        },
+        "coverage": {
+          "numerator": 0,
+          "denominator": 3,
+          "proportion": 0.0,
+          "percent": 0.0
+        }
+      },
+      "normalization_type_diagnostics": {
+        "protein": 1,
+        "chemical": 2
+      },
+      "funnel": [
+        {
+          "stage": "normalization",
+          "population": 3,
+          "with_output": 3,
+          "agreement": null,
+          "disagreement": null,
+          "missing_output": 0,
+          "semantics": "name/type output; database identifier agreement not applicable",
+          "output_availability": {
+            "numerator": 3,
+            "denominator": 3,
+            "proportion": 1.0,
+            "percent": 100.0
+          },
+          "agreement_over_population": null
+        },
+        {
+          "stage": "retrieval_top10",
+          "population": 3,
+          "with_output": 1,
+          "agreement": 0,
+          "disagreement": 1,
+          "missing_output": 2,
+          "semantics": "species-level reference hit in list, not selected identity",
+          "output_availability": {
+            "numerator": 1,
+            "denominator": 3,
+            "proportion": 0.3333333333333333,
+            "percent": 33.3333
+          },
+          "agreement_over_population": {
+            "numerator": 0,
+            "denominator": 3,
+            "proportion": 0.0,
+            "percent": 0.0
+          }
+        },
+        {
+          "stage": "retrieval_rank_one",
+          "population": 3,
+          "with_output": 1,
+          "agreement": 0,
+          "disagreement": 1,
+          "missing_output": 2,
+          "agreement_among_outputs": {
+            "numerator": 0,
+            "denominator": 1,
+            "proportion": 0.0,
+            "percent": 0.0
+          },
+          "full_population_recovery": {
+            "numerator": 0,
+            "denominator": 3,
+            "proportion": 0.0,
+            "percent": 0.0
+          },
+          "coverage": {
+            "numerator": 1,
+            "denominator": 3,
+            "proportion": 0.3333333333333333,
+            "percent": 33.3333
+          },
+          "semantics": "single identity cross-reference agreement",
+          "output_availability": {
+            "numerator": 1,
+            "denominator": 3,
+            "proportion": 0.3333333333333333,
+            "percent": 33.3333
+          },
+          "agreement_over_population": {
+            "numerator": 0,
+            "denominator": 3,
+            "proportion": 0.0,
+            "percent": 0.0
+          }
+        },
+        {
+          "stage": "provisional_ranking",
+          "population": 3,
+          "with_output": 1,
+          "agreement": 0,
+          "disagreement": 1,
+          "missing_output": 2,
+          "agreement_among_outputs": {
+            "numerator": 0,
+            "denominator": 1,
+            "proportion": 0.0,
+            "percent": 0.0
+          },
+          "full_population_recovery": {
+            "numerator": 0,
+            "denominator": 3,
+            "proportion": 0.0,
+            "percent": 0.0
+          },
+          "coverage": {
+            "numerator": 1,
+            "denominator": 3,
+            "proportion": 0.3333333333333333,
+            "percent": 33.3333
+          },
+          "semantics": "single identity cross-reference agreement",
+          "output_availability": {
+            "numerator": 1,
+            "denominator": 3,
+            "proportion": 0.3333333333333333,
+            "percent": 33.3333
+          },
+          "agreement_over_population": {
+            "numerator": 0,
+            "denominator": 3,
+            "proportion": 0.0,
+            "percent": 0.0
+          }
+        },
+        {
+          "stage": "identity_support",
+          "population": 3,
+          "with_output": 0,
+          "agreement": 0,
+          "disagreement": 0,
+          "missing_output": 3,
+          "agreement_among_outputs": {
+            "numerator": 0,
+            "denominator": 0,
+            "proportion": null,
+            "percent": null
+          },
+          "full_population_recovery": {
+            "numerator": 0,
+            "denominator": 3,
+            "proportion": 0.0,
+            "percent": 0.0
+          },
+          "coverage": {
+            "numerator": 0,
+            "denominator": 3,
+            "proportion": 0.0,
+            "percent": 0.0
+          },
+          "semantics": "single identity cross-reference agreement",
+          "output_availability": {
+            "numerator": 0,
+            "denominator": 3,
+            "proportion": 0.0,
+            "percent": 0.0
+          },
+          "agreement_over_population": {
+            "numerator": 0,
+            "denominator": 3,
+            "proportion": 0.0,
+            "percent": 0.0
+          }
+        },
+        {
+          "stage": "qualifier_assessment",
+          "population": 3,
+          "with_output": 0,
+          "agreement": 0,
+          "disagreement": 0,
+          "missing_output": 3,
+          "agreement_among_outputs": {
+            "numerator": 0,
+            "denominator": 0,
+            "proportion": null,
+            "percent": null
+          },
+          "full_population_recovery": {
+            "numerator": 0,
+            "denominator": 3,
+            "proportion": 0.0,
+            "percent": 0.0
+          },
+          "coverage": {
+            "numerator": 0,
+            "denominator": 3,
+            "proportion": 0.0,
+            "percent": 0.0
+          },
+          "semantics": "single identity cross-reference agreement",
+          "output_availability": {
+            "numerator": 0,
+            "denominator": 3,
+            "proportion": 0.0,
+            "percent": 0.0
+          },
+          "agreement_over_population": {
+            "numerator": 0,
+            "denominator": 3,
+            "proportion": 0.0,
+            "percent": 0.0
+          }
+        },
+        {
+          "stage": "final_activated",
+          "population": 3,
+          "with_output": 0,
+          "agreement": 0,
+          "disagreement": 0,
+          "missing_output": 3,
+          "agreement_among_outputs": {
+            "numerator": 0,
+            "denominator": 0,
+            "proportion": null,
+            "percent": null
+          },
+          "full_population_recovery": {
+            "numerator": 0,
+            "denominator": 3,
+            "proportion": 0.0,
+            "percent": 0.0
+          },
+          "coverage": {
+            "numerator": 0,
+            "denominator": 3,
+            "proportion": 0.0,
+            "percent": 0.0
+          },
+          "semantics": "single identity cross-reference agreement",
+          "output_availability": {
+            "numerator": 0,
+            "denominator": 3,
+            "proportion": 0.0,
+            "percent": 0.0
+          },
+          "agreement_over_population": {
+            "numerator": 0,
+            "denominator": 3,
+            "proportion": 0.0,
+            "percent": 0.0
+          }
+        }
+      ],
+      "failure_attribution": {
+        "denominator": 3,
+        "categories": {
+          "primary_route_taxonomy_blocked": 1,
+          "retrieval_returned_no_candidates": 1,
+          "mapped_identity_absent_from_top10": 1
+        },
+        "meaning": "mutually exclusive observable proxy failure stage; not established biological error/causation"
+      },
+      "overlapping_flags": {
+        "carrier_bound_granularity_requires_separate_interpretation": 3,
+        "name_or_database_coverage_requires_review_not_established_cause": 2
+      },
+      "eligibility": {
+        "definition": "carrier_bound_mapped",
+        "source": "published references and established Phase 1 eligibility, not predicted type",
+        "included": 3,
+        "excluded": 98,
+        "exclusion_reasons": {
+          "outside_named_reference_stratum": 98
+        }
+      }
+    }
+  }
+}

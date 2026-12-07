@@ -18,3 +18,11 @@ prompt12b*.py -text whitespace=cr-at-eol
 test_prompt12b.py -text whitespace=cr-at-eol
 prompt12b_evidence/*.json -text whitespace=cr-at-eol
 prompt12b_evidence/*.xml -text whitespace=-trailing-space,cr-at-eol
+prompt13*.py -text whitespace=cr-at-eol
+test_prompt13.py -text whitespace=cr-at-eol
+prompt13_evidence/*.json -text whitespace=cr-at-eol
+prompt13_evidence/*.xml -text whitespace=-trailing-space,cr-at-eol
+species_evaluation_results.json -text whitespace=cr-at-eol
+prompt13_figures/*.json -text whitespace=cr-at-eol
+prompt13_figures/*.svg -text whitespace=-trailing-space,cr-at-eol
+prompt13_figures/*.png binary

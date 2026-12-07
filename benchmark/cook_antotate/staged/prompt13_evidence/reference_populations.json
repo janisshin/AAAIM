@@ -1,0 +1,49 @@
+{
+  "population": 101,
+  "published": 63,
+  "unpublished": 38,
+  "namespaces": {
+    "kegg.compound": 51,
+    "kegg.drug": 11,
+    "kegg.glycan": 1
+  },
+  "mapping_status": {
+    "multiple": 15,
+    "unique": 35,
+    "unsupported_namespace": 12,
+    "unmapped_compound": 1,
+    "missing_reference": 38
+  },
+  "chemical_eligible_status": {
+    "multiple": 15,
+    "unique": 32,
+    "unsupported_namespace": 12,
+    "unmapped_compound": 1
+  },
+  "carrier_bound_published": 3,
+  "s004_s005_consistent": 101,
+  "resource_structure": {
+    "container": "dict",
+    "key_types": {
+      "str": 16957
+    },
+    "value_types": {
+      "list": 16957
+    },
+    "raw_keys": 16957,
+    "merged_keys": 16957,
+    "normalized_unique_edges": 17048,
+    "mapped_kegg_compounds": 15970,
+    "noncompound_edges_excluded": 0,
+    "one_to_many_relationships_preserved": true,
+    "ontology_expansion": false
+  },
+  "mapping_resource_sha256": "5fad31bca2b45cdb6017836ac8c313d35f3d83e36db177a7b0b2b9ad2cb4528f",
+  "mapping_snapshot_commit": "92d22ceffaf2e5293c1aa5f895e7c3801df803a8",
+  "freeze": {
+    "canonical_seal": "c53402bf35ced66bec24b5a7509957685f23134cd12033e1df677e9fa6bc75e0",
+    "serialized_sha256": "bf14452bdc778dcf1e3663f86c774614836ea4ce581f0bcda9ed70faf2237595"
+  },
+  "prediction_payloads_read_during_reference_construction": false,
+  "independently_adjudicated_equivalences": false
+}

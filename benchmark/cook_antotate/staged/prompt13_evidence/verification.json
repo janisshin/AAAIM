@@ -1,0 +1,38 @@
+{
+  "status": "verified_reproducible_crossreference_evaluation",
+  "reference_freeze": {
+    "canonical_seal": "c53402bf35ced66bec24b5a7509957685f23134cd12033e1df677e9fa6bc75e0",
+    "serialized_sha256": "bf14452bdc778dcf1e3663f86c774614836ea4ce581f0bcda9ed70faf2237595"
+  },
+  "evaluation_freeze": {
+    "canonical_seal": "131bea3dbaa521a27e327b041c113e409593d6cf1389c24ba6ba573a49822473",
+    "serialized_sha256": "ea89d4a5331b316e52e25a1416e191a26024d51549805e7cad99617984545d28"
+  },
+  "results_sha256": "cf049cad72a7d7477edc2726376c623b502f0a480f94e5fd6200a3fd3b93ffb8",
+  "all_101_review_rows_verified": true,
+  "complete_prediction_lineage_verified": true,
+  "independent_primary_metric_counts_verified": true,
+  "reference_mapping_frozen_before_prediction_reads": true,
+  "mapped_options_unchanged_and_not_selected_by_prediction": true,
+  "mapping_snapshot_sha256": "5fad31bca2b45cdb6017836ac8c313d35f3d83e36db177a7b0b2b9ad2cb4528f",
+  "protected_files_unchanged": 2411,
+  "protected_inventory_sha256": "7fedc3d61b41cf9be313950fa9c1b6f67ec3fe950b6984222663f143df8f8803",
+  "regression": {
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "2",
+    "tests": "261",
+    "time": "23.794",
+    "timestamp": "2026-12-07T11:12:03.443424-08:00",
+    "hostname": "LOVELACE"
+  },
+  "regression_junit_sha256": "93226eb447e42eaa5994d49a6ecfd554f25da4fdd755767a9e7b9035689b03f4",
+  "figures_verified": 5,
+  "inference_calls": 0,
+  "retrieval_calls": 0,
+  "qwen_weights_loaded": false,
+  "prediction_changes": false,
+  "manual_mapping_adjudication": false,
+  "verification_source_sha256": "f97eb9dbc004bc798db7d0d8e19b822639c1c518ccd71e9819be16a8fc826645"
+}

@@ -1,6 +1,50 @@
 ﻿# Cook–Antotate roadmap — revised execution gates
 
-**Current checkpoint: Prompt 12B complete; STOP before biological evaluation or another experiment.**
+**Current checkpoint: Prompt 13 complete; STOP before Prompt 14A.**
+Cook–Antotate is now an approved practical end-to-end application case study:
+what a computational biologist encounters when submitting an unannotated
+model to AAAIM. The frozen automated predictions through Prompt 12B remain
+the primary baseline. Main objectives are coverage, agreement with published
+species annotations, retrieval/selection contributions, realistic
+post-annotation quality review, manual curation requirements, biological and
+computational limitations, and local execution feasibility.
+
+Prompt 13 evaluated the existing published species annotations using the
+unchanged AAAIM KEGG–ChEBI cross-reference resource. Final agreement among
+evaluated annotations is 18/27 (66.67%) for unique mappings and 30/41 (73.17%)
+for any mapped identifier. Full mapped-population recovery is 18/35 (51.43%)
+and 30/50 (60.00%); all-species annotation coverage is 54/101 (53.47%). These
+are database cross-reference proxies, not independent biological precision,
+recall or accuracy. All prior predictions remain unchanged. See the
+[species evaluation report](staged/species_evaluation_report.md),
+[aggregate results](staged/species_evaluation_results.json) and
+[five preliminary figures](staged/prompt13_figures/aggregate_source.json).
+No inference, retrieval, manual mapping adjudication, prediction correction
+or model export was executed in Prompt 13.
+
+## Approved practical evaluation and remaining checkpoints
+
+| Checkpoint | Scope | Status / gate |
+|---|---|---|
+| Automated execution through Prompt 12B | Normalization, retrieval, ranking, support, qualifiers, accepted species handoff, recovered reaction retrieval and grounded reaction selection | Complete and frozen; preserve the automated baseline |
+| Prompt 13 — species annotation evaluation | Published species annotations and existing database cross-reference mapping; coverage, paired ranking comparison and preliminary attribution | Complete; 259 software tests passed; no prediction changes |
+| Prompt 14A — reaction review preparation | Prepare a realistic user-facing interface or table for all 94 proposed reaction annotations | Explicit approval required; not started |
+| Prompt 14B — end-user reaction review | Prediction-visible accept, reject, correct or uncertain outcomes | Explicit approval required; post-annotation user review, not a blinded independent benchmark |
+| Prompt 15 — error analysis | Species failures, rejected reaction annotations, degradation sinks, zero abstention, confidence and manual curation burden | Separate checkpoint; no optimization or prediction changes implied |
+| Prompt 16 — final deliverables | Publication figures/manuscript results, separate automated and reviewed annotated model exports, reproducibility archive | Separate approval; no export in Prompt 13 |
+
+**Independent reaction benchmark construction and benchmark accuracy are not
+required deliverables under this revised objective.** A mandatory independent
+reaction ground-truth prerequisite is replaced by the practical review
+checkpoints above. Species cross-reference scoring does not require manual
+mapping adjudication; the old candidate-blind reviewer remains archived.
+Historical decisions, reference limitations and all Potential Upstream
+Improvements below are retained as history. Nothing here reclassifies
+cross-references as accepted biological equivalences or makes a reaction
+accuracy claim. Future user-reviewed outcomes must remain distinct from the
+unchanged automated baseline.
+
+### Completed Prompt 12B automated execution
 The approved pinned local Qwen/NF4 positional-support condition completed once
 on all 94 frozen reactions, preserving source order and all ten candidates.
 There were **94 valid selections, zero abstentions, zero invalid responses,
@@ -276,7 +320,12 @@ for API and local models. Defaults and historical runs are not approval.
 Retrieval candidates and provisional ranking results are not annotations;
 retrieval-order fallback is diagnostic only.
 
-## Phases
+## Historical phase framework
+
+The following original phases and gates are retained for protocol history.
+Later prompt approvals supersede earlier stops. Remaining phases 4–7 and
+independent-reference prerequisites are superseded by the practical Prompt
+13–16 checkpoints above; they are not additional mandatory benchmark work.
 
 | Phase | Work and deliverables | Gate |
 | --- | --- | --- |
@@ -292,7 +341,8 @@ retrieval-order fallback is diagnostic only.
 | 2C.1 species ranking — complete | Prompt 10A positional exact-ID ranking and frozen provisional choices; candidate-blind review evidence prepared independently | No accepted annotation, support or qualifier inference |
 | 2C.2 identity support — complete | R3 verified unchanged native/runtime/frozen inputs, passed fresh production preflight and all 60 unique tests; ten requests sealed 54 supported / two unresolved identities, preserving 45 missing identities | Intermediate freeze only; independent biological review pending; STOP before qualifiers |
 | 2C.3 qualifier assignment and authorized handoff — complete | Prompt 10C: 54 valid modeled `is` qualifiers, all 101 species sealed; Prompt 11: distinct accepted-species handoff activated with 47 explicitly unannotated | Automated validation acceptance only; independent biological review pending |
-| 3A — incomplete; final freeze failed | One final P1/Q2 CPU condition executed on all 94; journal reports ten candidates each; final guard rejected technical metadata and unpersisted candidate arrays were lost | STOP for approval of the concrete persistence patch and separately bound same-condition recovery; no selection |
+| 3A original attempt — failed; preserved | One final P1/Q2 CPU condition computed all 94; final metadata sealing failed and candidate arrays were lost | Historical failure; recovery subsequently approved separately |
+| 3A authorized recovery — complete | Prompt 11-R persisted and independently verified all 94 reaction retrieval records under the identical scientific condition | Complete freeze retained; no further retrieval authorized |
 | 3B — complete | Prompt 12A verified all 94 frozen prompts, context limits, positional-support grammar and response persistence | Prompt 12B approved the pinned Qwen condition and interruption policy |
 | 3C — complete | Prompt 12B: 94/94 valid selections, frozen and independently verified; no repairs, retries or interruptions | STOP before new biological evaluation/experiments; no accuracy claim without independent references |
 | 4 | End-to-end performance evaluation with explicit denominators | Predictions required; report unavailable metrics for missing references |
