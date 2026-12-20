@@ -1,0 +1,24 @@
+{
+  "baseline_component_seconds": {
+    "bm25": 21.314715399993474,
+    "dense": 36.533060900003875,
+    "rrf": 3.1707864999916637
+  },
+  "ablation_component_seconds_including_reuse": {
+    "bm25": 13.802250600008847,
+    "dense": 21.11482670001078,
+    "rrf": 3.1698534000170184
+  },
+  "mixed_arm_fusion_seconds": {
+    "A1": 3.46678189999966,
+    "A2": 3.469748399999844
+  },
+  "seconds_through_freeze": 126.81376869999986,
+  "process_peak_working_set_bytes": 1470922752,
+  "model_device": "cpu",
+  "query_encoding_batch": 1,
+  "reused_bm25_orders": 383,
+  "reused_dense_orders": 383,
+  "report_seconds": 15.404400899999928,
+  "report_peak_working_set_bytes": 1886564352
+}

@@ -1,0 +1,39 @@
+{
+  "arms": {
+    "A0": [
+      "P1",
+      "Q2"
+    ],
+    "A1": [
+      "P1_no_chebi",
+      "Q2"
+    ],
+    "A2": [
+      "P1",
+      "Q2_no_chebi"
+    ],
+    "A3": [
+      "P1_no_chebi",
+      "Q2_no_chebi"
+    ]
+  },
+  "retrieval": {
+    "method": "bm25-trained-epoch1-rrf-v1",
+    "component_depth": 100,
+    "rrf_k": 60,
+    "top_k": 10,
+    "bm25_k1": 1.2,
+    "bm25_b": 0.75,
+    "query_template": "phase3-retrieval-query-v1",
+    "document_template": "phase3-retrieval-document-v1",
+    "tokenizer": "biochemical-regex-v1",
+    "max_length": 256,
+    "pooling": "cls",
+    "normalization": "l2",
+    "tie_break": "KEGG identifier ascending"
+  },
+  "saved_depth": 12312,
+  "bootstrap_seed": 37,
+  "bootstrap_draws": 10000,
+  "bootstrap_weighting": "Paired whole-cluster resampling. Reaction micro weights reactions, model macro weights models, and cluster macro weights cluster means equally."
+}

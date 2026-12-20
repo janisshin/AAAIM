@@ -1,0 +1,777 @@
+configuration,cohort,accepted_references,bm25_before_query,dense_before_query,bm25_after_query,dense_after_query,model_id,reaction_id,cluster_id,population,bm25_chebi_count,dense_chebi_count,original_tokens,modified_tokens,tokens_saved,original_truncated,modified_truncated,truncation_eliminated,canonical_available,eligible_ec,equation_terms,canonical_original,canonical_modified,canonical_full_original,canonical_partial_original,canonical_lost_original,name_full_original,name_partial_original,name_lost_original,species_full_original,species_partial_original,species_lost_original,KEGG-compound_full_original,KEGG-compound_partial_original,KEGG-compound_lost_original,equation_full_original,equation_partial_original,equation_lost_original,role_full_original,role_partial_original,role_lost_original,stoich_full_original,stoich_partial_original,stoich_lost_original,participants_full_original,participants_partial_original,participants_lost_original,canonical_full_modified,canonical_partial_modified,canonical_lost_modified,name_full_modified,name_partial_modified,name_lost_modified,species_full_modified,species_partial_modified,species_lost_modified,KEGG-compound_full_modified,KEGG-compound_partial_modified,KEGG-compound_lost_modified,equation_full_modified,equation_partial_modified,equation_lost_modified,role_full_modified,role_partial_modified,role_lost_modified,stoich_full_modified,stoich_partial_modified,stoich_lost_modified,participants_full_modified,participants_partial_modified,participants_lost_modified,bm25_before_rank,bm25_after_rank,dense_before_rank,dense_after_rank,rrf_before_rank,rrf_after_rank,bm25_before_top10,bm25_after_top10,dense_before_top10,dense_after_top10,rrf_before_top10,rrf_after_top10
+A0,reviewed_matches,R00351,"Equation: OA + ACCOA <=> CIT + COA
+Participants: OA [species=OA; ChEBI=CHEBI:16452]; ACCOA [species=ACCOA; ChEBI=CHEBI:15351]; CIT [species=CIT; ChEBI=CHEBI:16947]; COA [species=COA; ChEBI=CHEBI:15346]
+Mapped compounds: OA [reactant; stoichiometry=1; KEGG-compound=C00036]; ACCOA [reactant; stoichiometry=1; KEGG-compound=C00024]; CIT [product; stoichiometry=1; KEGG-compound=C00158]; COA [product; stoichiometry=1; KEGG-compound=C00010]
+Reaction enzymes: EC2p3p3p1 [modifier; EC=2.3.3.1]","Equation: OA + ACCOA <=> CIT + COA
+Participants: OA (oxaloacetate(2-)) [ChEBI=CHEBI:16452]; ACCOA (acetyl-CoA) [ChEBI=CHEBI:15351]; CIT (citrate(3-)) [ChEBI=CHEBI:16947]; COA (coenzyme A) [ChEBI=CHEBI:15346]","Equation: OA + ACCOA <=> CIT + COA
+Participants: OA [species=OA; ChEBI=CHEBI:16452]; ACCOA [species=ACCOA; ChEBI=CHEBI:15351]; CIT [species=CIT; ChEBI=CHEBI:16947]; COA [species=COA; ChEBI=CHEBI:15346]
+Mapped compounds: OA [reactant; stoichiometry=1; KEGG-compound=C00036]; ACCOA [reactant; stoichiometry=1; KEGG-compound=C00024]; CIT [product; stoichiometry=1; KEGG-compound=C00158]; COA [product; stoichiometry=1; KEGG-compound=C00010]
+Reaction enzymes: EC2p3p3p1 [modifier; EC=2.3.3.1]","Equation: OA + ACCOA <=> CIT + COA
+Participants: OA (oxaloacetate(2-)) [ChEBI=CHEBI:16452]; ACCOA (acetyl-CoA) [ChEBI=CHEBI:15351]; CIT (citrate(3-)) [ChEBI=CHEBI:16947]; COA (coenzyme A) [ChEBI=CHEBI:15346]",May-Sershen,v1,May-Sershen,May-Sershen,4,4,100,60,40,False,False,False,True,True,4,"{""canonical:OA"": ""full"", ""canonical:ACCOA"": ""full"", ""canonical:CIT"": ""full"", ""canonical:COA"": ""full""}","{""canonical:OA"": ""full"", ""canonical:ACCOA"": ""full"", ""canonical:CIT"": ""full"", ""canonical:COA"": ""full""}",4,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0,4,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0,1.0,1.0,2.0,2.0,1.0,1.0,R00351|R00352|R07899|R05506|R00238|R13548|R01177|R03991|R08386|R06251,R00351|R00352|R07899|R05506|R00238|R13548|R01177|R03991|R08386|R06251,R00352|R00351|R00354|R07891|R07895|R08331|R00391|R01323|R08332|R07899,R00352|R00351|R00354|R07891|R07895|R08331|R00391|R01323|R08332|R07899,R00351|R00352|R07899|R00238|R03991|R07891|R07895|R00391|R01177|R03778,R00351|R00352|R07899|R00238|R03991|R07891|R07895|R00391|R01177|R03778
+A1,reviewed_matches,R00351,"Equation: OA + ACCOA <=> CIT + COA
+Participants: OA [species=OA; ChEBI=CHEBI:16452]; ACCOA [species=ACCOA; ChEBI=CHEBI:15351]; CIT [species=CIT; ChEBI=CHEBI:16947]; COA [species=COA; ChEBI=CHEBI:15346]
+Mapped compounds: OA [reactant; stoichiometry=1; KEGG-compound=C00036]; ACCOA [reactant; stoichiometry=1; KEGG-compound=C00024]; CIT [product; stoichiometry=1; KEGG-compound=C00158]; COA [product; stoichiometry=1; KEGG-compound=C00010]
+Reaction enzymes: EC2p3p3p1 [modifier; EC=2.3.3.1]","Equation: OA + ACCOA <=> CIT + COA
+Participants: OA (oxaloacetate(2-)) [ChEBI=CHEBI:16452]; ACCOA (acetyl-CoA) [ChEBI=CHEBI:15351]; CIT (citrate(3-)) [ChEBI=CHEBI:16947]; COA (coenzyme A) [ChEBI=CHEBI:15346]","Equation: OA + ACCOA <=> CIT + COA
+Participants: OA [species=OA]; ACCOA [species=ACCOA]; CIT [species=CIT]; COA [species=COA]
+Mapped compounds: OA [reactant; stoichiometry=1; KEGG-compound=C00036]; ACCOA [reactant; stoichiometry=1; KEGG-compound=C00024]; CIT [product; stoichiometry=1; KEGG-compound=C00158]; COA [product; stoichiometry=1; KEGG-compound=C00010]
+Reaction enzymes: EC2p3p3p1 [modifier; EC=2.3.3.1]","Equation: OA + ACCOA <=> CIT + COA
+Participants: OA (oxaloacetate(2-)) [ChEBI=CHEBI:16452]; ACCOA (acetyl-CoA) [ChEBI=CHEBI:15351]; CIT (citrate(3-)) [ChEBI=CHEBI:16947]; COA (coenzyme A) [ChEBI=CHEBI:15346]",May-Sershen,v1,May-Sershen,May-Sershen,4,4,100,60,40,False,False,False,True,True,4,"{""canonical:OA"": ""full"", ""canonical:ACCOA"": ""full"", ""canonical:CIT"": ""full"", ""canonical:COA"": ""full""}","{""canonical:OA"": ""full"", ""canonical:ACCOA"": ""full"", ""canonical:CIT"": ""full"", ""canonical:COA"": ""full""}",4,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0,4,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0,1.0,1.0,2.0,2.0,1.0,1.0,R00351|R00352|R07899|R05506|R00238|R13548|R01177|R03991|R08386|R06251,R00351|R00352|R07899|R05506|R00238|R13548|R01177|R03991|R08386|R06251,R00352|R00351|R00354|R07891|R07895|R08331|R00391|R01323|R08332|R07899,R00352|R00351|R00354|R07891|R07895|R08331|R00391|R01323|R08332|R07899,R00351|R00352|R07899|R00238|R03991|R07891|R07895|R00391|R01177|R03778,R00351|R00352|R07899|R00238|R03991|R07891|R07895|R00391|R01177|R03778
+A2,reviewed_matches,R00351,"Equation: OA + ACCOA <=> CIT + COA
+Participants: OA [species=OA; ChEBI=CHEBI:16452]; ACCOA [species=ACCOA; ChEBI=CHEBI:15351]; CIT [species=CIT; ChEBI=CHEBI:16947]; COA [species=COA; ChEBI=CHEBI:15346]
+Mapped compounds: OA [reactant; stoichiometry=1; KEGG-compound=C00036]; ACCOA [reactant; stoichiometry=1; KEGG-compound=C00024]; CIT [product; stoichiometry=1; KEGG-compound=C00158]; COA [product; stoichiometry=1; KEGG-compound=C00010]
+Reaction enzymes: EC2p3p3p1 [modifier; EC=2.3.3.1]","Equation: OA + ACCOA <=> CIT + COA
+Participants: OA (oxaloacetate(2-)) [ChEBI=CHEBI:16452]; ACCOA (acetyl-CoA) [ChEBI=CHEBI:15351]; CIT (citrate(3-)) [ChEBI=CHEBI:16947]; COA (coenzyme A) [ChEBI=CHEBI:15346]","Equation: OA + ACCOA <=> CIT + COA
+Participants: OA [species=OA; ChEBI=CHEBI:16452]; ACCOA [species=ACCOA; ChEBI=CHEBI:15351]; CIT [species=CIT; ChEBI=CHEBI:16947]; COA [species=COA; ChEBI=CHEBI:15346]
+Mapped compounds: OA [reactant; stoichiometry=1; KEGG-compound=C00036]; ACCOA [reactant; stoichiometry=1; KEGG-compound=C00024]; CIT [product; stoichiometry=1; KEGG-compound=C00158]; COA [product; stoichiometry=1; KEGG-compound=C00010]
+Reaction enzymes: EC2p3p3p1 [modifier; EC=2.3.3.1]","Equation: OA + ACCOA <=> CIT + COA
+Participants: OA (oxaloacetate(2-)); ACCOA (acetyl-CoA); CIT (citrate(3-)); COA (coenzyme A)",May-Sershen,v1,May-Sershen,May-Sershen,4,4,100,60,40,False,False,False,True,True,4,"{""canonical:OA"": ""full"", ""canonical:ACCOA"": ""full"", ""canonical:CIT"": ""full"", ""canonical:COA"": ""full""}","{""canonical:OA"": ""full"", ""canonical:ACCOA"": ""full"", ""canonical:CIT"": ""full"", ""canonical:COA"": ""full""}",4,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0,4,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0,1.0,1.0,2.0,2.0,1.0,1.0,R00351|R00352|R07899|R05506|R00238|R13548|R01177|R03991|R08386|R06251,R00351|R00352|R07899|R05506|R00238|R13548|R01177|R03991|R08386|R06251,R00352|R00351|R00354|R07891|R07895|R08331|R00391|R01323|R08332|R07899,R00352|R00351|R00354|R07895|R07891|R08331|R01323|R00391|R07899|R13360,R00351|R00352|R07899|R00238|R03991|R07891|R07895|R00391|R01177|R03778,R00351|R00352|R07899|R00238|R03991|R07895|R07891|R00391|R01177|R07833
+A3,reviewed_matches,R00351,"Equation: OA + ACCOA <=> CIT + COA
+Participants: OA [species=OA; ChEBI=CHEBI:16452]; ACCOA [species=ACCOA; ChEBI=CHEBI:15351]; CIT [species=CIT; ChEBI=CHEBI:16947]; COA [species=COA; ChEBI=CHEBI:15346]
+Mapped compounds: OA [reactant; stoichiometry=1; KEGG-compound=C00036]; ACCOA [reactant; stoichiometry=1; KEGG-compound=C00024]; CIT [product; stoichiometry=1; KEGG-compound=C00158]; COA [product; stoichiometry=1; KEGG-compound=C00010]
+Reaction enzymes: EC2p3p3p1 [modifier; EC=2.3.3.1]","Equation: OA + ACCOA <=> CIT + COA
+Participants: OA (oxaloacetate(2-)) [ChEBI=CHEBI:16452]; ACCOA (acetyl-CoA) [ChEBI=CHEBI:15351]; CIT (citrate(3-)) [ChEBI=CHEBI:16947]; COA (coenzyme A) [ChEBI=CHEBI:15346]","Equation: OA + ACCOA <=> CIT + COA
+Participants: OA [species=OA]; ACCOA [species=ACCOA]; CIT [species=CIT]; COA [species=COA]
+Mapped compounds: OA [reactant; stoichiometry=1; KEGG-compound=C00036]; ACCOA [reactant; stoichiometry=1; KEGG-compound=C00024]; CIT [product; stoichiometry=1; KEGG-compound=C00158]; COA [product; stoichiometry=1; KEGG-compound=C00010]
+Reaction enzymes: EC2p3p3p1 [modifier; EC=2.3.3.1]","Equation: OA + ACCOA <=> CIT + COA
+Participants: OA (oxaloacetate(2-)); ACCOA (acetyl-CoA); CIT (citrate(3-)); COA (coenzyme A)",May-Sershen,v1,May-Sershen,May-Sershen,4,4,100,60,40,False,False,False,True,True,4,"{""canonical:OA"": ""full"", ""canonical:ACCOA"": ""full"", ""canonical:CIT"": ""full"", ""canonical:COA"": ""full""}","{""canonical:OA"": ""full"", ""canonical:ACCOA"": ""full"", ""canonical:CIT"": ""full"", ""canonical:COA"": ""full""}",4,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0,4,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0,1.0,1.0,2.0,2.0,1.0,1.0,R00351|R00352|R07899|R05506|R00238|R13548|R01177|R03991|R08386|R06251,R00351|R00352|R07899|R05506|R00238|R13548|R01177|R03991|R08386|R06251,R00352|R00351|R00354|R07891|R07895|R08331|R00391|R01323|R08332|R07899,R00352|R00351|R00354|R07895|R07891|R08331|R01323|R00391|R07899|R13360,R00351|R00352|R07899|R00238|R03991|R07891|R07895|R00391|R01177|R03778,R00351|R00352|R07899|R00238|R03991|R07895|R07891|R00391|R01177|R07833
+A0,reviewed_matches,R00479,"Equation: ICIT <=> GLX + SUCC
+Participants: ICIT [species=ICIT; ChEBI=CHEBI:30887]; GLX [species=GLX; ChEBI=CHEBI:36655]; SUCC [species=SUCC; ChEBI=CHEBI:30031]
+Mapped compounds: ICIT [reactant; stoichiometry=1; KEGG-compound=C00311]
+Reaction enzymes: EC4p1p3p1_1 [modifier; EC=4.1.3.1]","Equation: ICIT <=> GLX + SUCC
+Participants: ICIT (isocitric acid) [ChEBI=CHEBI:30887]; GLX (glyoxylate) [ChEBI=CHEBI:36655]; SUCC (succinate(2-)) [ChEBI=CHEBI:30031]","Equation: ICIT <=> GLX + SUCC
+Participants: ICIT [species=ICIT; ChEBI=CHEBI:30887]; GLX [species=GLX; ChEBI=CHEBI:36655]; SUCC [species=SUCC; ChEBI=CHEBI:30031]
+Mapped compounds: ICIT [reactant; stoichiometry=1; KEGG-compound=C00311]
+Reaction enzymes: EC4p1p3p1_1 [modifier; EC=4.1.3.1]","Equation: ICIT <=> GLX + SUCC
+Participants: ICIT (isocitric acid) [ChEBI=CHEBI:30887]; GLX (glyoxylate) [ChEBI=CHEBI:36655]; SUCC (succinate(2-)) [ChEBI=CHEBI:30031]",May-Sershen,v10,May-Sershen,May-Sershen,3,3,80,48,32,False,False,False,True,True,3,"{""canonical:ICIT"": ""full"", ""canonical:GLX"": ""full"", ""canonical:SUCC"": ""full""}","{""canonical:ICIT"": ""full"", ""canonical:GLX"": ""full"", ""canonical:SUCC"": ""full""}",3,0,0,3,0,0,3,0,0,0,0,0,1,0,0,3,0,0,0,0,0,0,0,0,3,0,0,3,0,0,3,0,0,0,0,0,1,0,0,3,0,0,0,0,0,0,0,0,1.0,1.0,1.0,1.0,1.0,1.0,R00479|R01900|R01068|R01324|R04985|R06866|R08772|R00267|R04986|R00636,R00479|R01900|R01068|R01324|R04985|R06866|R08772|R00267|R04986|R00636,R00479|R00374|R12663|R05704|R00830|R12650|R00372|R05287|R06066|R00411,R00479|R00374|R12663|R05704|R00830|R12650|R00372|R05287|R06066|R00411,R00479|R00374|R01900|R01068|R12663|R01324|R05704|R00830|R04985|R06866,R00479|R00374|R01900|R01068|R12663|R01324|R05704|R00830|R04985|R06866
+A1,reviewed_matches,R00479,"Equation: ICIT <=> GLX + SUCC
+Participants: ICIT [species=ICIT; ChEBI=CHEBI:30887]; GLX [species=GLX; ChEBI=CHEBI:36655]; SUCC [species=SUCC; ChEBI=CHEBI:30031]
+Mapped compounds: ICIT [reactant; stoichiometry=1; KEGG-compound=C00311]
+Reaction enzymes: EC4p1p3p1_1 [modifier; EC=4.1.3.1]","Equation: ICIT <=> GLX + SUCC
+Participants: ICIT (isocitric acid) [ChEBI=CHEBI:30887]; GLX (glyoxylate) [ChEBI=CHEBI:36655]; SUCC (succinate(2-)) [ChEBI=CHEBI:30031]","Equation: ICIT <=> GLX + SUCC
+Participants: ICIT [species=ICIT]; GLX [species=GLX]; SUCC [species=SUCC]
+Mapped compounds: ICIT [reactant; stoichiometry=1; KEGG-compound=C00311]
+Reaction enzymes: EC4p1p3p1_1 [modifier; EC=4.1.3.1]","Equation: ICIT <=> GLX + SUCC
+Participants: ICIT (isocitric acid) [ChEBI=CHEBI:30887]; GLX (glyoxylate) [ChEBI=CHEBI:36655]; SUCC (succinate(2-)) [ChEBI=CHEBI:30031]",May-Sershen,v10,May-Sershen,May-Sershen,3,3,80,48,32,False,False,False,True,True,3,"{""canonical:ICIT"": ""full"", ""canonical:GLX"": ""full"", ""canonical:SUCC"": ""full""}","{""canonical:ICIT"": ""full"", ""canonical:GLX"": ""full"", ""canonical:SUCC"": ""full""}",3,0,0,3,0,0,3,0,0,0,0,0,1,0,0,3,0,0,0,0,0,0,0,0,3,0,0,3,0,0,3,0,0,0,0,0,1,0,0,3,0,0,0,0,0,0,0,0,1.0,1.0,1.0,1.0,1.0,1.0,R00479|R01900|R01068|R01324|R04985|R06866|R08772|R00267|R04986|R00636,R00479|R01900|R01068|R01324|R04985|R06866|R08772|R00267|R04986|R00636,R00479|R00374|R12663|R05704|R00830|R12650|R00372|R05287|R06066|R00411,R00479|R00374|R12663|R05704|R00830|R12650|R00372|R05287|R06066|R00411,R00479|R00374|R01900|R01068|R12663|R01324|R05704|R00830|R04985|R06866,R00479|R00374|R01900|R01068|R12663|R01324|R05704|R00830|R04985|R06866
+A2,reviewed_matches,R00479,"Equation: ICIT <=> GLX + SUCC
+Participants: ICIT [species=ICIT; ChEBI=CHEBI:30887]; GLX [species=GLX; ChEBI=CHEBI:36655]; SUCC [species=SUCC; ChEBI=CHEBI:30031]
+Mapped compounds: ICIT [reactant; stoichiometry=1; KEGG-compound=C00311]
+Reaction enzymes: EC4p1p3p1_1 [modifier; EC=4.1.3.1]","Equation: ICIT <=> GLX + SUCC
+Participants: ICIT (isocitric acid) [ChEBI=CHEBI:30887]; GLX (glyoxylate) [ChEBI=CHEBI:36655]; SUCC (succinate(2-)) [ChEBI=CHEBI:30031]","Equation: ICIT <=> GLX + SUCC
+Participants: ICIT [species=ICIT; ChEBI=CHEBI:30887]; GLX [species=GLX; ChEBI=CHEBI:36655]; SUCC [species=SUCC; ChEBI=CHEBI:30031]
+Mapped compounds: ICIT [reactant; stoichiometry=1; KEGG-compound=C00311]
+Reaction enzymes: EC4p1p3p1_1 [modifier; EC=4.1.3.1]","Equation: ICIT <=> GLX + SUCC
+Participants: ICIT (isocitric acid); GLX (glyoxylate); SUCC (succinate(2-))",May-Sershen,v10,May-Sershen,May-Sershen,3,3,80,48,32,False,False,False,True,True,3,"{""canonical:ICIT"": ""full"", ""canonical:GLX"": ""full"", ""canonical:SUCC"": ""full""}","{""canonical:ICIT"": ""full"", ""canonical:GLX"": ""full"", ""canonical:SUCC"": ""full""}",3,0,0,3,0,0,3,0,0,0,0,0,1,0,0,3,0,0,0,0,0,0,0,0,3,0,0,3,0,0,3,0,0,0,0,0,1,0,0,3,0,0,0,0,0,0,0,0,1.0,1.0,1.0,1.0,1.0,1.0,R00479|R01900|R01068|R01324|R04985|R06866|R08772|R00267|R04986|R00636,R00479|R01900|R01068|R01324|R04985|R06866|R08772|R00267|R04986|R00636,R00479|R00374|R12663|R05704|R00830|R12650|R00372|R05287|R06066|R00411,R00479|R12527|R12870|R12528|R06066|R12872|R00411|R12349|R12331|R12663,R00479|R00374|R01900|R01068|R12663|R01324|R05704|R00830|R04985|R06866,R00479|R01900|R12527|R01068|R12870|R01324|R12528|R04985|R06066|R06866
+A3,reviewed_matches,R00479,"Equation: ICIT <=> GLX + SUCC
+Participants: ICIT [species=ICIT; ChEBI=CHEBI:30887]; GLX [species=GLX; ChEBI=CHEBI:36655]; SUCC [species=SUCC; ChEBI=CHEBI:30031]
+Mapped compounds: ICIT [reactant; stoichiometry=1; KEGG-compound=C00311]
+Reaction enzymes: EC4p1p3p1_1 [modifier; EC=4.1.3.1]","Equation: ICIT <=> GLX + SUCC
+Participants: ICIT (isocitric acid) [ChEBI=CHEBI:30887]; GLX (glyoxylate) [ChEBI=CHEBI:36655]; SUCC (succinate(2-)) [ChEBI=CHEBI:30031]","Equation: ICIT <=> GLX + SUCC
+Participants: ICIT [species=ICIT]; GLX [species=GLX]; SUCC [species=SUCC]
+Mapped compounds: ICIT [reactant; stoichiometry=1; KEGG-compound=C00311]
+Reaction enzymes: EC4p1p3p1_1 [modifier; EC=4.1.3.1]","Equation: ICIT <=> GLX + SUCC
+Participants: ICIT (isocitric acid); GLX (glyoxylate); SUCC (succinate(2-))",May-Sershen,v10,May-Sershen,May-Sershen,3,3,80,48,32,False,False,False,True,True,3,"{""canonical:ICIT"": ""full"", ""canonical:GLX"": ""full"", ""canonical:SUCC"": ""full""}","{""canonical:ICIT"": ""full"", ""canonical:GLX"": ""full"", ""canonical:SUCC"": ""full""}",3,0,0,3,0,0,3,0,0,0,0,0,1,0,0,3,0,0,0,0,0,0,0,0,3,0,0,3,0,0,3,0,0,0,0,0,1,0,0,3,0,0,0,0,0,0,0,0,1.0,1.0,1.0,1.0,1.0,1.0,R00479|R01900|R01068|R01324|R04985|R06866|R08772|R00267|R04986|R00636,R00479|R01900|R01068|R01324|R04985|R06866|R08772|R00267|R04986|R00636,R00479|R00374|R12663|R05704|R00830|R12650|R00372|R05287|R06066|R00411,R00479|R12527|R12870|R12528|R06066|R12872|R00411|R12349|R12331|R12663,R00479|R00374|R01900|R01068|R12663|R01324|R05704|R00830|R04985|R06866,R00479|R01900|R12527|R01068|R12870|R01324|R12528|R04985|R06066|R06866
+A0,reviewed_matches,R00479,"Equation: ICIT <=> GLX + SUCC
+Participants: ICIT [species=ICIT; ChEBI=CHEBI:30887]; GLX [species=GLX; ChEBI=CHEBI:36655]; SUCC [species=SUCC; ChEBI=CHEBI:30031]
+Mapped compounds: ICIT [reactant; stoichiometry=1; KEGG-compound=C00311]
+Reaction enzymes: EC4p1p3p1_2 [modifier; EC=4.1.3.1]","Equation: ICIT <=> GLX + SUCC
+Participants: ICIT (isocitric acid) [ChEBI=CHEBI:30887]; GLX (glyoxylate) [ChEBI=CHEBI:36655]; SUCC (succinate(2-)) [ChEBI=CHEBI:30031]","Equation: ICIT <=> GLX + SUCC
+Participants: ICIT [species=ICIT; ChEBI=CHEBI:30887]; GLX [species=GLX; ChEBI=CHEBI:36655]; SUCC [species=SUCC; ChEBI=CHEBI:30031]
+Mapped compounds: ICIT [reactant; stoichiometry=1; KEGG-compound=C00311]
+Reaction enzymes: EC4p1p3p1_2 [modifier; EC=4.1.3.1]","Equation: ICIT <=> GLX + SUCC
+Participants: ICIT (isocitric acid) [ChEBI=CHEBI:30887]; GLX (glyoxylate) [ChEBI=CHEBI:36655]; SUCC (succinate(2-)) [ChEBI=CHEBI:30031]",May-Sershen,v11,May-Sershen,May-Sershen,3,3,80,48,32,False,False,False,True,True,3,"{""canonical:ICIT"": ""full"", ""canonical:GLX"": ""full"", ""canonical:SUCC"": ""full""}","{""canonical:ICIT"": ""full"", ""canonical:GLX"": ""full"", ""canonical:SUCC"": ""full""}",3,0,0,3,0,0,3,0,0,0,0,0,1,0,0,3,0,0,0,0,0,0,0,0,3,0,0,3,0,0,3,0,0,0,0,0,1,0,0,3,0,0,0,0,0,0,0,0,1.0,1.0,1.0,1.0,1.0,1.0,R00479|R01900|R01068|R01324|R04985|R06866|R08772|R00267|R04986|R00636,R00479|R01900|R01068|R01324|R04985|R06866|R08772|R00267|R04986|R00636,R00479|R00374|R12663|R05704|R00830|R12650|R00372|R05287|R06066|R00411,R00479|R00374|R12663|R05704|R00830|R12650|R00372|R05287|R06066|R00411,R00479|R00374|R01900|R01068|R12663|R01324|R05704|R00830|R04985|R06866,R00479|R00374|R01900|R01068|R12663|R01324|R05704|R00830|R04985|R06866
+A1,reviewed_matches,R00479,"Equation: ICIT <=> GLX + SUCC
+Participants: ICIT [species=ICIT; ChEBI=CHEBI:30887]; GLX [species=GLX; ChEBI=CHEBI:36655]; SUCC [species=SUCC; ChEBI=CHEBI:30031]
+Mapped compounds: ICIT [reactant; stoichiometry=1; KEGG-compound=C00311]
+Reaction enzymes: EC4p1p3p1_2 [modifier; EC=4.1.3.1]","Equation: ICIT <=> GLX + SUCC
+Participants: ICIT (isocitric acid) [ChEBI=CHEBI:30887]; GLX (glyoxylate) [ChEBI=CHEBI:36655]; SUCC (succinate(2-)) [ChEBI=CHEBI:30031]","Equation: ICIT <=> GLX + SUCC
+Participants: ICIT [species=ICIT]; GLX [species=GLX]; SUCC [species=SUCC]
+Mapped compounds: ICIT [reactant; stoichiometry=1; KEGG-compound=C00311]
+Reaction enzymes: EC4p1p3p1_2 [modifier; EC=4.1.3.1]","Equation: ICIT <=> GLX + SUCC
+Participants: ICIT (isocitric acid) [ChEBI=CHEBI:30887]; GLX (glyoxylate) [ChEBI=CHEBI:36655]; SUCC (succinate(2-)) [ChEBI=CHEBI:30031]",May-Sershen,v11,May-Sershen,May-Sershen,3,3,80,48,32,False,False,False,True,True,3,"{""canonical:ICIT"": ""full"", ""canonical:GLX"": ""full"", ""canonical:SUCC"": ""full""}","{""canonical:ICIT"": ""full"", ""canonical:GLX"": ""full"", ""canonical:SUCC"": ""full""}",3,0,0,3,0,0,3,0,0,0,0,0,1,0,0,3,0,0,0,0,0,0,0,0,3,0,0,3,0,0,3,0,0,0,0,0,1,0,0,3,0,0,0,0,0,0,0,0,1.0,1.0,1.0,1.0,1.0,1.0,R00479|R01900|R01068|R01324|R04985|R06866|R08772|R00267|R04986|R00636,R00479|R01900|R01068|R01324|R04985|R06866|R08772|R00267|R04986|R00636,R00479|R00374|R12663|R05704|R00830|R12650|R00372|R05287|R06066|R00411,R00479|R00374|R12663|R05704|R00830|R12650|R00372|R05287|R06066|R00411,R00479|R00374|R01900|R01068|R12663|R01324|R05704|R00830|R04985|R06866,R00479|R00374|R01900|R01068|R12663|R01324|R05704|R00830|R04985|R06866
+A2,reviewed_matches,R00479,"Equation: ICIT <=> GLX + SUCC
+Participants: ICIT [species=ICIT; ChEBI=CHEBI:30887]; GLX [species=GLX; ChEBI=CHEBI:36655]; SUCC [species=SUCC; ChEBI=CHEBI:30031]
+Mapped compounds: ICIT [reactant; stoichiometry=1; KEGG-compound=C00311]
+Reaction enzymes: EC4p1p3p1_2 [modifier; EC=4.1.3.1]","Equation: ICIT <=> GLX + SUCC
+Participants: ICIT (isocitric acid) [ChEBI=CHEBI:30887]; GLX (glyoxylate) [ChEBI=CHEBI:36655]; SUCC (succinate(2-)) [ChEBI=CHEBI:30031]","Equation: ICIT <=> GLX + SUCC
+Participants: ICIT [species=ICIT; ChEBI=CHEBI:30887]; GLX [species=GLX; ChEBI=CHEBI:36655]; SUCC [species=SUCC; ChEBI=CHEBI:30031]
+Mapped compounds: ICIT [reactant; stoichiometry=1; KEGG-compound=C00311]
+Reaction enzymes: EC4p1p3p1_2 [modifier; EC=4.1.3.1]","Equation: ICIT <=> GLX + SUCC
+Participants: ICIT (isocitric acid); GLX (glyoxylate); SUCC (succinate(2-))",May-Sershen,v11,May-Sershen,May-Sershen,3,3,80,48,32,False,False,False,True,True,3,"{""canonical:ICIT"": ""full"", ""canonical:GLX"": ""full"", ""canonical:SUCC"": ""full""}","{""canonical:ICIT"": ""full"", ""canonical:GLX"": ""full"", ""canonical:SUCC"": ""full""}",3,0,0,3,0,0,3,0,0,0,0,0,1,0,0,3,0,0,0,0,0,0,0,0,3,0,0,3,0,0,3,0,0,0,0,0,1,0,0,3,0,0,0,0,0,0,0,0,1.0,1.0,1.0,1.0,1.0,1.0,R00479|R01900|R01068|R01324|R04985|R06866|R08772|R00267|R04986|R00636,R00479|R01900|R01068|R01324|R04985|R06866|R08772|R00267|R04986|R00636,R00479|R00374|R12663|R05704|R00830|R12650|R00372|R05287|R06066|R00411,R00479|R12527|R12870|R12528|R06066|R12872|R00411|R12349|R12331|R12663,R00479|R00374|R01900|R01068|R12663|R01324|R05704|R00830|R04985|R06866,R00479|R01900|R12527|R01068|R12870|R01324|R12528|R04985|R06066|R06866
+A3,reviewed_matches,R00479,"Equation: ICIT <=> GLX + SUCC
+Participants: ICIT [species=ICIT; ChEBI=CHEBI:30887]; GLX [species=GLX; ChEBI=CHEBI:36655]; SUCC [species=SUCC; ChEBI=CHEBI:30031]
+Mapped compounds: ICIT [reactant; stoichiometry=1; KEGG-compound=C00311]
+Reaction enzymes: EC4p1p3p1_2 [modifier; EC=4.1.3.1]","Equation: ICIT <=> GLX + SUCC
+Participants: ICIT (isocitric acid) [ChEBI=CHEBI:30887]; GLX (glyoxylate) [ChEBI=CHEBI:36655]; SUCC (succinate(2-)) [ChEBI=CHEBI:30031]","Equation: ICIT <=> GLX + SUCC
+Participants: ICIT [species=ICIT]; GLX [species=GLX]; SUCC [species=SUCC]
+Mapped compounds: ICIT [reactant; stoichiometry=1; KEGG-compound=C00311]
+Reaction enzymes: EC4p1p3p1_2 [modifier; EC=4.1.3.1]","Equation: ICIT <=> GLX + SUCC
+Participants: ICIT (isocitric acid); GLX (glyoxylate); SUCC (succinate(2-))",May-Sershen,v11,May-Sershen,May-Sershen,3,3,80,48,32,False,False,False,True,True,3,"{""canonical:ICIT"": ""full"", ""canonical:GLX"": ""full"", ""canonical:SUCC"": ""full""}","{""canonical:ICIT"": ""full"", ""canonical:GLX"": ""full"", ""canonical:SUCC"": ""full""}",3,0,0,3,0,0,3,0,0,0,0,0,1,0,0,3,0,0,0,0,0,0,0,0,3,0,0,3,0,0,3,0,0,0,0,0,1,0,0,3,0,0,0,0,0,0,0,0,1.0,1.0,1.0,1.0,1.0,1.0,R00479|R01900|R01068|R01324|R04985|R06866|R08772|R00267|R04986|R00636,R00479|R01900|R01068|R01324|R04985|R06866|R08772|R00267|R04986|R00636,R00479|R00374|R12663|R05704|R00830|R12650|R00372|R05287|R06066|R00411,R00479|R12527|R12870|R12528|R06066|R12872|R00411|R12349|R12331|R12663,R00479|R00374|R01900|R01068|R12663|R01324|R05704|R00830|R04985|R06866,R00479|R01900|R12527|R01068|R12870|R01324|R12528|R04985|R06066|R06866
+A0,reviewed_matches,R00472,"Equation: GLX + ACCOA <=> MAL + COA
+Participants: GLX [species=GLX; ChEBI=CHEBI:36655]; ACCOA [species=ACCOA; ChEBI=CHEBI:15351]; MAL [species=MAL; ChEBI=CHEBI:30797]; COA [species=COA; ChEBI=CHEBI:15346]
+Mapped compounds: ACCOA [reactant; stoichiometry=1; KEGG-compound=C00024]; MAL [product; stoichiometry=1; KEGG-compound=C00149]; COA [product; stoichiometry=1; KEGG-compound=C00010]
+Reaction enzymes: EC2p3p3p9 [modifier; EC=2.3.3.9]","Equation: GLX + ACCOA <=> MAL + COA
+Participants: GLX (glyoxylate) [ChEBI=CHEBI:36655]; ACCOA (acetyl-CoA) [ChEBI=CHEBI:15351]; MAL ((S)-malic acid) [ChEBI=CHEBI:30797]; COA (coenzyme A) [ChEBI=CHEBI:15346]","Equation: GLX + ACCOA <=> MAL + COA
+Participants: GLX [species=GLX; ChEBI=CHEBI:36655]; ACCOA [species=ACCOA; ChEBI=CHEBI:15351]; MAL [species=MAL; ChEBI=CHEBI:30797]; COA [species=COA; ChEBI=CHEBI:15346]
+Mapped compounds: ACCOA [reactant; stoichiometry=1; KEGG-compound=C00024]; MAL [product; stoichiometry=1; KEGG-compound=C00149]; COA [product; stoichiometry=1; KEGG-compound=C00010]
+Reaction enzymes: EC2p3p3p9 [modifier; EC=2.3.3.9]","Equation: GLX + ACCOA <=> MAL + COA
+Participants: GLX (glyoxylate) [ChEBI=CHEBI:36655]; ACCOA (acetyl-CoA) [ChEBI=CHEBI:15351]; MAL ((S)-malic acid) [ChEBI=CHEBI:30797]; COA (coenzyme A) [ChEBI=CHEBI:15346]",May-Sershen,v12,May-Sershen,May-Sershen,4,4,99,57,42,False,False,False,True,True,4,"{""canonical:GLX"": ""full"", ""canonical:ACCOA"": ""full"", ""canonical:MAL"": ""full"", ""canonical:COA"": ""full""}","{""canonical:GLX"": ""full"", ""canonical:ACCOA"": ""full"", ""canonical:MAL"": ""full"", ""canonical:COA"": ""full""}",4,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0,4,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0,1.0,1.0,1.0,1.0,1.0,1.0,R00472|R07899|R00238|R05506|R13548|R01177|R03991|R08386|R06251|R00829,R00472|R07899|R00238|R05506|R13548|R01177|R03991|R08386|R06251|R00829,R00472|R00473|R00371|R00259|R07815|R01556|R06251|R07899|R08091|R00742,R00472|R00473|R00371|R00259|R07815|R01556|R06251|R07899|R08091|R00742,R00472|R07899|R06251|R07815|R00238|R13096|R12932|R00391|R00259|R01556,R00472|R07899|R06251|R07815|R00238|R13096|R12932|R00391|R00259|R01556
+A1,reviewed_matches,R00472,"Equation: GLX + ACCOA <=> MAL + COA
+Participants: GLX [species=GLX; ChEBI=CHEBI:36655]; ACCOA [species=ACCOA; ChEBI=CHEBI:15351]; MAL [species=MAL; ChEBI=CHEBI:30797]; COA [species=COA; ChEBI=CHEBI:15346]
+Mapped compounds: ACCOA [reactant; stoichiometry=1; KEGG-compound=C00024]; MAL [product; stoichiometry=1; KEGG-compound=C00149]; COA [product; stoichiometry=1; KEGG-compound=C00010]
+Reaction enzymes: EC2p3p3p9 [modifier; EC=2.3.3.9]","Equation: GLX + ACCOA <=> MAL + COA
+Participants: GLX (glyoxylate) [ChEBI=CHEBI:36655]; ACCOA (acetyl-CoA) [ChEBI=CHEBI:15351]; MAL ((S)-malic acid) [ChEBI=CHEBI:30797]; COA (coenzyme A) [ChEBI=CHEBI:15346]","Equation: GLX + ACCOA <=> MAL + COA
+Participants: GLX [species=GLX]; ACCOA [species=ACCOA]; MAL [species=MAL]; COA [species=COA]
+Mapped compounds: ACCOA [reactant; stoichiometry=1; KEGG-compound=C00024]; MAL [product; stoichiometry=1; KEGG-compound=C00149]; COA [product; stoichiometry=1; KEGG-compound=C00010]
+Reaction enzymes: EC2p3p3p9 [modifier; EC=2.3.3.9]","Equation: GLX + ACCOA <=> MAL + COA
+Participants: GLX (glyoxylate) [ChEBI=CHEBI:36655]; ACCOA (acetyl-CoA) [ChEBI=CHEBI:15351]; MAL ((S)-malic acid) [ChEBI=CHEBI:30797]; COA (coenzyme A) [ChEBI=CHEBI:15346]",May-Sershen,v12,May-Sershen,May-Sershen,4,4,99,57,42,False,False,False,True,True,4,"{""canonical:GLX"": ""full"", ""canonical:ACCOA"": ""full"", ""canonical:MAL"": ""full"", ""canonical:COA"": ""full""}","{""canonical:GLX"": ""full"", ""canonical:ACCOA"": ""full"", ""canonical:MAL"": ""full"", ""canonical:COA"": ""full""}",4,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0,4,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0,1.0,1.0,1.0,1.0,1.0,1.0,R00472|R07899|R00238|R05506|R13548|R01177|R03991|R08386|R06251|R00829,R00472|R07899|R00238|R05506|R13548|R01177|R03991|R08386|R06251|R00829,R00472|R00473|R00371|R00259|R07815|R01556|R06251|R07899|R08091|R00742,R00472|R00473|R00371|R00259|R07815|R01556|R06251|R07899|R08091|R00742,R00472|R07899|R06251|R07815|R00238|R13096|R12932|R00391|R00259|R01556,R00472|R07899|R06251|R07815|R00238|R13096|R12932|R00391|R00259|R01556
+A2,reviewed_matches,R00472,"Equation: GLX + ACCOA <=> MAL + COA
+Participants: GLX [species=GLX; ChEBI=CHEBI:36655]; ACCOA [species=ACCOA; ChEBI=CHEBI:15351]; MAL [species=MAL; ChEBI=CHEBI:30797]; COA [species=COA; ChEBI=CHEBI:15346]
+Mapped compounds: ACCOA [reactant; stoichiometry=1; KEGG-compound=C00024]; MAL [product; stoichiometry=1; KEGG-compound=C00149]; COA [product; stoichiometry=1; KEGG-compound=C00010]
+Reaction enzymes: EC2p3p3p9 [modifier; EC=2.3.3.9]","Equation: GLX + ACCOA <=> MAL + COA
+Participants: GLX (glyoxylate) [ChEBI=CHEBI:36655]; ACCOA (acetyl-CoA) [ChEBI=CHEBI:15351]; MAL ((S)-malic acid) [ChEBI=CHEBI:30797]; COA (coenzyme A) [ChEBI=CHEBI:15346]","Equation: GLX + ACCOA <=> MAL + COA
+Participants: GLX [species=GLX; ChEBI=CHEBI:36655]; ACCOA [species=ACCOA; ChEBI=CHEBI:15351]; MAL [species=MAL; ChEBI=CHEBI:30797]; COA [species=COA; ChEBI=CHEBI:15346]
+Mapped compounds: ACCOA [reactant; stoichiometry=1; KEGG-compound=C00024]; MAL [product; stoichiometry=1; KEGG-compound=C00149]; COA [product; stoichiometry=1; KEGG-compound=C00010]
+Reaction enzymes: EC2p3p3p9 [modifier; EC=2.3.3.9]","Equation: GLX + ACCOA <=> MAL + COA
+Participants: GLX (glyoxylate); ACCOA (acetyl-CoA); MAL ((S)-malic acid); COA (coenzyme A)",May-Sershen,v12,May-Sershen,May-Sershen,4,4,99,57,42,False,False,False,True,True,4,"{""canonical:GLX"": ""full"", ""canonical:ACCOA"": ""full"", ""canonical:MAL"": ""full"", ""canonical:COA"": ""full""}","{""canonical:GLX"": ""full"", ""canonical:ACCOA"": ""full"", ""canonical:MAL"": ""full"", ""canonical:COA"": ""full""}",4,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0,4,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0,1.0,1.0,1.0,2.0,1.0,1.0,R00472|R07899|R00238|R05506|R13548|R01177|R03991|R08386|R06251|R00829,R00472|R07899|R00238|R05506|R13548|R01177|R03991|R08386|R06251|R00829,R00472|R00473|R00371|R00259|R07815|R01556|R06251|R07899|R08091|R00742,R00473|R00472|R01556|R06251|R00259|R00371|R01256|R06796|R07815|R07899,R00472|R07899|R06251|R07815|R00238|R13096|R12932|R00391|R00259|R01556,R00472|R07899|R06251|R07815|R13096|R00238|R00259|R01556|R12932|R00391
+A3,reviewed_matches,R00472,"Equation: GLX + ACCOA <=> MAL + COA
+Participants: GLX [species=GLX; ChEBI=CHEBI:36655]; ACCOA [species=ACCOA; ChEBI=CHEBI:15351]; MAL [species=MAL; ChEBI=CHEBI:30797]; COA [species=COA; ChEBI=CHEBI:15346]
+Mapped compounds: ACCOA [reactant; stoichiometry=1; KEGG-compound=C00024]; MAL [product; stoichiometry=1; KEGG-compound=C00149]; COA [product; stoichiometry=1; KEGG-compound=C00010]
+Reaction enzymes: EC2p3p3p9 [modifier; EC=2.3.3.9]","Equation: GLX + ACCOA <=> MAL + COA
+Participants: GLX (glyoxylate) [ChEBI=CHEBI:36655]; ACCOA (acetyl-CoA) [ChEBI=CHEBI:15351]; MAL ((S)-malic acid) [ChEBI=CHEBI:30797]; COA (coenzyme A) [ChEBI=CHEBI:15346]","Equation: GLX + ACCOA <=> MAL + COA
+Participants: GLX [species=GLX]; ACCOA [species=ACCOA]; MAL [species=MAL]; COA [species=COA]
+Mapped compounds: ACCOA [reactant; stoichiometry=1; KEGG-compound=C00024]; MAL [product; stoichiometry=1; KEGG-compound=C00149]; COA [product; stoichiometry=1; KEGG-compound=C00010]
+Reaction enzymes: EC2p3p3p9 [modifier; EC=2.3.3.9]","Equation: GLX + ACCOA <=> MAL + COA
+Participants: GLX (glyoxylate); ACCOA (acetyl-CoA); MAL ((S)-malic acid); COA (coenzyme A)",May-Sershen,v12,May-Sershen,May-Sershen,4,4,99,57,42,False,False,False,True,True,4,"{""canonical:GLX"": ""full"", ""canonical:ACCOA"": ""full"", ""canonical:MAL"": ""full"", ""canonical:COA"": ""full""}","{""canonical:GLX"": ""full"", ""canonical:ACCOA"": ""full"", ""canonical:MAL"": ""full"", ""canonical:COA"": ""full""}",4,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0,4,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0,1.0,1.0,1.0,2.0,1.0,1.0,R00472|R07899|R00238|R05506|R13548|R01177|R03991|R08386|R06251|R00829,R00472|R07899|R00238|R05506|R13548|R01177|R03991|R08386|R06251|R00829,R00472|R00473|R00371|R00259|R07815|R01556|R06251|R07899|R08091|R00742,R00473|R00472|R01556|R06251|R00259|R00371|R01256|R06796|R07815|R07899,R00472|R07899|R06251|R07815|R00238|R13096|R12932|R00391|R00259|R01556,R00472|R07899|R06251|R07815|R13096|R00238|R00259|R01556|R12932|R00391
+A0,reviewed_matches,R00365,"Equation: GLX + NADH <=> GLY + NAD
+Participants: GLX [species=GLX; ChEBI=CHEBI:36655]; NADH [species=NADH; ChEBI=CHEBI:16908]; GLY [species=GLY; ChEBI=CHEBI:15428]; NAD [species=NAD; ChEBI=CHEBI:15846]
+Mapped compounds: NADH [reactant; stoichiometry=1; KEGG-compound=C00004]; GLY [product; stoichiometry=1; KEGG-compound=C00037]; NAD [product; stoichiometry=1; KEGG-compound=C00003]
+Reaction enzymes: EC1p4p1p10 [modifier; EC=1.4.1.10]","Equation: GLX + NADH <=> GLY + NAD
+Participants: GLX (glyoxylate) [ChEBI=CHEBI:36655]; NADH [ChEBI=CHEBI:16908]; GLY (glycine) [ChEBI=CHEBI:15428]; NAD (NAD(+)) [ChEBI=CHEBI:15846]","Equation: GLX + NADH <=> GLY + NAD
+Participants: GLX [species=GLX; ChEBI=CHEBI:36655]; NADH [species=NADH; ChEBI=CHEBI:16908]; GLY [species=GLY; ChEBI=CHEBI:15428]; NAD [species=NAD; ChEBI=CHEBI:15846]
+Mapped compounds: NADH [reactant; stoichiometry=1; KEGG-compound=C00004]; GLY [product; stoichiometry=1; KEGG-compound=C00037]; NAD [product; stoichiometry=1; KEGG-compound=C00003]
+Reaction enzymes: EC1p4p1p10 [modifier; EC=1.4.1.10]","Equation: GLX + NADH <=> GLY + NAD
+Participants: GLX (glyoxylate) [ChEBI=CHEBI:36655]; NADH [ChEBI=CHEBI:16908]; GLY (glycine) [ChEBI=CHEBI:15428]; NAD (NAD(+)) [ChEBI=CHEBI:15846]",May-Sershen,v13,May-Sershen,May-Sershen,4,4,89,48,41,False,False,False,True,True,4,"{""canonical:GLX"": ""full"", ""canonical:GLY"": ""full"", ""canonical:NAD"": ""full""}","{""canonical:GLX"": ""full"", ""canonical:GLY"": ""full"", ""canonical:NAD"": ""full""}",3,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0,3,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0,6.0,6.0,1.0,1.0,1.0,1.0,R03654|R08776|R08778|R08777|R05724|R00365|R00145|R01221|R07410|R00143,R03654|R08776|R08778|R08777|R05724|R00365|R00145|R01221|R07410|R00143,R00365|R00717|R01221|R01034|R01036|R00842|R03584|R05679|R10685|R01781,R00365|R00717|R01221|R01034|R01036|R00842|R03584|R05679|R10685|R01781,R00365|R01221|R01036|R00243|R07618|R00368|R00300|R00445|R00093|R08550,R00365|R01221|R01036|R00243|R07618|R00368|R00300|R00445|R00093|R08550
+A1,reviewed_matches,R00365,"Equation: GLX + NADH <=> GLY + NAD
+Participants: GLX [species=GLX; ChEBI=CHEBI:36655]; NADH [species=NADH; ChEBI=CHEBI:16908]; GLY [species=GLY; ChEBI=CHEBI:15428]; NAD [species=NAD; ChEBI=CHEBI:15846]
+Mapped compounds: NADH [reactant; stoichiometry=1; KEGG-compound=C00004]; GLY [product; stoichiometry=1; KEGG-compound=C00037]; NAD [product; stoichiometry=1; KEGG-compound=C00003]
+Reaction enzymes: EC1p4p1p10 [modifier; EC=1.4.1.10]","Equation: GLX + NADH <=> GLY + NAD
+Participants: GLX (glyoxylate) [ChEBI=CHEBI:36655]; NADH [ChEBI=CHEBI:16908]; GLY (glycine) [ChEBI=CHEBI:15428]; NAD (NAD(+)) [ChEBI=CHEBI:15846]","Equation: GLX + NADH <=> GLY + NAD
+Participants: GLX [species=GLX]; NADH [species=NADH]; GLY [species=GLY]; NAD [species=NAD]
+Mapped compounds: NADH [reactant; stoichiometry=1; KEGG-compound=C00004]; GLY [product; stoichiometry=1; KEGG-compound=C00037]; NAD [product; stoichiometry=1; KEGG-compound=C00003]
+Reaction enzymes: EC1p4p1p10 [modifier; EC=1.4.1.10]","Equation: GLX + NADH <=> GLY + NAD
+Participants: GLX (glyoxylate) [ChEBI=CHEBI:36655]; NADH [ChEBI=CHEBI:16908]; GLY (glycine) [ChEBI=CHEBI:15428]; NAD (NAD(+)) [ChEBI=CHEBI:15846]",May-Sershen,v13,May-Sershen,May-Sershen,4,4,89,48,41,False,False,False,True,True,4,"{""canonical:GLX"": ""full"", ""canonical:GLY"": ""full"", ""canonical:NAD"": ""full""}","{""canonical:GLX"": ""full"", ""canonical:GLY"": ""full"", ""canonical:NAD"": ""full""}",3,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0,3,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0,6.0,6.0,1.0,1.0,1.0,1.0,R03654|R08776|R08778|R08777|R05724|R00365|R00145|R01221|R07410|R00143,R03654|R08776|R08778|R08777|R05724|R00365|R00145|R01221|R07410|R00143,R00365|R00717|R01221|R01034|R01036|R00842|R03584|R05679|R10685|R01781,R00365|R00717|R01221|R01034|R01036|R00842|R03584|R05679|R10685|R01781,R00365|R01221|R01036|R00243|R07618|R00368|R00300|R00445|R00093|R08550,R00365|R01221|R01036|R00243|R07618|R00368|R00300|R00445|R00093|R08550
+A2,reviewed_matches,R00365,"Equation: GLX + NADH <=> GLY + NAD
+Participants: GLX [species=GLX; ChEBI=CHEBI:36655]; NADH [species=NADH; ChEBI=CHEBI:16908]; GLY [species=GLY; ChEBI=CHEBI:15428]; NAD [species=NAD; ChEBI=CHEBI:15846]
+Mapped compounds: NADH [reactant; stoichiometry=1; KEGG-compound=C00004]; GLY [product; stoichiometry=1; KEGG-compound=C00037]; NAD [product; stoichiometry=1; KEGG-compound=C00003]
+Reaction enzymes: EC1p4p1p10 [modifier; EC=1.4.1.10]","Equation: GLX + NADH <=> GLY + NAD
+Participants: GLX (glyoxylate) [ChEBI=CHEBI:36655]; NADH [ChEBI=CHEBI:16908]; GLY (glycine) [ChEBI=CHEBI:15428]; NAD (NAD(+)) [ChEBI=CHEBI:15846]","Equation: GLX + NADH <=> GLY + NAD
+Participants: GLX [species=GLX; ChEBI=CHEBI:36655]; NADH [species=NADH; ChEBI=CHEBI:16908]; GLY [species=GLY; ChEBI=CHEBI:15428]; NAD [species=NAD; ChEBI=CHEBI:15846]
+Mapped compounds: NADH [reactant; stoichiometry=1; KEGG-compound=C00004]; GLY [product; stoichiometry=1; KEGG-compound=C00037]; NAD [product; stoichiometry=1; KEGG-compound=C00003]
+Reaction enzymes: EC1p4p1p10 [modifier; EC=1.4.1.10]","Equation: GLX + NADH <=> GLY + NAD
+Participants: GLX (glyoxylate); NADH; GLY (glycine); NAD (NAD(+))",May-Sershen,v13,May-Sershen,May-Sershen,4,4,89,48,41,False,False,False,True,True,4,"{""canonical:GLX"": ""full"", ""canonical:GLY"": ""full"", ""canonical:NAD"": ""full""}","{""canonical:GLX"": ""full"", ""canonical:GLY"": ""full"", ""canonical:NAD"": ""full""}",3,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0,3,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0,6.0,6.0,1.0,1.0,1.0,1.0,R03654|R08776|R08778|R08777|R05724|R00365|R00145|R01221|R07410|R00143,R03654|R08776|R08778|R08777|R05724|R00365|R00145|R01221|R07410|R00143,R00365|R00717|R01221|R01034|R01036|R00842|R03584|R05679|R10685|R01781,R00365|R00717|R01034|R01036|R00842|R03584|R10783|R05679|R01221|R10685,R00365|R01221|R01036|R00243|R07618|R00368|R00300|R00445|R00093|R08550,R00365|R01221|R01036|R00243|R00300|R07618|R00093|R00445|R00368|R08550
+A3,reviewed_matches,R00365,"Equation: GLX + NADH <=> GLY + NAD
+Participants: GLX [species=GLX; ChEBI=CHEBI:36655]; NADH [species=NADH; ChEBI=CHEBI:16908]; GLY [species=GLY; ChEBI=CHEBI:15428]; NAD [species=NAD; ChEBI=CHEBI:15846]
+Mapped compounds: NADH [reactant; stoichiometry=1; KEGG-compound=C00004]; GLY [product; stoichiometry=1; KEGG-compound=C00037]; NAD [product; stoichiometry=1; KEGG-compound=C00003]
+Reaction enzymes: EC1p4p1p10 [modifier; EC=1.4.1.10]","Equation: GLX + NADH <=> GLY + NAD
+Participants: GLX (glyoxylate) [ChEBI=CHEBI:36655]; NADH [ChEBI=CHEBI:16908]; GLY (glycine) [ChEBI=CHEBI:15428]; NAD (NAD(+)) [ChEBI=CHEBI:15846]","Equation: GLX + NADH <=> GLY + NAD
+Participants: GLX [species=GLX]; NADH [species=NADH]; GLY [species=GLY]; NAD [species=NAD]
+Mapped compounds: NADH [reactant; stoichiometry=1; KEGG-compound=C00004]; GLY [product; stoichiometry=1; KEGG-compound=C00037]; NAD [product; stoichiometry=1; KEGG-compound=C00003]
+Reaction enzymes: EC1p4p1p10 [modifier; EC=1.4.1.10]","Equation: GLX + NADH <=> GLY + NAD
+Participants: GLX (glyoxylate); NADH; GLY (glycine); NAD (NAD(+))",May-Sershen,v13,May-Sershen,May-Sershen,4,4,89,48,41,False,False,False,True,True,4,"{""canonical:GLX"": ""full"", ""canonical:GLY"": ""full"", ""canonical:NAD"": ""full""}","{""canonical:GLX"": ""full"", ""canonical:GLY"": ""full"", ""canonical:NAD"": ""full""}",3,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0,3,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0,6.0,6.0,1.0,1.0,1.0,1.0,R03654|R08776|R08778|R08777|R05724|R00365|R00145|R01221|R07410|R00143,R03654|R08776|R08778|R08777|R05724|R00365|R00145|R01221|R07410|R00143,R00365|R00717|R01221|R01034|R01036|R00842|R03584|R05679|R10685|R01781,R00365|R00717|R01034|R01036|R00842|R03584|R10783|R05679|R01221|R10685,R00365|R01221|R01036|R00243|R07618|R00368|R00300|R00445|R00093|R08550,R00365|R01221|R01036|R00243|R00300|R07618|R00093|R00445|R00368|R08550
+A0,reviewed_no_match,,"Equation: NADH + 0.5 O2 => NAD + 2 H
+Participants: NADH [species=NADH; ChEBI=CHEBI:16908]; O2 [species=O2; ChEBI=CHEBI:15379]; NAD [species=NAD; ChEBI=CHEBI:15846]; H [species=H; ChEBI=CHEBI:24636]
+Mapped compounds: NADH [reactant; stoichiometry=1; KEGG-compound=C00004]; O2 [reactant; stoichiometry=0.5; KEGG-compound=C00007]; NAD [product; stoichiometry=1; KEGG-compound=C00003]; H [product; stoichiometry=2; KEGG-compound=C00080]
+Reaction enzymes: EC1p6p5p3etc [modifier; EC=1.6.5.3]","Equation: NADH + 0.5 O2 => NAD + 2 H
+Participants: NADH [ChEBI=CHEBI:16908]; O2 (dioxygen) [ChEBI=CHEBI:15379]; NAD (NAD(+)) [ChEBI=CHEBI:15846]; H (proton) [ChEBI=CHEBI:24636]","Equation: NADH + 0.5 O2 => NAD + 2 H
+Participants: NADH [species=NADH; ChEBI=CHEBI:16908]; O2 [species=O2; ChEBI=CHEBI:15379]; NAD [species=NAD; ChEBI=CHEBI:15846]; H [species=H; ChEBI=CHEBI:24636]
+Mapped compounds: NADH [reactant; stoichiometry=1; KEGG-compound=C00004]; O2 [reactant; stoichiometry=0.5; KEGG-compound=C00007]; NAD [product; stoichiometry=1; KEGG-compound=C00003]; H [product; stoichiometry=2; KEGG-compound=C00080]
+Reaction enzymes: EC1p6p5p3etc [modifier; EC=1.6.5.3]","Equation: NADH + 0.5 O2 => NAD + 2 H
+Participants: NADH [ChEBI=CHEBI:16908]; O2 (dioxygen) [ChEBI=CHEBI:15379]; NAD (NAD(+)) [ChEBI=CHEBI:15846]; H (proton) [ChEBI=CHEBI:24636]",May-Sershen,v14,May-Sershen,May-Sershen,4,4,85,44,41,False,False,False,True,True,4,"{""canonical:O2"": ""full"", ""canonical:NAD"": ""full"", ""canonical:H"": ""full""}","{""canonical:O2"": ""full"", ""canonical:NAD"": ""full"", ""canonical:H"": ""full""}",3,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,2,0,0,0,0,0,3,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,2,0,0,0,0,0,,,,,,,R09375|R10467|R05724|R10593|R09837|R12428|R04602|R09376|R09374|R12425,R09375|R10467|R05724|R10593|R09837|R12428|R04602|R09376|R09374|R12425,R10517|R07171|R08764|R05422|R11504|R08104|R10635|R09508|R04130|R05654,R10517|R07171|R08764|R05422|R11504|R08104|R10635|R09508|R04130|R05654,R05724|R10517|R11007|R07171|R11504|R10635|R04130|R00090|R11505|R05439,R05724|R10517|R11007|R07171|R11504|R10635|R04130|R00090|R11505|R05439
+A1,reviewed_no_match,,"Equation: NADH + 0.5 O2 => NAD + 2 H
+Participants: NADH [species=NADH; ChEBI=CHEBI:16908]; O2 [species=O2; ChEBI=CHEBI:15379]; NAD [species=NAD; ChEBI=CHEBI:15846]; H [species=H; ChEBI=CHEBI:24636]
+Mapped compounds: NADH [reactant; stoichiometry=1; KEGG-compound=C00004]; O2 [reactant; stoichiometry=0.5; KEGG-compound=C00007]; NAD [product; stoichiometry=1; KEGG-compound=C00003]; H [product; stoichiometry=2; KEGG-compound=C00080]
+Reaction enzymes: EC1p6p5p3etc [modifier; EC=1.6.5.3]","Equation: NADH + 0.5 O2 => NAD + 2 H
+Participants: NADH [ChEBI=CHEBI:16908]; O2 (dioxygen) [ChEBI=CHEBI:15379]; NAD (NAD(+)) [ChEBI=CHEBI:15846]; H (proton) [ChEBI=CHEBI:24636]","Equation: NADH + 0.5 O2 => NAD + 2 H
+Participants: NADH [species=NADH]; O2 [species=O2]; NAD [species=NAD]; H [species=H]
+Mapped compounds: NADH [reactant; stoichiometry=1; KEGG-compound=C00004]; O2 [reactant; stoichiometry=0.5; KEGG-compound=C00007]; NAD [product; stoichiometry=1; KEGG-compound=C00003]; H [product; stoichiometry=2; KEGG-compound=C00080]
+Reaction enzymes: EC1p6p5p3etc [modifier; EC=1.6.5.3]","Equation: NADH + 0.5 O2 => NAD + 2 H
+Participants: NADH [ChEBI=CHEBI:16908]; O2 (dioxygen) [ChEBI=CHEBI:15379]; NAD (NAD(+)) [ChEBI=CHEBI:15846]; H (proton) [ChEBI=CHEBI:24636]",May-Sershen,v14,May-Sershen,May-Sershen,4,4,85,44,41,False,False,False,True,True,4,"{""canonical:O2"": ""full"", ""canonical:NAD"": ""full"", ""canonical:H"": ""full""}","{""canonical:O2"": ""full"", ""canonical:NAD"": ""full"", ""canonical:H"": ""full""}",3,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,2,0,0,0,0,0,3,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,2,0,0,0,0,0,,,,,,,R09375|R10467|R05724|R10593|R09837|R12428|R04602|R09376|R09374|R12425,R09375|R10467|R05724|R10593|R09837|R12428|R04602|R09376|R09374|R12425,R10517|R07171|R08764|R05422|R11504|R08104|R10635|R09508|R04130|R05654,R10517|R07171|R08764|R05422|R11504|R08104|R10635|R09508|R04130|R05654,R05724|R10517|R11007|R07171|R11504|R10635|R04130|R00090|R11505|R05439,R05724|R10517|R11007|R07171|R11504|R10635|R04130|R00090|R11505|R05439
+A2,reviewed_no_match,,"Equation: NADH + 0.5 O2 => NAD + 2 H
+Participants: NADH [species=NADH; ChEBI=CHEBI:16908]; O2 [species=O2; ChEBI=CHEBI:15379]; NAD [species=NAD; ChEBI=CHEBI:15846]; H [species=H; ChEBI=CHEBI:24636]
+Mapped compounds: NADH [reactant; stoichiometry=1; KEGG-compound=C00004]; O2 [reactant; stoichiometry=0.5; KEGG-compound=C00007]; NAD [product; stoichiometry=1; KEGG-compound=C00003]; H [product; stoichiometry=2; KEGG-compound=C00080]
+Reaction enzymes: EC1p6p5p3etc [modifier; EC=1.6.5.3]","Equation: NADH + 0.5 O2 => NAD + 2 H
+Participants: NADH [ChEBI=CHEBI:16908]; O2 (dioxygen) [ChEBI=CHEBI:15379]; NAD (NAD(+)) [ChEBI=CHEBI:15846]; H (proton) [ChEBI=CHEBI:24636]","Equation: NADH + 0.5 O2 => NAD + 2 H
+Participants: NADH [species=NADH; ChEBI=CHEBI:16908]; O2 [species=O2; ChEBI=CHEBI:15379]; NAD [species=NAD; ChEBI=CHEBI:15846]; H [species=H; ChEBI=CHEBI:24636]
+Mapped compounds: NADH [reactant; stoichiometry=1; KEGG-compound=C00004]; O2 [reactant; stoichiometry=0.5; KEGG-compound=C00007]; NAD [product; stoichiometry=1; KEGG-compound=C00003]; H [product; stoichiometry=2; KEGG-compound=C00080]
+Reaction enzymes: EC1p6p5p3etc [modifier; EC=1.6.5.3]","Equation: NADH + 0.5 O2 => NAD + 2 H
+Participants: NADH; O2 (dioxygen); NAD (NAD(+)); H (proton)",May-Sershen,v14,May-Sershen,May-Sershen,4,4,85,44,41,False,False,False,True,True,4,"{""canonical:O2"": ""full"", ""canonical:NAD"": ""full"", ""canonical:H"": ""full""}","{""canonical:O2"": ""full"", ""canonical:NAD"": ""full"", ""canonical:H"": ""full""}",3,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,2,0,0,0,0,0,3,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,2,0,0,0,0,0,,,,,,,R09375|R10467|R05724|R10593|R09837|R12428|R04602|R09376|R09374|R12425,R09375|R10467|R05724|R10593|R09837|R12428|R04602|R09376|R09374|R12425,R10517|R07171|R08764|R05422|R11504|R08104|R10635|R09508|R04130|R05654,R10517|R11504|R08764|R07709|R09508|R07171|R11505|R08101|R08104|R08100,R05724|R10517|R11007|R07171|R11504|R10635|R04130|R00090|R11505|R05439,R05724|R10517|R11007|R07171|R11504|R11505|R00100|R10635|R04130|R00090
+A3,reviewed_no_match,,"Equation: NADH + 0.5 O2 => NAD + 2 H
+Participants: NADH [species=NADH; ChEBI=CHEBI:16908]; O2 [species=O2; ChEBI=CHEBI:15379]; NAD [species=NAD; ChEBI=CHEBI:15846]; H [species=H; ChEBI=CHEBI:24636]
+Mapped compounds: NADH [reactant; stoichiometry=1; KEGG-compound=C00004]; O2 [reactant; stoichiometry=0.5; KEGG-compound=C00007]; NAD [product; stoichiometry=1; KEGG-compound=C00003]; H [product; stoichiometry=2; KEGG-compound=C00080]
+Reaction enzymes: EC1p6p5p3etc [modifier; EC=1.6.5.3]","Equation: NADH + 0.5 O2 => NAD + 2 H
+Participants: NADH [ChEBI=CHEBI:16908]; O2 (dioxygen) [ChEBI=CHEBI:15379]; NAD (NAD(+)) [ChEBI=CHEBI:15846]; H (proton) [ChEBI=CHEBI:24636]","Equation: NADH + 0.5 O2 => NAD + 2 H
+Participants: NADH [species=NADH]; O2 [species=O2]; NAD [species=NAD]; H [species=H]
+Mapped compounds: NADH [reactant; stoichiometry=1; KEGG-compound=C00004]; O2 [reactant; stoichiometry=0.5; KEGG-compound=C00007]; NAD [product; stoichiometry=1; KEGG-compound=C00003]; H [product; stoichiometry=2; KEGG-compound=C00080]
+Reaction enzymes: EC1p6p5p3etc [modifier; EC=1.6.5.3]","Equation: NADH + 0.5 O2 => NAD + 2 H
+Participants: NADH; O2 (dioxygen); NAD (NAD(+)); H (proton)",May-Sershen,v14,May-Sershen,May-Sershen,4,4,85,44,41,False,False,False,True,True,4,"{""canonical:O2"": ""full"", ""canonical:NAD"": ""full"", ""canonical:H"": ""full""}","{""canonical:O2"": ""full"", ""canonical:NAD"": ""full"", ""canonical:H"": ""full""}",3,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,2,0,0,0,0,0,3,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,2,0,0,0,0,0,,,,,,,R09375|R10467|R05724|R10593|R09837|R12428|R04602|R09376|R09374|R12425,R09375|R10467|R05724|R10593|R09837|R12428|R04602|R09376|R09374|R12425,R10517|R07171|R08764|R05422|R11504|R08104|R10635|R09508|R04130|R05654,R10517|R11504|R08764|R07709|R09508|R07171|R11505|R08101|R08104|R08100,R05724|R10517|R11007|R07171|R11504|R10635|R04130|R00090|R11505|R05439,R05724|R10517|R11007|R07171|R11504|R11505|R00100|R10635|R04130|R00090
+A0,reviewed_no_match,,"Equation: NAD + H => NADH
+Participants: NAD [species=NAD; ChEBI=CHEBI:15846]; H [species=H; ChEBI=CHEBI:24636]; NADH [species=NADH; ChEBI=CHEBI:16908]
+Mapped compounds: NAD [reactant; stoichiometry=1; KEGG-compound=C00003]; H [reactant; stoichiometry=1; KEGG-compound=C00080]; NADH [product; stoichiometry=1; KEGG-compound=C00004]
+Reaction enzymes: EC1p6p5p3etc [modifier; EC=1.6.5.3]","Equation: NAD + H => NADH
+Participants: NAD (NAD(+)) [ChEBI=CHEBI:15846]; H (proton) [ChEBI=CHEBI:24636]; NADH [ChEBI=CHEBI:16908]","Equation: NAD + H => NADH
+Participants: NAD [species=NAD; ChEBI=CHEBI:15846]; H [species=H; ChEBI=CHEBI:24636]; NADH [species=NADH; ChEBI=CHEBI:16908]
+Mapped compounds: NAD [reactant; stoichiometry=1; KEGG-compound=C00003]; H [reactant; stoichiometry=1; KEGG-compound=C00080]; NADH [product; stoichiometry=1; KEGG-compound=C00004]
+Reaction enzymes: EC1p6p5p3etc [modifier; EC=1.6.5.3]","Equation: NAD + H => NADH
+Participants: NAD (NAD(+)) [ChEBI=CHEBI:15846]; H (proton) [ChEBI=CHEBI:24636]; NADH [ChEBI=CHEBI:16908]",May-Sershen,v15,May-Sershen,May-Sershen,3,3,58,28,30,False,False,False,True,True,3,"{""canonical:NAD"": ""full"", ""canonical:H"": ""full""}","{""canonical:NAD"": ""full"", ""canonical:H"": ""full""}",2,0,0,3,0,0,3,0,0,0,0,0,1,0,0,3,0,0,0,0,0,0,0,0,2,0,0,3,0,0,3,0,0,0,0,0,1,0,0,3,0,0,0,0,0,0,0,0,,,,,,,R09375|R10467|R05724|R12428|R09837|R10593|R09376|R12425|R09374|R04602,R09375|R10467|R05724|R12428|R09837|R10593|R09376|R12425|R09374|R04602,R00700|R13176|R07181|R01258|R00145|R05705|R05746|R02196|R10517|R00794,R00700|R13176|R07181|R01258|R00145|R05705|R05746|R02196|R10517|R00794,R10517|R00700|R07171|R05705|R00112|R03643|R09920|R09375|R10467|R13176,R10517|R00700|R07171|R05705|R00112|R03643|R09920|R09375|R10467|R13176
+A1,reviewed_no_match,,"Equation: NAD + H => NADH
+Participants: NAD [species=NAD; ChEBI=CHEBI:15846]; H [species=H; ChEBI=CHEBI:24636]; NADH [species=NADH; ChEBI=CHEBI:16908]
+Mapped compounds: NAD [reactant; stoichiometry=1; KEGG-compound=C00003]; H [reactant; stoichiometry=1; KEGG-compound=C00080]; NADH [product; stoichiometry=1; KEGG-compound=C00004]
+Reaction enzymes: EC1p6p5p3etc [modifier; EC=1.6.5.3]","Equation: NAD + H => NADH
+Participants: NAD (NAD(+)) [ChEBI=CHEBI:15846]; H (proton) [ChEBI=CHEBI:24636]; NADH [ChEBI=CHEBI:16908]","Equation: NAD + H => NADH
+Participants: NAD [species=NAD]; H [species=H]; NADH [species=NADH]
+Mapped compounds: NAD [reactant; stoichiometry=1; KEGG-compound=C00003]; H [reactant; stoichiometry=1; KEGG-compound=C00080]; NADH [product; stoichiometry=1; KEGG-compound=C00004]
+Reaction enzymes: EC1p6p5p3etc [modifier; EC=1.6.5.3]","Equation: NAD + H => NADH
+Participants: NAD (NAD(+)) [ChEBI=CHEBI:15846]; H (proton) [ChEBI=CHEBI:24636]; NADH [ChEBI=CHEBI:16908]",May-Sershen,v15,May-Sershen,May-Sershen,3,3,58,28,30,False,False,False,True,True,3,"{""canonical:NAD"": ""full"", ""canonical:H"": ""full""}","{""canonical:NAD"": ""full"", ""canonical:H"": ""full""}",2,0,0,3,0,0,3,0,0,0,0,0,1,0,0,3,0,0,0,0,0,0,0,0,2,0,0,3,0,0,3,0,0,0,0,0,1,0,0,3,0,0,0,0,0,0,0,0,,,,,,,R09375|R10467|R05724|R12428|R09837|R10593|R09376|R12425|R09374|R04602,R09375|R10467|R05724|R12428|R09837|R10593|R09376|R12425|R09374|R04602,R00700|R13176|R07181|R01258|R00145|R05705|R05746|R02196|R10517|R00794,R00700|R13176|R07181|R01258|R00145|R05705|R05746|R02196|R10517|R00794,R10517|R00700|R07171|R05705|R00112|R03643|R09920|R09375|R10467|R13176,R10517|R00700|R07171|R05705|R00112|R03643|R09920|R09375|R10467|R13176
+A2,reviewed_no_match,,"Equation: NAD + H => NADH
+Participants: NAD [species=NAD; ChEBI=CHEBI:15846]; H [species=H; ChEBI=CHEBI:24636]; NADH [species=NADH; ChEBI=CHEBI:16908]
+Mapped compounds: NAD [reactant; stoichiometry=1; KEGG-compound=C00003]; H [reactant; stoichiometry=1; KEGG-compound=C00080]; NADH [product; stoichiometry=1; KEGG-compound=C00004]
+Reaction enzymes: EC1p6p5p3etc [modifier; EC=1.6.5.3]","Equation: NAD + H => NADH
+Participants: NAD (NAD(+)) [ChEBI=CHEBI:15846]; H (proton) [ChEBI=CHEBI:24636]; NADH [ChEBI=CHEBI:16908]","Equation: NAD + H => NADH
+Participants: NAD [species=NAD; ChEBI=CHEBI:15846]; H [species=H; ChEBI=CHEBI:24636]; NADH [species=NADH; ChEBI=CHEBI:16908]
+Mapped compounds: NAD [reactant; stoichiometry=1; KEGG-compound=C00003]; H [reactant; stoichiometry=1; KEGG-compound=C00080]; NADH [product; stoichiometry=1; KEGG-compound=C00004]
+Reaction enzymes: EC1p6p5p3etc [modifier; EC=1.6.5.3]","Equation: NAD + H => NADH
+Participants: NAD (NAD(+)); H (proton); NADH",May-Sershen,v15,May-Sershen,May-Sershen,3,3,58,28,30,False,False,False,True,True,3,"{""canonical:NAD"": ""full"", ""canonical:H"": ""full""}","{""canonical:NAD"": ""full"", ""canonical:H"": ""full""}",2,0,0,3,0,0,3,0,0,0,0,0,1,0,0,3,0,0,0,0,0,0,0,0,2,0,0,3,0,0,3,0,0,0,0,0,1,0,0,3,0,0,0,0,0,0,0,0,,,,,,,R09375|R10467|R05724|R12428|R09837|R10593|R09376|R12425|R09374|R04602,R09375|R10467|R05724|R12428|R09837|R10593|R09376|R12425|R09374|R04602,R00700|R13176|R07181|R01258|R00145|R05705|R05746|R02196|R10517|R00794,R00700|R13176|R07181|R13021|R07171|R05668|R10419|R01258|R05705|R10519,R10517|R00700|R07171|R05705|R00112|R03643|R09920|R09375|R10467|R13176,R07171|R00700|R10517|R05705|R00112|R03643|R09920|R10635|R09375|R10467
+A3,reviewed_no_match,,"Equation: NAD + H => NADH
+Participants: NAD [species=NAD; ChEBI=CHEBI:15846]; H [species=H; ChEBI=CHEBI:24636]; NADH [species=NADH; ChEBI=CHEBI:16908]
+Mapped compounds: NAD [reactant; stoichiometry=1; KEGG-compound=C00003]; H [reactant; stoichiometry=1; KEGG-compound=C00080]; NADH [product; stoichiometry=1; KEGG-compound=C00004]
+Reaction enzymes: EC1p6p5p3etc [modifier; EC=1.6.5.3]","Equation: NAD + H => NADH
+Participants: NAD (NAD(+)) [ChEBI=CHEBI:15846]; H (proton) [ChEBI=CHEBI:24636]; NADH [ChEBI=CHEBI:16908]","Equation: NAD + H => NADH
+Participants: NAD [species=NAD]; H [species=H]; NADH [species=NADH]
+Mapped compounds: NAD [reactant; stoichiometry=1; KEGG-compound=C00003]; H [reactant; stoichiometry=1; KEGG-compound=C00080]; NADH [product; stoichiometry=1; KEGG-compound=C00004]
+Reaction enzymes: EC1p6p5p3etc [modifier; EC=1.6.5.3]","Equation: NAD + H => NADH
+Participants: NAD (NAD(+)); H (proton); NADH",May-Sershen,v15,May-Sershen,May-Sershen,3,3,58,28,30,False,False,False,True,True,3,"{""canonical:NAD"": ""full"", ""canonical:H"": ""full""}","{""canonical:NAD"": ""full"", ""canonical:H"": ""full""}",2,0,0,3,0,0,3,0,0,0,0,0,1,0,0,3,0,0,0,0,0,0,0,0,2,0,0,3,0,0,3,0,0,0,0,0,1,0,0,3,0,0,0,0,0,0,0,0,,,,,,,R09375|R10467|R05724|R12428|R09837|R10593|R09376|R12425|R09374|R04602,R09375|R10467|R05724|R12428|R09837|R10593|R09376|R12425|R09374|R04602,R00700|R13176|R07181|R01258|R00145|R05705|R05746|R02196|R10517|R00794,R00700|R13176|R07181|R13021|R07171|R05668|R10419|R01258|R05705|R10519,R10517|R00700|R07171|R05705|R00112|R03643|R09920|R09375|R10467|R13176,R07171|R00700|R10517|R05705|R00112|R03643|R09920|R10635|R09375|R10467
+A0,reviewed_matches,R10517,"Equation: NADH + 0.5 O2 => NAD
+Participants: NADH [species=NADH; ChEBI=CHEBI:16908]; O2 [species=O2; ChEBI=CHEBI:15379]; NAD [species=NAD; ChEBI=CHEBI:15846]
+Mapped compounds: NADH [reactant; stoichiometry=1; KEGG-compound=C00004]; O2 [reactant; stoichiometry=0.5; KEGG-compound=C00007]; NAD [product; stoichiometry=1; KEGG-compound=C00003]
+Reaction enzymes: EC1p6p5p3etc_2 [modifier; EC=1.6.5.3]","Equation: NADH + 0.5 O2 => NAD
+Participants: NADH [ChEBI=CHEBI:16908]; O2 (dioxygen) [ChEBI=CHEBI:15379]; NAD (NAD(+)) [ChEBI=CHEBI:15846]","Equation: NADH + 0.5 O2 => NAD
+Participants: NADH [species=NADH; ChEBI=CHEBI:16908]; O2 [species=O2; ChEBI=CHEBI:15379]; NAD [species=NAD; ChEBI=CHEBI:15846]
+Mapped compounds: NADH [reactant; stoichiometry=1; KEGG-compound=C00004]; O2 [reactant; stoichiometry=0.5; KEGG-compound=C00007]; NAD [product; stoichiometry=1; KEGG-compound=C00003]
+Reaction enzymes: EC1p6p5p3etc_2 [modifier; EC=1.6.5.3]","Equation: NADH + 0.5 O2 => NAD
+Participants: NADH [ChEBI=CHEBI:16908]; O2 (dioxygen) [ChEBI=CHEBI:15379]; NAD (NAD(+)) [ChEBI=CHEBI:15846]",May-Sershen,v16,May-Sershen,May-Sershen,3,3,67,36,31,False,False,False,True,True,3,"{""canonical:O2"": ""full"", ""canonical:NAD"": ""full""}","{""canonical:O2"": ""full"", ""canonical:NAD"": ""full""}",2,0,0,3,0,0,3,0,0,0,0,0,1,0,0,3,0,0,1,0,0,0,0,0,2,0,0,3,0,0,3,0,0,0,0,0,1,0,0,3,0,0,1,0,0,0,0,0,6.0,6.0,1.0,1.0,2.0,2.0,R05724|R11007|R07171|R07358|R00112|R10517|R02163|R02964|R03816|R03643,R05724|R11007|R07171|R07358|R00112|R10517|R02163|R02964|R03816|R03643,R10517|R05435|R07171|R08104|R07799|R11504|R11505|R03543|R05422|R06856,R10517|R05435|R07171|R08104|R07799|R11504|R11505|R03543|R05422|R06856,R07171|R10517|R11504|R11505|R05724|R07799|R11007|R10635|R05435|R08104,R07171|R10517|R11504|R11505|R05724|R07799|R11007|R10635|R05435|R08104
+A1,reviewed_matches,R10517,"Equation: NADH + 0.5 O2 => NAD
+Participants: NADH [species=NADH; ChEBI=CHEBI:16908]; O2 [species=O2; ChEBI=CHEBI:15379]; NAD [species=NAD; ChEBI=CHEBI:15846]
+Mapped compounds: NADH [reactant; stoichiometry=1; KEGG-compound=C00004]; O2 [reactant; stoichiometry=0.5; KEGG-compound=C00007]; NAD [product; stoichiometry=1; KEGG-compound=C00003]
+Reaction enzymes: EC1p6p5p3etc_2 [modifier; EC=1.6.5.3]","Equation: NADH + 0.5 O2 => NAD
+Participants: NADH [ChEBI=CHEBI:16908]; O2 (dioxygen) [ChEBI=CHEBI:15379]; NAD (NAD(+)) [ChEBI=CHEBI:15846]","Equation: NADH + 0.5 O2 => NAD
+Participants: NADH [species=NADH]; O2 [species=O2]; NAD [species=NAD]
+Mapped compounds: NADH [reactant; stoichiometry=1; KEGG-compound=C00004]; O2 [reactant; stoichiometry=0.5; KEGG-compound=C00007]; NAD [product; stoichiometry=1; KEGG-compound=C00003]
+Reaction enzymes: EC1p6p5p3etc_2 [modifier; EC=1.6.5.3]","Equation: NADH + 0.5 O2 => NAD
+Participants: NADH [ChEBI=CHEBI:16908]; O2 (dioxygen) [ChEBI=CHEBI:15379]; NAD (NAD(+)) [ChEBI=CHEBI:15846]",May-Sershen,v16,May-Sershen,May-Sershen,3,3,67,36,31,False,False,False,True,True,3,"{""canonical:O2"": ""full"", ""canonical:NAD"": ""full""}","{""canonical:O2"": ""full"", ""canonical:NAD"": ""full""}",2,0,0,3,0,0,3,0,0,0,0,0,1,0,0,3,0,0,1,0,0,0,0,0,2,0,0,3,0,0,3,0,0,0,0,0,1,0,0,3,0,0,1,0,0,0,0,0,6.0,6.0,1.0,1.0,2.0,2.0,R05724|R11007|R07171|R07358|R00112|R10517|R02163|R02964|R03816|R03643,R05724|R11007|R07171|R07358|R00112|R10517|R02163|R02964|R03816|R03643,R10517|R05435|R07171|R08104|R07799|R11504|R11505|R03543|R05422|R06856,R10517|R05435|R07171|R08104|R07799|R11504|R11505|R03543|R05422|R06856,R07171|R10517|R11504|R11505|R05724|R07799|R11007|R10635|R05435|R08104,R07171|R10517|R11504|R11505|R05724|R07799|R11007|R10635|R05435|R08104
+A2,reviewed_matches,R10517,"Equation: NADH + 0.5 O2 => NAD
+Participants: NADH [species=NADH; ChEBI=CHEBI:16908]; O2 [species=O2; ChEBI=CHEBI:15379]; NAD [species=NAD; ChEBI=CHEBI:15846]
+Mapped compounds: NADH [reactant; stoichiometry=1; KEGG-compound=C00004]; O2 [reactant; stoichiometry=0.5; KEGG-compound=C00007]; NAD [product; stoichiometry=1; KEGG-compound=C00003]
+Reaction enzymes: EC1p6p5p3etc_2 [modifier; EC=1.6.5.3]","Equation: NADH + 0.5 O2 => NAD
+Participants: NADH [ChEBI=CHEBI:16908]; O2 (dioxygen) [ChEBI=CHEBI:15379]; NAD (NAD(+)) [ChEBI=CHEBI:15846]","Equation: NADH + 0.5 O2 => NAD
+Participants: NADH [species=NADH; ChEBI=CHEBI:16908]; O2 [species=O2; ChEBI=CHEBI:15379]; NAD [species=NAD; ChEBI=CHEBI:15846]
+Mapped compounds: NADH [reactant; stoichiometry=1; KEGG-compound=C00004]; O2 [reactant; stoichiometry=0.5; KEGG-compound=C00007]; NAD [product; stoichiometry=1; KEGG-compound=C00003]
+Reaction enzymes: EC1p6p5p3etc_2 [modifier; EC=1.6.5.3]","Equation: NADH + 0.5 O2 => NAD
+Participants: NADH; O2 (dioxygen); NAD (NAD(+))",May-Sershen,v16,May-Sershen,May-Sershen,3,3,67,36,31,False,False,False,True,True,3,"{""canonical:O2"": ""full"", ""canonical:NAD"": ""full""}","{""canonical:O2"": ""full"", ""canonical:NAD"": ""full""}",2,0,0,3,0,0,3,0,0,0,0,0,1,0,0,3,0,0,1,0,0,0,0,0,2,0,0,3,0,0,3,0,0,0,0,0,1,0,0,3,0,0,1,0,0,0,0,0,6.0,6.0,1.0,2.0,2.0,1.0,R05724|R11007|R07171|R07358|R00112|R10517|R02163|R02964|R03816|R03643,R05724|R11007|R07171|R07358|R00112|R10517|R02163|R02964|R03816|R03643,R10517|R05435|R07171|R08104|R07799|R11504|R11505|R03543|R05422|R06856,R11504|R10517|R11505|R05435|R08104|R07171|R07799|R05439|R08764|R08103,R07171|R10517|R11504|R11505|R05724|R07799|R11007|R10635|R05435|R08104,R10517|R07171|R11504|R05724|R11505|R11007|R07799|R10635|R05435|R05428
+A3,reviewed_matches,R10517,"Equation: NADH + 0.5 O2 => NAD
+Participants: NADH [species=NADH; ChEBI=CHEBI:16908]; O2 [species=O2; ChEBI=CHEBI:15379]; NAD [species=NAD; ChEBI=CHEBI:15846]
+Mapped compounds: NADH [reactant; stoichiometry=1; KEGG-compound=C00004]; O2 [reactant; stoichiometry=0.5; KEGG-compound=C00007]; NAD [product; stoichiometry=1; KEGG-compound=C00003]
+Reaction enzymes: EC1p6p5p3etc_2 [modifier; EC=1.6.5.3]","Equation: NADH + 0.5 O2 => NAD
+Participants: NADH [ChEBI=CHEBI:16908]; O2 (dioxygen) [ChEBI=CHEBI:15379]; NAD (NAD(+)) [ChEBI=CHEBI:15846]","Equation: NADH + 0.5 O2 => NAD
+Participants: NADH [species=NADH]; O2 [species=O2]; NAD [species=NAD]
+Mapped compounds: NADH [reactant; stoichiometry=1; KEGG-compound=C00004]; O2 [reactant; stoichiometry=0.5; KEGG-compound=C00007]; NAD [product; stoichiometry=1; KEGG-compound=C00003]
+Reaction enzymes: EC1p6p5p3etc_2 [modifier; EC=1.6.5.3]","Equation: NADH + 0.5 O2 => NAD
+Participants: NADH; O2 (dioxygen); NAD (NAD(+))",May-Sershen,v16,May-Sershen,May-Sershen,3,3,67,36,31,False,False,False,True,True,3,"{""canonical:O2"": ""full"", ""canonical:NAD"": ""full""}","{""canonical:O2"": ""full"", ""canonical:NAD"": ""full""}",2,0,0,3,0,0,3,0,0,0,0,0,1,0,0,3,0,0,1,0,0,0,0,0,2,0,0,3,0,0,3,0,0,0,0,0,1,0,0,3,0,0,1,0,0,0,0,0,6.0,6.0,1.0,2.0,2.0,1.0,R05724|R11007|R07171|R07358|R00112|R10517|R02163|R02964|R03816|R03643,R05724|R11007|R07171|R07358|R00112|R10517|R02163|R02964|R03816|R03643,R10517|R05435|R07171|R08104|R07799|R11504|R11505|R03543|R05422|R06856,R11504|R10517|R11505|R05435|R08104|R07171|R07799|R05439|R08764|R08103,R07171|R10517|R11504|R11505|R05724|R07799|R11007|R10635|R05435|R08104,R10517|R07171|R11504|R05724|R11505|R11007|R07799|R10635|R05435|R05428
+A0,reviewed_no_match,,"Equation: NAD => NADH
+Participants: NAD [species=NAD; ChEBI=CHEBI:15846]; NADH [species=NADH; ChEBI=CHEBI:16908]
+Mapped compounds: NAD [reactant; stoichiometry=1; KEGG-compound=C00003]; NADH [product; stoichiometry=1; KEGG-compound=C00004]
+Reaction enzymes: EC1p6p5p3etc_2 [modifier; EC=1.6.5.3]","Equation: NAD => NADH
+Participants: NAD (NAD(+)) [ChEBI=CHEBI:15846]; NADH [ChEBI=CHEBI:16908]","Equation: NAD => NADH
+Participants: NAD [species=NAD; ChEBI=CHEBI:15846]; NADH [species=NADH; ChEBI=CHEBI:16908]
+Mapped compounds: NAD [reactant; stoichiometry=1; KEGG-compound=C00003]; NADH [product; stoichiometry=1; KEGG-compound=C00004]
+Reaction enzymes: EC1p6p5p3etc_2 [modifier; EC=1.6.5.3]","Equation: NAD => NADH
+Participants: NAD (NAD(+)) [ChEBI=CHEBI:15846]; NADH [ChEBI=CHEBI:16908]",May-Sershen,v17,May-Sershen,May-Sershen,2,2,41,21,20,False,False,False,True,True,2,"{""canonical:NAD"": ""full""}","{""canonical:NAD"": ""full""}",1,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,1,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,,,,,,,R05724|R07358|R00112|R02163|R02964|R03816|R07171|R03643|R00101|R09219,R05724|R07358|R00112|R02163|R02964|R03816|R07171|R03643|R00101|R09219,R00700|R00112|R10221|R01258|R05705|R10800|R00102|R00145|R09069|R13176,R00700|R00112|R10221|R01258|R05705|R10800|R00102|R00145|R09069|R13176,R00112|R10517|R00700|R05705|R07171|R07168|R09920|R03643|R10520|R00300,R00112|R10517|R00700|R05705|R07171|R07168|R09920|R03643|R10520|R00300
+A1,reviewed_no_match,,"Equation: NAD => NADH
+Participants: NAD [species=NAD; ChEBI=CHEBI:15846]; NADH [species=NADH; ChEBI=CHEBI:16908]
+Mapped compounds: NAD [reactant; stoichiometry=1; KEGG-compound=C00003]; NADH [product; stoichiometry=1; KEGG-compound=C00004]
+Reaction enzymes: EC1p6p5p3etc_2 [modifier; EC=1.6.5.3]","Equation: NAD => NADH
+Participants: NAD (NAD(+)) [ChEBI=CHEBI:15846]; NADH [ChEBI=CHEBI:16908]","Equation: NAD => NADH
+Participants: NAD [species=NAD]; NADH [species=NADH]
+Mapped compounds: NAD [reactant; stoichiometry=1; KEGG-compound=C00003]; NADH [product; stoichiometry=1; KEGG-compound=C00004]
+Reaction enzymes: EC1p6p5p3etc_2 [modifier; EC=1.6.5.3]","Equation: NAD => NADH
+Participants: NAD (NAD(+)) [ChEBI=CHEBI:15846]; NADH [ChEBI=CHEBI:16908]",May-Sershen,v17,May-Sershen,May-Sershen,2,2,41,21,20,False,False,False,True,True,2,"{""canonical:NAD"": ""full""}","{""canonical:NAD"": ""full""}",1,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,1,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,,,,,,,R05724|R07358|R00112|R02163|R02964|R03816|R07171|R03643|R00101|R09219,R05724|R07358|R00112|R02163|R02964|R03816|R07171|R03643|R00101|R09219,R00700|R00112|R10221|R01258|R05705|R10800|R00102|R00145|R09069|R13176,R00700|R00112|R10221|R01258|R05705|R10800|R00102|R00145|R09069|R13176,R00112|R10517|R00700|R05705|R07171|R07168|R09920|R03643|R10520|R00300,R00112|R10517|R00700|R05705|R07171|R07168|R09920|R03643|R10520|R00300
+A2,reviewed_no_match,,"Equation: NAD => NADH
+Participants: NAD [species=NAD; ChEBI=CHEBI:15846]; NADH [species=NADH; ChEBI=CHEBI:16908]
+Mapped compounds: NAD [reactant; stoichiometry=1; KEGG-compound=C00003]; NADH [product; stoichiometry=1; KEGG-compound=C00004]
+Reaction enzymes: EC1p6p5p3etc_2 [modifier; EC=1.6.5.3]","Equation: NAD => NADH
+Participants: NAD (NAD(+)) [ChEBI=CHEBI:15846]; NADH [ChEBI=CHEBI:16908]","Equation: NAD => NADH
+Participants: NAD [species=NAD; ChEBI=CHEBI:15846]; NADH [species=NADH; ChEBI=CHEBI:16908]
+Mapped compounds: NAD [reactant; stoichiometry=1; KEGG-compound=C00003]; NADH [product; stoichiometry=1; KEGG-compound=C00004]
+Reaction enzymes: EC1p6p5p3etc_2 [modifier; EC=1.6.5.3]","Equation: NAD => NADH
+Participants: NAD (NAD(+)); NADH",May-Sershen,v17,May-Sershen,May-Sershen,2,2,41,21,20,False,False,False,True,True,2,"{""canonical:NAD"": ""full""}","{""canonical:NAD"": ""full""}",1,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,1,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,,,,,,,R05724|R07358|R00112|R02163|R02964|R03816|R07171|R03643|R00101|R09219,R05724|R07358|R00112|R02163|R02964|R03816|R07171|R03643|R00101|R09219,R00700|R00112|R10221|R01258|R05705|R10800|R00102|R00145|R09069|R13176,R00700|R00112|R13176|R05668|R00842|R10519|R07618|R10907|R10520|R00300,R00112|R10517|R00700|R05705|R07171|R07168|R09920|R03643|R10520|R00300,R00112|R07171|R00700|R05705|R09920|R00300|R10517|R10520|R03643|R00624
+A3,reviewed_no_match,,"Equation: NAD => NADH
+Participants: NAD [species=NAD; ChEBI=CHEBI:15846]; NADH [species=NADH; ChEBI=CHEBI:16908]
+Mapped compounds: NAD [reactant; stoichiometry=1; KEGG-compound=C00003]; NADH [product; stoichiometry=1; KEGG-compound=C00004]
+Reaction enzymes: EC1p6p5p3etc_2 [modifier; EC=1.6.5.3]","Equation: NAD => NADH
+Participants: NAD (NAD(+)) [ChEBI=CHEBI:15846]; NADH [ChEBI=CHEBI:16908]","Equation: NAD => NADH
+Participants: NAD [species=NAD]; NADH [species=NADH]
+Mapped compounds: NAD [reactant; stoichiometry=1; KEGG-compound=C00003]; NADH [product; stoichiometry=1; KEGG-compound=C00004]
+Reaction enzymes: EC1p6p5p3etc_2 [modifier; EC=1.6.5.3]","Equation: NAD => NADH
+Participants: NAD (NAD(+)); NADH",May-Sershen,v17,May-Sershen,May-Sershen,2,2,41,21,20,False,False,False,True,True,2,"{""canonical:NAD"": ""full""}","{""canonical:NAD"": ""full""}",1,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,1,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,,,,,,,R05724|R07358|R00112|R02163|R02964|R03816|R07171|R03643|R00101|R09219,R05724|R07358|R00112|R02163|R02964|R03816|R07171|R03643|R00101|R09219,R00700|R00112|R10221|R01258|R05705|R10800|R00102|R00145|R09069|R13176,R00700|R00112|R13176|R05668|R00842|R10519|R07618|R10907|R10520|R00300,R00112|R10517|R00700|R05705|R07171|R07168|R09920|R03643|R10520|R00300,R00112|R07171|R00700|R05705|R09920|R00300|R10517|R10520|R03643|R00624
+A0,reviewed_no_match,,"Equation: FADH2 + 0.5 O2 => FAD + 2 H
+Participants: FADH2 [species=FADH2; ChEBI=CHEBI:17877]; O2 [species=O2; ChEBI=CHEBI:15379]; FAD [species=FAD; ChEBI=CHEBI:16238]; H [species=H; ChEBI=CHEBI:24636]
+Mapped compounds: FADH2 [reactant; stoichiometry=1; KEGG-compound=C01352]; O2 [reactant; stoichiometry=0.5; KEGG-compound=C00007]; FAD [product; stoichiometry=1; KEGG-compound=C00016]; H [product; stoichiometry=2; KEGG-compound=C00080]
+Reaction enzymes: EC1p3p99p1 [modifier; EC=1.3.99.1]","Equation: FADH2 + 0.5 O2 => FAD + 2 H
+Participants: FADH2 [ChEBI=CHEBI:17877]; O2 (dioxygen) [ChEBI=CHEBI:15379]; FAD [ChEBI=CHEBI:16238]; H (proton) [ChEBI=CHEBI:24636]","Equation: FADH2 + 0.5 O2 => FAD + 2 H
+Participants: FADH2 [species=FADH2; ChEBI=CHEBI:17877]; O2 [species=O2; ChEBI=CHEBI:15379]; FAD [species=FAD; ChEBI=CHEBI:16238]; H [species=H; ChEBI=CHEBI:24636]
+Mapped compounds: FADH2 [reactant; stoichiometry=1; KEGG-compound=C01352]; O2 [reactant; stoichiometry=0.5; KEGG-compound=C00007]; FAD [product; stoichiometry=1; KEGG-compound=C00016]; H [product; stoichiometry=2; KEGG-compound=C00080]
+Reaction enzymes: EC1p3p99p1 [modifier; EC=1.3.99.1]","Equation: FADH2 + 0.5 O2 => FAD + 2 H
+Participants: FADH2 [ChEBI=CHEBI:17877]; O2 (dioxygen) [ChEBI=CHEBI:15379]; FAD [ChEBI=CHEBI:16238]; H (proton) [ChEBI=CHEBI:24636]",May-Sershen,v18,May-Sershen,May-Sershen,4,4,83,42,41,False,False,False,True,True,4,"{""canonical:O2"": ""full"", ""canonical:H"": ""full""}","{""canonical:O2"": ""full"", ""canonical:H"": ""full""}",2,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,2,0,0,0,0,0,2,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,2,0,0,0,0,0,,,,,,,R04751|R01279|R03990|R03857|R04754|R01175|R03777|R04095|R02487|R12021,R04751|R01279|R03990|R03857|R04754|R01175|R03777|R04095|R02487|R12021,R05488|R11653|R12029|R12031|R12028|R12033|R11403|R12034|R05446|R12032,R05488|R11653|R12029|R12031|R12028|R12033|R11403|R12034|R05446|R12032,R12031|R12033|R12032|R12034|R12028|R11478|R12029|R09570|R12027|R11106,R12031|R12033|R12032|R12034|R12028|R11478|R12029|R09570|R12027|R11106
+A1,reviewed_no_match,,"Equation: FADH2 + 0.5 O2 => FAD + 2 H
+Participants: FADH2 [species=FADH2; ChEBI=CHEBI:17877]; O2 [species=O2; ChEBI=CHEBI:15379]; FAD [species=FAD; ChEBI=CHEBI:16238]; H [species=H; ChEBI=CHEBI:24636]
+Mapped compounds: FADH2 [reactant; stoichiometry=1; KEGG-compound=C01352]; O2 [reactant; stoichiometry=0.5; KEGG-compound=C00007]; FAD [product; stoichiometry=1; KEGG-compound=C00016]; H [product; stoichiometry=2; KEGG-compound=C00080]
+Reaction enzymes: EC1p3p99p1 [modifier; EC=1.3.99.1]","Equation: FADH2 + 0.5 O2 => FAD + 2 H
+Participants: FADH2 [ChEBI=CHEBI:17877]; O2 (dioxygen) [ChEBI=CHEBI:15379]; FAD [ChEBI=CHEBI:16238]; H (proton) [ChEBI=CHEBI:24636]","Equation: FADH2 + 0.5 O2 => FAD + 2 H
+Participants: FADH2 [species=FADH2]; O2 [species=O2]; FAD [species=FAD]; H [species=H]
+Mapped compounds: FADH2 [reactant; stoichiometry=1; KEGG-compound=C01352]; O2 [reactant; stoichiometry=0.5; KEGG-compound=C00007]; FAD [product; stoichiometry=1; KEGG-compound=C00016]; H [product; stoichiometry=2; KEGG-compound=C00080]
+Reaction enzymes: EC1p3p99p1 [modifier; EC=1.3.99.1]","Equation: FADH2 + 0.5 O2 => FAD + 2 H
+Participants: FADH2 [ChEBI=CHEBI:17877]; O2 (dioxygen) [ChEBI=CHEBI:15379]; FAD [ChEBI=CHEBI:16238]; H (proton) [ChEBI=CHEBI:24636]",May-Sershen,v18,May-Sershen,May-Sershen,4,4,83,42,41,False,False,False,True,True,4,"{""canonical:O2"": ""full"", ""canonical:H"": ""full""}","{""canonical:O2"": ""full"", ""canonical:H"": ""full""}",2,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,2,0,0,0,0,0,2,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,2,0,0,0,0,0,,,,,,,R04751|R01279|R03990|R03857|R04754|R01175|R03777|R04095|R02487|R12021,R04751|R01279|R03990|R03857|R04754|R01175|R03777|R04095|R02487|R12021,R05488|R11653|R12029|R12031|R12028|R12033|R11403|R12034|R05446|R12032,R05488|R11653|R12029|R12031|R12028|R12033|R11403|R12034|R05446|R12032,R12031|R12033|R12032|R12034|R12028|R11478|R12029|R09570|R12027|R11106,R12031|R12033|R12032|R12034|R12028|R11478|R12029|R09570|R12027|R11106
+A2,reviewed_no_match,,"Equation: FADH2 + 0.5 O2 => FAD + 2 H
+Participants: FADH2 [species=FADH2; ChEBI=CHEBI:17877]; O2 [species=O2; ChEBI=CHEBI:15379]; FAD [species=FAD; ChEBI=CHEBI:16238]; H [species=H; ChEBI=CHEBI:24636]
+Mapped compounds: FADH2 [reactant; stoichiometry=1; KEGG-compound=C01352]; O2 [reactant; stoichiometry=0.5; KEGG-compound=C00007]; FAD [product; stoichiometry=1; KEGG-compound=C00016]; H [product; stoichiometry=2; KEGG-compound=C00080]
+Reaction enzymes: EC1p3p99p1 [modifier; EC=1.3.99.1]","Equation: FADH2 + 0.5 O2 => FAD + 2 H
+Participants: FADH2 [ChEBI=CHEBI:17877]; O2 (dioxygen) [ChEBI=CHEBI:15379]; FAD [ChEBI=CHEBI:16238]; H (proton) [ChEBI=CHEBI:24636]","Equation: FADH2 + 0.5 O2 => FAD + 2 H
+Participants: FADH2 [species=FADH2; ChEBI=CHEBI:17877]; O2 [species=O2; ChEBI=CHEBI:15379]; FAD [species=FAD; ChEBI=CHEBI:16238]; H [species=H; ChEBI=CHEBI:24636]
+Mapped compounds: FADH2 [reactant; stoichiometry=1; KEGG-compound=C01352]; O2 [reactant; stoichiometry=0.5; KEGG-compound=C00007]; FAD [product; stoichiometry=1; KEGG-compound=C00016]; H [product; stoichiometry=2; KEGG-compound=C00080]
+Reaction enzymes: EC1p3p99p1 [modifier; EC=1.3.99.1]","Equation: FADH2 + 0.5 O2 => FAD + 2 H
+Participants: FADH2; O2 (dioxygen); FAD; H (proton)",May-Sershen,v18,May-Sershen,May-Sershen,4,4,83,42,41,False,False,False,True,True,4,"{""canonical:O2"": ""full"", ""canonical:H"": ""full""}","{""canonical:O2"": ""full"", ""canonical:H"": ""full""}",2,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,2,0,0,0,0,0,2,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,2,0,0,0,0,0,,,,,,,R04751|R01279|R03990|R03857|R04754|R01175|R03777|R04095|R02487|R12021,R04751|R01279|R03990|R03857|R04754|R01175|R03777|R04095|R02487|R12021,R05488|R11653|R12029|R12031|R12028|R12033|R11403|R12034|R05446|R12032,R05488|R11653|R12029|R12028|R12031|R12033|R05446|R11403|R12034|R05447,R12031|R12033|R12032|R12034|R12028|R11478|R12029|R09570|R12027|R11106,R12031|R12033|R12028|R12034|R12032|R12029|R11106|R12027|R09570|R11478
+A3,reviewed_no_match,,"Equation: FADH2 + 0.5 O2 => FAD + 2 H
+Participants: FADH2 [species=FADH2; ChEBI=CHEBI:17877]; O2 [species=O2; ChEBI=CHEBI:15379]; FAD [species=FAD; ChEBI=CHEBI:16238]; H [species=H; ChEBI=CHEBI:24636]
+Mapped compounds: FADH2 [reactant; stoichiometry=1; KEGG-compound=C01352]; O2 [reactant; stoichiometry=0.5; KEGG-compound=C00007]; FAD [product; stoichiometry=1; KEGG-compound=C00016]; H [product; stoichiometry=2; KEGG-compound=C00080]
+Reaction enzymes: EC1p3p99p1 [modifier; EC=1.3.99.1]","Equation: FADH2 + 0.5 O2 => FAD + 2 H
+Participants: FADH2 [ChEBI=CHEBI:17877]; O2 (dioxygen) [ChEBI=CHEBI:15379]; FAD [ChEBI=CHEBI:16238]; H (proton) [ChEBI=CHEBI:24636]","Equation: FADH2 + 0.5 O2 => FAD + 2 H
+Participants: FADH2 [species=FADH2]; O2 [species=O2]; FAD [species=FAD]; H [species=H]
+Mapped compounds: FADH2 [reactant; stoichiometry=1; KEGG-compound=C01352]; O2 [reactant; stoichiometry=0.5; KEGG-compound=C00007]; FAD [product; stoichiometry=1; KEGG-compound=C00016]; H [product; stoichiometry=2; KEGG-compound=C00080]
+Reaction enzymes: EC1p3p99p1 [modifier; EC=1.3.99.1]","Equation: FADH2 + 0.5 O2 => FAD + 2 H
+Participants: FADH2; O2 (dioxygen); FAD; H (proton)",May-Sershen,v18,May-Sershen,May-Sershen,4,4,83,42,41,False,False,False,True,True,4,"{""canonical:O2"": ""full"", ""canonical:H"": ""full""}","{""canonical:O2"": ""full"", ""canonical:H"": ""full""}",2,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,2,0,0,0,0,0,2,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,2,0,0,0,0,0,,,,,,,R04751|R01279|R03990|R03857|R04754|R01175|R03777|R04095|R02487|R12021,R04751|R01279|R03990|R03857|R04754|R01175|R03777|R04095|R02487|R12021,R05488|R11653|R12029|R12031|R12028|R12033|R11403|R12034|R05446|R12032,R05488|R11653|R12029|R12028|R12031|R12033|R05446|R11403|R12034|R05447,R12031|R12033|R12032|R12034|R12028|R11478|R12029|R09570|R12027|R11106,R12031|R12033|R12028|R12034|R12032|R12029|R11106|R12027|R09570|R11478
+A0,reviewed_matches,R00086,"Equation: ADP + PI_ + 4 H => ATP
+Participants: ADP [species=ADP; ChEBI=CHEBI:16761]; PI_ [species=PI_]; H [species=H; ChEBI=CHEBI:24636]; ATP [species=ATP; ChEBI=CHEBI:15422]
+Mapped compounds: ADP [reactant; stoichiometry=1; KEGG-compound=C00008]; H [reactant; stoichiometry=4; KEGG-compound=C00080]; ATP [product; stoichiometry=1; KEGG-compound=C00002]
+Reaction enzymes: EC3p6p3p14etc [modifier; EC=3.6.3.14]","Equation: ADP + PI_ + 4 H => ATP
+Participants: ADP [ChEBI=CHEBI:16761]; PI_; H (proton) [ChEBI=CHEBI:24636]; ATP [ChEBI=CHEBI:15422]","Equation: ADP + PI_ + 4 H => ATP
+Participants: ADP [species=ADP; ChEBI=CHEBI:16761]; PI_ [species=PI_]; H [species=H; ChEBI=CHEBI:24636]; ATP [species=ATP; ChEBI=CHEBI:15422]
+Mapped compounds: ADP [reactant; stoichiometry=1; KEGG-compound=C00008]; H [reactant; stoichiometry=4; KEGG-compound=C00080]; ATP [product; stoichiometry=1; KEGG-compound=C00002]
+Reaction enzymes: EC3p6p3p14etc [modifier; EC=3.6.3.14]","Equation: ADP + PI_ + 4 H => ATP
+Participants: ADP [ChEBI=CHEBI:16761]; PI_; H (proton) [ChEBI=CHEBI:24636]; ATP [ChEBI=CHEBI:15422]",May-Sershen,v19,May-Sershen,May-Sershen,3,3,60,29,31,False,False,False,True,True,4,"{""canonical:H"": ""full""}","{""canonical:H"": ""full""}",1,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,1,0,0,0,0,0,1,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,1,0,0,0,0,0,1.0,1.0,3.0,3.0,1.0,1.0,R00086|R00124|R12433|R02971|R00158|R00512|R01547|R01665|R02090|R02094,R00086|R00124|R12433|R02971|R00158|R00512|R01547|R01665|R02090|R02094,R02625|R00076|R00086|R04545|R05795|R00126|R03469|R00162|R00480|R00124,R02625|R00076|R00086|R04545|R05795|R00126|R03469|R00162|R00480|R00124,R00086|R00124|R00076|R04545|R00162|R09880|R03469|R02184|R02971|R05800,R00086|R00124|R00076|R04545|R00162|R09880|R03469|R02184|R02971|R05800
+A1,reviewed_matches,R00086,"Equation: ADP + PI_ + 4 H => ATP
+Participants: ADP [species=ADP; ChEBI=CHEBI:16761]; PI_ [species=PI_]; H [species=H; ChEBI=CHEBI:24636]; ATP [species=ATP; ChEBI=CHEBI:15422]
+Mapped compounds: ADP [reactant; stoichiometry=1; KEGG-compound=C00008]; H [reactant; stoichiometry=4; KEGG-compound=C00080]; ATP [product; stoichiometry=1; KEGG-compound=C00002]
+Reaction enzymes: EC3p6p3p14etc [modifier; EC=3.6.3.14]","Equation: ADP + PI_ + 4 H => ATP
+Participants: ADP [ChEBI=CHEBI:16761]; PI_; H (proton) [ChEBI=CHEBI:24636]; ATP [ChEBI=CHEBI:15422]","Equation: ADP + PI_ + 4 H => ATP
+Participants: ADP [species=ADP]; PI_ [species=PI_]; H [species=H]; ATP [species=ATP]
+Mapped compounds: ADP [reactant; stoichiometry=1; KEGG-compound=C00008]; H [reactant; stoichiometry=4; KEGG-compound=C00080]; ATP [product; stoichiometry=1; KEGG-compound=C00002]
+Reaction enzymes: EC3p6p3p14etc [modifier; EC=3.6.3.14]","Equation: ADP + PI_ + 4 H => ATP
+Participants: ADP [ChEBI=CHEBI:16761]; PI_; H (proton) [ChEBI=CHEBI:24636]; ATP [ChEBI=CHEBI:15422]",May-Sershen,v19,May-Sershen,May-Sershen,3,3,60,29,31,False,False,False,True,True,4,"{""canonical:H"": ""full""}","{""canonical:H"": ""full""}",1,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,1,0,0,0,0,0,1,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,1,0,0,0,0,0,1.0,1.0,3.0,3.0,1.0,1.0,R00086|R00124|R12433|R02971|R00158|R00512|R01547|R01665|R02090|R02094,R00086|R00124|R12433|R02971|R00158|R00512|R01547|R01665|R02090|R02094,R02625|R00076|R00086|R04545|R05795|R00126|R03469|R00162|R00480|R00124,R02625|R00076|R00086|R04545|R05795|R00126|R03469|R00162|R00480|R00124,R00086|R00124|R00076|R04545|R00162|R09880|R03469|R02184|R02971|R05800,R00086|R00124|R00076|R04545|R00162|R09880|R03469|R02184|R02971|R05800
+A2,reviewed_matches,R00086,"Equation: ADP + PI_ + 4 H => ATP
+Participants: ADP [species=ADP; ChEBI=CHEBI:16761]; PI_ [species=PI_]; H [species=H; ChEBI=CHEBI:24636]; ATP [species=ATP; ChEBI=CHEBI:15422]
+Mapped compounds: ADP [reactant; stoichiometry=1; KEGG-compound=C00008]; H [reactant; stoichiometry=4; KEGG-compound=C00080]; ATP [product; stoichiometry=1; KEGG-compound=C00002]
+Reaction enzymes: EC3p6p3p14etc [modifier; EC=3.6.3.14]","Equation: ADP + PI_ + 4 H => ATP
+Participants: ADP [ChEBI=CHEBI:16761]; PI_; H (proton) [ChEBI=CHEBI:24636]; ATP [ChEBI=CHEBI:15422]","Equation: ADP + PI_ + 4 H => ATP
+Participants: ADP [species=ADP; ChEBI=CHEBI:16761]; PI_ [species=PI_]; H [species=H; ChEBI=CHEBI:24636]; ATP [species=ATP; ChEBI=CHEBI:15422]
+Mapped compounds: ADP [reactant; stoichiometry=1; KEGG-compound=C00008]; H [reactant; stoichiometry=4; KEGG-compound=C00080]; ATP [product; stoichiometry=1; KEGG-compound=C00002]
+Reaction enzymes: EC3p6p3p14etc [modifier; EC=3.6.3.14]","Equation: ADP + PI_ + 4 H => ATP
+Participants: ADP; PI_; H (proton); ATP",May-Sershen,v19,May-Sershen,May-Sershen,3,3,60,29,31,False,False,False,True,True,4,"{""canonical:H"": ""full""}","{""canonical:H"": ""full""}",1,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,1,0,0,0,0,0,1,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,1,0,0,0,0,0,1.0,1.0,3.0,5.0,1.0,1.0,R00086|R00124|R12433|R02971|R00158|R00512|R01547|R01665|R02090|R02094,R00086|R00124|R12433|R02971|R00158|R00512|R01547|R01665|R02090|R02094,R02625|R00076|R00086|R04545|R05795|R00126|R03469|R00162|R00480|R00124,R00076|R02625|R04545|R05795|R00086|R00480|R03469|R03035|R10065|R02184,R00086|R00124|R00076|R04545|R00162|R09880|R03469|R02184|R02971|R05800,R00086|R00076|R02971|R04545|R00124|R03469|R02184|R09880|R00162|R05800
+A3,reviewed_matches,R00086,"Equation: ADP + PI_ + 4 H => ATP
+Participants: ADP [species=ADP; ChEBI=CHEBI:16761]; PI_ [species=PI_]; H [species=H; ChEBI=CHEBI:24636]; ATP [species=ATP; ChEBI=CHEBI:15422]
+Mapped compounds: ADP [reactant; stoichiometry=1; KEGG-compound=C00008]; H [reactant; stoichiometry=4; KEGG-compound=C00080]; ATP [product; stoichiometry=1; KEGG-compound=C00002]
+Reaction enzymes: EC3p6p3p14etc [modifier; EC=3.6.3.14]","Equation: ADP + PI_ + 4 H => ATP
+Participants: ADP [ChEBI=CHEBI:16761]; PI_; H (proton) [ChEBI=CHEBI:24636]; ATP [ChEBI=CHEBI:15422]","Equation: ADP + PI_ + 4 H => ATP
+Participants: ADP [species=ADP]; PI_ [species=PI_]; H [species=H]; ATP [species=ATP]
+Mapped compounds: ADP [reactant; stoichiometry=1; KEGG-compound=C00008]; H [reactant; stoichiometry=4; KEGG-compound=C00080]; ATP [product; stoichiometry=1; KEGG-compound=C00002]
+Reaction enzymes: EC3p6p3p14etc [modifier; EC=3.6.3.14]","Equation: ADP + PI_ + 4 H => ATP
+Participants: ADP; PI_; H (proton); ATP",May-Sershen,v19,May-Sershen,May-Sershen,3,3,60,29,31,False,False,False,True,True,4,"{""canonical:H"": ""full""}","{""canonical:H"": ""full""}",1,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,1,0,0,0,0,0,1,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,1,0,0,0,0,0,1.0,1.0,3.0,5.0,1.0,1.0,R00086|R00124|R12433|R02971|R00158|R00512|R01547|R01665|R02090|R02094,R00086|R00124|R12433|R02971|R00158|R00512|R01547|R01665|R02090|R02094,R02625|R00076|R00086|R04545|R05795|R00126|R03469|R00162|R00480|R00124,R00076|R02625|R04545|R05795|R00086|R00480|R03469|R03035|R10065|R02184,R00086|R00124|R00076|R04545|R00162|R09880|R03469|R02184|R02971|R05800,R00086|R00076|R02971|R04545|R00124|R03469|R02184|R09880|R00162|R05800
+A0,reviewed_matches,R01324,"Equation: CIT <=> ICIT
+Participants: CIT [species=CIT; ChEBI=CHEBI:16947]; ICIT [species=ICIT; ChEBI=CHEBI:30887]
+Mapped compounds: CIT [reactant; stoichiometry=1; KEGG-compound=C00158]; ICIT [product; stoichiometry=1; KEGG-compound=C00311]
+Reaction enzymes: EC4p2p1p3 [modifier; EC=4.2.1.3]","Equation: CIT <=> ICIT
+Participants: CIT (citrate(3-)) [ChEBI=CHEBI:16947]; ICIT (isocitric acid) [ChEBI=CHEBI:30887]","Equation: CIT <=> ICIT
+Participants: CIT [species=CIT; ChEBI=CHEBI:16947]; ICIT [species=ICIT; ChEBI=CHEBI:30887]
+Mapped compounds: CIT [reactant; stoichiometry=1; KEGG-compound=C00158]; ICIT [product; stoichiometry=1; KEGG-compound=C00311]
+Reaction enzymes: EC4p2p1p3 [modifier; EC=4.2.1.3]","Equation: CIT <=> ICIT
+Participants: CIT (citrate(3-)) [ChEBI=CHEBI:16947]; ICIT (isocitric acid) [ChEBI=CHEBI:30887]",May-Sershen,v2,May-Sershen,May-Sershen,2,2,54,33,21,False,False,False,True,True,2,"{""canonical:CIT"": ""full"", ""canonical:ICIT"": ""full""}","{""canonical:CIT"": ""full"", ""canonical:ICIT"": ""full""}",2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,1.0,1.0,1.0,1.0,1.0,1.0,R01324|R01900|R01325|R00267|R03045|R02164|R13168|R01322|R03026|R02498,R01324|R01900|R01325|R00267|R03045|R02164|R13168|R01322|R03026|R02498,R01324|R10394|R01322|R10677|R10395|R10396|R00362|R12308|R01325|R08215,R01324|R10394|R01322|R10677|R10395|R10396|R00362|R12308|R01325|R08215,R01324|R01322|R01325|R00267|R01900|R01899|R10394|R10677|R03045|R10395,R01324|R01322|R01325|R00267|R01900|R01899|R10394|R10677|R03045|R10395
+A1,reviewed_matches,R01324,"Equation: CIT <=> ICIT
+Participants: CIT [species=CIT; ChEBI=CHEBI:16947]; ICIT [species=ICIT; ChEBI=CHEBI:30887]
+Mapped compounds: CIT [reactant; stoichiometry=1; KEGG-compound=C00158]; ICIT [product; stoichiometry=1; KEGG-compound=C00311]
+Reaction enzymes: EC4p2p1p3 [modifier; EC=4.2.1.3]","Equation: CIT <=> ICIT
+Participants: CIT (citrate(3-)) [ChEBI=CHEBI:16947]; ICIT (isocitric acid) [ChEBI=CHEBI:30887]","Equation: CIT <=> ICIT
+Participants: CIT [species=CIT]; ICIT [species=ICIT]
+Mapped compounds: CIT [reactant; stoichiometry=1; KEGG-compound=C00158]; ICIT [product; stoichiometry=1; KEGG-compound=C00311]
+Reaction enzymes: EC4p2p1p3 [modifier; EC=4.2.1.3]","Equation: CIT <=> ICIT
+Participants: CIT (citrate(3-)) [ChEBI=CHEBI:16947]; ICIT (isocitric acid) [ChEBI=CHEBI:30887]",May-Sershen,v2,May-Sershen,May-Sershen,2,2,54,33,21,False,False,False,True,True,2,"{""canonical:CIT"": ""full"", ""canonical:ICIT"": ""full""}","{""canonical:CIT"": ""full"", ""canonical:ICIT"": ""full""}",2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,1.0,1.0,1.0,1.0,1.0,1.0,R01324|R01900|R01325|R00267|R03045|R02164|R13168|R01322|R03026|R02498,R01324|R01900|R01325|R00267|R03045|R02164|R13168|R01322|R03026|R02498,R01324|R10394|R01322|R10677|R10395|R10396|R00362|R12308|R01325|R08215,R01324|R10394|R01322|R10677|R10395|R10396|R00362|R12308|R01325|R08215,R01324|R01322|R01325|R00267|R01900|R01899|R10394|R10677|R03045|R10395,R01324|R01322|R01325|R00267|R01900|R01899|R10394|R10677|R03045|R10395
+A2,reviewed_matches,R01324,"Equation: CIT <=> ICIT
+Participants: CIT [species=CIT; ChEBI=CHEBI:16947]; ICIT [species=ICIT; ChEBI=CHEBI:30887]
+Mapped compounds: CIT [reactant; stoichiometry=1; KEGG-compound=C00158]; ICIT [product; stoichiometry=1; KEGG-compound=C00311]
+Reaction enzymes: EC4p2p1p3 [modifier; EC=4.2.1.3]","Equation: CIT <=> ICIT
+Participants: CIT (citrate(3-)) [ChEBI=CHEBI:16947]; ICIT (isocitric acid) [ChEBI=CHEBI:30887]","Equation: CIT <=> ICIT
+Participants: CIT [species=CIT; ChEBI=CHEBI:16947]; ICIT [species=ICIT; ChEBI=CHEBI:30887]
+Mapped compounds: CIT [reactant; stoichiometry=1; KEGG-compound=C00158]; ICIT [product; stoichiometry=1; KEGG-compound=C00311]
+Reaction enzymes: EC4p2p1p3 [modifier; EC=4.2.1.3]","Equation: CIT <=> ICIT
+Participants: CIT (citrate(3-)); ICIT (isocitric acid)",May-Sershen,v2,May-Sershen,May-Sershen,2,2,54,33,21,False,False,False,True,True,2,"{""canonical:CIT"": ""full"", ""canonical:ICIT"": ""full""}","{""canonical:CIT"": ""full"", ""canonical:ICIT"": ""full""}",2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,1.0,1.0,1.0,1.0,1.0,1.0,R01324|R01900|R01325|R00267|R03045|R02164|R13168|R01322|R03026|R02498,R01324|R01900|R01325|R00267|R03045|R02164|R13168|R01322|R03026|R02498,R01324|R10394|R01322|R10677|R10395|R10396|R00362|R12308|R01325|R08215,R01324|R10394|R01322|R10677|R00362|R12308|R10844|R10395|R10396|R10843,R01324|R01322|R01325|R00267|R01900|R01899|R10394|R10677|R03045|R10395,R01324|R01322|R01325|R00267|R01900|R10394|R10677|R00362|R03045|R02164
+A3,reviewed_matches,R01324,"Equation: CIT <=> ICIT
+Participants: CIT [species=CIT; ChEBI=CHEBI:16947]; ICIT [species=ICIT; ChEBI=CHEBI:30887]
+Mapped compounds: CIT [reactant; stoichiometry=1; KEGG-compound=C00158]; ICIT [product; stoichiometry=1; KEGG-compound=C00311]
+Reaction enzymes: EC4p2p1p3 [modifier; EC=4.2.1.3]","Equation: CIT <=> ICIT
+Participants: CIT (citrate(3-)) [ChEBI=CHEBI:16947]; ICIT (isocitric acid) [ChEBI=CHEBI:30887]","Equation: CIT <=> ICIT
+Participants: CIT [species=CIT]; ICIT [species=ICIT]
+Mapped compounds: CIT [reactant; stoichiometry=1; KEGG-compound=C00158]; ICIT [product; stoichiometry=1; KEGG-compound=C00311]
+Reaction enzymes: EC4p2p1p3 [modifier; EC=4.2.1.3]","Equation: CIT <=> ICIT
+Participants: CIT (citrate(3-)); ICIT (isocitric acid)",May-Sershen,v2,May-Sershen,May-Sershen,2,2,54,33,21,False,False,False,True,True,2,"{""canonical:CIT"": ""full"", ""canonical:ICIT"": ""full""}","{""canonical:CIT"": ""full"", ""canonical:ICIT"": ""full""}",2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,1.0,1.0,1.0,1.0,1.0,1.0,R01324|R01900|R01325|R00267|R03045|R02164|R13168|R01322|R03026|R02498,R01324|R01900|R01325|R00267|R03045|R02164|R13168|R01322|R03026|R02498,R01324|R10394|R01322|R10677|R10395|R10396|R00362|R12308|R01325|R08215,R01324|R10394|R01322|R10677|R00362|R12308|R10844|R10395|R10396|R10843,R01324|R01322|R01325|R00267|R01900|R01899|R10394|R10677|R03045|R10395,R01324|R01322|R01325|R00267|R01900|R10394|R10677|R00362|R03045|R02164
+A0,reviewed_no_match,,"Equation: 47 ATP => Biomass
+Participants: ATP [species=ATP; ChEBI=CHEBI:15422]; Biomass [species=Biomass]
+Mapped compounds: ATP [reactant; stoichiometry=47; KEGG-compound=C00002]
+Reaction enzymes: EC3p6p3p14etc [modifier; EC=3.6.3.14]","Equation: 47 ATP => Biomass
+Participants: ATP [species=ATP; ChEBI=CHEBI:15422]; Biomass [species=Biomass]","Equation: 47 ATP => Biomass
+Participants: ATP [species=ATP; ChEBI=CHEBI:15422]; Biomass [species=Biomass]
+Mapped compounds: ATP [reactant; stoichiometry=47; KEGG-compound=C00002]
+Reaction enzymes: EC3p6p3p14etc [modifier; EC=3.6.3.14]","Equation: 47 ATP => Biomass
+Participants: ATP [species=ATP; ChEBI=CHEBI:15422]; Biomass [species=Biomass]",May-Sershen,v20,May-Sershen,May-Sershen,1,1,33,24,9,False,False,False,False,True,2,{},{},0,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,1,0,0,0,0,0,0,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,1,0,0,0,0,0,,,,,,,R00087|R00086|R00085|R00128|R00184|R09879|R00124|R09880|R03939|R00435,R00087|R00086|R00085|R00128|R00184|R09879|R00124|R09880|R03939|R00435,R01071|R00381|R01492|R00137|R00089|R00299|R09879|R12184|R01786|R00086,R01071|R00381|R01492|R00137|R00089|R00299|R09879|R12184|R01786|R00086,R00086|R09879|R01071|R00089|R00087|R00137|R00299|R00085|R00184|R03005,R00086|R09879|R01071|R00089|R00087|R00137|R00299|R00085|R00184|R03005
+A1,reviewed_no_match,,"Equation: 47 ATP => Biomass
+Participants: ATP [species=ATP; ChEBI=CHEBI:15422]; Biomass [species=Biomass]
+Mapped compounds: ATP [reactant; stoichiometry=47; KEGG-compound=C00002]
+Reaction enzymes: EC3p6p3p14etc [modifier; EC=3.6.3.14]","Equation: 47 ATP => Biomass
+Participants: ATP [species=ATP; ChEBI=CHEBI:15422]; Biomass [species=Biomass]","Equation: 47 ATP => Biomass
+Participants: ATP [species=ATP]; Biomass [species=Biomass]
+Mapped compounds: ATP [reactant; stoichiometry=47; KEGG-compound=C00002]
+Reaction enzymes: EC3p6p3p14etc [modifier; EC=3.6.3.14]","Equation: 47 ATP => Biomass
+Participants: ATP [species=ATP; ChEBI=CHEBI:15422]; Biomass [species=Biomass]",May-Sershen,v20,May-Sershen,May-Sershen,1,1,33,24,9,False,False,False,False,True,2,{},{},0,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,1,0,0,0,0,0,0,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,1,0,0,0,0,0,,,,,,,R00087|R00086|R00085|R00128|R00184|R09879|R00124|R09880|R03939|R00435,R00087|R00086|R00085|R00128|R00184|R09879|R00124|R09880|R03939|R00435,R01071|R00381|R01492|R00137|R00089|R00299|R09879|R12184|R01786|R00086,R01071|R00381|R01492|R00137|R00089|R00299|R09879|R12184|R01786|R00086,R00086|R09879|R01071|R00089|R00087|R00137|R00299|R00085|R00184|R03005,R00086|R09879|R01071|R00089|R00087|R00137|R00299|R00085|R00184|R03005
+A2,reviewed_no_match,,"Equation: 47 ATP => Biomass
+Participants: ATP [species=ATP; ChEBI=CHEBI:15422]; Biomass [species=Biomass]
+Mapped compounds: ATP [reactant; stoichiometry=47; KEGG-compound=C00002]
+Reaction enzymes: EC3p6p3p14etc [modifier; EC=3.6.3.14]","Equation: 47 ATP => Biomass
+Participants: ATP [species=ATP; ChEBI=CHEBI:15422]; Biomass [species=Biomass]","Equation: 47 ATP => Biomass
+Participants: ATP [species=ATP; ChEBI=CHEBI:15422]; Biomass [species=Biomass]
+Mapped compounds: ATP [reactant; stoichiometry=47; KEGG-compound=C00002]
+Reaction enzymes: EC3p6p3p14etc [modifier; EC=3.6.3.14]","Equation: 47 ATP => Biomass
+Participants: ATP [species=ATP]; Biomass [species=Biomass]",May-Sershen,v20,May-Sershen,May-Sershen,1,1,33,24,9,False,False,False,False,True,2,{},{},0,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,1,0,0,0,0,0,0,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,1,0,0,0,0,0,,,,,,,R00087|R00086|R00085|R00128|R00184|R09879|R00124|R09880|R03939|R00435,R00087|R00086|R00085|R00128|R00184|R09879|R00124|R09880|R03939|R00435,R01071|R00381|R01492|R00137|R00089|R00299|R09879|R12184|R01786|R00086,R01071|R00381|R10910|R00089|R01786|R00137|R00299|R03005|R00949|R00948,R00086|R09879|R01071|R00089|R00087|R00137|R00299|R00085|R00184|R03005,R00086|R01071|R09879|R00089|R00087|R00137|R03005|R00299|R00085|R00128
+A3,reviewed_no_match,,"Equation: 47 ATP => Biomass
+Participants: ATP [species=ATP; ChEBI=CHEBI:15422]; Biomass [species=Biomass]
+Mapped compounds: ATP [reactant; stoichiometry=47; KEGG-compound=C00002]
+Reaction enzymes: EC3p6p3p14etc [modifier; EC=3.6.3.14]","Equation: 47 ATP => Biomass
+Participants: ATP [species=ATP; ChEBI=CHEBI:15422]; Biomass [species=Biomass]","Equation: 47 ATP => Biomass
+Participants: ATP [species=ATP]; Biomass [species=Biomass]
+Mapped compounds: ATP [reactant; stoichiometry=47; KEGG-compound=C00002]
+Reaction enzymes: EC3p6p3p14etc [modifier; EC=3.6.3.14]","Equation: 47 ATP => Biomass
+Participants: ATP [species=ATP]; Biomass [species=Biomass]",May-Sershen,v20,May-Sershen,May-Sershen,1,1,33,24,9,False,False,False,False,True,2,{},{},0,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,1,0,0,0,0,0,0,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,1,0,0,0,0,0,,,,,,,R00087|R00086|R00085|R00128|R00184|R09879|R00124|R09880|R03939|R00435,R00087|R00086|R00085|R00128|R00184|R09879|R00124|R09880|R03939|R00435,R01071|R00381|R01492|R00137|R00089|R00299|R09879|R12184|R01786|R00086,R01071|R00381|R10910|R00089|R01786|R00137|R00299|R03005|R00949|R00948,R00086|R09879|R01071|R00089|R00087|R00137|R00299|R00085|R00184|R03005,R00086|R01071|R09879|R00089|R00087|R00137|R03005|R00299|R00085|R00128
+A0,reviewed_no_match,,"Equation: H => Degrade
+Participants: H [species=H; ChEBI=CHEBI:24636]; Degrade [species=Degrade]
+Mapped compounds: H [reactant; stoichiometry=1; KEGG-compound=C00080]","Equation: H => Degrade
+Participants: H (proton) [ChEBI=CHEBI:24636]; Degrade","Equation: H => Degrade
+Participants: H [species=H; ChEBI=CHEBI:24636]; Degrade [species=Degrade]
+Mapped compounds: H [reactant; stoichiometry=1; KEGG-compound=C00080]","Equation: H => Degrade
+Participants: H (proton) [ChEBI=CHEBI:24636]; Degrade",May-Sershen,v21,May-Sershen,May-Sershen,1,1,28,18,10,False,False,False,True,False,2,"{""canonical:H"": ""full""}","{""canonical:H"": ""full""}",1,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,1,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,,,,,,,R10593|R12428|R09375|R09376|R12425|R09374|R04602|R12667|R09836|R11072,R10593|R12428|R09375|R09376|R12425|R09374|R04602|R12667|R09836|R11072,R07182|R02102|R00700|R03025|R00782|R05227|R01579|R02088|R00575|R01874,R07182|R02102|R00700|R03025|R00782|R05227|R01579|R02088|R00575|R01874,R13140|R07182|R10593|R02102|R12428|R00700|R09375|R03025|R09376|R00782,R13140|R07182|R10593|R02102|R12428|R00700|R09375|R03025|R09376|R00782
+A1,reviewed_no_match,,"Equation: H => Degrade
+Participants: H [species=H; ChEBI=CHEBI:24636]; Degrade [species=Degrade]
+Mapped compounds: H [reactant; stoichiometry=1; KEGG-compound=C00080]","Equation: H => Degrade
+Participants: H (proton) [ChEBI=CHEBI:24636]; Degrade","Equation: H => Degrade
+Participants: H [species=H]; Degrade [species=Degrade]
+Mapped compounds: H [reactant; stoichiometry=1; KEGG-compound=C00080]","Equation: H => Degrade
+Participants: H (proton) [ChEBI=CHEBI:24636]; Degrade",May-Sershen,v21,May-Sershen,May-Sershen,1,1,28,18,10,False,False,False,True,False,2,"{""canonical:H"": ""full""}","{""canonical:H"": ""full""}",1,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,1,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,,,,,,,R10593|R12428|R09375|R09376|R12425|R09374|R04602|R12667|R09836|R11072,R10593|R12428|R09375|R09376|R12425|R09374|R04602|R12667|R09836|R11072,R07182|R02102|R00700|R03025|R00782|R05227|R01579|R02088|R00575|R01874,R07182|R02102|R00700|R03025|R00782|R05227|R01579|R02088|R00575|R01874,R13140|R07182|R10593|R02102|R12428|R00700|R09375|R03025|R09376|R00782,R13140|R07182|R10593|R02102|R12428|R00700|R09375|R03025|R09376|R00782
+A2,reviewed_no_match,,"Equation: H => Degrade
+Participants: H [species=H; ChEBI=CHEBI:24636]; Degrade [species=Degrade]
+Mapped compounds: H [reactant; stoichiometry=1; KEGG-compound=C00080]","Equation: H => Degrade
+Participants: H (proton) [ChEBI=CHEBI:24636]; Degrade","Equation: H => Degrade
+Participants: H [species=H; ChEBI=CHEBI:24636]; Degrade [species=Degrade]
+Mapped compounds: H [reactant; stoichiometry=1; KEGG-compound=C00080]","Equation: H => Degrade
+Participants: H (proton); Degrade",May-Sershen,v21,May-Sershen,May-Sershen,1,1,28,18,10,False,False,False,True,False,2,"{""canonical:H"": ""full""}","{""canonical:H"": ""full""}",1,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,1,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,,,,,,,R10593|R12428|R09375|R09376|R12425|R09374|R04602|R12667|R09836|R11072,R10593|R12428|R09375|R09376|R12425|R09374|R04602|R12667|R09836|R11072,R07182|R02102|R00700|R03025|R00782|R05227|R01579|R02088|R00575|R01874,R07182|R02102|R00700|R02088|R05979|R10390|R03025|R07181|R00782|R13140,R13140|R07182|R10593|R02102|R12428|R00700|R09375|R03025|R09376|R00782,R13140|R07182|R10593|R02102|R12428|R00700|R09375|R02088|R09376|R05979
+A3,reviewed_no_match,,"Equation: H => Degrade
+Participants: H [species=H; ChEBI=CHEBI:24636]; Degrade [species=Degrade]
+Mapped compounds: H [reactant; stoichiometry=1; KEGG-compound=C00080]","Equation: H => Degrade
+Participants: H (proton) [ChEBI=CHEBI:24636]; Degrade","Equation: H => Degrade
+Participants: H [species=H]; Degrade [species=Degrade]
+Mapped compounds: H [reactant; stoichiometry=1; KEGG-compound=C00080]","Equation: H => Degrade
+Participants: H (proton); Degrade",May-Sershen,v21,May-Sershen,May-Sershen,1,1,28,18,10,False,False,False,True,False,2,"{""canonical:H"": ""full""}","{""canonical:H"": ""full""}",1,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,1,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,,,,,,,R10593|R12428|R09375|R09376|R12425|R09374|R04602|R12667|R09836|R11072,R10593|R12428|R09375|R09376|R12425|R09374|R04602|R12667|R09836|R11072,R07182|R02102|R00700|R03025|R00782|R05227|R01579|R02088|R00575|R01874,R07182|R02102|R00700|R02088|R05979|R10390|R03025|R07181|R00782|R13140,R13140|R07182|R10593|R02102|R12428|R00700|R09375|R03025|R09376|R00782,R13140|R07182|R10593|R02102|R12428|R00700|R09375|R02088|R09376|R05979
+A0,reviewed_no_match,,"Equation: ATP => Degrade
+Participants: ATP [species=ATP; ChEBI=CHEBI:15422]; Degrade [species=Degrade]
+Mapped compounds: ATP [reactant; stoichiometry=1; KEGG-compound=C00002]","Equation: ATP => Degrade
+Participants: ATP [species=ATP; ChEBI=CHEBI:15422]; Degrade [species=Degrade]","Equation: ATP => Degrade
+Participants: ATP [species=ATP; ChEBI=CHEBI:15422]; Degrade [species=Degrade]
+Mapped compounds: ATP [reactant; stoichiometry=1; KEGG-compound=C00002]","Equation: ATP => Degrade
+Participants: ATP [species=ATP; ChEBI=CHEBI:15422]; Degrade [species=Degrade]",May-Sershen,v22,May-Sershen,May-Sershen,1,1,35,26,9,False,False,False,False,False,2,{},{},0,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,0,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,,,,,,,R00124|R00087|R13527|R01071|R13528|R05744|R00435|R00086|R00088|R07643,R00124|R00087|R13527|R01071|R13528|R05744|R00435|R00086|R00088|R07643,R00086|R11629|R00381|R09879|R11628|R05220|R00379|R00089|R12184|R00344,R00086|R11629|R00381|R09879|R11628|R05220|R00379|R00089|R12184|R00344,R00086|R00087|R00089|R00124|R01071|R00085|R00137|R03005|R00128|R00948,R00086|R00087|R00089|R00124|R01071|R00085|R00137|R03005|R00128|R00948
+A1,reviewed_no_match,,"Equation: ATP => Degrade
+Participants: ATP [species=ATP; ChEBI=CHEBI:15422]; Degrade [species=Degrade]
+Mapped compounds: ATP [reactant; stoichiometry=1; KEGG-compound=C00002]","Equation: ATP => Degrade
+Participants: ATP [species=ATP; ChEBI=CHEBI:15422]; Degrade [species=Degrade]","Equation: ATP => Degrade
+Participants: ATP [species=ATP]; Degrade [species=Degrade]
+Mapped compounds: ATP [reactant; stoichiometry=1; KEGG-compound=C00002]","Equation: ATP => Degrade
+Participants: ATP [species=ATP; ChEBI=CHEBI:15422]; Degrade [species=Degrade]",May-Sershen,v22,May-Sershen,May-Sershen,1,1,35,26,9,False,False,False,False,False,2,{},{},0,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,0,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,,,,,,,R00124|R00087|R13527|R01071|R13528|R05744|R00435|R00086|R00088|R07643,R00124|R00087|R13527|R01071|R13528|R05744|R00435|R00086|R00088|R07643,R00086|R11629|R00381|R09879|R11628|R05220|R00379|R00089|R12184|R00344,R00086|R11629|R00381|R09879|R11628|R05220|R00379|R00089|R12184|R00344,R00086|R00087|R00089|R00124|R01071|R00085|R00137|R03005|R00128|R00948,R00086|R00087|R00089|R00124|R01071|R00085|R00137|R03005|R00128|R00948
+A2,reviewed_no_match,,"Equation: ATP => Degrade
+Participants: ATP [species=ATP; ChEBI=CHEBI:15422]; Degrade [species=Degrade]
+Mapped compounds: ATP [reactant; stoichiometry=1; KEGG-compound=C00002]","Equation: ATP => Degrade
+Participants: ATP [species=ATP; ChEBI=CHEBI:15422]; Degrade [species=Degrade]","Equation: ATP => Degrade
+Participants: ATP [species=ATP; ChEBI=CHEBI:15422]; Degrade [species=Degrade]
+Mapped compounds: ATP [reactant; stoichiometry=1; KEGG-compound=C00002]","Equation: ATP => Degrade
+Participants: ATP [species=ATP]; Degrade [species=Degrade]",May-Sershen,v22,May-Sershen,May-Sershen,1,1,35,26,9,False,False,False,False,False,2,{},{},0,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,0,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,,,,,,,R00124|R00087|R13527|R01071|R13528|R05744|R00435|R00086|R00088|R07643,R00124|R00087|R13527|R01071|R13528|R05744|R00435|R00086|R00088|R07643,R00086|R11629|R00381|R09879|R11628|R05220|R00379|R00089|R12184|R00344,R00086|R00381|R00379|R10910|R00089|R03449|R11629|R09879|R00948|R05806,R00086|R00087|R00089|R00124|R01071|R00085|R00137|R03005|R00128|R00948,R00086|R00087|R00089|R00124|R01071|R00085|R03005|R00948|R00128|R00137
+A3,reviewed_no_match,,"Equation: ATP => Degrade
+Participants: ATP [species=ATP; ChEBI=CHEBI:15422]; Degrade [species=Degrade]
+Mapped compounds: ATP [reactant; stoichiometry=1; KEGG-compound=C00002]","Equation: ATP => Degrade
+Participants: ATP [species=ATP; ChEBI=CHEBI:15422]; Degrade [species=Degrade]","Equation: ATP => Degrade
+Participants: ATP [species=ATP]; Degrade [species=Degrade]
+Mapped compounds: ATP [reactant; stoichiometry=1; KEGG-compound=C00002]","Equation: ATP => Degrade
+Participants: ATP [species=ATP]; Degrade [species=Degrade]",May-Sershen,v22,May-Sershen,May-Sershen,1,1,35,26,9,False,False,False,False,False,2,{},{},0,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,0,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,,,,,,,R00124|R00087|R13527|R01071|R13528|R05744|R00435|R00086|R00088|R07643,R00124|R00087|R13527|R01071|R13528|R05744|R00435|R00086|R00088|R07643,R00086|R11629|R00381|R09879|R11628|R05220|R00379|R00089|R12184|R00344,R00086|R00381|R00379|R10910|R00089|R03449|R11629|R09879|R00948|R05806,R00086|R00087|R00089|R00124|R01071|R00085|R00137|R03005|R00128|R00948,R00086|R00087|R00089|R00124|R01071|R00085|R03005|R00948|R00128|R00137
+A0,reviewed_matches,R00267,"Equation: ICIT <=> AKG
+Participants: ICIT [species=ICIT; ChEBI=CHEBI:30887]; AKG [species=AKG; ChEBI=CHEBI:16810]
+Mapped compounds: ICIT [reactant; stoichiometry=1; KEGG-compound=C00311]; AKG [product; stoichiometry=1; KEGG-compound=C00026]
+Reaction enzymes: EC1p1p1p42_1 [modifier; EC=1.1.1.42]","Equation: ICIT <=> AKG
+Participants: ICIT (isocitric acid) [ChEBI=CHEBI:30887]; AKG (2-oxoglutarate(2-)) [ChEBI=CHEBI:16810]","Equation: ICIT <=> AKG
+Participants: ICIT [species=ICIT; ChEBI=CHEBI:30887]; AKG [species=AKG; ChEBI=CHEBI:16810]
+Mapped compounds: ICIT [reactant; stoichiometry=1; KEGG-compound=C00311]; AKG [product; stoichiometry=1; KEGG-compound=C00026]
+Reaction enzymes: EC1p1p1p42_1 [modifier; EC=1.1.1.42]","Equation: ICIT <=> AKG
+Participants: ICIT (isocitric acid) [ChEBI=CHEBI:30887]; AKG (2-oxoglutarate(2-)) [ChEBI=CHEBI:16810]",May-Sershen,v3,May-Sershen,May-Sershen,2,2,58,37,21,False,False,False,True,True,2,"{""canonical:ICIT"": ""full"", ""canonical:AKG"": ""full""}","{""canonical:ICIT"": ""full"", ""canonical:AKG"": ""full""}",2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,1.0,1.0,2.0,2.0,1.0,1.0,R00267|R01899|R00268|R00709|R10991|R02199|R01214|R01090|R03587|R10824,R00267|R01899|R00268|R00709|R10991|R02199|R01214|R01090|R03587|R10824,R02199|R00267|R00709|R08201|R00694|R01214|R00908|R01339|R00269|R07275,R02199|R00267|R00709|R08201|R00694|R01214|R00908|R01339|R00269|R07275,R00267|R02199|R00709|R01214|R10991|R00298|R00268|R00694|R01090|R13036,R00267|R02199|R00709|R01214|R10991|R00298|R00268|R00694|R01090|R13036
+A1,reviewed_matches,R00267,"Equation: ICIT <=> AKG
+Participants: ICIT [species=ICIT; ChEBI=CHEBI:30887]; AKG [species=AKG; ChEBI=CHEBI:16810]
+Mapped compounds: ICIT [reactant; stoichiometry=1; KEGG-compound=C00311]; AKG [product; stoichiometry=1; KEGG-compound=C00026]
+Reaction enzymes: EC1p1p1p42_1 [modifier; EC=1.1.1.42]","Equation: ICIT <=> AKG
+Participants: ICIT (isocitric acid) [ChEBI=CHEBI:30887]; AKG (2-oxoglutarate(2-)) [ChEBI=CHEBI:16810]","Equation: ICIT <=> AKG
+Participants: ICIT [species=ICIT]; AKG [species=AKG]
+Mapped compounds: ICIT [reactant; stoichiometry=1; KEGG-compound=C00311]; AKG [product; stoichiometry=1; KEGG-compound=C00026]
+Reaction enzymes: EC1p1p1p42_1 [modifier; EC=1.1.1.42]","Equation: ICIT <=> AKG
+Participants: ICIT (isocitric acid) [ChEBI=CHEBI:30887]; AKG (2-oxoglutarate(2-)) [ChEBI=CHEBI:16810]",May-Sershen,v3,May-Sershen,May-Sershen,2,2,58,37,21,False,False,False,True,True,2,"{""canonical:ICIT"": ""full"", ""canonical:AKG"": ""full""}","{""canonical:ICIT"": ""full"", ""canonical:AKG"": ""full""}",2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,1.0,1.0,2.0,2.0,1.0,1.0,R00267|R01899|R00268|R00709|R10991|R02199|R01214|R01090|R03587|R10824,R00267|R01899|R00268|R00709|R10991|R02199|R01214|R01090|R03587|R10824,R02199|R00267|R00709|R08201|R00694|R01214|R00908|R01339|R00269|R07275,R02199|R00267|R00709|R08201|R00694|R01214|R00908|R01339|R00269|R07275,R00267|R02199|R00709|R01214|R10991|R00298|R00268|R00694|R01090|R13036,R00267|R02199|R00709|R01214|R10991|R00298|R00268|R00694|R01090|R13036
+A2,reviewed_matches,R00267,"Equation: ICIT <=> AKG
+Participants: ICIT [species=ICIT; ChEBI=CHEBI:30887]; AKG [species=AKG; ChEBI=CHEBI:16810]
+Mapped compounds: ICIT [reactant; stoichiometry=1; KEGG-compound=C00311]; AKG [product; stoichiometry=1; KEGG-compound=C00026]
+Reaction enzymes: EC1p1p1p42_1 [modifier; EC=1.1.1.42]","Equation: ICIT <=> AKG
+Participants: ICIT (isocitric acid) [ChEBI=CHEBI:30887]; AKG (2-oxoglutarate(2-)) [ChEBI=CHEBI:16810]","Equation: ICIT <=> AKG
+Participants: ICIT [species=ICIT; ChEBI=CHEBI:30887]; AKG [species=AKG; ChEBI=CHEBI:16810]
+Mapped compounds: ICIT [reactant; stoichiometry=1; KEGG-compound=C00311]; AKG [product; stoichiometry=1; KEGG-compound=C00026]
+Reaction enzymes: EC1p1p1p42_1 [modifier; EC=1.1.1.42]","Equation: ICIT <=> AKG
+Participants: ICIT (isocitric acid); AKG (2-oxoglutarate(2-))",May-Sershen,v3,May-Sershen,May-Sershen,2,2,58,37,21,False,False,False,True,True,2,"{""canonical:ICIT"": ""full"", ""canonical:AKG"": ""full""}","{""canonical:ICIT"": ""full"", ""canonical:AKG"": ""full""}",2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,1.0,1.0,2.0,6.0,1.0,1.0,R00267|R01899|R00268|R00709|R10991|R02199|R01214|R01090|R03587|R10824,R00267|R01899|R00268|R00709|R10991|R02199|R01214|R01090|R03587|R10824,R02199|R00267|R00709|R08201|R00694|R01214|R00908|R01339|R00269|R07275,R02199|R01214|R01339|R00908|R03243|R00267|R13305|R10991|R07276|R07275,R00267|R02199|R00709|R01214|R10991|R00298|R00268|R00694|R01090|R13036,R00267|R02199|R01214|R10991|R00709|R00298|R01090|R00268|R00694|R13036
+A3,reviewed_matches,R00267,"Equation: ICIT <=> AKG
+Participants: ICIT [species=ICIT; ChEBI=CHEBI:30887]; AKG [species=AKG; ChEBI=CHEBI:16810]
+Mapped compounds: ICIT [reactant; stoichiometry=1; KEGG-compound=C00311]; AKG [product; stoichiometry=1; KEGG-compound=C00026]
+Reaction enzymes: EC1p1p1p42_1 [modifier; EC=1.1.1.42]","Equation: ICIT <=> AKG
+Participants: ICIT (isocitric acid) [ChEBI=CHEBI:30887]; AKG (2-oxoglutarate(2-)) [ChEBI=CHEBI:16810]","Equation: ICIT <=> AKG
+Participants: ICIT [species=ICIT]; AKG [species=AKG]
+Mapped compounds: ICIT [reactant; stoichiometry=1; KEGG-compound=C00311]; AKG [product; stoichiometry=1; KEGG-compound=C00026]
+Reaction enzymes: EC1p1p1p42_1 [modifier; EC=1.1.1.42]","Equation: ICIT <=> AKG
+Participants: ICIT (isocitric acid); AKG (2-oxoglutarate(2-))",May-Sershen,v3,May-Sershen,May-Sershen,2,2,58,37,21,False,False,False,True,True,2,"{""canonical:ICIT"": ""full"", ""canonical:AKG"": ""full""}","{""canonical:ICIT"": ""full"", ""canonical:AKG"": ""full""}",2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,1.0,1.0,2.0,6.0,1.0,1.0,R00267|R01899|R00268|R00709|R10991|R02199|R01214|R01090|R03587|R10824,R00267|R01899|R00268|R00709|R10991|R02199|R01214|R01090|R03587|R10824,R02199|R00267|R00709|R08201|R00694|R01214|R00908|R01339|R00269|R07275,R02199|R01214|R01339|R00908|R03243|R00267|R13305|R10991|R07276|R07275,R00267|R02199|R00709|R01214|R10991|R00298|R00268|R00694|R01090|R13036,R00267|R02199|R01214|R10991|R00709|R00298|R01090|R00268|R00694|R13036
+A0,reviewed_matches,R00267,"Equation: ICIT <=> AKG
+Participants: ICIT [species=ICIT; ChEBI=CHEBI:30887]; AKG [species=AKG; ChEBI=CHEBI:16810]
+Mapped compounds: ICIT [reactant; stoichiometry=1; KEGG-compound=C00311]; AKG [product; stoichiometry=1; KEGG-compound=C00026]
+Reaction enzymes: EC1p1p1p42_2 [modifier; EC=1.1.1.42]","Equation: ICIT <=> AKG
+Participants: ICIT (isocitric acid) [ChEBI=CHEBI:30887]; AKG (2-oxoglutarate(2-)) [ChEBI=CHEBI:16810]","Equation: ICIT <=> AKG
+Participants: ICIT [species=ICIT; ChEBI=CHEBI:30887]; AKG [species=AKG; ChEBI=CHEBI:16810]
+Mapped compounds: ICIT [reactant; stoichiometry=1; KEGG-compound=C00311]; AKG [product; stoichiometry=1; KEGG-compound=C00026]
+Reaction enzymes: EC1p1p1p42_2 [modifier; EC=1.1.1.42]","Equation: ICIT <=> AKG
+Participants: ICIT (isocitric acid) [ChEBI=CHEBI:30887]; AKG (2-oxoglutarate(2-)) [ChEBI=CHEBI:16810]",May-Sershen,v4,May-Sershen,May-Sershen,2,2,58,37,21,False,False,False,True,True,2,"{""canonical:ICIT"": ""full"", ""canonical:AKG"": ""full""}","{""canonical:ICIT"": ""full"", ""canonical:AKG"": ""full""}",2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,1.0,1.0,2.0,2.0,1.0,1.0,R00267|R01899|R00268|R00709|R10991|R02199|R01214|R01090|R03587|R10824,R00267|R01899|R00268|R00709|R10991|R02199|R01214|R01090|R03587|R10824,R02199|R00267|R00709|R08201|R00694|R01214|R00908|R01339|R00269|R07275,R02199|R00267|R00709|R08201|R00694|R01214|R00908|R01339|R00269|R07275,R00267|R02199|R00709|R01214|R10991|R00298|R00268|R00694|R01090|R13036,R00267|R02199|R00709|R01214|R10991|R00298|R00268|R00694|R01090|R13036
+A1,reviewed_matches,R00267,"Equation: ICIT <=> AKG
+Participants: ICIT [species=ICIT; ChEBI=CHEBI:30887]; AKG [species=AKG; ChEBI=CHEBI:16810]
+Mapped compounds: ICIT [reactant; stoichiometry=1; KEGG-compound=C00311]; AKG [product; stoichiometry=1; KEGG-compound=C00026]
+Reaction enzymes: EC1p1p1p42_2 [modifier; EC=1.1.1.42]","Equation: ICIT <=> AKG
+Participants: ICIT (isocitric acid) [ChEBI=CHEBI:30887]; AKG (2-oxoglutarate(2-)) [ChEBI=CHEBI:16810]","Equation: ICIT <=> AKG
+Participants: ICIT [species=ICIT]; AKG [species=AKG]
+Mapped compounds: ICIT [reactant; stoichiometry=1; KEGG-compound=C00311]; AKG [product; stoichiometry=1; KEGG-compound=C00026]
+Reaction enzymes: EC1p1p1p42_2 [modifier; EC=1.1.1.42]","Equation: ICIT <=> AKG
+Participants: ICIT (isocitric acid) [ChEBI=CHEBI:30887]; AKG (2-oxoglutarate(2-)) [ChEBI=CHEBI:16810]",May-Sershen,v4,May-Sershen,May-Sershen,2,2,58,37,21,False,False,False,True,True,2,"{""canonical:ICIT"": ""full"", ""canonical:AKG"": ""full""}","{""canonical:ICIT"": ""full"", ""canonical:AKG"": ""full""}",2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,1.0,1.0,2.0,2.0,1.0,1.0,R00267|R01899|R00268|R00709|R10991|R02199|R01214|R01090|R03587|R10824,R00267|R01899|R00268|R00709|R10991|R02199|R01214|R01090|R03587|R10824,R02199|R00267|R00709|R08201|R00694|R01214|R00908|R01339|R00269|R07275,R02199|R00267|R00709|R08201|R00694|R01214|R00908|R01339|R00269|R07275,R00267|R02199|R00709|R01214|R10991|R00298|R00268|R00694|R01090|R13036,R00267|R02199|R00709|R01214|R10991|R00298|R00268|R00694|R01090|R13036
+A2,reviewed_matches,R00267,"Equation: ICIT <=> AKG
+Participants: ICIT [species=ICIT; ChEBI=CHEBI:30887]; AKG [species=AKG; ChEBI=CHEBI:16810]
+Mapped compounds: ICIT [reactant; stoichiometry=1; KEGG-compound=C00311]; AKG [product; stoichiometry=1; KEGG-compound=C00026]
+Reaction enzymes: EC1p1p1p42_2 [modifier; EC=1.1.1.42]","Equation: ICIT <=> AKG
+Participants: ICIT (isocitric acid) [ChEBI=CHEBI:30887]; AKG (2-oxoglutarate(2-)) [ChEBI=CHEBI:16810]","Equation: ICIT <=> AKG
+Participants: ICIT [species=ICIT; ChEBI=CHEBI:30887]; AKG [species=AKG; ChEBI=CHEBI:16810]
+Mapped compounds: ICIT [reactant; stoichiometry=1; KEGG-compound=C00311]; AKG [product; stoichiometry=1; KEGG-compound=C00026]
+Reaction enzymes: EC1p1p1p42_2 [modifier; EC=1.1.1.42]","Equation: ICIT <=> AKG
+Participants: ICIT (isocitric acid); AKG (2-oxoglutarate(2-))",May-Sershen,v4,May-Sershen,May-Sershen,2,2,58,37,21,False,False,False,True,True,2,"{""canonical:ICIT"": ""full"", ""canonical:AKG"": ""full""}","{""canonical:ICIT"": ""full"", ""canonical:AKG"": ""full""}",2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,1.0,1.0,2.0,6.0,1.0,1.0,R00267|R01899|R00268|R00709|R10991|R02199|R01214|R01090|R03587|R10824,R00267|R01899|R00268|R00709|R10991|R02199|R01214|R01090|R03587|R10824,R02199|R00267|R00709|R08201|R00694|R01214|R00908|R01339|R00269|R07275,R02199|R01214|R01339|R00908|R03243|R00267|R13305|R10991|R07276|R07275,R00267|R02199|R00709|R01214|R10991|R00298|R00268|R00694|R01090|R13036,R00267|R02199|R01214|R10991|R00709|R00298|R01090|R00268|R00694|R13036
+A3,reviewed_matches,R00267,"Equation: ICIT <=> AKG
+Participants: ICIT [species=ICIT; ChEBI=CHEBI:30887]; AKG [species=AKG; ChEBI=CHEBI:16810]
+Mapped compounds: ICIT [reactant; stoichiometry=1; KEGG-compound=C00311]; AKG [product; stoichiometry=1; KEGG-compound=C00026]
+Reaction enzymes: EC1p1p1p42_2 [modifier; EC=1.1.1.42]","Equation: ICIT <=> AKG
+Participants: ICIT (isocitric acid) [ChEBI=CHEBI:30887]; AKG (2-oxoglutarate(2-)) [ChEBI=CHEBI:16810]","Equation: ICIT <=> AKG
+Participants: ICIT [species=ICIT]; AKG [species=AKG]
+Mapped compounds: ICIT [reactant; stoichiometry=1; KEGG-compound=C00311]; AKG [product; stoichiometry=1; KEGG-compound=C00026]
+Reaction enzymes: EC1p1p1p42_2 [modifier; EC=1.1.1.42]","Equation: ICIT <=> AKG
+Participants: ICIT (isocitric acid); AKG (2-oxoglutarate(2-))",May-Sershen,v4,May-Sershen,May-Sershen,2,2,58,37,21,False,False,False,True,True,2,"{""canonical:ICIT"": ""full"", ""canonical:AKG"": ""full""}","{""canonical:ICIT"": ""full"", ""canonical:AKG"": ""full""}",2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,1.0,1.0,2.0,6.0,1.0,1.0,R00267|R01899|R00268|R00709|R10991|R02199|R01214|R01090|R03587|R10824,R00267|R01899|R00268|R00709|R10991|R02199|R01214|R01090|R03587|R10824,R02199|R00267|R00709|R08201|R00694|R01214|R00908|R01339|R00269|R07275,R02199|R01214|R01339|R00908|R03243|R00267|R13305|R10991|R07276|R07275,R00267|R02199|R00709|R01214|R10991|R00298|R00268|R00694|R01090|R13036,R00267|R02199|R01214|R10991|R00709|R00298|R01090|R00268|R00694|R13036
+A0,reviewed_matches,R00272,"Equation: AKG <=> SUCCSAL
+Participants: AKG [species=AKG; ChEBI=CHEBI:16810]; SUCCSAL [species=SUCCSAL; ChEBI=CHEBI:16265]
+Mapped compounds: AKG [reactant; stoichiometry=1; KEGG-compound=C00026]; SUCCSAL [product; stoichiometry=1; KEGG-compound=C00232]
+Reaction enzymes: EC4p1p1p71 [modifier; EC=4.1.1.71]","Equation: AKG <=> SUCCSAL
+Participants: AKG (2-oxoglutarate(2-)) [ChEBI=CHEBI:16810]; SUCCSAL (succinic semialdehyde) [ChEBI=CHEBI:16265]","Equation: AKG <=> SUCCSAL
+Participants: AKG [species=AKG; ChEBI=CHEBI:16810]; SUCCSAL [species=SUCCSAL; ChEBI=CHEBI:16265]
+Mapped compounds: AKG [reactant; stoichiometry=1; KEGG-compound=C00026]; SUCCSAL [product; stoichiometry=1; KEGG-compound=C00232]
+Reaction enzymes: EC4p1p1p71 [modifier; EC=4.1.1.71]","Equation: AKG <=> SUCCSAL
+Participants: AKG (2-oxoglutarate(2-)) [ChEBI=CHEBI:16810]; SUCCSAL (succinic semialdehyde) [ChEBI=CHEBI:16265]",May-Sershen,v5,May-Sershen,May-Sershen,2,2,62,42,20,False,False,False,True,True,2,"{""canonical:AKG"": ""full"", ""canonical:SUCCSAL"": ""full""}","{""canonical:AKG"": ""full"", ""canonical:SUCCSAL"": ""full""}",2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,1.0,1.0,1.0,1.0,1.0,1.0,R00272|R01645|R01647|R07326|R01648|R07328|R00746|R00623|R00754|R00625,R00272|R01645|R01647|R07326|R01648|R07328|R00746|R00623|R00754|R00625,R00272|R01648|R09785|R04217|R10081|R12216|R05037|R10735|R12778|R05127,R00272|R01648|R09785|R04217|R10081|R12216|R05037|R10735|R12778|R05127,R00272|R01648|R01645|R01647|R09785|R04217|R07326|R10081|R07328|R12216,R00272|R01648|R01645|R01647|R09785|R04217|R07326|R10081|R07328|R12216
+A1,reviewed_matches,R00272,"Equation: AKG <=> SUCCSAL
+Participants: AKG [species=AKG; ChEBI=CHEBI:16810]; SUCCSAL [species=SUCCSAL; ChEBI=CHEBI:16265]
+Mapped compounds: AKG [reactant; stoichiometry=1; KEGG-compound=C00026]; SUCCSAL [product; stoichiometry=1; KEGG-compound=C00232]
+Reaction enzymes: EC4p1p1p71 [modifier; EC=4.1.1.71]","Equation: AKG <=> SUCCSAL
+Participants: AKG (2-oxoglutarate(2-)) [ChEBI=CHEBI:16810]; SUCCSAL (succinic semialdehyde) [ChEBI=CHEBI:16265]","Equation: AKG <=> SUCCSAL
+Participants: AKG [species=AKG]; SUCCSAL [species=SUCCSAL]
+Mapped compounds: AKG [reactant; stoichiometry=1; KEGG-compound=C00026]; SUCCSAL [product; stoichiometry=1; KEGG-compound=C00232]
+Reaction enzymes: EC4p1p1p71 [modifier; EC=4.1.1.71]","Equation: AKG <=> SUCCSAL
+Participants: AKG (2-oxoglutarate(2-)) [ChEBI=CHEBI:16810]; SUCCSAL (succinic semialdehyde) [ChEBI=CHEBI:16265]",May-Sershen,v5,May-Sershen,May-Sershen,2,2,62,42,20,False,False,False,True,True,2,"{""canonical:AKG"": ""full"", ""canonical:SUCCSAL"": ""full""}","{""canonical:AKG"": ""full"", ""canonical:SUCCSAL"": ""full""}",2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,1.0,1.0,1.0,1.0,1.0,1.0,R00272|R01645|R01647|R07326|R01648|R07328|R00746|R00623|R00754|R00625,R00272|R01645|R01647|R07326|R01648|R07328|R00746|R00623|R00754|R00625,R00272|R01648|R09785|R04217|R10081|R12216|R05037|R10735|R12778|R05127,R00272|R01648|R09785|R04217|R10081|R12216|R05037|R10735|R12778|R05127,R00272|R01648|R01645|R01647|R09785|R04217|R07326|R10081|R07328|R12216,R00272|R01648|R01645|R01647|R09785|R04217|R07326|R10081|R07328|R12216
+A2,reviewed_matches,R00272,"Equation: AKG <=> SUCCSAL
+Participants: AKG [species=AKG; ChEBI=CHEBI:16810]; SUCCSAL [species=SUCCSAL; ChEBI=CHEBI:16265]
+Mapped compounds: AKG [reactant; stoichiometry=1; KEGG-compound=C00026]; SUCCSAL [product; stoichiometry=1; KEGG-compound=C00232]
+Reaction enzymes: EC4p1p1p71 [modifier; EC=4.1.1.71]","Equation: AKG <=> SUCCSAL
+Participants: AKG (2-oxoglutarate(2-)) [ChEBI=CHEBI:16810]; SUCCSAL (succinic semialdehyde) [ChEBI=CHEBI:16265]","Equation: AKG <=> SUCCSAL
+Participants: AKG [species=AKG; ChEBI=CHEBI:16810]; SUCCSAL [species=SUCCSAL; ChEBI=CHEBI:16265]
+Mapped compounds: AKG [reactant; stoichiometry=1; KEGG-compound=C00026]; SUCCSAL [product; stoichiometry=1; KEGG-compound=C00232]
+Reaction enzymes: EC4p1p1p71 [modifier; EC=4.1.1.71]","Equation: AKG <=> SUCCSAL
+Participants: AKG (2-oxoglutarate(2-)); SUCCSAL (succinic semialdehyde)",May-Sershen,v5,May-Sershen,May-Sershen,2,2,62,42,20,False,False,False,True,True,2,"{""canonical:AKG"": ""full"", ""canonical:SUCCSAL"": ""full""}","{""canonical:AKG"": ""full"", ""canonical:SUCCSAL"": ""full""}",2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,1.0,1.0,1.0,1.0,1.0,1.0,R00272|R01645|R01647|R07326|R01648|R07328|R00746|R00623|R00754|R00625,R00272|R01645|R01647|R07326|R01648|R07328|R00746|R00623|R00754|R00625,R00272|R01648|R09785|R04217|R10081|R12216|R05037|R10735|R12778|R05127,R00272|R04217|R01648|R09785|R12216|R10735|R10081|R12778|R04475|R01645,R00272|R01648|R01645|R01647|R09785|R04217|R07326|R10081|R07328|R12216,R00272|R01648|R01645|R01647|R04217|R07326|R09785|R12216|R07328|R10735
+A3,reviewed_matches,R00272,"Equation: AKG <=> SUCCSAL
+Participants: AKG [species=AKG; ChEBI=CHEBI:16810]; SUCCSAL [species=SUCCSAL; ChEBI=CHEBI:16265]
+Mapped compounds: AKG [reactant; stoichiometry=1; KEGG-compound=C00026]; SUCCSAL [product; stoichiometry=1; KEGG-compound=C00232]
+Reaction enzymes: EC4p1p1p71 [modifier; EC=4.1.1.71]","Equation: AKG <=> SUCCSAL
+Participants: AKG (2-oxoglutarate(2-)) [ChEBI=CHEBI:16810]; SUCCSAL (succinic semialdehyde) [ChEBI=CHEBI:16265]","Equation: AKG <=> SUCCSAL
+Participants: AKG [species=AKG]; SUCCSAL [species=SUCCSAL]
+Mapped compounds: AKG [reactant; stoichiometry=1; KEGG-compound=C00026]; SUCCSAL [product; stoichiometry=1; KEGG-compound=C00232]
+Reaction enzymes: EC4p1p1p71 [modifier; EC=4.1.1.71]","Equation: AKG <=> SUCCSAL
+Participants: AKG (2-oxoglutarate(2-)); SUCCSAL (succinic semialdehyde)",May-Sershen,v5,May-Sershen,May-Sershen,2,2,62,42,20,False,False,False,True,True,2,"{""canonical:AKG"": ""full"", ""canonical:SUCCSAL"": ""full""}","{""canonical:AKG"": ""full"", ""canonical:SUCCSAL"": ""full""}",2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,1.0,1.0,1.0,1.0,1.0,1.0,R00272|R01645|R01647|R07326|R01648|R07328|R00746|R00623|R00754|R00625,R00272|R01645|R01647|R07326|R01648|R07328|R00746|R00623|R00754|R00625,R00272|R01648|R09785|R04217|R10081|R12216|R05037|R10735|R12778|R05127,R00272|R04217|R01648|R09785|R12216|R10735|R10081|R12778|R04475|R01645,R00272|R01648|R01645|R01647|R09785|R04217|R07326|R10081|R07328|R12216,R00272|R01648|R01645|R01647|R04217|R07326|R09785|R12216|R07328|R10735
+A0,reviewed_matches,R00713,"Equation: SUCCSAL <=> SUCC
+Participants: SUCCSAL [species=SUCCSAL; ChEBI=CHEBI:16265]; SUCC [species=SUCC; ChEBI=CHEBI:30031]
+Mapped compounds: SUCCSAL [reactant; stoichiometry=1; KEGG-compound=C00232]
+Reaction enzymes: EC1p2p1p16 [modifier; EC=1.2.1.16]","Equation: SUCCSAL <=> SUCC
+Participants: SUCCSAL (succinic semialdehyde) [ChEBI=CHEBI:16265]; SUCC (succinate(2-)) [ChEBI=CHEBI:30031]","Equation: SUCCSAL <=> SUCC
+Participants: SUCCSAL [species=SUCCSAL; ChEBI=CHEBI:16265]; SUCC [species=SUCC; ChEBI=CHEBI:30031]
+Mapped compounds: SUCCSAL [reactant; stoichiometry=1; KEGG-compound=C00232]
+Reaction enzymes: EC1p2p1p16 [modifier; EC=1.2.1.16]","Equation: SUCCSAL <=> SUCC
+Participants: SUCCSAL (succinic semialdehyde) [ChEBI=CHEBI:16265]; SUCC (succinate(2-)) [ChEBI=CHEBI:30031]",May-Sershen,v6,May-Sershen,May-Sershen,2,2,58,38,20,False,False,False,True,True,2,"{""canonical:SUCCSAL"": ""full"", ""canonical:SUCC"": ""full""}","{""canonical:SUCCSAL"": ""full"", ""canonical:SUCC"": ""full""}",2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,1.0,1.0,1.0,1.0,1.0,1.0,R00713|R00714|R09280|R04123|R00238|R13471|R13483|R00391|R05586|R07891,R00713|R00714|R09280|R04123|R00238|R13471|R13483|R00391|R05586|R07891,R00713|R00714|R00272|R01649|R00802|R00801|R01645|R01647|R00402|R06088,R00713|R00714|R00272|R01649|R00802|R00801|R01645|R01647|R00402|R06088,R00713|R00714|R09280|R00272|R01650|R01649|R04123|R00238|R00802|R00801,R00713|R00714|R09280|R00272|R01650|R01649|R04123|R00238|R00802|R00801
+A1,reviewed_matches,R00713,"Equation: SUCCSAL <=> SUCC
+Participants: SUCCSAL [species=SUCCSAL; ChEBI=CHEBI:16265]; SUCC [species=SUCC; ChEBI=CHEBI:30031]
+Mapped compounds: SUCCSAL [reactant; stoichiometry=1; KEGG-compound=C00232]
+Reaction enzymes: EC1p2p1p16 [modifier; EC=1.2.1.16]","Equation: SUCCSAL <=> SUCC
+Participants: SUCCSAL (succinic semialdehyde) [ChEBI=CHEBI:16265]; SUCC (succinate(2-)) [ChEBI=CHEBI:30031]","Equation: SUCCSAL <=> SUCC
+Participants: SUCCSAL [species=SUCCSAL]; SUCC [species=SUCC]
+Mapped compounds: SUCCSAL [reactant; stoichiometry=1; KEGG-compound=C00232]
+Reaction enzymes: EC1p2p1p16 [modifier; EC=1.2.1.16]","Equation: SUCCSAL <=> SUCC
+Participants: SUCCSAL (succinic semialdehyde) [ChEBI=CHEBI:16265]; SUCC (succinate(2-)) [ChEBI=CHEBI:30031]",May-Sershen,v6,May-Sershen,May-Sershen,2,2,58,38,20,False,False,False,True,True,2,"{""canonical:SUCCSAL"": ""full"", ""canonical:SUCC"": ""full""}","{""canonical:SUCCSAL"": ""full"", ""canonical:SUCC"": ""full""}",2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,1.0,1.0,1.0,1.0,1.0,1.0,R00713|R00714|R09280|R04123|R00238|R13471|R13483|R00391|R05586|R07891,R00713|R00714|R09280|R04123|R00238|R13471|R13483|R00391|R05586|R07891,R00713|R00714|R00272|R01649|R00802|R00801|R01645|R01647|R00402|R06088,R00713|R00714|R00272|R01649|R00802|R00801|R01645|R01647|R00402|R06088,R00713|R00714|R09280|R00272|R01650|R01649|R04123|R00238|R00802|R00801,R00713|R00714|R09280|R00272|R01650|R01649|R04123|R00238|R00802|R00801
+A2,reviewed_matches,R00713,"Equation: SUCCSAL <=> SUCC
+Participants: SUCCSAL [species=SUCCSAL; ChEBI=CHEBI:16265]; SUCC [species=SUCC; ChEBI=CHEBI:30031]
+Mapped compounds: SUCCSAL [reactant; stoichiometry=1; KEGG-compound=C00232]
+Reaction enzymes: EC1p2p1p16 [modifier; EC=1.2.1.16]","Equation: SUCCSAL <=> SUCC
+Participants: SUCCSAL (succinic semialdehyde) [ChEBI=CHEBI:16265]; SUCC (succinate(2-)) [ChEBI=CHEBI:30031]","Equation: SUCCSAL <=> SUCC
+Participants: SUCCSAL [species=SUCCSAL; ChEBI=CHEBI:16265]; SUCC [species=SUCC; ChEBI=CHEBI:30031]
+Mapped compounds: SUCCSAL [reactant; stoichiometry=1; KEGG-compound=C00232]
+Reaction enzymes: EC1p2p1p16 [modifier; EC=1.2.1.16]","Equation: SUCCSAL <=> SUCC
+Participants: SUCCSAL (succinic semialdehyde); SUCC (succinate(2-))",May-Sershen,v6,May-Sershen,May-Sershen,2,2,58,38,20,False,False,False,True,True,2,"{""canonical:SUCCSAL"": ""full"", ""canonical:SUCC"": ""full""}","{""canonical:SUCCSAL"": ""full"", ""canonical:SUCC"": ""full""}",2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,1.0,1.0,1.0,1.0,1.0,1.0,R00713|R00714|R09280|R04123|R00238|R13471|R13483|R00391|R05586|R07891,R00713|R00714|R09280|R04123|R00238|R13471|R13483|R00391|R05586|R07891,R00713|R00714|R00272|R01649|R00802|R00801|R01645|R01647|R00402|R06088,R00713|R01647|R01645|R00272|R00714|R01649|R00802|R06088|R00801|R04194,R00713|R00714|R09280|R00272|R01650|R01649|R04123|R00238|R00802|R00801,R00713|R00714|R09280|R00272|R01650|R01647|R01645|R04123|R00238|R01649
+A3,reviewed_matches,R00713,"Equation: SUCCSAL <=> SUCC
+Participants: SUCCSAL [species=SUCCSAL; ChEBI=CHEBI:16265]; SUCC [species=SUCC; ChEBI=CHEBI:30031]
+Mapped compounds: SUCCSAL [reactant; stoichiometry=1; KEGG-compound=C00232]
+Reaction enzymes: EC1p2p1p16 [modifier; EC=1.2.1.16]","Equation: SUCCSAL <=> SUCC
+Participants: SUCCSAL (succinic semialdehyde) [ChEBI=CHEBI:16265]; SUCC (succinate(2-)) [ChEBI=CHEBI:30031]","Equation: SUCCSAL <=> SUCC
+Participants: SUCCSAL [species=SUCCSAL]; SUCC [species=SUCC]
+Mapped compounds: SUCCSAL [reactant; stoichiometry=1; KEGG-compound=C00232]
+Reaction enzymes: EC1p2p1p16 [modifier; EC=1.2.1.16]","Equation: SUCCSAL <=> SUCC
+Participants: SUCCSAL (succinic semialdehyde); SUCC (succinate(2-))",May-Sershen,v6,May-Sershen,May-Sershen,2,2,58,38,20,False,False,False,True,True,2,"{""canonical:SUCCSAL"": ""full"", ""canonical:SUCC"": ""full""}","{""canonical:SUCCSAL"": ""full"", ""canonical:SUCC"": ""full""}",2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,1.0,1.0,1.0,1.0,1.0,1.0,R00713|R00714|R09280|R04123|R00238|R13471|R13483|R00391|R05586|R07891,R00713|R00714|R09280|R04123|R00238|R13471|R13483|R00391|R05586|R07891,R00713|R00714|R00272|R01649|R00802|R00801|R01645|R01647|R00402|R06088,R00713|R01647|R01645|R00272|R00714|R01649|R00802|R06088|R00801|R04194,R00713|R00714|R09280|R00272|R01650|R01649|R04123|R00238|R00802|R00801,R00713|R00714|R09280|R00272|R01650|R01647|R01645|R04123|R00238|R01649
+A0,reviewed_matches,R00408,"Equation: SUCC + FAD <=> FUM + FADH2
+Participants: SUCC [species=SUCC; ChEBI=CHEBI:30031]; FAD [species=FAD; ChEBI=CHEBI:16238]; FUM [species=FUM; ChEBI=CHEBI:29806]; FADH2 [species=FADH2; ChEBI=CHEBI:17877]
+Mapped compounds: FAD [reactant; stoichiometry=1; KEGG-compound=C00016]; FUM [product; stoichiometry=1; KEGG-compound=C00122]; FADH2 [product; stoichiometry=1; KEGG-compound=C01352]
+Reaction enzymes: EC1p3p99p1 [modifier; EC=1.3.99.1]","Equation: SUCC + FAD <=> FUM + FADH2
+Participants: SUCC (succinate(2-)) [ChEBI=CHEBI:30031]; FAD [ChEBI=CHEBI:16238]; FUM (fumarate(2-)) [ChEBI=CHEBI:29806]; FADH2 [ChEBI=CHEBI:17877]","Equation: SUCC + FAD <=> FUM + FADH2
+Participants: SUCC [species=SUCC; ChEBI=CHEBI:30031]; FAD [species=FAD; ChEBI=CHEBI:16238]; FUM [species=FUM; ChEBI=CHEBI:29806]; FADH2 [species=FADH2; ChEBI=CHEBI:17877]
+Mapped compounds: FAD [reactant; stoichiometry=1; KEGG-compound=C00016]; FUM [product; stoichiometry=1; KEGG-compound=C00122]; FADH2 [product; stoichiometry=1; KEGG-compound=C01352]
+Reaction enzymes: EC1p3p99p1 [modifier; EC=1.3.99.1]","Equation: SUCC + FAD <=> FUM + FADH2
+Participants: SUCC (succinate(2-)) [ChEBI=CHEBI:30031]; FAD [ChEBI=CHEBI:16238]; FUM (fumarate(2-)) [ChEBI=CHEBI:29806]; FADH2 [ChEBI=CHEBI:17877]",May-Sershen,v7,May-Sershen,May-Sershen,4,4,91,50,41,False,False,False,True,True,4,"{""canonical:SUCC"": ""full"", ""canonical:FUM"": ""full""}","{""canonical:SUCC"": ""full"", ""canonical:FUM"": ""full""}",2,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0,2,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0,9.0,9.0,1.0,1.0,1.0,1.0,R04751|R01279|R03990|R03777|R03857|R04754|R01175|R04095|R00408|R06233,R04751|R01279|R03990|R03777|R03857|R04754|R01175|R04095|R00408|R06233,R00408|R13137|R00402|R10660|R00412|R00807|R06233|R01086|R01741|R13223,R00408|R13137|R00402|R10660|R00412|R00807|R06233|R01086|R01741|R13223,R00408|R06233|R00807|R01279|R09748|R01741|R03777|R03990|R03857|R03534,R00408|R06233|R00807|R01279|R09748|R01741|R03777|R03990|R03857|R03534
+A1,reviewed_matches,R00408,"Equation: SUCC + FAD <=> FUM + FADH2
+Participants: SUCC [species=SUCC; ChEBI=CHEBI:30031]; FAD [species=FAD; ChEBI=CHEBI:16238]; FUM [species=FUM; ChEBI=CHEBI:29806]; FADH2 [species=FADH2; ChEBI=CHEBI:17877]
+Mapped compounds: FAD [reactant; stoichiometry=1; KEGG-compound=C00016]; FUM [product; stoichiometry=1; KEGG-compound=C00122]; FADH2 [product; stoichiometry=1; KEGG-compound=C01352]
+Reaction enzymes: EC1p3p99p1 [modifier; EC=1.3.99.1]","Equation: SUCC + FAD <=> FUM + FADH2
+Participants: SUCC (succinate(2-)) [ChEBI=CHEBI:30031]; FAD [ChEBI=CHEBI:16238]; FUM (fumarate(2-)) [ChEBI=CHEBI:29806]; FADH2 [ChEBI=CHEBI:17877]","Equation: SUCC + FAD <=> FUM + FADH2
+Participants: SUCC [species=SUCC]; FAD [species=FAD]; FUM [species=FUM]; FADH2 [species=FADH2]
+Mapped compounds: FAD [reactant; stoichiometry=1; KEGG-compound=C00016]; FUM [product; stoichiometry=1; KEGG-compound=C00122]; FADH2 [product; stoichiometry=1; KEGG-compound=C01352]
+Reaction enzymes: EC1p3p99p1 [modifier; EC=1.3.99.1]","Equation: SUCC + FAD <=> FUM + FADH2
+Participants: SUCC (succinate(2-)) [ChEBI=CHEBI:30031]; FAD [ChEBI=CHEBI:16238]; FUM (fumarate(2-)) [ChEBI=CHEBI:29806]; FADH2 [ChEBI=CHEBI:17877]",May-Sershen,v7,May-Sershen,May-Sershen,4,4,91,50,41,False,False,False,True,True,4,"{""canonical:SUCC"": ""full"", ""canonical:FUM"": ""full""}","{""canonical:SUCC"": ""full"", ""canonical:FUM"": ""full""}",2,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0,2,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0,9.0,9.0,1.0,1.0,1.0,1.0,R04751|R01279|R03990|R03777|R03857|R04754|R01175|R04095|R00408|R06233,R04751|R01279|R03990|R03777|R03857|R04754|R01175|R04095|R00408|R06233,R00408|R13137|R00402|R10660|R00412|R00807|R06233|R01086|R01741|R13223,R00408|R13137|R00402|R10660|R00412|R00807|R06233|R01086|R01741|R13223,R00408|R06233|R00807|R01279|R09748|R01741|R03777|R03990|R03857|R03534,R00408|R06233|R00807|R01279|R09748|R01741|R03777|R03990|R03857|R03534
+A2,reviewed_matches,R00408,"Equation: SUCC + FAD <=> FUM + FADH2
+Participants: SUCC [species=SUCC; ChEBI=CHEBI:30031]; FAD [species=FAD; ChEBI=CHEBI:16238]; FUM [species=FUM; ChEBI=CHEBI:29806]; FADH2 [species=FADH2; ChEBI=CHEBI:17877]
+Mapped compounds: FAD [reactant; stoichiometry=1; KEGG-compound=C00016]; FUM [product; stoichiometry=1; KEGG-compound=C00122]; FADH2 [product; stoichiometry=1; KEGG-compound=C01352]
+Reaction enzymes: EC1p3p99p1 [modifier; EC=1.3.99.1]","Equation: SUCC + FAD <=> FUM + FADH2
+Participants: SUCC (succinate(2-)) [ChEBI=CHEBI:30031]; FAD [ChEBI=CHEBI:16238]; FUM (fumarate(2-)) [ChEBI=CHEBI:29806]; FADH2 [ChEBI=CHEBI:17877]","Equation: SUCC + FAD <=> FUM + FADH2
+Participants: SUCC [species=SUCC; ChEBI=CHEBI:30031]; FAD [species=FAD; ChEBI=CHEBI:16238]; FUM [species=FUM; ChEBI=CHEBI:29806]; FADH2 [species=FADH2; ChEBI=CHEBI:17877]
+Mapped compounds: FAD [reactant; stoichiometry=1; KEGG-compound=C00016]; FUM [product; stoichiometry=1; KEGG-compound=C00122]; FADH2 [product; stoichiometry=1; KEGG-compound=C01352]
+Reaction enzymes: EC1p3p99p1 [modifier; EC=1.3.99.1]","Equation: SUCC + FAD <=> FUM + FADH2
+Participants: SUCC (succinate(2-)); FAD; FUM (fumarate(2-)); FADH2",May-Sershen,v7,May-Sershen,May-Sershen,4,4,91,50,41,False,False,False,True,True,4,"{""canonical:SUCC"": ""full"", ""canonical:FUM"": ""full""}","{""canonical:SUCC"": ""full"", ""canonical:FUM"": ""full""}",2,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0,2,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0,9.0,9.0,1.0,1.0,1.0,1.0,R04751|R01279|R03990|R03777|R03857|R04754|R01175|R04095|R00408|R06233,R04751|R01279|R03990|R03777|R03857|R04754|R01175|R04095|R00408|R06233,R00408|R13137|R00402|R10660|R00412|R00807|R06233|R01086|R01741|R13223,R00408|R13137|R00402|R00412|R10660|R00807|R06233|R01086|R01741|R01867,R00408|R06233|R00807|R01279|R09748|R01741|R03777|R03990|R03857|R03534,R00408|R06233|R00807|R01279|R01741|R03777|R03857|R09748|R03534|R03990
+A3,reviewed_matches,R00408,"Equation: SUCC + FAD <=> FUM + FADH2
+Participants: SUCC [species=SUCC; ChEBI=CHEBI:30031]; FAD [species=FAD; ChEBI=CHEBI:16238]; FUM [species=FUM; ChEBI=CHEBI:29806]; FADH2 [species=FADH2; ChEBI=CHEBI:17877]
+Mapped compounds: FAD [reactant; stoichiometry=1; KEGG-compound=C00016]; FUM [product; stoichiometry=1; KEGG-compound=C00122]; FADH2 [product; stoichiometry=1; KEGG-compound=C01352]
+Reaction enzymes: EC1p3p99p1 [modifier; EC=1.3.99.1]","Equation: SUCC + FAD <=> FUM + FADH2
+Participants: SUCC (succinate(2-)) [ChEBI=CHEBI:30031]; FAD [ChEBI=CHEBI:16238]; FUM (fumarate(2-)) [ChEBI=CHEBI:29806]; FADH2 [ChEBI=CHEBI:17877]","Equation: SUCC + FAD <=> FUM + FADH2
+Participants: SUCC [species=SUCC]; FAD [species=FAD]; FUM [species=FUM]; FADH2 [species=FADH2]
+Mapped compounds: FAD [reactant; stoichiometry=1; KEGG-compound=C00016]; FUM [product; stoichiometry=1; KEGG-compound=C00122]; FADH2 [product; stoichiometry=1; KEGG-compound=C01352]
+Reaction enzymes: EC1p3p99p1 [modifier; EC=1.3.99.1]","Equation: SUCC + FAD <=> FUM + FADH2
+Participants: SUCC (succinate(2-)); FAD; FUM (fumarate(2-)); FADH2",May-Sershen,v7,May-Sershen,May-Sershen,4,4,91,50,41,False,False,False,True,True,4,"{""canonical:SUCC"": ""full"", ""canonical:FUM"": ""full""}","{""canonical:SUCC"": ""full"", ""canonical:FUM"": ""full""}",2,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0,2,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0,9.0,9.0,1.0,1.0,1.0,1.0,R04751|R01279|R03990|R03777|R03857|R04754|R01175|R04095|R00408|R06233,R04751|R01279|R03990|R03777|R03857|R04754|R01175|R04095|R00408|R06233,R00408|R13137|R00402|R10660|R00412|R00807|R06233|R01086|R01741|R13223,R00408|R13137|R00402|R00412|R10660|R00807|R06233|R01086|R01741|R01867,R00408|R06233|R00807|R01279|R09748|R01741|R03777|R03990|R03857|R03534,R00408|R06233|R00807|R01279|R01741|R03777|R03857|R09748|R03534|R03990
+A0,reviewed_matches,R01082,"Equation: FUM <=> MAL
+Participants: FUM [species=FUM; ChEBI=CHEBI:29806]; MAL [species=MAL; ChEBI=CHEBI:30797]
+Mapped compounds: FUM [reactant; stoichiometry=1; KEGG-compound=C00122]; MAL [product; stoichiometry=1; KEGG-compound=C00149]
+Reaction enzymes: EC4p2p1p2 [modifier; EC=4.2.1.2]","Equation: FUM <=> MAL
+Participants: FUM (fumarate(2-)) [ChEBI=CHEBI:29806]; MAL ((S)-malic acid) [ChEBI=CHEBI:30797]","Equation: FUM <=> MAL
+Participants: FUM [species=FUM; ChEBI=CHEBI:29806]; MAL [species=MAL; ChEBI=CHEBI:30797]
+Mapped compounds: FUM [reactant; stoichiometry=1; KEGG-compound=C00122]; MAL [product; stoichiometry=1; KEGG-compound=C00149]
+Reaction enzymes: EC4p2p1p2 [modifier; EC=4.2.1.2]","Equation: FUM <=> MAL
+Participants: FUM (fumarate(2-)) [ChEBI=CHEBI:29806]; MAL ((S)-malic acid) [ChEBI=CHEBI:30797]",May-Sershen,v8,May-Sershen,May-Sershen,2,2,56,34,22,False,False,False,True,True,2,"{""canonical:FUM"": ""full"", ""canonical:MAL"": ""full""}","{""canonical:FUM"": ""full"", ""canonical:MAL"": ""full""}",2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,1.0,1.0,1.0,1.0,1.0,1.0,R01082|R01364|R01336|R00621|R03316|R01700|R02164|R03045|R00361|R00544,R01082|R01364|R01336|R00621|R03316|R01700|R02164|R03045|R00361|R00544,R01082|R01087|R10660|R01083|R01085|R10940|R01086|R00490|R12947|R01364,R01082|R01087|R10660|R01083|R01085|R10940|R01086|R00490|R12947|R01364,R01082|R01364|R01336|R00402|R13223|R02164|R01085|R01087|R00342|R10660,R01082|R01364|R01336|R00402|R13223|R02164|R01085|R01087|R00342|R10660
+A1,reviewed_matches,R01082,"Equation: FUM <=> MAL
+Participants: FUM [species=FUM; ChEBI=CHEBI:29806]; MAL [species=MAL; ChEBI=CHEBI:30797]
+Mapped compounds: FUM [reactant; stoichiometry=1; KEGG-compound=C00122]; MAL [product; stoichiometry=1; KEGG-compound=C00149]
+Reaction enzymes: EC4p2p1p2 [modifier; EC=4.2.1.2]","Equation: FUM <=> MAL
+Participants: FUM (fumarate(2-)) [ChEBI=CHEBI:29806]; MAL ((S)-malic acid) [ChEBI=CHEBI:30797]","Equation: FUM <=> MAL
+Participants: FUM [species=FUM]; MAL [species=MAL]
+Mapped compounds: FUM [reactant; stoichiometry=1; KEGG-compound=C00122]; MAL [product; stoichiometry=1; KEGG-compound=C00149]
+Reaction enzymes: EC4p2p1p2 [modifier; EC=4.2.1.2]","Equation: FUM <=> MAL
+Participants: FUM (fumarate(2-)) [ChEBI=CHEBI:29806]; MAL ((S)-malic acid) [ChEBI=CHEBI:30797]",May-Sershen,v8,May-Sershen,May-Sershen,2,2,56,34,22,False,False,False,True,True,2,"{""canonical:FUM"": ""full"", ""canonical:MAL"": ""full""}","{""canonical:FUM"": ""full"", ""canonical:MAL"": ""full""}",2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,1.0,1.0,1.0,1.0,1.0,1.0,R01082|R01364|R01336|R00621|R03316|R01700|R02164|R03045|R00361|R00544,R01082|R01364|R01336|R00621|R03316|R01700|R02164|R03045|R00361|R00544,R01082|R01087|R10660|R01083|R01085|R10940|R01086|R00490|R12947|R01364,R01082|R01087|R10660|R01083|R01085|R10940|R01086|R00490|R12947|R01364,R01082|R01364|R01336|R00402|R13223|R02164|R01085|R01087|R00342|R10660,R01082|R01364|R01336|R00402|R13223|R02164|R01085|R01087|R00342|R10660
+A2,reviewed_matches,R01082,"Equation: FUM <=> MAL
+Participants: FUM [species=FUM; ChEBI=CHEBI:29806]; MAL [species=MAL; ChEBI=CHEBI:30797]
+Mapped compounds: FUM [reactant; stoichiometry=1; KEGG-compound=C00122]; MAL [product; stoichiometry=1; KEGG-compound=C00149]
+Reaction enzymes: EC4p2p1p2 [modifier; EC=4.2.1.2]","Equation: FUM <=> MAL
+Participants: FUM (fumarate(2-)) [ChEBI=CHEBI:29806]; MAL ((S)-malic acid) [ChEBI=CHEBI:30797]","Equation: FUM <=> MAL
+Participants: FUM [species=FUM; ChEBI=CHEBI:29806]; MAL [species=MAL; ChEBI=CHEBI:30797]
+Mapped compounds: FUM [reactant; stoichiometry=1; KEGG-compound=C00122]; MAL [product; stoichiometry=1; KEGG-compound=C00149]
+Reaction enzymes: EC4p2p1p2 [modifier; EC=4.2.1.2]","Equation: FUM <=> MAL
+Participants: FUM (fumarate(2-)); MAL ((S)-malic acid)",May-Sershen,v8,May-Sershen,May-Sershen,2,2,56,34,22,False,False,False,True,True,2,"{""canonical:FUM"": ""full"", ""canonical:MAL"": ""full""}","{""canonical:FUM"": ""full"", ""canonical:MAL"": ""full""}",2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,1.0,1.0,1.0,1.0,1.0,1.0,R01082|R01364|R01336|R00621|R03316|R01700|R02164|R03045|R00361|R00544,R01082|R01364|R01336|R00621|R03316|R01700|R02164|R03045|R00361|R00544,R01082|R01087|R10660|R01083|R01085|R10940|R01086|R00490|R12947|R01364,R01082|R01087|R10660|R01086|R10940|R01867|R01083|R01364|R01085|R00412,R01082|R01364|R01336|R00402|R13223|R02164|R01085|R01087|R00342|R10660,R01082|R01364|R01336|R00402|R02164|R00406|R01085|R13223|R00408|R01087
+A3,reviewed_matches,R01082,"Equation: FUM <=> MAL
+Participants: FUM [species=FUM; ChEBI=CHEBI:29806]; MAL [species=MAL; ChEBI=CHEBI:30797]
+Mapped compounds: FUM [reactant; stoichiometry=1; KEGG-compound=C00122]; MAL [product; stoichiometry=1; KEGG-compound=C00149]
+Reaction enzymes: EC4p2p1p2 [modifier; EC=4.2.1.2]","Equation: FUM <=> MAL
+Participants: FUM (fumarate(2-)) [ChEBI=CHEBI:29806]; MAL ((S)-malic acid) [ChEBI=CHEBI:30797]","Equation: FUM <=> MAL
+Participants: FUM [species=FUM]; MAL [species=MAL]
+Mapped compounds: FUM [reactant; stoichiometry=1; KEGG-compound=C00122]; MAL [product; stoichiometry=1; KEGG-compound=C00149]
+Reaction enzymes: EC4p2p1p2 [modifier; EC=4.2.1.2]","Equation: FUM <=> MAL
+Participants: FUM (fumarate(2-)); MAL ((S)-malic acid)",May-Sershen,v8,May-Sershen,May-Sershen,2,2,56,34,22,False,False,False,True,True,2,"{""canonical:FUM"": ""full"", ""canonical:MAL"": ""full""}","{""canonical:FUM"": ""full"", ""canonical:MAL"": ""full""}",2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,2,0,0,2,0,0,2,0,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,0,1.0,1.0,1.0,1.0,1.0,1.0,R01082|R01364|R01336|R00621|R03316|R01700|R02164|R03045|R00361|R00544,R01082|R01364|R01336|R00621|R03316|R01700|R02164|R03045|R00361|R00544,R01082|R01087|R10660|R01083|R01085|R10940|R01086|R00490|R12947|R01364,R01082|R01087|R10660|R01086|R10940|R01867|R01083|R01364|R01085|R00412,R01082|R01364|R01336|R00402|R13223|R02164|R01085|R01087|R00342|R10660,R01082|R01364|R01336|R00402|R02164|R00406|R01085|R13223|R00408|R01087
+A0,reviewed_matches,R00342,"Equation: MAL + NAD <=> OA + NADH
+Participants: MAL [species=MAL; ChEBI=CHEBI:30797]; NAD [species=NAD; ChEBI=CHEBI:15846]; OA [species=OA; ChEBI=CHEBI:16452]; NADH [species=NADH; ChEBI=CHEBI:16908]
+Mapped compounds: MAL [reactant; stoichiometry=1; KEGG-compound=C00149]; NAD [reactant; stoichiometry=1; KEGG-compound=C00003]; OA [product; stoichiometry=1; KEGG-compound=C00036]; NADH [product; stoichiometry=1; KEGG-compound=C00004]
+Reaction enzymes: EC1p1p1p37 [modifier; EC=1.1.1.37]","Equation: MAL + NAD <=> OA + NADH
+Participants: MAL ((S)-malic acid) [ChEBI=CHEBI:30797]; NAD (NAD(+)) [ChEBI=CHEBI:15846]; OA (oxaloacetate(2-)) [ChEBI=CHEBI:16452]; NADH [ChEBI=CHEBI:16908]","Equation: MAL + NAD <=> OA + NADH
+Participants: MAL [species=MAL; ChEBI=CHEBI:30797]; NAD [species=NAD; ChEBI=CHEBI:15846]; OA [species=OA; ChEBI=CHEBI:16452]; NADH [species=NADH; ChEBI=CHEBI:16908]
+Mapped compounds: MAL [reactant; stoichiometry=1; KEGG-compound=C00149]; NAD [reactant; stoichiometry=1; KEGG-compound=C00003]; OA [product; stoichiometry=1; KEGG-compound=C00036]; NADH [product; stoichiometry=1; KEGG-compound=C00004]
+Reaction enzymes: EC1p1p1p37 [modifier; EC=1.1.1.37]","Equation: MAL + NAD <=> OA + NADH
+Participants: MAL ((S)-malic acid) [ChEBI=CHEBI:30797]; NAD (NAD(+)) [ChEBI=CHEBI:15846]; OA (oxaloacetate(2-)) [ChEBI=CHEBI:16452]; NADH [ChEBI=CHEBI:16908]",May-Sershen,v9,May-Sershen,May-Sershen,4,4,92,51,41,False,False,False,True,True,4,"{""canonical:MAL"": ""full"", ""canonical:NAD"": ""full"", ""canonical:OA"": ""full""}","{""canonical:MAL"": ""full"", ""canonical:NAD"": ""full"", ""canonical:OA"": ""full""}",3,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0,3,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0,2.0,2.0,1.0,1.0,1.0,1.0,R05724|R00342|R07136|R00214|R09748|R12673|R02124|R02878|R01758|R01036,R05724|R00342|R07136|R00214|R09748|R12673|R02124|R02878|R01758|R01036,R00342|R03790|R03792|R00343|R00145|R01604|R01258|R07164|R01434|R10189,R00342|R03790|R03792|R00343|R00145|R01604|R01258|R07164|R01434|R10189,R00342|R00214|R02878|R10189|R07890|R00754|R02047|R07894|R07898|R00623,R00342|R00214|R02878|R10189|R07890|R00754|R02047|R07894|R07898|R00623
+A1,reviewed_matches,R00342,"Equation: MAL + NAD <=> OA + NADH
+Participants: MAL [species=MAL; ChEBI=CHEBI:30797]; NAD [species=NAD; ChEBI=CHEBI:15846]; OA [species=OA; ChEBI=CHEBI:16452]; NADH [species=NADH; ChEBI=CHEBI:16908]
+Mapped compounds: MAL [reactant; stoichiometry=1; KEGG-compound=C00149]; NAD [reactant; stoichiometry=1; KEGG-compound=C00003]; OA [product; stoichiometry=1; KEGG-compound=C00036]; NADH [product; stoichiometry=1; KEGG-compound=C00004]
+Reaction enzymes: EC1p1p1p37 [modifier; EC=1.1.1.37]","Equation: MAL + NAD <=> OA + NADH
+Participants: MAL ((S)-malic acid) [ChEBI=CHEBI:30797]; NAD (NAD(+)) [ChEBI=CHEBI:15846]; OA (oxaloacetate(2-)) [ChEBI=CHEBI:16452]; NADH [ChEBI=CHEBI:16908]","Equation: MAL + NAD <=> OA + NADH
+Participants: MAL [species=MAL]; NAD [species=NAD]; OA [species=OA]; NADH [species=NADH]
+Mapped compounds: MAL [reactant; stoichiometry=1; KEGG-compound=C00149]; NAD [reactant; stoichiometry=1; KEGG-compound=C00003]; OA [product; stoichiometry=1; KEGG-compound=C00036]; NADH [product; stoichiometry=1; KEGG-compound=C00004]
+Reaction enzymes: EC1p1p1p37 [modifier; EC=1.1.1.37]","Equation: MAL + NAD <=> OA + NADH
+Participants: MAL ((S)-malic acid) [ChEBI=CHEBI:30797]; NAD (NAD(+)) [ChEBI=CHEBI:15846]; OA (oxaloacetate(2-)) [ChEBI=CHEBI:16452]; NADH [ChEBI=CHEBI:16908]",May-Sershen,v9,May-Sershen,May-Sershen,4,4,92,51,41,False,False,False,True,True,4,"{""canonical:MAL"": ""full"", ""canonical:NAD"": ""full"", ""canonical:OA"": ""full""}","{""canonical:MAL"": ""full"", ""canonical:NAD"": ""full"", ""canonical:OA"": ""full""}",3,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0,3,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0,2.0,2.0,1.0,1.0,1.0,1.0,R05724|R00342|R07136|R00214|R09748|R12673|R02124|R02878|R01758|R01036,R05724|R00342|R07136|R00214|R09748|R12673|R02124|R02878|R01758|R01036,R00342|R03790|R03792|R00343|R00145|R01604|R01258|R07164|R01434|R10189,R00342|R03790|R03792|R00343|R00145|R01604|R01258|R07164|R01434|R10189,R00342|R00214|R02878|R10189|R07890|R00754|R02047|R07894|R07898|R00623,R00342|R00214|R02878|R10189|R07890|R00754|R02047|R07894|R07898|R00623
+A2,reviewed_matches,R00342,"Equation: MAL + NAD <=> OA + NADH
+Participants: MAL [species=MAL; ChEBI=CHEBI:30797]; NAD [species=NAD; ChEBI=CHEBI:15846]; OA [species=OA; ChEBI=CHEBI:16452]; NADH [species=NADH; ChEBI=CHEBI:16908]
+Mapped compounds: MAL [reactant; stoichiometry=1; KEGG-compound=C00149]; NAD [reactant; stoichiometry=1; KEGG-compound=C00003]; OA [product; stoichiometry=1; KEGG-compound=C00036]; NADH [product; stoichiometry=1; KEGG-compound=C00004]
+Reaction enzymes: EC1p1p1p37 [modifier; EC=1.1.1.37]","Equation: MAL + NAD <=> OA + NADH
+Participants: MAL ((S)-malic acid) [ChEBI=CHEBI:30797]; NAD (NAD(+)) [ChEBI=CHEBI:15846]; OA (oxaloacetate(2-)) [ChEBI=CHEBI:16452]; NADH [ChEBI=CHEBI:16908]","Equation: MAL + NAD <=> OA + NADH
+Participants: MAL [species=MAL; ChEBI=CHEBI:30797]; NAD [species=NAD; ChEBI=CHEBI:15846]; OA [species=OA; ChEBI=CHEBI:16452]; NADH [species=NADH; ChEBI=CHEBI:16908]
+Mapped compounds: MAL [reactant; stoichiometry=1; KEGG-compound=C00149]; NAD [reactant; stoichiometry=1; KEGG-compound=C00003]; OA [product; stoichiometry=1; KEGG-compound=C00036]; NADH [product; stoichiometry=1; KEGG-compound=C00004]
+Reaction enzymes: EC1p1p1p37 [modifier; EC=1.1.1.37]","Equation: MAL + NAD <=> OA + NADH
+Participants: MAL ((S)-malic acid); NAD (NAD(+)); OA (oxaloacetate(2-)); NADH",May-Sershen,v9,May-Sershen,May-Sershen,4,4,92,51,41,False,False,False,True,True,4,"{""canonical:MAL"": ""full"", ""canonical:NAD"": ""full"", ""canonical:OA"": ""full""}","{""canonical:MAL"": ""full"", ""canonical:NAD"": ""full"", ""canonical:OA"": ""full""}",3,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0,3,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0,2.0,2.0,1.0,1.0,1.0,1.0,R05724|R00342|R07136|R00214|R09748|R12673|R02124|R02878|R01758|R01036,R05724|R00342|R07136|R00214|R09748|R12673|R02124|R02878|R01758|R01036,R00342|R03790|R03792|R00343|R00145|R01604|R01258|R07164|R01434|R10189,R00342|R03790|R03792|R00343|R01604|R10189|R07164|R01434|R08621|R00145,R00342|R00214|R02878|R10189|R07890|R00754|R02047|R07894|R07898|R00623,R00342|R00214|R07890|R10189|R07894|R02878|R00754|R07898|R02047|R00868
+A3,reviewed_matches,R00342,"Equation: MAL + NAD <=> OA + NADH
+Participants: MAL [species=MAL; ChEBI=CHEBI:30797]; NAD [species=NAD; ChEBI=CHEBI:15846]; OA [species=OA; ChEBI=CHEBI:16452]; NADH [species=NADH; ChEBI=CHEBI:16908]
+Mapped compounds: MAL [reactant; stoichiometry=1; KEGG-compound=C00149]; NAD [reactant; stoichiometry=1; KEGG-compound=C00003]; OA [product; stoichiometry=1; KEGG-compound=C00036]; NADH [product; stoichiometry=1; KEGG-compound=C00004]
+Reaction enzymes: EC1p1p1p37 [modifier; EC=1.1.1.37]","Equation: MAL + NAD <=> OA + NADH
+Participants: MAL ((S)-malic acid) [ChEBI=CHEBI:30797]; NAD (NAD(+)) [ChEBI=CHEBI:15846]; OA (oxaloacetate(2-)) [ChEBI=CHEBI:16452]; NADH [ChEBI=CHEBI:16908]","Equation: MAL + NAD <=> OA + NADH
+Participants: MAL [species=MAL]; NAD [species=NAD]; OA [species=OA]; NADH [species=NADH]
+Mapped compounds: MAL [reactant; stoichiometry=1; KEGG-compound=C00149]; NAD [reactant; stoichiometry=1; KEGG-compound=C00003]; OA [product; stoichiometry=1; KEGG-compound=C00036]; NADH [product; stoichiometry=1; KEGG-compound=C00004]
+Reaction enzymes: EC1p1p1p37 [modifier; EC=1.1.1.37]","Equation: MAL + NAD <=> OA + NADH
+Participants: MAL ((S)-malic acid); NAD (NAD(+)); OA (oxaloacetate(2-)); NADH",May-Sershen,v9,May-Sershen,May-Sershen,4,4,92,51,41,False,False,False,True,True,4,"{""canonical:MAL"": ""full"", ""canonical:NAD"": ""full"", ""canonical:OA"": ""full""}","{""canonical:MAL"": ""full"", ""canonical:NAD"": ""full"", ""canonical:OA"": ""full""}",3,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0,3,0,0,4,0,0,4,0,0,0,0,0,1,0,0,4,0,0,0,0,0,0,0,0,2.0,2.0,1.0,1.0,1.0,1.0,R05724|R00342|R07136|R00214|R09748|R12673|R02124|R02878|R01758|R01036,R05724|R00342|R07136|R00214|R09748|R12673|R02124|R02878|R01758|R01036,R00342|R03790|R03792|R00343|R00145|R01604|R01258|R07164|R01434|R10189,R00342|R03790|R03792|R00343|R01604|R10189|R07164|R01434|R08621|R00145,R00342|R00214|R02878|R10189|R07890|R00754|R02047|R07894|R07898|R00623,R00342|R00214|R07890|R10189|R07894|R02878|R00754|R07898|R02047|R00868

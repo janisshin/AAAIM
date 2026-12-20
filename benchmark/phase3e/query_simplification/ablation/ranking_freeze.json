@@ -1,0 +1,10 @@
+{
+  "sha256": {
+    "queries.jsonl.gz": "7aaa414a2bbff6bc30ea2000be51f69f83ccdb4177d621be6bcb7946999f42b8",
+    "rankings.npz": "755397299d18ccf8e805647c5886893fb3b23930bdecaad617fd6f79883063dd",
+    "ranking_index.jsonl.gz": "9aa8499dc1d41ae22049bccfb27e43866659fb44b04fe8bf1eac3b0e07653afd"
+  },
+  "depth": 12312,
+  "encoding": "uint16 zero-based indices into the ids array in rankings.npz. alias_names and alias_targets map identical arrays to a shared stored array.",
+  "rrf_tail": "Full fusion ordering includes the ascending zero-score tail. Production emits Top 10."
+}
