@@ -1,0 +1,44 @@
+{
+  "training_epochs": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "selected_epoch": 1,
+  "arms": {
+    "T0": "Phase 3B original Q2",
+    "T1": "Phase 3B Q2 without ChEBI",
+    "T2": "archived Q2 epoch 2",
+    "T3": "matched Q2 without ChEBI"
+  },
+  "retrieval": {
+    "method": "bm25-trained-epoch1-rrf-v1",
+    "component_depth": 100,
+    "rrf_k": 60,
+    "top_k": 10,
+    "bm25_k1": 1.2,
+    "bm25_b": 0.75,
+    "query_template": "phase3-retrieval-query-v1",
+    "document_template": "phase3-retrieval-document-v1",
+    "tokenizer": "biochemical-regex-v1",
+    "max_length": 256,
+    "pooling": "cls",
+    "normalization": "l2",
+    "tie_break": "KEGG identifier ascending"
+  },
+  "bootstrap": {
+    "seed": 37,
+    "draws": 10000,
+    "unit": "cluster",
+    "weighting": "resample cluster sums and denominators for micro, model sums and counts for model macro, and cluster means for cluster macro"
+  },
+  "checkpoint_selection": [
+    "cluster_macro_recall_at_10",
+    "fewest_lost_vs_epoch_zero",
+    "reaction_micro_recall_at_10",
+    "dense_mrr_saved_depth",
+    "earlier_epoch"
+  ],
+  "held_out_sealed": true
+}

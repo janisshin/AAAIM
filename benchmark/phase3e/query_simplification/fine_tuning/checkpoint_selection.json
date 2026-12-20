@@ -1,0 +1,51 @@
+{
+  "selected_epoch": 1,
+  "selected": {
+    "epoch": 1,
+    "cluster_macro": 0.883404271976658,
+    "lost_vs_epoch0": 4,
+    "reaction_micro": 0.9803921568627451,
+    "dense_mrr": 0.918587242416681
+  },
+  "epochs": [
+    {
+      "epoch": 0,
+      "cluster_macro": 0.8111895604545345,
+      "lost_vs_epoch0": 0,
+      "reaction_micro": 0.9504643962848297,
+      "dense_mrr": 0.19426042526215428
+    },
+    {
+      "epoch": 1,
+      "cluster_macro": 0.883404271976658,
+      "lost_vs_epoch0": 4,
+      "reaction_micro": 0.9803921568627451,
+      "dense_mrr": 0.918587242416681
+    },
+    {
+      "epoch": 2,
+      "cluster_macro": 0.8578085974198575,
+      "lost_vs_epoch0": 2,
+      "reaction_micro": 0.9814241486068112,
+      "dense_mrr": 0.9169632257930452
+    },
+    {
+      "epoch": 3,
+      "cluster_macro": 0.8578085974198575,
+      "lost_vs_epoch0": 2,
+      "reaction_micro": 0.9814241486068112,
+      "dense_mrr": 0.9175965337424167
+    }
+  ],
+  "hierarchy": [
+    "cluster_macro_recall_at_10",
+    "fewest_lost_vs_epoch_zero",
+    "reaction_micro_recall_at_10",
+    "dense_mrr_saved_depth",
+    "earlier_epoch"
+  ],
+  "validation_reactions": 969,
+  "may_used": false,
+  "archived_comparator": "Q2_epoch2",
+  "validation_freeze_sha256": "3b9773ba6c6e984b5c93fdb29d40f461aa82716c1a30684bc3ff7a35912aad2b"
+}

@@ -1,0 +1,10 @@
+{
+  "validation": {
+    "path": "ranking_freeze_validation.json",
+    "sha256": "3b9773ba6c6e984b5c93fdb29d40f461aa82716c1a30684bc3ff7a35912aad2b"
+  },
+  "may": {
+    "path": "ranking_freeze_may.json",
+    "sha256": "d2081854b39d174348e63bde44e98edcdf85c74f32e20a9926ae0579d939cec8"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "stage": "validation",
+  "query_count": 969,
+  "catalog_sha256": "00acb4de1bbfb1ddae0298a09d218f93eb22241844179439ff34a2912fba046c",
+  "saved_component_depth": 12312,
+  "fused_prefix_depth": 200,
+  "fusion_tail": "Append all catalog indices absent from prefix in ascending order.",
+  "sha256": {
+    "_artifacts/validation_rankings.npz": "5641c7aadb8cf0420a7c46ca660476ac6d3549c91fcca74b3eb63474f513d287",
+    "_artifacts/validation_queries.jsonl.gz": "62395af5c79259cb6a6cd6dd3e27889b3c971ca080c5c06878dc4afaf0fe39df",
+    "validation_ranking_index.jsonl.gz": "fcd22c1f8a711a27e793f5a4fa058a593af39ca0600fadc8a79d6fc1b7d353f8"
+  },
+  "shared_lexical": "Phase 3E.1 A1 verified P1 without ChEBI",
+  "no_ec_lexical": "P0 removes the eligible reaction-enzyme suffix, retaining mapped compounds",
+  "document_matrices": {
+    "_artifacts/t3_epoch0_documents.json": "536221658218d5b496f9328955d846f30357ee80f60f4d6b9a62addea3f19c2c",
+    "_artifacts/t3_epoch1_documents.json": "b0ce1655a485eab442e07cf63511e3d08e0e69308602f3d014b5b78acdf8dfab",
+    "_artifacts/t3_epoch2_documents.json": "a2c0a8e3914171a24a348b44a92ff0db173fd6ccf882331f1edc88c70cc9f1db",
+    "_artifacts/t3_epoch3_documents.json": "747d0401aca9afc0f3024ad2e02373d4e40f5113fb5a98978a256629ba34cfd5"
+  }
+}

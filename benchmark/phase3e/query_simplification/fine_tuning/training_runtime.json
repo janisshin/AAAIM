@@ -1,0 +1,131 @@
+{
+  "epochs": [
+    {
+      "epoch": 1,
+      "mean_training_loss": 0.2381239608747039,
+      "gradient_norm_summary": {
+        "count": 434,
+        "min": 0.013951780274510384,
+        "mean": 9.912985696860757,
+        "max": 45.527854919433594
+      },
+      "optimizer_updates_epoch": 434,
+      "optimizer_updates_total": 434,
+      "examples_processed_epoch": 3466,
+      "examples_processed_total": 3466,
+      "skipped_optimizer_updates": 0,
+      "training_seconds": 111.24128500000006,
+      "examples_per_second": 31.15749696706576,
+      "peak_allocated_vram_bytes": 1942760960,
+      "peak_reserved_vram_bytes": 2128609280,
+      "checkpoint": {
+        "epoch": 1,
+        "role": "completed_epoch",
+        "path": "benchmark/integration_worktrees/phase3e/benchmark/phase3e/query_simplification/fine_tuning/_artifacts/training/_checkpoints/epoch_1.pt",
+        "bytes": 399385639,
+        "sha256": "b2c5bf9ac1783cb4f6cf352708b979b7c7cafd3f3141b3e876a1401cb241cfc8",
+        "config_hash": "0b808b72948311a44ebfd5869168751297df47a6afcfd1484a3b6907c9cabe88",
+        "dataset_hash": "b066006cb860d3cdca369058033c3a90c9104f83e1ba18469f783840b6ecebe8",
+        "contains": [
+          "model",
+          "optimizer",
+          "scheduler",
+          "grad_scaler",
+          "epoch",
+          "cursor",
+          "rng-compatible deterministic ordering"
+        ]
+      },
+      "resumed_within_epoch": false,
+      "padded_tokens": {
+        "query": 740320,
+        "document": 3571048
+      }
+    },
+    {
+      "epoch": 2,
+      "mean_training_loss": 0.07754942178038318,
+      "gradient_norm_summary": {
+        "count": 434,
+        "min": 0.0005344283417798579,
+        "mean": 5.572863745266139,
+        "max": 46.0623664855957
+      },
+      "optimizer_updates_epoch": 434,
+      "optimizer_updates_total": 868,
+      "examples_processed_epoch": 3466,
+      "examples_processed_total": 6932,
+      "skipped_optimizer_updates": 0,
+      "training_seconds": 115.14530699999978,
+      "examples_per_second": 30.10109652145881,
+      "peak_allocated_vram_bytes": 2038541312,
+      "peak_reserved_vram_bytes": 2208301056,
+      "checkpoint": {
+        "epoch": 2,
+        "role": "completed_epoch",
+        "path": "benchmark/integration_worktrees/phase3e/benchmark/phase3e/query_simplification/fine_tuning/_artifacts/training/_checkpoints/epoch_2.pt",
+        "bytes": 399385639,
+        "sha256": "4a50917c0fe1f4530fe45445ea19f4acd5a3fccb93bf8ba0b6e6ac2baf814646",
+        "config_hash": "0b808b72948311a44ebfd5869168751297df47a6afcfd1484a3b6907c9cabe88",
+        "dataset_hash": "b066006cb860d3cdca369058033c3a90c9104f83e1ba18469f783840b6ecebe8",
+        "contains": [
+          "model",
+          "optimizer",
+          "scheduler",
+          "grad_scaler",
+          "epoch",
+          "cursor",
+          "rng-compatible deterministic ordering"
+        ]
+      },
+      "resumed_within_epoch": false,
+      "padded_tokens": {
+        "query": 740040,
+        "document": 3570736
+      }
+    },
+    {
+      "epoch": 3,
+      "mean_training_loss": 0.04054681180325534,
+      "gradient_norm_summary": {
+        "count": 434,
+        "min": 0.0005835926858708262,
+        "mean": 3.3738402210800715,
+        "max": 42.573081970214844
+      },
+      "optimizer_updates_epoch": 434,
+      "optimizer_updates_total": 1302,
+      "examples_processed_epoch": 3466,
+      "examples_processed_total": 10398,
+      "skipped_optimizer_updates": 0,
+      "training_seconds": 115.39172099999996,
+      "examples_per_second": 30.036816939405913,
+      "peak_allocated_vram_bytes": 2170184192,
+      "peak_reserved_vram_bytes": 2350907392,
+      "checkpoint": {
+        "epoch": 3,
+        "role": "completed_epoch",
+        "path": "benchmark/integration_worktrees/phase3e/benchmark/phase3e/query_simplification/fine_tuning/_artifacts/training/_checkpoints/epoch_3.pt",
+        "bytes": 399385639,
+        "sha256": "3bcf3329d012e0f0038fa7c91901f4bafc73b424c057339e5942dfdb0dcb4f2e",
+        "config_hash": "0b808b72948311a44ebfd5869168751297df47a6afcfd1484a3b6907c9cabe88",
+        "dataset_hash": "b066006cb860d3cdca369058033c3a90c9104f83e1ba18469f783840b6ecebe8",
+        "contains": [
+          "model",
+          "optimizer",
+          "scheduler",
+          "grad_scaler",
+          "epoch",
+          "cursor",
+          "rng-compatible deterministic ordering"
+        ]
+      },
+      "resumed_within_epoch": false,
+      "padded_tokens": {
+        "query": 740202,
+        "document": 3571113
+      }
+    }
+  ],
+  "this_invocation_seconds": 343.4929267999996
+}

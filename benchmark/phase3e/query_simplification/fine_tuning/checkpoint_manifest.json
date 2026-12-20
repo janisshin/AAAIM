@@ -1,0 +1,30 @@
+{
+  "initial_weights_sha256": "7fa296c1a435fec22709dc5d86dc99264c7f0a811633796e750c11342642d618",
+  "training_dataset_sha256": "b066006cb860d3cdca369058033c3a90c9104f83e1ba18469f783840b6ecebe8",
+  "checkpoints": [
+    {
+      "epoch": 0,
+      "path": "_artifacts/training/_checkpoints/epoch_0.pt",
+      "bytes": 133521432,
+      "sha256": "62859325198e6f65664c448a11392c79944d45628530393d4ef56dfb88870cc7"
+    },
+    {
+      "epoch": 1,
+      "path": "_artifacts/training/_checkpoints/epoch_1.pt",
+      "bytes": 399385639,
+      "sha256": "b2c5bf9ac1783cb4f6cf352708b979b7c7cafd3f3141b3e876a1401cb241cfc8"
+    },
+    {
+      "epoch": 2,
+      "path": "_artifacts/training/_checkpoints/epoch_2.pt",
+      "bytes": 399385639,
+      "sha256": "4a50917c0fe1f4530fe45445ea19f4acd5a3fccb93bf8ba0b6e6ac2baf814646"
+    },
+    {
+      "epoch": 3,
+      "path": "_artifacts/training/_checkpoints/epoch_3.pt",
+      "bytes": 399385639,
+      "sha256": "3bcf3329d012e0f0038fa7c91901f4bafc73b424c057339e5942dfdb0dcb4f2e"
+    }
+  ]
+}
