@@ -1,0 +1,131 @@
+{
+  "baseline_id": "cook-antotate-phase3d-reg001-reuse-v1",
+  "source_reactions": 94,
+  "eligible": 57,
+  "exchange_skipped": 37,
+  "equivalent_eligible": 57,
+  "reused_predictions": 57,
+  "new_predictions": 0,
+  "excluded_invocations": {
+    "retrieval": 0,
+    "dense_encoding": 0,
+    "ranking": 0,
+    "selection_request": 0,
+    "selection_execution": 0
+  },
+  "eligible_invocations": {
+    "retrieval": 0,
+    "dense_encoding": 0,
+    "ranking": 0,
+    "selection_request": 57,
+    "selection_execution": 0
+  },
+  "outcomes": {
+    "llm_selection": 57,
+    "deterministic_structural_exclusion": 37
+  },
+  "historical_artifacts": {
+    "species_handoff": {
+      "canonical_seal": "5cb6c49b52759b1fbc56b4e0a60935a6b8ea3599ff90f47c52e33f79517fb87a",
+      "serialized_sha256": "6093a26bfd981420b89087948ed3afc8f7fcad4f7d445ab755ee2d8e9423b6c0"
+    },
+    "retrieval": {
+      "canonical_seal": "e7a9f14afa9b5fdb5cfb189a7bd0900b42de0abdb5ba417dddcd1d6bc4175c65",
+      "serialized_sha256": "b3dc5a5f2998e61a43b4dc705137c1fc0465c9d24f4e92009986d5beaf3422da"
+    },
+    "selection": {
+      "canonical_seal": "d8e523782aefe4c9a8cb24dbfa4146cc925d95725797784edc15b6ad5fca2c31",
+      "serialized_sha256": "b3e43863187be6aaab8d2fcceba6531c37f2026c17b490f404aa9245382ccf43",
+      "records": 94,
+      "ordered_checkpoint_digest": "24420cdbf62951b550d1bbfccaa02235393896ce05101cc44a6214c4bfa34fdb",
+      "completion": "complete"
+    },
+    "retrieval_approval_sha256": "4868fb7af35282ad41c2d3eb7d0d0c40fc1d71ea2dc48fc41776cbef78529b65",
+    "selection_approval_sha256": "c0ba20f022b55675a7e5e4396a0a21e4d3aaf7427f9e7d50fe19f6dfb2925e61"
+  },
+  "reg001": {
+    "starting_commit": "cb264ecd98f6b7f4c5e2aab3014e4143dccfec5d",
+    "upstream_merge_commit": "ba906649e201096bbad6a9b5ab0d7b581af847ec",
+    "upstream_patch_head": "276414364aa6e30ed923e4eed3fd3822f592f8fe",
+    "integrated_paths": [
+      ".github/workflows/reaction-regression.yml",
+      "core/annotation_workflow.py",
+      "core/reaction/grounded.py",
+      "core/reaction/species_evidence.py",
+      "docs/rrf_grounded_api.md",
+      "tests/test_public_rrf_grounded.py"
+    ],
+    "integrated_source_sha256": {
+      ".github/workflows/reaction-regression.yml": "28a365ddc4c23fcee5b8ca89705b65160694317602eee4093f2e87999cc46dc3",
+      "core/annotation_workflow.py": "4688f926caf7b671ed74f786e34d339c8095353dd0e268b071f4dfab2af15ff5",
+      "core/reaction/grounded.py": "c3c9db9fb6be616acfa608a572c6a3a53673f32c3bec30f1dea538e3c7d2f74c",
+      "core/reaction/species_evidence.py": "c78e7c3aa3285dd92e3ff54e16338b168a8e8b4880c8927d693914528a615fbd",
+      "docs/rrf_grounded_api.md": "f88a01a046c80c43520c5b8c4a65c284385abda6bc5a1269dfd5733b78d9207e",
+      "tests/test_public_rrf_grounded.py": "008ea78f180a04639540ed114ed30965164d41847b1e0e81b2e30d36e88ef01f"
+    }
+  },
+  "configuration": {
+    "include_exchange_reactions": false,
+    "retrieval_configuration": {
+      "ec_policy": "P1",
+      "dense_representation": "Q2",
+      "device": "cpu",
+      "dtype": "float32",
+      "batch_size": 64,
+      "cpu_threads": 8,
+      "blas_threads": 4,
+      "component_depth": 100,
+      "rrf_k": 60,
+      "top_k": 10,
+      "max_length": 256,
+      "pooling": "cls",
+      "normalization": "l2",
+      "bm25_k1": 1.2,
+      "bm25_b": 0.75,
+      "tie_break": "KEGG identifier ascending"
+    },
+    "selection_configuration": {
+      "model": "Qwen/Qwen3-4B-Instruct-2507",
+      "local_qwen": {
+        "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+        "checkpoint_sha256": "f81e0fda08ea6fe21f2016c7df3bbc8ecb1626c8939df8f13ce9772521f7132f",
+        "runtime_sha256": "c3e1ba9cb22c1084771a770b0a0a7097f2f14f9e6f9974047616ca9d095167d5",
+        "max_semantic_repairs": 0
+      },
+      "max_output_tokens": 2048,
+      "context": 8192,
+      "batch": 1,
+      "repairs": 0,
+      "retries": 0,
+      "execution_authorized": true,
+      "authorization": "Prompt 12B",
+      "grammar": "candidate-specific-positional-support",
+      "interruption_policy": {
+        "completed": "never_regenerate",
+        "interrupted": "separate_approval_required",
+        "untouched": "continuation_authorized_after_verified_resolution",
+        "persisted_raw": "recover_without_inference",
+        "final_seal": "reaggregate_without_inference"
+      }
+    },
+    "retrieval_resource_manifest_sha256": "1f14a18166e4bab91e0abab27457ce0ebfaea18091dd36de74dd2b1bc30eacdb",
+    "selection_contract_sha256": "c0ba20f022b55675a7e5e4396a0a21e4d3aaf7427f9e7d50fe19f6dfb2925e61"
+  },
+  "protected_files_verified": 3460,
+  "protected_inventory_sha256": "b1dbc104696b8852d9d7bfd784aa38b6305edeb28466f0834d02f9d509539ae9",
+  "canonical_seal": "12d2cf79717e7dbe987b3d14490ab203885090cbe397fd48a1c0193b30011a8c",
+  "private_artifacts": {
+    "baseline": {
+      "path": "_prompt14b3_private/reaction-baseline-reg001-frozen.json",
+      "sha256": "0d52a6baa71aeebb1806faf495d19a165de6f92941ba6ae644f860c9ed94e364"
+    },
+    "structure": {
+      "path": "_prompt14b3_private/structural-filter-audit.json",
+      "sha256": "113288ec359586cda5cec59e15413b4bb2302ebaee58cc974b94b3bf438bf50e"
+    },
+    "equivalence": {
+      "path": "_prompt14b3_private/eligible-equivalence-audit.json",
+      "sha256": "692edcfbe601de4ad04b169c482a03f9f1f123188160335dcb4b8abb32bf23e9"
+    }
+  }
+}

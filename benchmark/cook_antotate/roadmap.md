@@ -1,6 +1,13 @@
 ﻿# Cook–Antotate roadmap — revised execution gates
 
-**Current checkpoint: Prompt 14B.2 source-based KEGG reaction reference construction complete.**
+**Current checkpoint: Prompt 14B.3 corrected reaction baseline frozen.**
+
+The [corrected Phase 3D baseline](staged/corrected_reaction_baseline_report.md)
+is now primary for reaction evaluation and manuscript reporting. It retains all
+94 audit rows, with 37 deterministic structural exclusions and verified reuse
+of all 57 eligible reaction predictions. The pre-REG-001 Prompt 11-R and 12B
+freezes remain the historical experiment for reproducibility. Reaction
+accuracy remains a separate checkpoint.
 
 The [reference construction report](staged/reaction_reference_construction_report.md)
 records 49 supported KEGG matches among 57 transformations, eight unresolved
@@ -22,8 +29,8 @@ prepared the interface and used synthetic fixtures to test decisions.
 
 Cook–Antotate is now an approved practical end-to-end application case study:
 what a computational biologist encounters when submitting an unannotated
-model to AAAIM. The frozen automated predictions through Prompt 12B remain
-the primary baseline. Main objectives are coverage, agreement with published
+model to AAAIM. Prompt 14B.3 establishes the primary reaction baseline while
+retaining the historical automated prediction freezes. Main objectives are coverage, agreement with published
 species annotations, retrieval/selection contributions, realistic
 post-annotation quality review, manual curation requirements, biological and
 computational limitations, and local execution feasibility.
@@ -50,6 +57,8 @@ or model export was executed in Prompt 13.
 | Prompt 14A — reaction review preparation | Offline interactive reviewer for all 94 proposed annotations, sealed dataset, JSON progress and export validator | Complete. All actual decisions remain pending |
 | Prompt 14B — end-user reaction review | Prediction-visible accept, reject, correct or uncertain outcomes | Explicit approval required; post-annotation user review, not a blinded independent benchmark |
 | Prompt 14B.2 — source-based KEGG reaction reference | Original model equations, published species annotations, model-implied ECs and full KEGG catalog, with independent sink verification | Complete; 94 reference rows, 49 supported identifiers and eight unresolved transformations. Accuracy evaluation is a later checkpoint |
+| Prompt 14B.3 — corrected primary reaction baseline | Integrate REG-001, verify structural exclusion and reuse equivalent eligible predictions | Complete; 37 structural exclusions, 57 verified reused predictions, zero new retrieval or inference |
+| Prompt 14C — reaction evaluation | Evaluate the corrected baseline against the separately constructed reaction reference | Separate checkpoint |
 | Prompt 15 — error analysis | Species failures, rejected reaction annotations, degradation sinks, zero abstention, confidence and manual curation burden | Separate checkpoint; no optimization or prediction changes implied |
 | Prompt 16 — final deliverables | Publication figures/manuscript results, separate automated and reviewed annotated model exports, reproducibility archive | Separate approval; no export in Prompt 13 |
 
