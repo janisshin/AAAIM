@@ -1,6 +1,14 @@
 ﻿# Cook–Antotate roadmap — revised execution gates
 
-**Current checkpoint: Prompt 13 complete; STOP before Prompt 14A.**
+**Current checkpoint: Prompt 14A review preparation complete. Prompt 14B awaits approval.**
+
+The [offline reviewer preparation report](staged/reaction_review_preparation_report.md)
+records the verified source-ordered dataset of 94 reactions and the separate
+all-pending initial state. The local reviewer displays the original S001 model,
+the automated species handoff and the frozen KEGG evidence. It supports
+explicit progress export/import and complete review export. This checkpoint
+prepared the interface and used synthetic fixtures to test decisions.
+
 Cook–Antotate is now an approved practical end-to-end application case study:
 what a computational biologist encounters when submitting an unannotated
 model to AAAIM. The frozen automated predictions through Prompt 12B remain
@@ -28,7 +36,7 @@ or model export was executed in Prompt 13.
 |---|---|---|
 | Automated execution through Prompt 12B | Normalization, retrieval, ranking, support, qualifiers, accepted species handoff, recovered reaction retrieval and grounded reaction selection | Complete and frozen; preserve the automated baseline |
 | Prompt 13 — species annotation evaluation | Published species annotations and existing database cross-reference mapping; coverage, paired ranking comparison and preliminary attribution | Complete; 259 software tests passed; no prediction changes |
-| Prompt 14A — reaction review preparation | Prepare a realistic user-facing interface or table for all 94 proposed reaction annotations | Explicit approval required; not started |
+| Prompt 14A — reaction review preparation | Offline interactive reviewer for all 94 proposed annotations, sealed dataset, JSON progress and export validator | Complete. All actual decisions remain pending |
 | Prompt 14B — end-user reaction review | Prediction-visible accept, reject, correct or uncertain outcomes | Explicit approval required; post-annotation user review, not a blinded independent benchmark |
 | Prompt 15 — error analysis | Species failures, rejected reaction annotations, degradation sinks, zero abstention, confidence and manual curation burden | Separate checkpoint; no optimization or prediction changes implied |
 | Prompt 16 — final deliverables | Publication figures/manuscript results, separate automated and reviewed annotated model exports, reproducibility archive | Separate approval; no export in Prompt 13 |
@@ -431,6 +439,12 @@ EOS tests. Keep strict parsing, original/strengthened schema validation and
 production application checks, including duplicate support and explanation
 semantics. Grammar compliance is not scientific correctness. No general
 production implementation or upstream PR was created in this checkpoint.
+
+**Additional future work.** Review immediate checkpoint persistence for long-running
+production stages, including validated readback after an interrupted or failed seal.
+Investigate reaction abstention behavior under limited evidence and the effect of
+missing taxonomy on protein and gene routes. Preserve source provenance and require
+separate approval for changes or experiments.
 
 ## Separate future production workstream: exact-ID decoding
 

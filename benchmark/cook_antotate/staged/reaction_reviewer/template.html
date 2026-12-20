@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Cook–Antotate reaction reviewer</title>
+<style>/* STYLES */</style>
+</head>
+<body>
+<header><h1>Cook–Antotate reaction reviewer</h1><p>Prediction-visible review · 94 model reactions</p></header>
+<main>
+<details class="card"><summary>How to review</summary>
+<p>Compare the original modeled reaction with the proposed KEGG evidence. Accept an appropriate proposal, reject an inappropriate proposal without a replacement, correct it with a different accession, or choose uncertain when the evidence is insufficient. Pending means review is unfinished.</p>
+<p>Enter a brief justification for each decision. Use a frozen candidate or type a reviewer-supplied KEGG accession. Optional flags describe observations. A no-match note records only the evidence and search scope you reviewed. Rejection leaves the existence of another KEGG match open.</p>
+<p>Model-reported confidence is uncalibrated. Apply edits, export progress before closing, and import that file to resume. This page uses explicit JSON files for persistence. Browser autosave is disabled. Timestamps come from this browser's clock.</p>
+</details>
+<section class="card controls" aria-label="Navigation and saving">
+<div class="toolbar"><button id="prev">Previous</button><button id="next">Next</button>
+<label>Jump to ID or ordinal <input id="jump" list="ids" size="15"></label><datalist id="ids"></datalist><button id="go">Go</button>
+<label>Search ID <input id="search" type="search" size="12"></label>
+<label>Status <select id="filter-status"></select></label>
+<label>Stratum <select id="filter-stratum"><option value="">All strata</option><option value="biochemical_transformation">Transformations</option><option value="enzyme_degradation_sink">Degradation sinks</option></select></label></div>
+<div class="toolbar"><button id="save">Export progress</button><button id="complete">Export completed review</button>
+<label>Import review JSON <input id="import" type="file" accept=".json,application/json"></label></div>
+<div id="progress" aria-live="polite"></div><progress id="bar" max="94" value="0"></progress>
+<div id="dirty" aria-live="polite"></div><div id="message" role="status"></div>
+</section>
+<section id="case" aria-label="Current reaction"></section>
+<details class="card"><summary id="overview-heading">Review overview</summary><div id="overview"></div></details>
+</main>
+<script type="application/json" id="review-data">{{DATA}}</script>
+<script>/* APPLICATION */</script>
+</body></html>
