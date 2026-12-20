@@ -1,0 +1,39 @@
+{
+  "schema": "cook-antotate-reaction-reference-aggregate-v1",
+  "source_reactions": 94,
+  "biochemical_transformations": 57,
+  "modeling_sinks": 37,
+  "counts": {
+    "unique_supported_kegg_match": 49,
+    "no_exact_kegg_equivalent_established": 2,
+    "ambiguous_mapping_requiring_review": 5,
+    "insufficient_reference_information": 1,
+    "confirmed_modeling_sink_structural_exclusion": 37,
+    "multiple_supported_kegg_matches": 0,
+    "uncertain_sink_status": 0
+  },
+  "catalog": {
+    "path": "data/kegg/kegg_reaction_features.lzma",
+    "sha256": "00acb4de1bbfb1ddae0298a09d218f93eb22241844179439ff34a2912fba046c",
+    "records": 12312,
+    "fixed_equations_compared": 12177,
+    "snapshot_git_change": "5848be9e7bf5a97a090779526a9f3ae2bb408eb7"
+  },
+  "supported_match_basis": {
+    "exact_after_kegg_identity_bridge;catalog_ec_agreement": 35,
+    "exact_published_accessions;catalog_ec_agreement": 5,
+    "exact_after_kegg_identity_bridge;enzyme_complex_component": 9
+  },
+  "protected_files_verified": 1185,
+  "reg001": {
+    "commit": "ba906649e201096bbad6a9b5ab0d7b581af847ec",
+    "pull_request": "https://github.com/sys-bio/AAAIM/pull/28",
+    "historical_run_used_structural_exclusion": false
+  },
+  "preliminary_csv_sha256": "0a6783234d64b4a5c053f0db940aab0d482f3c898abbf432236ba4f38aeec843",
+  "private_deliverable_sha256": {
+    "reaction_reference_annotations.csv": "34f8492f7756846e5f05951ccc46f2bc22159576c9fb3135c8c3b52039df69ca",
+    "reaction_reference_evidence.json": "c5219e04e71c662da249da0a1259b153231d8587b6126580d220d42ab87eb1ab",
+    "unresolved_reactions.md": "70be09c1a3996fa071db5ec6fa366ecc1f5b86d34e1a38f027860b733f9a012c"
+  }
+}

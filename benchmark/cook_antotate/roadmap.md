@@ -1,6 +1,17 @@
 ﻿# Cook–Antotate roadmap — revised execution gates
 
-**Current checkpoint: Prompt 14A review preparation complete. Prompt 14B awaits approval.**
+**Current checkpoint: Prompt 14B.2 source-based KEGG reaction reference construction complete.**
+
+The [reference construction report](staged/reaction_reference_construction_report.md)
+records 49 supported KEGG matches among 57 transformations, eight unresolved
+transformations, and 37 verified modeling sinks that the restored upstream
+REG-001 default would exclude before retrieval and selection. The frozen
+Cook–Antotate run predates the restored filter and remains the historical
+baseline.
+Reference construction used the original equations, published model annotations,
+model-implied EC numbers and the full frozen KEGG reaction catalog. The
+row-level reference and evidence remain local. Reaction accuracy is pending
+a separate evaluation checkpoint.
 
 The [offline reviewer preparation report](staged/reaction_review_preparation_report.md)
 records the verified source-ordered dataset of 94 reactions and the separate
@@ -38,14 +49,15 @@ or model export was executed in Prompt 13.
 | Prompt 13 — species annotation evaluation | Published species annotations and existing database cross-reference mapping; coverage, paired ranking comparison and preliminary attribution | Complete; 259 software tests passed; no prediction changes |
 | Prompt 14A — reaction review preparation | Offline interactive reviewer for all 94 proposed annotations, sealed dataset, JSON progress and export validator | Complete. All actual decisions remain pending |
 | Prompt 14B — end-user reaction review | Prediction-visible accept, reject, correct or uncertain outcomes | Explicit approval required; post-annotation user review, not a blinded independent benchmark |
+| Prompt 14B.2 — source-based KEGG reaction reference | Original model equations, published species annotations, model-implied ECs and full KEGG catalog, with independent sink verification | Complete; 94 reference rows, 49 supported identifiers and eight unresolved transformations. Accuracy evaluation is a later checkpoint |
 | Prompt 15 — error analysis | Species failures, rejected reaction annotations, degradation sinks, zero abstention, confidence and manual curation burden | Separate checkpoint; no optimization or prediction changes implied |
 | Prompt 16 — final deliverables | Publication figures/manuscript results, separate automated and reviewed annotated model exports, reproducibility archive | Separate approval; no export in Prompt 13 |
 
-**Independent reaction benchmark construction and benchmark accuracy are not
-required deliverables under this revised objective.** A mandatory independent
-reaction ground-truth prerequisite is replaced by the practical review
-checkpoints above. Species cross-reference scoring does not require manual
-mapping adjudication; the old candidate-blind reviewer remains archived.
+Prompt 14B.2 authorizes a source-based KEGG reaction reference for this model.
+Its unresolved chemistry remains available for adjudication. The practical
+end-user review remains a separate checkpoint, and this reference construction
+does not authorize reaction accuracy calculation. The old candidate-blind
+reviewer remains archived.
 Historical decisions, reference limitations and all Potential Upstream
 Improvements below are retained as history. Nothing here reclassifies
 cross-references as accepted biological equivalences or makes a reaction
