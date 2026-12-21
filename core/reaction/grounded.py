@@ -17,6 +17,11 @@ from .query_enrichment import DENSE_QUERY_VERSION, LEXICAL_QUERY_VERSION, TARGET
 
 logger = logging.getLogger(__name__)
 
+ARTIFICIAL_SINK_INSTRUCTION = (
+    "Abstain if the target represents an artificial sink, demand, exchange, or bookkeeping reaction rather than "
+    "a specific biochemical transformation. This includes reactions that represent unspecified consumption or "
+    "production of a species using artificial placeholder participants."
+)
 SYSTEM_INSTRUCTIONS = (
     "You annotate one biochemical reaction using only the supplied TARGET and EVIDENCE records. "
     "Do not use recalled knowledge, external tools, web search, or identifiers absent from EVIDENCE. "
@@ -25,7 +30,8 @@ SYSTEM_INSTRUCTIONS = (
     "If the evidence is insufficient, abstain. Return only the required structured response. "
     "When abstaining, set abstain to true, predicted_kegg_id and selected_evidence_rank to null, "
     "and supporting_evidence_ids to an empty list. Give a nonempty abstention_reason and "
-    "reasoning_summary. Abstain when the supplied evidence cannot distinguish the candidates."
+    "reasoning_summary. Abstain when the supplied evidence cannot distinguish the candidates. "
+    + ARTIFICIAL_SINK_INSTRUCTION
 )
 VISIBLE_FIELDS = ("evidence_id", "kegg_id", "fused_rank", "fused_score", "bm25_rank",
                   "trained_biencoder_rank", "name", "definition", "equation", "enzyme", "rclass", "brite")
@@ -184,7 +190,7 @@ def annotate_grounded(model_file, *, species_recommendations_df=None, resources=
                "status": ("input_error" if input_error else "resource_error") if error else "planned", "biological_abstain": None,
                "error": error, "request_sha256": None}
         if query.get("exchange_skipped"):
-            row.update(status="exchange_skipped", error=None)
+            row.update(status="exchange_skipped", error=None, exclusion_reason=query["exclusion_reason"])
             artifacts.append({**query, "method": CONFIG, "source_provenance": source_provenance, "result": dict(row)})
             rows.append(row)
             continue

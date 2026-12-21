@@ -45,7 +45,10 @@ def prepare(root, out):
     from prompt12a_support_probe import positional_support_schema
 
     shared = read(out / "may_shared_evidence.json")
-    assert len(shared) == len({row["reaction_id"] for row in shared}) == 22
+    assert len(shared) == 21
+    assert {row["reaction_id"] for row in shared} == {f"v{i}" for i in range(1, 23) if i != 20}
+    if (out / "may_local_manifest.json").exists():
+        raise FileExistsError("Choose a fresh preflight output directory")
     shared.sort(key=lambda row: int(row["reaction_id"][1:]))
     cook_preflight = read(cook / "prompt12b_evidence/preflight.json")
     # Carry model/decoder settings. The historical execution approval is specific to Cook.
@@ -121,7 +124,8 @@ def prepare(root, out):
             user = ("TARGET\n" + json.dumps({"query": target}, sort_keys=True, ensure_ascii=False)
                     + "\nOPTIONS\n" + json.dumps(options, sort_keys=True, ensure_ascii=False)
                     + "\nK: Abstain (insufficient evidence).")
-            messages = [{"role": "system", "content": historical_system}, {"role": "user", "content": user}]
+            messages = [{"role": "system", "content": historical_system + " " + grounded.ARTIFICIAL_SINK_INSTRUCTION},
+                        {"role": "user", "content": user}]
             rendered = tokenizer.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
             ids = tokenizer.apply_chat_template(messages, tokenize=True, add_generation_prompt=True, return_dict=False)
             assert len(ids) + limits["max_new_tokens"] <= mcqa_config["logical_context_budget"]
@@ -136,12 +140,12 @@ def prepare(root, out):
         assert session.model is None and not session.attempts
     comparison = {}
     for name, config, rows, forecast, context in (
-        ("qwen_constrained_json", qwen_config, qwen, 7.71 + 22 * 23.29, qwen_config["context"]),
-        ("metabolm_mcqa", mcqa_config, mcqa, 22 * float(next(r for r in
+        ("qwen_constrained_json", qwen_config, qwen, 7.71 + len(qwen) * 23.29, qwen_config["context"]),
+        ("metabolm_mcqa", mcqa_config, mcqa, len(mcqa) * float(next(r for r in
             csv_rows(benchmark / "publication_v1/runtime_resources.csv") if r["configuration"] == "metabolm_mcqa"
         )["wall_seconds_first_to_last_event"]) / 969, mcqa_config["logical_context_budget"]),
     ):
-        assert len({r["request_sha256"] for r in rows}) == 22
+        assert len({r["request_sha256"] for r in rows}) == 21
         request_path = out / f"{name}.requests.jsonl.gz"
         write_requests(request_path, rows)
         comparison[name] = {"requests": len(rows), "request_file": request_path.name,
@@ -162,13 +166,13 @@ def prepare(root, out):
             "historical_execution_base_commit": mcqa_config["code_implementation_commit"],
             "configuration": mcqa_config, "prompt_source_sha256": retrieval.sha256(prompt_path),
             "parser_source_sha256": retrieval.sha256(validator_path)}})
-    write(out / "may_local_manifest.json", {"execution_authorized": False, "total_requests": 44, "eligible_reactions": 22,
+    write(out / "may_local_manifest.json", {"execution_authorized": False, "total_requests": 42, "eligible_reactions": 21,
           "passes_per_model": 1, "shared_evidence_sha256": retrieval.sha256(out / "may_shared_evidence.json"),
           "source_inputs_sha256": retrieval.sha256(out / "may_input_manifest.json"),
           "retrieval_resource_manifest_sha256": retrieval.sha256(out / "resource_manifest.json"),
           "runtime_resource_manifest_sha256": retrieval.sha256(runtime_path),
           "models": comparison, "qwen_grammar_fixture_counts": dict(match_checks),
-          "mcqa_mapping_probes_per_letter": 22, "model_generations": 0})
+          "mcqa_mapping_probes_per_letter": 21, "model_generations": 0})
     print(json.dumps(comparison, indent=2))
 
 
