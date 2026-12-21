@@ -1,0 +1,9 @@
+{
+  "process_order": ["qwen_constrained_json", "metabolm_mcqa"],
+  "pre_dispatch_launch_failures": [],
+  "settings_changed": false,
+  "notices": [
+    "Transformers reported that temperature, top_p and top_k may be ignored for the pinned greedy MetaboLLM generation configuration. No sampling or settings changes were made.",
+    "Preparation and model load were timed together. The model request loop and generation telemetry are reported separately."
+  ]
+}

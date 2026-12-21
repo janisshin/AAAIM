@@ -1,4 +1,4 @@
-method,k,hits,positives
+method,k,hits,denominator
 BM25,1,11,15
 BM25,5,12,15
 BM25,10,15,15

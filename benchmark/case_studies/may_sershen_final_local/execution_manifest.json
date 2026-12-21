@@ -1,32 +1,68 @@
 {
-  "commit": "2ca3097f2871e03b8c29a9c33b3c0fab522061b1",
-  "total_local_attempts": 44,
+  "production_commit": "292bda7bc082fb38508e4588c9fe6fdf15cc518e",
+  "historical_publication": "ddcdf510e2a15601f1cf681d1bd0a601bc556e15",
+  "total_local_attempts": 42,
+  "authorization_scope": "Steps 5–6, one authorized local request per eligible reaction per model",
   "provider_calls": 0,
-  "request_plan_sha256": "478702752559dbdb7642f3921bfe630573fe344c87274be153b579b071906b24",
-  "runner_sha256": "55b5dbfc4516123dc7c0523bdd80695945ecb27f2917ecf4e7c1e1d70b45f623",
-  "reporter_sha256": "8d8965d41269190886ebc1bb1aec7377e869dc9e3c9a4878ae2b39df766ca672",
-  "inference_seal_sha256": "b8a736f772b0885c9c4e7b951c0de1782e388c3d45f50261eeea418ac1270032",
-  "evaluation_references_sha256": "3fe8117e7ebd5004ae304c47952a156c1ec1adf60e8ad56818abef2d0d09cdf4",
-  "timing": {
+  "excluded_reactions": {
+    "v20": "biomass"
+  },
+  "models": {
     "qwen_constrained_json": {
-      "prepare_and_load_seconds": 18.756385300002876,
-      "terminal_seconds": 897.5362220999959
+      "attempts": 21,
+      "captures": 21,
+      "terminals": 21,
+      "chain_tip": "220855a25f2247a1a031e3725580578314928121d214f46034757a64c68db960",
+      "identity": {
+        "configuration_sha256": "53c1c6a432b5c8cdcb42ba49966b32db1b736af4108f4217edc027d76be5d058",
+        "finalized_production_commit": "292bda7bc082fb38508e4588c9fe6fdf15cc518e",
+        "model": "qwen_constrained_json",
+        "model_request_file": "78fd673f93a0f8871bee8bbe9fdcaa90d70429afcb8709d908ca73ab6854d96f",
+        "runtime_manifest_sha256": "be7d708e118632615f8daa86629a80ab1b37578496c4abb6fad76084422c8db0",
+        "shared_evidence_sha256": "8b0c084ac0cd39f3c6f200bc52605cfd7d9fbba3371a05194894981c43a2b79c"
+      },
+      "journal_sha256": "936a0a02d7e1f830fd1ed1c229469136ecae4539494504aedfd98762d2efbd2c"
     },
     "metabolm_mcqa": {
-      "prepare_and_load_seconds": 13.941563600004883,
-      "terminal_seconds": 57.00625350000337
+      "attempts": 21,
+      "captures": 21,
+      "terminals": 21,
+      "chain_tip": "446d01a0abe0c04af738d28c7c0572075a21ea7cbe5e46bf554385e2e4b8f259",
+      "identity": {
+        "configuration_sha256": "3606e4e517e6c18e4ba19c97b7e5127efa6c8595ccb71e12d64aaae3524a2197",
+        "finalized_production_commit": "292bda7bc082fb38508e4588c9fe6fdf15cc518e",
+        "model": "metabolm_mcqa",
+        "model_request_file": "ded90f0ebeb8c0805636d86307885aad1509e4987871e54580a67df859bc0ed8",
+        "runtime_manifest_sha256": "be7d708e118632615f8daa86629a80ab1b37578496c4abb6fad76084422c8db0",
+        "shared_evidence_sha256": "8b0c084ac0cd39f3c6f200bc52605cfd7d9fbba3371a05194894981c43a2b79c"
+      },
+      "journal_sha256": "a22c05d774894c926d96e4815f801770ba7127bac2d838f580896b81f6eae95d"
     }
   },
-  "annotated_sbml": [
+  "timing": {
+    "qwen_constrained_json": {
+      "prepare_and_load_seconds": 20.30708319999394,
+      "terminal_seconds": 701.8786746000114
+    },
+    "metabolm_mcqa": {
+      "prepare_and_load_seconds": 18.246095000009518,
+      "terminal_seconds": 50.65194759998121
+    }
+  },
+  "preflight_manifest_sha256": "d87bd07e1203674bb9fca9542aefada69dcf800772dd6b6149b2a9fecd1aa4ed",
+  "exports": [
     {
-      "path": "MaySershenTBME2016_qwen_predicted.xml",
-      "valid_predictions_written": 22,
-      "sha256": "5902e4e374cbf3eb2e4528039a77674c14892d0551b60d3f9a6ad85e4fa230f9"
+      "file": "MaySershenTBME2016_qwen_predicted.xml",
+      "selections_written": 21,
+      "sha256": "4c7c5fdac4f3a12b93cc4e7cd567c4208c9ddc6c8ca74ded48a70525868621d7"
     },
     {
-      "path": "MaySershenTBME2016_metabollm_predicted.xml",
-      "valid_predictions_written": 20,
-      "sha256": "24c9fa2beb8b8b0ad1faef1c5c4f74b94f9b55508456f6dd8fb57097b2df622f"
+      "file": "MaySershenTBME2016_metabollm_predicted.xml",
+      "selections_written": 18,
+      "sha256": "8429b43fbc71764e37669eeaf918d91333a3d08359fbfd5a73ed353f8038e242"
     }
-  ]
+  ],
+  "inference_seal_sha256": "d397f63d6abc00de18025487ad21726a4608898e2d4eb4761317a85ad15763af",
+  "reporter_sha256": "7a617b43bcc72c9c06f52bcc95019e31a614710ad3d6a8775293e43278a719d1",
+  "bridge_sha256": "a4bb7450e8c5c8f05f0c19c221cc9a3af5fcd9aee19012414c22c62db556f471"
 }

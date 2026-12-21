@@ -1,48 +1,34 @@
-# May–Sershen final local reaction case study
+# May–Sershen revised local case study
 
-The two models each received one request on every eligible reaction, using the same frozen production evidence and historically supported model-specific output handling. The supplied species annotations were reviewed before this study. The study did not repeat species inference.
-
-## Final results
+This is the final REG-002 local May–Sershen publication. It uses reviewed species recommendations and the assessment-model corrections. All 22 reactions are inventoried. REG-002 excluded v20 (47 ATP → Biomass) before query construction, leaving 21 eligible reactions and 42 local requests. The exclusion did not count as an LLM abstention or a correct prediction.
 
 | Measure | Qwen constrained JSON | MetaboLLM MCQA |
 | --- | ---: | ---: |
-| Fused Recall@1 / @5 / @10 | 15/15 / 15/15 / 15/15 | 15/15 / 15/15 / 15/15 |
-| Correct selections on positives | 14/15 | 15/15 |
-| Incorrect selections on positives | 1 | 0 |
-| Appropriate no-match abstentions | 0/7 | 2/7 |
-| Incorrect selections on no-match | 7 | 5 |
-| Abstentions on positives | 0 | 0 |
-| Response-contract violations | 0 | 0 |
-| Operational failures | 0 | 0 |
-| Overall correct | 14/22 | 17/22 |
-| Annotation precision | 63.6% | 75.0% |
-| Annotation coverage | 100.0% | 90.9% |
-| Response compliance | 22/22 | 22/22 |
-| Input / output tokens | 86,051 / 8,606 | 86,249 / 64 |
-| Preparation, load and execution | 916.3 s | 70.9 s |
+| Reference-positive selections | 14/15 | 14/15 |
+| Appropriate no-match abstentions | 0/6 | 2/6 |
+| Overall correct | 14/21 | 16/21 |
+| Response compliance | 21/21 | 21/21 |
 
-## Historical context
+BM25 Recall@1/5/10 was 11/15, 12/15 and 15/15. Dense recall was 9/15, 13/15 and 15/15. Fused recall was 15/15 at each cutoff. The retained ranks and evidence match the previous publication.
 
-| Run | Retrieval and output mechanism | Correct positives | Appropriate abstentions | Overall correct |
-| --- | --- | ---: | ---: | ---: |
-| Original archived GPT-6.1-terra | Original BM25+dense RRF, original TARGET, provider structured JSON | 6/15 | 7/7 | 13/22 |
-| Collaborator Phase 3D GPT report, run 1 | Biological retrieval enrichment, original TARGET, provider JSON | 12/15 | 7/7 | 19/22 |
-| Collaborator Phase 3D GPT report, runs 2 and 3 each | Same reported workflow | 11/15 | 7/7 | 18/22 |
-| Prior Phase 3E.3 Qwen S4 | T1 and S4, prompted JSON without grammar | 14/15 | 0/7 | 14/22 |
-| Prior Phase 3E.3 MetaboLLM S4 | T1 and S4, prompted JSON without grammar | 13/15 | 0/7 | 13/22 |
-| Final Phase 3E Qwen | T1 and S4, Cook positional JSON grammar | 14/15 | 0/7 | 14/22 |
-| Final Phase 3E MetaboLLM | T1 and shared S4 evidence, historical MCQA | 15/15 | 2/7 | 17/22 |
+REG-002 matches the case-insensitive substring `biomass` in reaction ID or name or in reactant/product species ID or name. The rule can exclude a genuine reaction whose metadata mentions biomass. The retrieval figures describe this case study only.
 
-The original GPT trace had six positive references offered. The Phase 3D collaborator reports recorded 15 offered and three noncompliant attempted abstentions per run. The later raw traces were unavailable. Retrieval, prompts, checkpoints and output mechanisms vary across the historical results. They are descriptive comparisons and do not isolate a model effect.
+| Matched metric on the same 21 reactions | Historical | Updated |
+| --- | ---: | ---: |
+| Qwen correct positives | 14/15 | 14/15 |
+| Qwen appropriate no-match abstentions | 0/6 | 0/6 |
+| Qwen overall correct | 14/21 | 14/21 |
+| MetaboLLM correct positives | 15/15 | 14/15 |
+| MetaboLLM appropriate no-match abstentions | 2/6 | 2/6 |
+| MetaboLLM overall correct | 17/21 | 16/21 |
 
-## Package contents
+Both models previously assigned R00086 to v20. Removing that row affects the denominator independently of changes in selector behavior. Neither model gained a correct outcome on the retained set. MetaboLLM introduced a positive abstention on v19 and retained its appropriate abstention on v21. Qwen changed its incorrect v21 prediction from R07182 to R00700. Both still incorrectly selected R00086 on v22. Both matched the v6 reference, where the omitted cofactor precludes demonstrating cofactor discrimination.
 
-The [publication record](PUBLICATION.md) identifies the branch ancestry and
-checksums. The [production PR summary](production_pr_summary.md) is separate
-from the results, as is the [proposed roadmap update](proposed_goals_update.md).
+The explicit artificial-sink instruction expresses the intended annotation policy. Full response compliance coexisted with no-match errors, and this run showed no improvement in matched-case correctness. The comparison is descriptive and development-informed. It establishes neither independent generalization nor a statistical improvement.
 
-- [Methods](METHODS.md) · [Biological interpretation](biological_interpretation.md) · [Reproducibility](REPRODUCIBILITY.md)
-- [Aggregate metrics](aggregate_metrics.csv) · [Paired reaction outcomes](reaction_comparison.csv) · [Qwen](qwen_reaction_results.csv) · [MetaboLLM](metabollm_reaction_results.csv)
-- [Retrieval rankings and evidence](retrieval_evidence.json) · [Retrieval metrics](retrieval_metrics.csv) · [Retrieval figure](figures/retrieval.pdf) · [Selection and abstention figure](figures/selection_outcomes.pdf)
-- [Raw responses](raw_inference_responses.json) · [Response validation](response_validation.json) · [Execution manifest](execution_manifest.json) · [Checksums](artifact_checksums.json)
-- [Qwen prediction SBML](MaySershenTBME2016_qwen_predicted.xml) · [MetaboLLM prediction SBML](MaySershenTBME2016_metabollm_predicted.xml) · [Reviewed species](final_species.csv)
+- [Methods](METHODS.md) and [reproduction](REPRODUCIBILITY.md)
+- [All 22 reactions](reaction_inventory.csv), [per-model Qwen](qwen_reaction_results.csv) and [MetaboLLM](metabollm_reaction_results.csv), [paired previous versus revised](paired_reaction_comparison.csv)
+- [Aggregate metrics](aggregate_metrics.csv), [historical matched-set metrics](historical_matched_metrics.csv), [correctness transitions](correctness_transitions.csv), and [biological review](BIOLOGICAL_INTERPRETATION.md)
+- [Evidence and rankings](retrieval_evidence.json), [raw responses](raw_inference_responses.json), [validation records](response_validation.json), and [execution manifest](execution_manifest.json)
+- [Retrieval figure](figures/retrieval.pdf), [outcome figure](figures/selection_outcomes.pdf), [Qwen SBML](MaySershenTBME2016_qwen_predicted.xml), [MetaboLLM SBML](MaySershenTBME2016_metabollm_predicted.xml), and [checksums](artifact_checksums.json)
+- [Publication record](PUBLICATION.md), [manifest](publication_manifest.json), [artifact inventory](proposed_publication_inventory.md), and [offline verifier](verify_publication.py)

@@ -1,10 +1,10 @@
 {
   "qwen_constrained_json": {
-    "prepare_and_load_seconds": 18.756385300002876,
-    "terminal_seconds": 897.5362220999959
+    "prepare_and_load_seconds": 20.30708319999394,
+    "terminal_seconds": 701.8786746000114
   },
   "metabolm_mcqa": {
-    "prepare_and_load_seconds": 13.941563600004883,
-    "terminal_seconds": 57.00625350000337
+    "prepare_and_load_seconds": 18.246095000009518,
+    "terminal_seconds": 50.65194759998121
   }
 }

@@ -1,12 +1,21 @@
 {
-  "query_parity": 22,
-  "token_length_parity": 22,
-  "truncated": 0,
-  "bm25_saved_positions_compared": 270864,
-  "dense_saved_positions_compared": 270864,
-  "fused_saved_positions_compared": 4400,
-  "ranking_differences": [],
-  "production_depth_differences": [],
-  "eligible": 22,
-  "provider_calls": 0
+  "models": {
+    "MaySershenTBME2016.xml": {
+      "total": 22,
+      "eligible": 21,
+      "exclusions": {
+        "v20": "biomass"
+      }
+    },
+    "MaySershenTBME2016_reaction_assessment.xml": {
+      "total": 22,
+      "eligible": 21,
+      "exclusions": {
+        "v20": "biomass"
+      }
+    }
+  },
+  "uses_saved_rankings": true,
+  "saved_rank_one_matches_from_verified_preflight": 15,
+  "retained_evidence_parity": 21
 }

@@ -1,3 +1,8 @@
+from pathlib import Path
+import sys
+ROOT=Path.cwd()
+PACKAGE=ROOT / "benchmark/integration_worktrees/may_sershen_results/benchmark/case_studies/may_sershen_final_local"
+sys.path.insert(0,str(ROOT / "benchmark/integration_worktrees/phase3e_final/scripts"))
 """Verify and execute the frozen May case study using the two historical local runners."""
 import argparse
 import gc
@@ -16,9 +21,10 @@ from verify_phase3e_integration import (
     matrix_retriever, read, records, replay, require, retrieval, write,
 )
 
-COMMIT = "2ca3097f2871e03b8c29a9c33b3c0fab522061b1"
+COMMIT = "292bda7bc082fb38508e4588c9fe6fdf15cc518e"
 MODELS = ("qwen_constrained_json", "metabolm_mcqa")
-PLAN = TREE / "docs/phase3e_final"
+PLAN = ROOT / "_rrf_grounded_work/reg002_may_preflight"
+IDS = [f"v{i}" for i in range(1, 23) if i != 20]
 
 
 def verify_plan(root):
@@ -29,7 +35,10 @@ def verify_plan(root):
                                      text=True)
     if status:
         raise ValueError("Finalized production code or plan differs from the frozen commit")
+    require(PLAN / "reg002_may_verification.json", retrieval.sha256(TREE / "docs/phase3e_final/reg002_may_verification.json"))
+    require(PLAN / "may_local_manifest.json", retrieval.sha256(TREE / "docs/phase3e_final/reg002_may_local_manifest.json"))
     manifest = read(PLAN / "may_local_manifest.json")
+    assert manifest["total_requests"] == 42 and manifest["eligible_reactions"] == 21 and not manifest["execution_authorized"]
     for name, field in (("may_input_manifest.json", "source_inputs_sha256"),
                         ("may_shared_evidence.json", "shared_evidence_sha256"),
                         ("resource_manifest.json", "retrieval_resource_manifest_sha256"),
@@ -40,7 +49,7 @@ def verify_plan(root):
             require(root / name, sha)
     runtime = read(PLAN / "may_local_runtime_resources.json")
     shared = {r["reaction_id"]: r for r in read(PLAN / "may_shared_evidence.json")}
-    if set(shared) != {f"v{i}" for i in range(1, 23)}:
+    if set(shared) != set(IDS):
         raise ValueError("Unexpected May population")
     for row in shared.values():
         grounded.validate_evidence(row["evidence"])
@@ -58,7 +67,7 @@ def verify_plan(root):
     require(selection / "validation.py", meta["parser_source_sha256"])
     prompt = selection.parent / "local_preflight_v1/prompt_format_proposals.json"
     require(prompt, meta["prompt_source_sha256"])
-    system = read(prompt)["mcqa_system"]
+    system = read(prompt)["mcqa_system"] + " " + grounded.ARTIFICIAL_SINK_INSTRUCTION
     for name, version in meta["configuration"]["dependencies"].items():
         if metadata.version(name) != version:
             raise ValueError(f"Historical MetaboLLM package changed: {name}")
@@ -68,6 +77,13 @@ def verify_plan(root):
         raise ValueError("Historical MetaboLLM inventory drift")
     for row in inventory["files"]:
         require(Path(row["path"]), row["sha256"])
+    old = read(PACKAGE / "may_local_manifest.json")
+    assert read(PACKAGE / "may_local_runtime_resources.json") == runtime
+    previous_requests = {}
+    for model in MODELS:
+        previous_file = PACKAGE / old["models"][model]["request_file"]
+        require(previous_file, old["models"][model]["request_file_sha256"])
+        previous_requests[model] = {row["reaction_id"]: row for row in records(previous_file)}
     requests = {}
     for model in MODELS:
         info = manifest["models"][model]
@@ -76,7 +92,7 @@ def verify_plan(root):
         config = runtime[model]["configuration"]
         if grounded.digest(config) != info["configuration_sha256"]:
             raise ValueError("Runtime configuration hash changed")
-        if len(source) != info["requests"] or [r["reaction_id"] for r in source] != [f"v{i}" for i in range(1, 23)]:
+        if len(source) != info["requests"] or [r["reaction_id"] for r in source] != IDS:
             raise ValueError("Unexpected request population or order")
         requests[model] = []
         for original in source:
@@ -84,6 +100,9 @@ def verify_plan(root):
             if (grounded.digest(stored) != original["request_sha256"] or stored["configuration"] != model
                     or stored["configuration_sha256"] != info["configuration_sha256"]):
                 raise ValueError("Request hash or runtime configuration mismatch")
+            prior = previous_requests[model][stored["reaction_id"]]
+            assert original["request_sha256"] != prior["request_sha256"] and stored["messages"][1] == prior["messages"][1]
+            assert stored["messages"][0]["content"] == prior["messages"][0]["content"] + " " + grounded.ARTIFICIAL_SINK_INSTRUCTION
             row = shared[stored["reaction_id"]]
             verify_request(stored, row, system, info["output_tokens_per_request"])
             journal = {**stored, "configuration_id": model, "model_id": MAY,
@@ -115,43 +134,34 @@ def verify_request(request, row, mcqa_system, limit):
 
 
 def verify_retrieval(root, shared, out):
-    from threadpoolctl import threadpool_limits
-    import torch
-
-    torch.set_num_threads(8)
-    threadpool_limits(limits=4, user_api="blas")
-    resource = read(PLAN / "resource_manifest.json")
-    worker = matrix_retriever(root, {k: v for k, v in resource.items()
-                                    if k not in {"chemical_resources", "ranking", "document_matrix_sha256"}},
-                             resource["document_matrix_sha256"])
-    research = root / WORKTREES / "phase3e" / PHASE / "query_simplification"
-    rows, ranks = checked_rankings(research / "fine_tuning", "may")
-    lengths = {(r["model_id"], r["reaction_id"]): int(r["modified_tokens"])
-               for r in csv_rows(research / "ablation/tokenization_diagnostics.csv") if r["model_id"] == MAY}
-    source = root / CASE / "inputs"
-    model = source / "MaySershenTBME2016_reaction_assessment.xml"
-    species = pd.read_csv(source / "final_species.csv", dtype=str).fillna("")
-    species["annotation"] = species.reaction_input_annotation.where(species.reaction_input == "yes", "")
-    native = build_queries(model, species, include_exchange_reactions=False)
-    if len(native) != 22 or any(row.get("exchange_skipped") for row in native):
-        raise ValueError("REG-001 eligibility drift")
-    projected = {(MAY, r["reaction_id"]): (r["original_query"], r["query_enrichment"]["bm25_query"],
-                                          r["query_enrichment"]["dense_query"]) for r in native}
-    orders, report = replay("may", rows, ranks, projected, lengths, worker)
-    if report["ranking_differences"]:
-        raise ValueError("May T1 ranking parity failed")
-    exported = []
+    receipt = read(PLAN / "reg002_may_verification.json")
+    assert receipt["reference_positive_rank1_matches"] == 15
+    assert receipt["eligible_reviewed_no_match"] == ["v14", "v15", "v17", "v18", "v21", "v22"]
+    historical = read(PACKAGE / "artifact_checksums.json")
+    require(PACKAGE / "retrieval_evidence.json", historical["retrieval_evidence.json"])
+    saved = {r["reaction_id"]: r for r in read(PACKAGE / "retrieval_evidence.json")}
+    reviewed = pd.read_csv(root / CASE / "inputs/final_species.csv", dtype=str).fillna("")
+    reviewed["annotation"] = reviewed.reaction_input_annotation.where(reviewed.reaction_input == "yes", "")
+    record = {}
+    for name in ("MaySershenTBME2016.xml", "MaySershenTBME2016_reaction_assessment.xml"):
+        native = build_queries(root / CASE / "inputs" / name, reviewed, include_exchange_reactions=False)
+        skipped = {row["reaction_id"]: row["exclusion_reason"] for row in native if row.get("exchange_skipped")}
+        assert len(native) == 22 and skipped == {"v20": "biomass"}
+        assert set(row["reaction_id"] for row in native if not row.get("exchange_skipped")) == set(IDS)
+        record[name] = {"total": 22, "eligible": len(IDS), "exclusions": skipped}
+    output = []
     for row in native:
         rid = row["reaction_id"]
-        bm25, dense, fused = orders[MAY, rid]
-        evidence = retrieval.evidence_for(worker.catalog, bm25, dense)
-        if (row["query"] != shared[rid]["target"] or evidence != shared[rid]["evidence"]
-                or row["query_enrichment"]["resources"] != resource["chemical_resources"]):
-            raise ValueError(f"Final native evidence drift: {rid}")
-        exported.append({**row, "bm25_top100": bm25, "dense_top100": dense,
-                         "fused_top10": fused, "evidence": evidence})
-    write(out / "retrieval_evidence.json", exported)
-    write(out / "retrieval_verification.json", {**report, "eligible": 22, "provider_calls": 0})
+        if rid == "v20":
+            output.append(row | {"reaction_equation": "47 ATP => Biomass"})
+            continue
+        old = saved[rid]
+        assert all(grounded.canonical(v) == grounded.canonical(old[k]) for k, v in row.items())
+        assert row["query"] == shared[rid]["target"] and old["evidence"] == shared[rid]["evidence"]
+        output.append(old)
+    write(out / "retrieval_evidence.json", output)
+    write(out / "retrieval_verification.json", {"models": record, "uses_saved_rankings": True,
+        "saved_rank_one_matches_from_verified_preflight": 15, "retained_evidence_parity": 21})
 
 
 def qwen_runner(cook, config, requests):
@@ -212,8 +222,8 @@ def mcqa_runner(config):
 def run_requests(store, requests, infer, validate, shared, process):
     # Never re-dispatch an uncertain attempt even though the generic journal
     # also supports recovery policies for other experiments.
-    for key in store.uncertain():
-        store.resolve_as_failure(key, "May paired study allows exactly one attempt per request")
+    if store.uncertain():
+        raise RuntimeError("An interrupted request is recorded; stop for review without another attempt.")
 
     def check(request, result):
         rid = request["reaction_id"]
@@ -222,7 +232,7 @@ def run_requests(store, requests, infer, validate, shared, process):
     process(store, requests, infer, check)
 
 
-def main(root, out, execute):
+def main(root, out, execute, chosen):
     manifest, runtime, shared, requests, cook, selection = verify_plan(root)
     out.mkdir(parents=True, exist_ok=True)
     sys.path[:0] = [str(cook), str(selection)]
@@ -242,7 +252,7 @@ def main(root, out, execute):
             return
         timing_path = out / "execution_timing.json"
         timing = read(timing_path) if timing_path.is_file() else {}
-        for model in MODELS:
+        for model in (chosen,):
             start = perf_counter()
             identity = {"finalized_production_commit": COMMIT, "model": model,
                         "model_request_file": manifest["models"][model]["request_file_sha256"],
@@ -251,7 +261,7 @@ def main(root, out, execute):
                         "runtime_manifest_sha256": manifest["runtime_resource_manifest_sha256"]}
             store = Store(out / f"{model}.sqlite", identity, requests[model])
             try:
-                if store.status().get("completed") == 22:
+                if store.status().get("completed") == 21:
                     continue
                 config = runtime[model]["configuration"]
                 if model == MODELS[0]:
@@ -263,7 +273,7 @@ def main(root, out, execute):
                     infer, validate = mcqa_runner(config)
                 loaded = perf_counter()
                 run_requests(store, requests[model], infer, validate, shared, process)
-                if store.status() != {"completed": 22} or not store.verify():
+                if store.status() != {"completed": 21} or not store.verify():
                     raise ValueError("Incomplete May case-study journal")
                 timing[model] = {"prepare_and_load_seconds": loaded - start, "terminal_seconds": perf_counter() - loaded}
                 write(timing_path, timing)
@@ -279,5 +289,6 @@ if __name__ == "__main__":
     parser.add_argument("primary", type=Path)
     parser.add_argument("output", type=Path)
     parser.add_argument("--execute", action="store_true", help="Execute the frozen 44-request local case study.")
+    parser.add_argument("--model", choices=MODELS, required=True)
     args = parser.parse_args()
-    main(args.primary.resolve(), args.output.resolve(), args.execute)
+    main(args.primary.resolve(), args.output.resolve(), args.execute, args.model)

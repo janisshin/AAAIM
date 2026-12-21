@@ -1,19 +1,23 @@
 cohort,model,outcome,count,denominator
 Reference-positive,Qwen,correct_positive,14,15
-Reference-positive,MetaboLLM,correct_positive,15,15
+Reference-positive,MetaboLLM,correct_positive,14,15
 Reference-positive,Qwen,wrong_positive,1,15
 Reference-positive,MetaboLLM,wrong_positive,0,15
 Reference-positive,Qwen,positive_abstention,0,15
-Reference-positive,MetaboLLM,positive_abstention,0,15
-Reference-positive,Qwen,contract_violation,0,15
-Reference-positive,MetaboLLM,contract_violation,0,15
+Reference-positive,MetaboLLM,positive_abstention,1,15
+Reference-positive,Qwen,schema_format_violation,0,15
+Reference-positive,MetaboLLM,schema_format_violation,0,15
+Reference-positive,Qwen,semantic_evidence_violation,0,15
+Reference-positive,MetaboLLM,semantic_evidence_violation,0,15
 Reference-positive,Qwen,operational_failure,0,15
 Reference-positive,MetaboLLM,operational_failure,0,15
-Reviewed no-match,Qwen,appropriate_abstention,0,7
-Reviewed no-match,MetaboLLM,appropriate_abstention,2,7
-Reviewed no-match,Qwen,wrong_no_match,7,7
-Reviewed no-match,MetaboLLM,wrong_no_match,5,7
-Reviewed no-match,Qwen,contract_violation,0,7
-Reviewed no-match,MetaboLLM,contract_violation,0,7
-Reviewed no-match,Qwen,operational_failure,0,7
-Reviewed no-match,MetaboLLM,operational_failure,0,7
+Reviewed no-match,Qwen,appropriate_abstention,0,6
+Reviewed no-match,MetaboLLM,appropriate_abstention,2,6
+Reviewed no-match,Qwen,wrong_no_match,6,6
+Reviewed no-match,MetaboLLM,wrong_no_match,4,6
+Reviewed no-match,Qwen,schema_format_violation,0,6
+Reviewed no-match,MetaboLLM,schema_format_violation,0,6
+Reviewed no-match,Qwen,semantic_evidence_violation,0,6
+Reviewed no-match,MetaboLLM,semantic_evidence_violation,0,6
+Reviewed no-match,Qwen,operational_failure,0,6
+Reviewed no-match,MetaboLLM,operational_failure,0,6

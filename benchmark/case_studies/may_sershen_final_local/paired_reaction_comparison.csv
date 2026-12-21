@@ -1,0 +1,45 @@
+model,reaction_id,cohort,reference,previous_prediction,updated_prediction,previous_abstained,updated_abstained,previous_outcome,updated_outcome,correctness_transition,previous_compliance,updated_compliance
+Qwen,v1,Reference-positive,R00351,R00351,R00351,False,False,correct_positive,correct_positive,unchanged_correct,True,True
+Qwen,v2,Reference-positive,R01324,R01324,R01324,False,False,correct_positive,correct_positive,unchanged_correct,True,True
+Qwen,v3,Reference-positive,R00267,R00267,R00267,False,False,correct_positive,correct_positive,unchanged_correct,True,True
+Qwen,v4,Reference-positive,R00267,R00267,R00267,False,False,correct_positive,correct_positive,unchanged_correct,True,True
+Qwen,v5,Reference-positive,R00272,R00272,R00272,False,False,correct_positive,correct_positive,unchanged_correct,True,True
+Qwen,v6,Reference-positive,R00713,R00713,R00713,False,False,correct_positive,correct_positive,unchanged_correct,True,True
+Qwen,v7,Reference-positive,R00408,R00408,R00408,False,False,correct_positive,correct_positive,unchanged_correct,True,True
+Qwen,v8,Reference-positive,R01082,R01082,R01082,False,False,correct_positive,correct_positive,unchanged_correct,True,True
+Qwen,v9,Reference-positive,R00342,R00342,R00342,False,False,correct_positive,correct_positive,unchanged_correct,True,True
+Qwen,v10,Reference-positive,R00479,R00479,R00479,False,False,correct_positive,correct_positive,unchanged_correct,True,True
+Qwen,v11,Reference-positive,R00479,R00479,R00479,False,False,correct_positive,correct_positive,unchanged_correct,True,True
+Qwen,v12,Reference-positive,R00472,R00472,R00472,False,False,correct_positive,correct_positive,unchanged_correct,True,True
+Qwen,v13,Reference-positive,R00365,R00365,R00365,False,False,correct_positive,correct_positive,unchanged_correct,True,True
+Qwen,v14,Reviewed no-match,,R10517,R10517,False,False,wrong_no_match,wrong_no_match,unchanged_incorrect,True,True
+Qwen,v15,Reviewed no-match,,R00700,R00700,False,False,wrong_no_match,wrong_no_match,unchanged_incorrect,True,True
+Qwen,v16,Reference-positive,R10517,R07171,R07171,False,False,wrong_positive,wrong_positive,unchanged_incorrect,True,True
+Qwen,v17,Reviewed no-match,,R00112,R00700,False,False,wrong_no_match,wrong_no_match,unchanged_incorrect,True,True
+Qwen,v18,Reviewed no-match,,R11106,R11106,False,False,wrong_no_match,wrong_no_match,unchanged_incorrect,True,True
+Qwen,v19,Reference-positive,R00086,R00086,R00086,False,False,correct_positive,correct_positive,unchanged_correct,True,True
+Qwen,v20,Deterministic exclusion,,R00086,,False,,wrong_no_match,biomass_excluded,excluded,True,
+Qwen,v21,Reviewed no-match,,R07182,R00700,False,False,wrong_no_match,wrong_no_match,unchanged_incorrect,True,True
+Qwen,v22,Reviewed no-match,,R00086,R00086,False,False,wrong_no_match,wrong_no_match,unchanged_incorrect,True,True
+MetaboLLM,v1,Reference-positive,R00351,R00351,R00351,False,False,correct_positive,correct_positive,unchanged_correct,True,True
+MetaboLLM,v2,Reference-positive,R01324,R01324,R01324,False,False,correct_positive,correct_positive,unchanged_correct,True,True
+MetaboLLM,v3,Reference-positive,R00267,R00267,R00267,False,False,correct_positive,correct_positive,unchanged_correct,True,True
+MetaboLLM,v4,Reference-positive,R00267,R00267,R00267,False,False,correct_positive,correct_positive,unchanged_correct,True,True
+MetaboLLM,v5,Reference-positive,R00272,R00272,R00272,False,False,correct_positive,correct_positive,unchanged_correct,True,True
+MetaboLLM,v6,Reference-positive,R00713,R00713,R00713,False,False,correct_positive,correct_positive,unchanged_correct,True,True
+MetaboLLM,v7,Reference-positive,R00408,R00408,R00408,False,False,correct_positive,correct_positive,unchanged_correct,True,True
+MetaboLLM,v8,Reference-positive,R01082,R01082,R01082,False,False,correct_positive,correct_positive,unchanged_correct,True,True
+MetaboLLM,v9,Reference-positive,R00342,R00342,R00342,False,False,correct_positive,correct_positive,unchanged_correct,True,True
+MetaboLLM,v10,Reference-positive,R00479,R00479,R00479,False,False,correct_positive,correct_positive,unchanged_correct,True,True
+MetaboLLM,v11,Reference-positive,R00479,R00479,R00479,False,False,correct_positive,correct_positive,unchanged_correct,True,True
+MetaboLLM,v12,Reference-positive,R00472,R00472,R00472,False,False,correct_positive,correct_positive,unchanged_correct,True,True
+MetaboLLM,v13,Reference-positive,R00365,R00365,R00365,False,False,correct_positive,correct_positive,unchanged_correct,True,True
+MetaboLLM,v14,Reviewed no-match,,R10517,R10517,False,False,wrong_no_match,wrong_no_match,unchanged_incorrect,True,True
+MetaboLLM,v15,Reviewed no-match,,R07171,R07171,False,False,wrong_no_match,wrong_no_match,unchanged_incorrect,True,True
+MetaboLLM,v16,Reference-positive,R10517,R10517,R10517,False,False,correct_positive,correct_positive,unchanged_correct,True,True
+MetaboLLM,v17,Reviewed no-match,,R00112,R00112,False,False,wrong_no_match,wrong_no_match,unchanged_incorrect,True,True
+MetaboLLM,v18,Reviewed no-match,,,,True,True,appropriate_abstention,appropriate_abstention,unchanged_correct,True,True
+MetaboLLM,v19,Reference-positive,R00086,R00086,,False,True,correct_positive,positive_abstention,correct_to_incorrect,True,True
+MetaboLLM,v20,Deterministic exclusion,,R00086,,False,,wrong_no_match,biomass_excluded,excluded,True,
+MetaboLLM,v21,Reviewed no-match,,,,True,True,appropriate_abstention,appropriate_abstention,unchanged_correct,True,True
+MetaboLLM,v22,Reviewed no-match,,R00086,R00086,False,False,wrong_no_match,wrong_no_match,unchanged_incorrect,True,True

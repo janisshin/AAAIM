@@ -504,15 +504,15 @@ Distinguish explicit model evidence, deterministic derived evidence and inferred
 
 ### Phase 3E: Reaction query simplification and selector evidence enrichment
 
-- [x] **3E.1** Offline identifier-removal ablation complete. Retained internal ChEBI evidence and verified identifier-free retrieval serialization.
-- [x] **3E.2** Matched fine-tuning and checkpoint comparison complete. Selected T1 with identifier-free P1/Q2 and the existing Phase 3B epoch-1 checkpoint.
-- [x] **3E.3** Selector evidence and abstention-contract experiment complete. Preserved the 220 original outcomes and reporting correction at research commit `7e44b74500e2908ce8531038b6fd73c92ba7463a`. The proposed 88-request comparison and 163-reaction pilot remain archived.
-- [x] **3E.4** Production implementation and offline verification complete at `2ca3097f2871e03b8c29a9c33b3c0fab522061b1` on `feature/phase3e-final-integration`.
-- [x] **Final May?Sershen local case study** completed all 44 requests, analysis, prediction-only SBML exports and figures. The [results and verification](benchmark/case_studies/may_sershen_final_local/README.md) are preserved on `results/may-sershen-case-study`.
-- [ ] **Production merge** pending review. See the [proposed production PR summary](benchmark/case_studies/may_sershen_final_local/production_pr_summary.md).
+- [x] **3E.1 / 3E.2** Identifier-removal ablation and matched checkpoint comparison complete. Keep identifier-free T1 and the existing Phase 3B epoch-1 checkpoint.
+- [x] **3E.3** Selector enrichment and structured abstention study complete. The 220 outcomes, reporting correction and historical proposals remain archived at `7e44b74500e2908ce8531038b6fd73c92ba7463a`.
+- [x] **3E.4 / REG-001 / REG-002** Integration and offline verification complete. Preserve the one-sided exclusion and override, deterministic biomass exclusion, and exact artificial-sink instruction. The revised execution used `292bda7bc082fb38508e4588c9fe6fdf15cc518e`.
+- [x] **Final May-Sershen local case study and publication** 42 requests completed on 21 eligible reactions. The [verified replacement publication](benchmark/case_studies/may_sershen_final_local/README.md) supersedes the previous package in place. It retains the reviewed inputs, raw journals, exports and historical matched-set comparison.
+- [x] **Production PR preparation** The [production PR summary](https://github.com/janisshin/AAAIM/blob/feature/phase3e-final-integration/docs/phase3e_final/proposed_pull_request.md) is ready for review.
+- [ ] **Production merge** pending explicit review and authorization.
 - [ ] **GPT case-study evaluation** deferred.
 
-Qwen constrained JSON and MetaboLLM MCQA scored 14/15 and 15/15 on reference-positive reactions, with 0/7 and 2/7 appropriate no-match abstentions. Both were 22/22 response-compliant. The absence of the discriminating cofactor in v6 and the remaining no-match errors are scientific limitations. The run used reviewed species inputs.
+On the matched 21 reactions Qwen stayed at 14/21. MetaboLLM went from 17/21 to 16/21 after abstaining on reference-positive v19. Both revised formats were 21/21 compliant. Remaining no-match errors and the omitted v6 cofactor are case-study findings. Held-out evaluation remains sealed and Phase 5 remains paused within its existing scope.
 
 ## Phase 4: Routed hybrid system, uncertainty, and abstention — bounded study complete
 
@@ -773,10 +773,10 @@ Assuming focused work begins now and LunaStarr can review asynchronously:
 
 This is feasible for an October **writing start**, not necessarily an October submission. A realistic first complete draft is late October to November if collaboration and compute are available. A polished submission is more plausibly November to December. The schedule should be revisited after the integration tests and EM subset ablation, because those are the largest near-term uncertainty reducers.
 
-## Immediate next actions ? current
+## Immediate next actions
 
-1. Review the published May?Sershen local case-study package and the separate production PR summary. Production merge remains pending.
-2. Preserve the historical proposals, results, and sealed held-out inputs. GPT case-study evaluation is deferred.
+1. Review the verified May-Sershen replacement publication and the prepared Phase 3E production PR. Opening and merging the PR require separate authorization.
+2. Preserve the sealed held-out evaluation and the existing Phase 5 pause. GPT case-study evaluation is deferred.
 
 ### LunaStarr MODEL2507280001 request — local status, updated 2026-11-07
 
