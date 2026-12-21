@@ -13,7 +13,7 @@ import sys
 import numpy as np
 import pandas as pd
 
-TREE = Path(__file__).resolve().parents[1]
+TREE = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(TREE))
 os.environ.update(HF_HUB_OFFLINE="1", TRANSFORMERS_OFFLINE="1")
 
