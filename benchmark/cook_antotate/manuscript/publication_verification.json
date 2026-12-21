@@ -88,5 +88,20 @@
     "SUPPLEMENTARY_METHODS.md": "54fed90108af72a03cc77b7a88d3a3c06229709494e9a8f2ae72dd975fced6f6",
     "FIGURE_AND_TABLE_INDEX.md": "80eb4cff667695001b9dce24add685787d40108bff41d311c71f1e08914920fb",
     "QUANTITATIVE_CLAIMS_LEDGER.csv": "ab23f5a6b75ecc993aec0b56c1abae9f2daead7f9fa9e1bc21fb4e9b71d4498d"
+  },
+  "remote_publication_verification": {
+    "repository": "janisshin/AAAIM",
+    "branch": "benchmark/cook-antotate-case-study",
+    "commit": "e3f26257fe41b33f2a656fa31ae3ae9471f2a3f5",
+    "manuscript_tree": "fe7a258132c7435b5ed258ef321c488334f153de",
+    "verified_blob_count": 6,
+    "verification": [
+      "Git remote branch and local commit matched",
+      "GitHub REST commit matched the local root tree",
+      "GitHub REST manuscript tree matched all six local blob IDs and file sizes",
+      "Publication file SHA-256 digests matched",
+      "Protected scientific paths matched the starting commit"
+    ],
+    "scope": "This record identifies the published content commit before this verification receipt was added."
   }
 }
