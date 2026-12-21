@@ -4,16 +4,17 @@ Implementation starts from `feature/phase3e-final-integration` at
 `2ca3097f2871e03b8c29a9c33b3c0fab522061b1`. The current results publication is
 `results/may-sershen-case-study` at `ddcdf510e2a15601f1cf681d1bd0a601bc556e15`.
 The earlier research and 44-request final case study are complete and preserved.
-This authorization covers Steps 0–4, including commits and push to the
-implementation branch. Steps 5–9 await separate authorization.
+The original authorization covered Steps 0–4. Separate authorization covered
+exactly 42 local requests and their evaluation in Steps 5–6. Steps 7–9 await
+separate authorization.
 
 - [x] Step 0. Persist and separately commit the agreed plan.
 - [x] Step 1. Implement deterministic biomass filtering.
 - [x] Step 2. Add REG-002 regression tests and CI coverage.
 - [x] Step 3. Update the selector instructions.
 - [x] Step 4. Complete offline implementation verification.
-- [ ] Step 5. Rerun May–Sershen using Qwen and MetaboLLM.
-- [ ] Step 6. Evaluate the updated case-study results.
+- [x] Step 5. Rerun May–Sershen using Qwen and MetaboLLM.
+- [x] Step 6. Evaluate the updated case-study results.
 - [ ] Step 7. Replace the published May–Sershen results package.
 - [ ] Step 8. Reconcile the roadmap and prepare the production PR.
 - [ ] Step 9. Review and merge production after explicit authorization.
@@ -79,7 +80,12 @@ The verified code and tests are at `8a93abc721f1a7c189af397a84f51a16f9268cc2`. S
 [selector instructions](UPDATED_SELECTOR_INSTRUCTIONS.md), and
 [May preflight](UPDATED_MAY_SERSHEN_PREFLIGHT.md).
 
-## Future Steps 5–9
+## Steps 5–9
+
+Steps 5 and 6 completed exactly 21 Qwen and 21 MetaboLLM attempts with one
+deterministic exclusion, v20. The [execution and evaluation report](REG002_MAY_EXECUTION_REPORT.md)
+records validation, matched-set findings, and the verified local staging
+package. Publication and production PR work remain pending.
 
 After approval, execute one pass per eligible reaction per model (21 Qwen
 grammar-constrained JSON and 21 MetaboLLM MCQA, 42 total). Use the pinned
@@ -109,7 +115,8 @@ or merging a PR requires explicit authorization.
 
 ## Restrictions
 
-No Qwen, MetaboLLM, or GPT inference during Steps 0–4. No model training,
+No inference during Steps 0–4. Steps 5–6 authorized only 42 local requests.
+No GPT inference, model training,
 additional arms, retrieval tuning, new sink keyword filters, reference
 changes, held-out access, results-branch changes, Git history rewriting,
 unrelated worktree changes, or writes to upstream. No PR opening or merge.
