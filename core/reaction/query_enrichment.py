@@ -1,16 +1,21 @@
-"""Reaction-local evidence and retrieval-only query serialization."""
+"""Reaction-local evidence and serialization for retrieval and selection."""
 from dataclasses import dataclass
 from functools import lru_cache
+import json
 import re
 from urllib.parse import unquote
 
 import libsbml
 
 from .retrieval import redact, sha256
-from .compact_query import VERSION as DENSE_QUERY_VERSION, compact_query
+from .compact_query import compact_query
 
 
-LEXICAL_QUERY_VERSION = "phase3d-p1-v1"
+LEXICAL_QUERY_VERSION = "phase3e-p1-no-chebi-v1"
+DENSE_QUERY_VERSION = "phase3e-q2-no-chebi-v1"
+TARGET_VERSION = "phase3e-grounded-target-v1"
+CHEBI_ACCESSION = re.compile(r"(?<![A-Za-z0-9])CHEBI[:_]\d+(?![A-Za-z0-9])", re.I)
+CHEBI_FIELD = r"ChEBI=CHEBI:\d+(?:,CHEBI:\d+)*"
 EC_COMPLETE = re.compile(r"[1-7](?:\.[0-9]+){3}")
 EC_PARTIAL = re.compile(r"[1-7](?:\.(?:[0-9]+|-)){3}")
 EC_MARKED = re.compile(r"(?<![a-z0-9])EC(?:\s*[:=]\s*|\s+|_)?([0-9][0-9.\-A-Za-z]*)", re.I)
@@ -18,6 +23,21 @@ EC_VARIABLE = re.compile(r"^EC([0-9]+)p([0-9]+)p([0-9]+)p([0-9]+)(?:_|etc|$)")
 EC_URI = re.compile(r"^(?:https?://identifiers\.org/|urn:miriam:)?(?:ec-code|ec)[/:]([^/?#]+)$", re.I)
 REACTION_ROLES = {"reaction_cvterm": "annotation", "reaction_name": "explicit_name",
                   "reaction_id": "explicit_id"}
+EC_SOURCES = {"reaction_cvterm": "reaction annotation", "reaction_name": "explicit EC in reaction name",
+              "reaction_id": "explicit EC in reaction identifier", "modifier_cvterm": "SBML modifier annotation",
+              "enzyme_variable": "SBML associated species identifier"}
+
+
+def without_chebi(text):
+    """Remove serialized accessions after chemical resolution and formatting."""
+    text = re.sub(r" \[" + CHEBI_FIELD + r"\]", "", text)
+    text = re.sub(r"(\[)" + CHEBI_FIELD + r"; ", r"\1", text)
+    text = re.sub(r"; " + CHEBI_FIELD + r"(?=; |\])", "", text)
+    return CHEBI_ACCESSION.sub("", text)
+
+
+def compact_json(value):
+    return json.dumps(value, sort_keys=True, separators=(",", ":"), ensure_ascii=False)
 
 
 @dataclass(frozen=True)
@@ -91,7 +111,29 @@ class ReactionContext:
     def retrieval_queries(self, baseline):
         suffixes = self.suffixes()
         lexical = baseline + "".join("\n" + suffixes[flag] for flag in ("B", "C") if flag in suffixes)
-        return lexical, compact_query(baseline, suffixes.get("A", ""))
+        return without_chebi(lexical), without_chebi(compact_query(baseline, suffixes.get("A", "")))
+
+    def selector_target(self, baseline):
+        target = without_chebi(baseline)
+        names = {p.species_id: p.canonical for p in self.participants
+                 if p.canonical and p.stoichiometry is not None and not p.ambiguous and not p.conflict}
+        if names:
+            records = [{"species": without_chebi(sid), "name": without_chebi(redact(name))}
+                       for sid, name in sorted(names.items())]
+            target += "\nCanonical names from supplied species annotations\n" + compact_json(records)
+        claims = set()
+        for claim in self.ec_claims:
+            if not claim.eligible:
+                continue
+            role = "reaction" if claim.source in REACTION_ROLES else claim.role_label
+            record = {"ec": claim.ec, "source": EC_SOURCES[claim.source], "association": role}
+            if role != "reaction":
+                record["species"] = without_chebi(redact(claim.associated_id))
+            claims.add(compact_json(record))
+        if claims:
+            target += ("\nReaction-associated EC support (historical origin unverified)\n["
+                       + ",".join(sorted(claims)) + "]")
+        return target
 
 
 @lru_cache(maxsize=1)

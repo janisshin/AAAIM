@@ -13,11 +13,20 @@ from pydantic import BaseModel, ConfigDict, Field
 from .deprecation import RESOURCE_HELP
 from .retrieval import CONFIG, load_retriever, sha256
 from .species_evidence import CONTRACT_VERSION, build_queries
-from .query_enrichment import DENSE_QUERY_VERSION, LEXICAL_QUERY_VERSION
+from .query_enrichment import DENSE_QUERY_VERSION, LEXICAL_QUERY_VERSION, TARGET_VERSION
 
 logger = logging.getLogger(__name__)
 
-SYSTEM_INSTRUCTIONS = "You annotate one biochemical reaction using only the supplied TARGET and EVIDENCE records. Do not use recalled knowledge, external tools, web search, or identifiers absent from EVIDENCE. If you answer, predicted_kegg_id must be the kegg_id at selected_evidence_rank, and supporting_evidence_ids must name one or more supplied evidence_id values including that selected record. If the evidence is insufficient, abstain. Return only the required structured response."
+SYSTEM_INSTRUCTIONS = (
+    "You annotate one biochemical reaction using only the supplied TARGET and EVIDENCE records. "
+    "Do not use recalled knowledge, external tools, web search, or identifiers absent from EVIDENCE. "
+    "If you answer, predicted_kegg_id must be the kegg_id at selected_evidence_rank, and supporting_evidence_ids "
+    "must name one or more supplied evidence_id values including that selected record. "
+    "If the evidence is insufficient, abstain. Return only the required structured response. "
+    "When abstaining, set abstain to true, predicted_kegg_id and selected_evidence_rank to null, "
+    "and supporting_evidence_ids to an empty list. Give a nonempty abstention_reason and "
+    "reasoning_summary. Abstain when the supplied evidence cannot distinguish the candidates."
+)
 VISIBLE_FIELDS = ("evidence_id", "kegg_id", "fused_rank", "fused_score", "bm25_rank",
                   "trained_biencoder_rank", "name", "definition", "equation", "enzyme", "rclass", "brite")
 
@@ -232,7 +241,8 @@ def annotate_grounded(model_file, *, species_recommendations_df=None, resources=
                       "output_tokens": sum(r.get("output_tokens", 0) for r in usage)}}
     if species_stage is not None:
         metrics["species_stage"] = species_stage
-    metrics["configuration"].update(bm25_query_version=LEXICAL_QUERY_VERSION, dense_query_version=DENSE_QUERY_VERSION)
+    metrics["configuration"].update(bm25_query_version=LEXICAL_QUERY_VERSION, dense_query_version=DENSE_QUERY_VERSION,
+                                    target_version=TARGET_VERSION)
     prefix = Path(save_to or str(model_file))
     csv_path = str(prefix) + "_reactions.csv"
     Path(csv_path).parent.mkdir(parents=True, exist_ok=True)

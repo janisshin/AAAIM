@@ -1,0 +1,32 @@
+{
+  "validation": {
+    "query_parity": 969,
+    "token_length_parity": 969,
+    "truncated": 41,
+    "bm25_saved_positions_compared": 11930328,
+    "dense_saved_positions_compared": 11930328,
+    "fused_saved_positions_compared": 193800,
+    "ranking_differences": [],
+    "production_depth_differences": [],
+    "bm25_hits_at_10": 944,
+    "dense_hits_at_10": 916,
+    "fused_hits_at_10": 949,
+    "fused_hits_at_1": 891,
+    "reference_positives": 969
+  },
+  "may": {
+    "query_parity": 22,
+    "token_length_parity": 22,
+    "truncated": 0,
+    "bm25_saved_positions_compared": 270864,
+    "dense_saved_positions_compared": 270864,
+    "fused_saved_positions_compared": 4400,
+    "ranking_differences": [],
+    "production_depth_differences": [],
+    "bm25_hits_at_10": 15,
+    "dense_hits_at_10": 15,
+    "fused_hits_at_10": 15,
+    "fused_hits_at_1": 15,
+    "reference_positives": 15
+  }
+}

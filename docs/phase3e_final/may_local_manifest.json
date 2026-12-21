@@ -1,0 +1,46 @@
+{
+  "execution_authorized": false,
+  "total_requests": 44,
+  "eligible_reactions": 22,
+  "passes_per_model": 1,
+  "shared_evidence_sha256": "0451e4657aff8b5add040807119dc60eac9081b924bb852a43adbd18fd1656c8",
+  "source_inputs_sha256": "843b384e1d9deac55049d74758ed33a4dabbeed45919869fb58c62d89bf4220e",
+  "retrieval_resource_manifest_sha256": "55d76f537cf5bb3e45804c8aed6ad53f7d184c76ad86c8b29591da4fe373a5b1",
+  "runtime_resource_manifest_sha256": "be7d708e118632615f8daa86629a80ab1b37578496c4abb6fad76084422c8db0",
+  "models": {
+    "qwen_constrained_json": {
+      "requests": 22,
+      "request_file": "qwen_constrained_json.requests.jsonl.gz",
+      "request_file_sha256": "1984c040e009307c7209ec07b477b4bf57e973f8ca31a77e4f01aa3f05045391",
+      "configuration_sha256": "53c1c6a432b5c8cdcb42ba49966b32db1b736af4108f4217edc027d76be5d058",
+      "total_input_tokens": 86051,
+      "input_tokens_min": 3284,
+      "input_tokens_max": 4929,
+      "output_tokens_per_request": 2048,
+      "minimum_context_headroom": 1215,
+      "historical_latency_scaled_seconds": 520.1
+    },
+    "metabolm_mcqa": {
+      "requests": 22,
+      "request_file": "metabolm_mcqa.requests.jsonl.gz",
+      "request_file_sha256": "2e58ac84f1b83ff5c6b6fe9ae8559f2ec908542f801384338cfb84b789dcb5b0",
+      "configuration_sha256": "3606e4e517e6c18e4ba19c97b7e5127efa6c8595ccb71e12d64aaae3524a2197",
+      "total_input_tokens": 86249,
+      "input_tokens_min": 3293,
+      "input_tokens_max": 4938,
+      "output_tokens_per_request": 16,
+      "minimum_context_headroom": 11430,
+      "historical_latency_scaled_seconds": 58.9
+    }
+  },
+  "qwen_grammar_fixture_counts": {
+    "valid_rank_1": 22,
+    "valid_rank_10": 22,
+    "valid_abstain": 22,
+    "wrong_rank": 22,
+    "missing_selected_support": 22,
+    "invalid_abstain_support": 22
+  },
+  "mcqa_mapping_probes_per_letter": 22,
+  "model_generations": 0
+}

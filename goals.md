@@ -502,33 +502,27 @@ Final implementation merged in fork PR #2 and upstream PR #27 (post-merge collab
 
 Distinguish explicit model evidence, deterministic derived evidence and inferred identities. Exclude confirmed target-derived evidence from benchmark queries; report uncertain EC provenance separately. Preserve historical experiments and checkpoints, no rule-based matching, no new database acquisition, no paid inference or held-out access. Completion requires documented EC policy selection, compact-query evaluation, fine-tuning comparison, selected default integration and regression review. This roadmap records the agreed direction; it does not itself execute experiments or merge code.
 
-### Phase 3E: Reaction query simplification and selector evidence enrichment — proposed
+### Phase 3E: Reaction query simplification and selector evidence enrichment — integration ready for review
 
 Motivation: post-PR #27 May–Sershen collaborator report, with reviewed species inputs, reports 15/15 reference retrieval, 12/15 correct selections in run 1 and 11/15 in runs 2–3, seven appropriate no-match abstentions each run, no false selections. v3/v4 have distinguishing model-local EC evidence omitted from selector TARGET; v6 shares EC across cofactor alternatives and is underdetermined from SBML alone; v13 varies with omitted ammonia. Three attempted abstentions per run violate the current empty-support contract. These are development case-study observations, not independent test results.
 
-#### 3E.1 — Offline identifier removal ablation (Experiment A)
+#### 3E.1 — Offline identifier removal ablation (complete)
 
-- [ ] Restore and verify Phase 3D resources, archived Q2 comparator, catalog and tokenizer. Reproduce current P1/Q2 control before changes.
-- [ ] Compare control, BM25-only ChEBI removal, dense-only removal, and both removal. Remove only serialized ChEBI identifiers; retain internal identity records, canonical lookup, KEGG mapping, existing KEGG IDs, EC policy and original chemistry. Keep catalog documents, checkpoint, RRF depth/k and selector unchanged.
-- [ ] Use original 969 validation rows (reused development set), May–Sershen 15 positives and seven no-match rows separately. Freeze ranks before joining references. Report component/fused Recall@1/5/10, MRR, micro/model/cluster macro, paired recoveries/losses and cluster bootstrap, token lengths/truncation and canonical retention, runtime. No held-out access.
+- [x] Verified Phase 3D resources and compared removal of serialized ChEBI from each retrieval representation on the 969 development reactions and 22 May reactions. Retained chemical identity resolution, canonical lookup, mapping, and eligible EC evidence.
 
-#### 3E.2 — Matched identifier-free fine-tuning
+#### 3E.2 — Matched identifier-free fine-tuning (complete)
 
-- [ ] Train compact Q2 without serialized ChEBI IDs from the same verified original pretrained BGE snapshot as Phase 3D.7c, all 3,466 catalog-positive training examples across 21 clusters, same negatives, seed/order, objective, hyperparameters and three-epoch schedule. Verify archived Q2 trained comparator; if unavailable, document and propose matched rerun. No new data or mining from validation.
-- [ ] Re-encode full catalog for changed checkpoints; evaluate epochs 0–3 on existing 969 validation rows. Retain prior cluster-macro fused Recall@10 selection hierarchy (losses vs epoch 0, micro recall, dense MRR, earlier epoch). Compare trained Q2 with and without IDs under matched lexical settings, and existing production checkpoint with and without IDs. Report P1 and no-EC sensitivity, May case study, resource costs and uncertainty. Select method only after review; no automatic promotion.
-- [ ] Estimated compute only: 3–5 minutes ablation, 6–10 minutes training/evaluation on prior RTX 3070 environment; verify actual runtime. Estimates exclude implementation and restoration.
+- [x] Completed matched training, checkpoint comparisons and validation. Selected T1 with identifier-free P1/Q2 and the existing Phase 3B epoch-1 weights. Preserved the experimental checkpoints and rank freezes on the research branch and in the local archive.
 
-#### 3E.3 — Selector evidence and abstention contract (Experiment B)
+#### 3E.3 — Selector evidence and abstention contract (complete within experimental scope)
 
-- [ ] Audit current prompt, schema, raw evidence logs and validation. Freeze identical Top-10 candidate records, reviewed species inputs, provider model/settings and case list across arms. Use current selector as control; compare identifier removal, canonical-name addition, local EC addition with concise source/structural association, explicit empty-support abstention instruction, and combined configuration. Prespecify bounded arms and repeats before inference.
-- [ ] Proposed TARGET retains equation, stoichiometry, reversibility, original species IDs/names and existing direct KEGG IDs; removes literal ChEBI IDs; adds admissible canonical names and eligible reaction-local EC with source and uncertainty. Do not add newly mapped KEGG compound IDs. Equation conveys reactant/product roles; explicitly identify EC-bearing modifier/other structural association without asserting catalysis. Keep full provenance and identifiers in audit logs, not prompt. Flag uncertainty without presenting ambiguous mappings as facts. No publication-derived target evidence, no new database, no kinetic or compartment expansion.
-- [ ] Clarify abstention requires null prediction/rank and empty supporting_evidence_ids; preserve strict validator and candidate schema. EC is soft evidence, not proof; do not force v6 selection or infer missing cofactors solely from rank.
-- [ ] Evaluate all 22 May reactions, including seven no-match and v13 stability; report correct selections, precision, coverage, correct/incorrect abstention, noncompliance, conditional selection, per-reaction repeat stability, token/cost and regressions. Keep manuscript-reference correctness distinct from defensible SBML-only abstention. Prepare a broader paired validation check and exact budget/request plan before any live calls. Separate explicit spending authorization required; no existing Luna/Phase 5 authorization transfers.
+- [x] Completed and froze 220 local JSON outcomes across the 22 May reactions, five arms and two models. S3 and S4 tied for Qwen strict accuracy. S4 improved MetaboLLM response compliance. All arms recorded zero appropriate abstentions on the seven no-match reactions.
+- [x] Published historical plans, the raw ledger, results and reporting correction on `benchmark/phase3e/query_simplification`. The 88-request output-format follow-up and 163-reaction pilot remain archived proposals outside the immediate schedule.
 
-#### 3E.4 — Review and integration
+#### 3E.4 — Production integration and offline verification
 
-- [ ] Review offline retrieval and selector evidence separately; adopt only supported changes. Verify public reaction-only/combined and unchanged species-only behavior, mock response contract, resource/checkpoint identity, exact payload cache invalidation, regression and documentation. Preserve historical artifacts and Phase 3D results. No production change until review.
-- [ ] Record selected architecture and limitations before final freeze; preserve Phase 4/5 and Luna plans and reassess affected claims/request identities. Held-out remains sealed. No additional exploratory optimization without a new decision.
+- [x] Integrated T1 retrieval, S3 TARGET, the S4 JSON clarification, and upstream REG-001 on an isolated branch. Completed exact retrieval, selector evidence, and regression verification. See [the verification report](docs/phase3e_final/README.md).
+- [ ] Review the integration and the frozen two-model case-study plan before authorizing execution. Published benchmark results retain their original configurations.
 
 ## Phase 4: Routed hybrid system, uncertainty, and abstention — bounded study complete
 
@@ -791,11 +785,9 @@ This is feasible for an October **writing start**, not necessarily an October su
 
 ## Immediate next actions — current
 
-1. Restore verified Phase 3D resources and run Phase 3E.1 offline ablation.
-2. Run matched identifier-free fine-tuning (3E.2) and review retrieval results.
-3. Prepare selector evidence/abstention experiment and exact budget; obtain separate authorization before live calls.
-4. Preserve Luna and Phase 5 plans and held-out seal; resolve final freeze and manuscript scope after review.
-5. Keep pending MetaboLM work and archived artifacts intact; remaining worktree cleanup is separate.
+1. Review Phase 3E.4 and authorize the [final May–Sershen local execution](docs/phase3e_final/may_local_plan.md). Run one pass over the reviewed 22 reactions with grammar-constrained Qwen JSON and MetaboLLM MCQA, 44 requests total.
+2. Seal the response ledgers, score the reviewed positives and no-match reactions, and finalize the May–Sershen deliverables.
+3. Consider GPT evaluation later under separate authorization. Preserve Luna and Phase 5 plans, the sealed held-out inputs, historical archives and pending MetaboLLM work.
 
 ### LunaStarr MODEL2507280001 request — local status, updated 2026-11-07
 

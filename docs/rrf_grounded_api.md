@@ -142,16 +142,16 @@ a provider.
 
 ## Reaction-local evidence for retrieval
 
-Grounded reaction annotation automatically uses two query representations.
-BM25 receives the original equation and participant evidence plus supported
-KEGG compound mappings and eligible local EC numbers (P1). The selected
-Phase 3B epoch-1 bi-encoder receives the original equation and compact
-participant descriptions (Q2), which place accepted canonical ChEBI
-names alongside the corresponding original names and identifiers.
-Separate query representations let lexical retrieval use exact codes
-while the bi-encoder receives chemical names in context.
+Grounded reaction annotation uses two query representations without literal
+ChEBI accessions. Both retain the equation, stoichiometry, reversibility,
+participant names and identifiers, and admissible direct KEGG compound IDs.
+BM25 also receives admissible mapped KEGG compounds and eligible reaction-local
+EC numbers (P1). The Phase 3B epoch-1 bi-encoder uses compact participant
+descriptions (Q2), with admissible canonical names beside the original names.
+Mapped compounds and EC suffixes are specific to BM25.
 
-Canonical names use admissible whole-species identities under the
+ChEBI annotations remain available internally for chemical identity resolution,
+canonical names, compound mapping and audit provenance. Canonical names use admissible whole-species identities under the
 [species evidence contract](reaction_species_contract.md). Direct KEGG
 compound IDs and other baseline evidence remain in both queries. Ambiguous
 mapped alternatives and conflicting evidence are recorded in the sidecar.
@@ -166,18 +166,24 @@ queries can still lose information at that limit.
 P1 accepts complete EC numbers from reaction EC
 CVTerms, explicitly EC-marked reaction names or identifiers, and attached
 enzyme variables or modifiers with EC CVTerms. Claims carry their source and
-syntax status in the evidence sidecar. Local EC claims have uncertain
-historical provenance and act as soft lexical evidence. RRF combines each
-component's first 100 ranks and supplies ten candidates to the existing
-grounded selector. The provider target remains the original reaction
-context. The selector chooses from the candidates or abstains. The
-validation results measure reference retrieval.
+syntax status in the evidence sidecar. RRF combines each component's first 100
+ranks and supplies the same ten ordered candidate records to the selector.
+TARGET retains the original reaction context and direct KEGG compound IDs,
+adds admissible canonical names and eligible reaction-local EC claims, and
+omits literal ChEBI accessions and newly mapped KEGG compound IDs. The EC
+claims identify their source and structural association, with historical
+provenance marked as unverified. These claims are supporting evidence.
+Modifier status alone does not establish catalysis, and EC agreement is not
+required for selection.
 
 The `query_enrichment` evidence field records both queries and serializer
 versions, chemical resource hashes, participant roles and compartments,
 mapping alternatives, and EC claims. The sidecar records a retrieval query
 digest and a separate complete provider request digest. Request identity
-includes candidate order, scores, and component ranks.
+includes the finalized TARGET, system instructions, candidate order, scores,
+component ranks, model and generation settings. The sidecar also preserves the
+original equation/participant serialization for audit. The public options and
+supported provider interface retain their existing behavior.
 
 The transitional `RetrievalResources(query_enrichment=...)` argument
 was removed. Drop it from calls. Historical Phase 3D.6 and Phase 3D.7a
@@ -253,6 +259,11 @@ hashes, paths, species status records and resource provenance stay in sidecars.
 Responses use strict `GroundedAnnotation` JSON schema, followed by semantic
 checking of identifiers, ranks, citations, selection/abstention consistency,
 and a nonempty summary. All technical failures have `biological_abstain=None`.
+When abstaining, the selector must set `abstain=true`, use null for
+`predicted_kegg_id` and `selected_evidence_rank`, return an empty
+`supporting_evidence_ids` list, and supply a nonempty reason and summary.
+Selections must cite the offered candidate and its exact rank. The explicit
+instruction restates the existing validator contract.
 
 | Status | Meaning |
 | --- | --- |

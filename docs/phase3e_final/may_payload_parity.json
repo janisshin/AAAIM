@@ -1,0 +1,159 @@
+{
+  "per_reaction": [
+    {
+      "reaction_id": "v1",
+      "s3_target_and_evidence_equal": true,
+      "s4_system_equal": true,
+      "chemical_provenance_equal": true,
+      "historical_s0_s4_complete_id_changed": true
+    },
+    {
+      "reaction_id": "v10",
+      "s3_target_and_evidence_equal": true,
+      "s4_system_equal": true,
+      "chemical_provenance_equal": true,
+      "historical_s0_s4_complete_id_changed": true
+    },
+    {
+      "reaction_id": "v11",
+      "s3_target_and_evidence_equal": true,
+      "s4_system_equal": true,
+      "chemical_provenance_equal": true,
+      "historical_s0_s4_complete_id_changed": true
+    },
+    {
+      "reaction_id": "v12",
+      "s3_target_and_evidence_equal": true,
+      "s4_system_equal": true,
+      "chemical_provenance_equal": true,
+      "historical_s0_s4_complete_id_changed": true
+    },
+    {
+      "reaction_id": "v13",
+      "s3_target_and_evidence_equal": true,
+      "s4_system_equal": true,
+      "chemical_provenance_equal": true,
+      "historical_s0_s4_complete_id_changed": true
+    },
+    {
+      "reaction_id": "v14",
+      "s3_target_and_evidence_equal": true,
+      "s4_system_equal": true,
+      "chemical_provenance_equal": true,
+      "historical_s0_s4_complete_id_changed": true
+    },
+    {
+      "reaction_id": "v15",
+      "s3_target_and_evidence_equal": true,
+      "s4_system_equal": true,
+      "chemical_provenance_equal": true,
+      "historical_s0_s4_complete_id_changed": true
+    },
+    {
+      "reaction_id": "v16",
+      "s3_target_and_evidence_equal": true,
+      "s4_system_equal": true,
+      "chemical_provenance_equal": true,
+      "historical_s0_s4_complete_id_changed": true
+    },
+    {
+      "reaction_id": "v17",
+      "s3_target_and_evidence_equal": true,
+      "s4_system_equal": true,
+      "chemical_provenance_equal": true,
+      "historical_s0_s4_complete_id_changed": true
+    },
+    {
+      "reaction_id": "v18",
+      "s3_target_and_evidence_equal": true,
+      "s4_system_equal": true,
+      "chemical_provenance_equal": true,
+      "historical_s0_s4_complete_id_changed": true
+    },
+    {
+      "reaction_id": "v19",
+      "s3_target_and_evidence_equal": true,
+      "s4_system_equal": true,
+      "chemical_provenance_equal": true,
+      "historical_s0_s4_complete_id_changed": true
+    },
+    {
+      "reaction_id": "v2",
+      "s3_target_and_evidence_equal": true,
+      "s4_system_equal": true,
+      "chemical_provenance_equal": true,
+      "historical_s0_s4_complete_id_changed": true
+    },
+    {
+      "reaction_id": "v20",
+      "s3_target_and_evidence_equal": true,
+      "s4_system_equal": true,
+      "chemical_provenance_equal": true,
+      "historical_s0_s4_complete_id_changed": true
+    },
+    {
+      "reaction_id": "v21",
+      "s3_target_and_evidence_equal": true,
+      "s4_system_equal": true,
+      "chemical_provenance_equal": true,
+      "historical_s0_s4_complete_id_changed": true
+    },
+    {
+      "reaction_id": "v22",
+      "s3_target_and_evidence_equal": true,
+      "s4_system_equal": true,
+      "chemical_provenance_equal": true,
+      "historical_s0_s4_complete_id_changed": true
+    },
+    {
+      "reaction_id": "v3",
+      "s3_target_and_evidence_equal": true,
+      "s4_system_equal": true,
+      "chemical_provenance_equal": true,
+      "historical_s0_s4_complete_id_changed": true
+    },
+    {
+      "reaction_id": "v4",
+      "s3_target_and_evidence_equal": true,
+      "s4_system_equal": true,
+      "chemical_provenance_equal": true,
+      "historical_s0_s4_complete_id_changed": true
+    },
+    {
+      "reaction_id": "v5",
+      "s3_target_and_evidence_equal": true,
+      "s4_system_equal": true,
+      "chemical_provenance_equal": true,
+      "historical_s0_s4_complete_id_changed": true
+    },
+    {
+      "reaction_id": "v6",
+      "s3_target_and_evidence_equal": true,
+      "s4_system_equal": true,
+      "chemical_provenance_equal": true,
+      "historical_s0_s4_complete_id_changed": true
+    },
+    {
+      "reaction_id": "v7",
+      "s3_target_and_evidence_equal": true,
+      "s4_system_equal": true,
+      "chemical_provenance_equal": true,
+      "historical_s0_s4_complete_id_changed": true
+    },
+    {
+      "reaction_id": "v8",
+      "s3_target_and_evidence_equal": true,
+      "s4_system_equal": true,
+      "chemical_provenance_equal": true,
+      "historical_s0_s4_complete_id_changed": true
+    },
+    {
+      "reaction_id": "v9",
+      "s3_target_and_evidence_equal": true,
+      "s4_system_equal": true,
+      "chemical_provenance_equal": true,
+      "historical_s0_s4_complete_id_changed": true
+    }
+  ],
+  "count": 22
+}
