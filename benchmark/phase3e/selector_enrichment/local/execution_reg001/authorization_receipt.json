@@ -1,0 +1,12 @@
+{
+  "authorization_source_sha256": "0775d9a2da384dce8c08d264a5a11d4f10c32a7c2a3c967a291b5261b893da1c",
+  "scope": "Corrected local May\u2013Sershen, one greedy pass per model/reaction/arm",
+  "authorized_local_requests": 220,
+  "corrected_manifest_sha256": "e2bea0089442de79a38c917b204918d25a715dcb8ef04d840f8fe5482c9013ff",
+  "corrected_plan_sha256": {
+    "qwen": "e703aa261aea1d129b42d062e11582a868cff5ead8d55d78165aacfdaa7266d7",
+    "metabollm": "be4ed20a202a7217b2b00418ab12d73dbca03c4d4299322f5779e38e35cbba7e"
+  },
+  "paid_inference_authorized": false,
+  "broader_validation_authorized": false
+}

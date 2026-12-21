@@ -1,0 +1,80 @@
+{
+  "base": "Qwen/Qwen3-4B-Instruct-2507",
+  "base_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "base_files": {
+    "config.json": {
+      "size": 727,
+      "git_blob": "6988f134db143052042f2bd6e0c897bc6a605189",
+      "sha256": "5beea1a4a34c62782bfb2f911c606741a3bab8f92d80a118fa053c28af12e8ba"
+    },
+    "generation_config.json": {
+      "size": 238,
+      "git_blob": "432531a002c181a19de338313d2375e9d7494d7e",
+      "sha256": "835fffe355c9438e7a25be099b3fccaa98350b83451f9fd2d99512e74f1ade48"
+    },
+    "merges.txt": {
+      "size": 1671839,
+      "git_blob": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0",
+      "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+    },
+    "model-00001-of-00003.safetensors": {
+      "size": 3957900840,
+      "sha256": "75311d91bb08cf0b882913da464a1e722a31fb44db35208663487efb7a3d8ed6"
+    },
+    "model-00002-of-00003.safetensors": {
+      "size": 3987450520,
+      "sha256": "0b48adbb1f60e901153d91907ba11ce63bd4b8b584482e730f48808d055dfba1"
+    },
+    "model-00003-of-00003.safetensors": {
+      "size": 99630640,
+      "sha256": "7dd39ccca5e4de123c74c14af44c9bf2eb75df33b4614382af0134528e060d5d"
+    },
+    "model.safetensors.index.json": {
+      "size": 32819,
+      "git_blob": "4747b0297d3109f14db49886972e3369c9a00b2a",
+      "sha256": "d6c42883a895dfef5b0080ed2116a1bcd764f558406b98923d675978a1abf29c"
+    },
+    "tokenizer.json": {
+      "size": 11422654,
+      "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+    },
+    "tokenizer_config.json": {
+      "size": 9377,
+      "git_blob": "51c1be0d9192e7f6e6596de71d0f07d58fbc32ac",
+      "sha256": "a62ff0a2472a0fa1b8eaabcb57c59b58afa42a22831dc141400b6e0cf2b65ce3"
+    },
+    "vocab.json": {
+      "size": 2776833,
+      "git_blob": "4783fe10ac3adce15ac8f358ef5462739852c569",
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    }
+  },
+  "expected_base_chat_template_sha256": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326",
+  "adapter": "MetaboLLM/MetaboLLM-Qwen3-4B",
+  "adapter_revision": "13deefb4762ac259b35bd61a5701c7abd50b02b0",
+  "adapter_files_observed_sha256": {
+    "adapter_config.json": "728604943bbb0d2e4891db2c3f23f45de12d67baf08ffbe8721e63b4e8e5ee4c",
+    "adapter_model.safetensors": "76cb687e8b02c8d5efbe87f2468218e775d7fc8215b459c78b31237173bdc70e",
+    "chat_template.jinja": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326",
+    "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "tokenizer_config.json": "4b5f2f80f84faefe8420e1616671adb1dd3d7e632038d34b1f0e3a1363a51059",
+    "special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd"
+  },
+  "adapter_lora_rank": 32,
+  "adapter_lora_alpha": 64,
+  "historical_metabollm_config_sha256": "5c2bcdf19c77159e1afd9e67035e41ea70784c5abeba96a9e0ebe35a899dde98",
+  "tools": {
+    "torch": "2.7.1+cu128",
+    "transformers": "5.17.0",
+    "peft": "0.21.2",
+    "bitsandbytes": "0.48.1",
+    "accelerate": "1.10.1",
+    "tokenizers": "0.23.1"
+  },
+  "architecture_context": 262144,
+  "phase3e3_combined_context_cap": 8192,
+  "provider_attempts": 0,
+  "gpu": "NVIDIA GeForce RTX 3070",
+  "base_snapshot": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\phase3\\metabolm_grounded_comparison\\_hf_cache\\hub\\models--Qwen--Qwen3-4B-Instruct-2507\\snapshots\\cdbee75f17c01a7cc42f958dc650907174af0554",
+  "adapter_snapshot": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\phase3\\metabolm_grounded_comparison\\_hf_cache\\hub\\models--MetaboLLM--MetaboLLM-Qwen3-4B\\snapshots\\13deefb4762ac259b35bd61a5701c7abd50b02b0"
+}

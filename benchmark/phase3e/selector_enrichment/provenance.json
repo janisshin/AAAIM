@@ -1,0 +1,41 @@
+{
+  "roadmap_main": "540c8399b14214897c34743a4be4fb60b3a6220c",
+  "phase3e2_publication_commit": "0db06f76dbb1df89a029126c72d13b7d35de9678",
+  "provider_attempts": 0,
+  "paid_spend_usd": 0,
+  "held_out_accessed": false,
+  "references_in_plan": false,
+  "openai_sdk": "3.7.0",
+  "python_packages": {
+    "numpy": "2.5.2",
+    "pydantic": "2.13.5"
+  },
+  "sha256": {
+    ".gitignore": "84c6187e32d3f69f025a46ed157afa9f7143ced894ab28384e8d88b4f4023c48",
+    "budget_proposal.md": "c54c92d7e1e6feec2fb4ff789a8c4c51a97b2a2811354ed81aeda6ba7d339a15",
+    "candidate_evidence.jsonl.gz": "0e957ed8f72bb24843e6929345d7aa6e2401154fef24c5eb57e78918b45e31ae",
+    "candidate_freeze.json": "69943d92ee7dc31007cc24c9cf17015cf56d5d388d1f0832ad22f8b79c491cc2",
+    "evaluate.py": "f851a312c5c8751605f730650b7b28b39859f95764092f98ec51c4dc58084219",
+    "execution_protocol.md": "0fb7ced12e729ab1bad880f1168b308120d2e86cd81a511d1a9fd9dcdd6bd189",
+    "experiment_config.json": "06c1007dcf9507484772ce19644210b3a93f5aa5811e5ca7f77dca046a8a0e4e",
+    "field_inventory.md": "a4deb7b715b2a67a5be2b275a42c592bbcb140b8f077e60ab07aad389957d028",
+    "later_reporting_schema.md": "adae49a4f24092d13f85f17a3d3e30ec249f8967177259cb29f62c0dbd037ae8",
+    "ledger.py": "d25fda1a2dd31c59c140df53f5db72a60a7593f25a86ef7a31e6f4b4dd75da31",
+    "may_sershen_failure_audit.md": "c90a5815a78814aff5a61903540450c0837c68ec6657d44cfcd41cf274868631",
+    "prepare.py": "e19942972dbaa708d481311f6b70dea1bc34a23640693c70c119af592916cdf9",
+    "proposed_goals_update.md": "3cb466df3597220bd173cdc84d1498daccbe1d726e2b79457f5133c5ca99e57e",
+    "README.md": "7a62be7099aac06f10fc6ce4c035f4ef936b09e92f84bc208b20836550102479",
+    "render_review.py": "01412e19046b4ca54c96820de3ceb2df825e9003363112a2294b033f7dbddf9a",
+    "request_plan.jsonl.gz": "f68ddd20eb9f25181cf8763cbadb187ad21b721046c1b0e0d657deb17345ca07",
+    "request_plan_manifest.json": "8b8054cee1c9e3b86d3a3b48508ee59c8ba5acad1122f0e0ed61c0e7f048b04b",
+    "resource_manifest.json": "81e2ba4efc640fd02f0b1db3fe5ccb5be3354198a9b71d454098244f1f11f8d2",
+    "response_contract.md": "88e18bf0d24182541b4328a0ff86b00301ba39e9048bf65c61cc3d30f65b86f0",
+    "selector_audit.md": "a2a7c868bec700bc12ed76c74db22310e85652945830a767b42e325bff184546",
+    "selector_prompt_variants.md": "804d6ba946795bc558dfade698c5af6b4fe9297960737774082ed63437a87cc8",
+    "target_serialization_examples.md": "23105d3c78bc8450416cb16a4fd9f1983b87f68cc34fb1692a33e55ec29296e3",
+    "test_selector.py": "39e2eaeb8008abf23a1ab6e70f7bc0f5efe9ac02575b057af73eb03530263848",
+    "token_estimates.csv": "4673b21b72e6fbbfac7ed88f63d7ded8dcd89f4a88110ec82d392abe3cf7ffb3",
+    "validation_followup_plan.md": "ee1ce9df9fb0cab72f0b4b37ee0baaacdef8646298229a722c0015a6ad2a8237",
+    "validation_followup_token_estimates.csv": "4828efbfce18c57bee431f5c737a0814d0e1d19a3d166ca84af7c1c0bad2972e"
+  }
+}

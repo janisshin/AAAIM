@@ -1,0 +1,33 @@
+{
+  "plan_sha256": "f68ddd20eb9f25181cf8763cbadb187ad21b721046c1b0e0d657deb17345ca07",
+  "candidate_sha256": "0e957ed8f72bb24843e6929345d7aa6e2401154fef24c5eb57e78918b45e31ae",
+  "may": {
+    "estimated_input_tokens": 1249425,
+    "reserved_input_tokens": 3643287,
+    "expected_micro_usd": 1421025,
+    "expected_with_30m_write_micro_usd": 1733511,
+    "pessimistic_micro_usd": 12487503,
+    "units": 330,
+    "suggested_cap_usd": 13
+  },
+  "pilot_planning_only": {
+    "estimated_input_tokens": 1448479,
+    "reserved_input_tokens": 4165860,
+    "expected_micro_usd": 1617999,
+    "expected_with_30m_write_micro_usd": 1980238,
+    "pessimistic_micro_usd": 13752966,
+    "units": 326,
+    "suggested_cap_usd": 14
+  },
+  "pricing_source": "https://developers.openai.com/api/docs/models/gpt-6.1-terra",
+  "rates_usd_per_million": {
+    "uncached_input": 1,
+    "cached_input": 0.05,
+    "write_30m": 1.25,
+    "write_12h": 2.5,
+    "output": 5
+  },
+  "authorization_present": false,
+  "max_attempts_per_unit": 1,
+  "distinct_payloads": 100
+}

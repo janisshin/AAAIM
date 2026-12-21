@@ -1,0 +1,22 @@
+{
+  "arms": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+  ],
+  "repeats": 3,
+  "shuffle_seed": 20261219,
+  "model": "gpt-6.1-terra",
+  "endpoint": "https://api.openai.com/v1/responses",
+  "reasoning_effort": "low",
+  "service_tier": "default",
+  "max_output_tokens": 2048,
+  "store": false,
+  "tools": [],
+  "max_attempts_per_unit": 1,
+  "authorization_present": false,
+  "held_out_accessed": false,
+  "provider_attempts": 0
+}

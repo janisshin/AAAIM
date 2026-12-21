@@ -1,0 +1,5 @@
+﻿# Results and decision template
+
+The evaluator consumes a complete terminal ledger plus a separate JSON map from each of the 22 reaction IDs to accepted identifiers. The seven reviewed no-match entries have empty arrays. It writes per-reaction predictions, compliance cases, repeat stability, cohort metrics, paired changes, reaction-level paired summaries, focal cases and cost/runtime outputs. The publication figure uses repeat_metrics.csv.
+
+After authorized inference, annotate the focal reactions using the frozen target evidence and candidate fields. Document valid selections, valid abstentions, compliance failures and operational failures from the raw responses. Keep manuscript reference outcomes separate from SBML-only defensibility. Compare repeat-level accuracy, correctness conditional on retrieval, no-match behavior, coverage, precision, compliance and spend. Report which paired reactions gained or lost outcomes and whether deviations coincide with model identity or provider time. Choose a bounded recommendation after reviewing these outcomes. This template contains no measured results.

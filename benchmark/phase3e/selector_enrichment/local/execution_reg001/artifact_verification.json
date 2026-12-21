@@ -1,0 +1,13 @@
+{
+  "initial_artifact_checksums_verified": 42,
+  "primary_terminal_count": 220,
+  "operational_failures": 0,
+  "interrupted": 0,
+  "smoke_included": false,
+  "paid_calls": 0,
+  "plan_sha256_by_model": {
+    "qwen": "e703aa261aea1d129b42d062e11582a868cff5ead8d55d78165aacfdaa7266d7",
+    "metabollm": "be4ed20a202a7217b2b00418ab12d73dbca03c4d4299322f5779e38e35cbba7e"
+  },
+  "pytest_exit_code": 0
+}

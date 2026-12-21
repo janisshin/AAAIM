@@ -1,0 +1,90 @@
+{
+  "source_gpt_plan_sha256": "f68ddd20eb9f25181cf8763cbadb187ad21b721046c1b0e0d657deb17345ca07",
+  "candidate_sha256": "0e957ed8f72bb24843e6929345d7aa6e2401154fef24c5eb57e78918b45e31ae",
+  "models": {
+    "qwen": {
+      "units": 330,
+      "suggested_one_repeat_units": 110,
+      "chat_template_sha256": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326",
+      "tokenizer_reported_max_length": 1010000,
+      "min_prompt_tokens": 3454,
+      "max_prompt_tokens": 5246,
+      "fit_count": 330,
+      "plan_sha256": "9a6698be9466420fe413fdef59ca3f8685cd2c7eeda815f39be07f7e92e3d8e1",
+      "generation": {
+        "do_sample": false,
+        "prefill_chunk_size": 512,
+        "use_cache": true,
+        "num_beams": 1,
+        "max_new_tokens": 2048,
+        "pad_token_id": 151643,
+        "eos_token_id": [
+          151645,
+          151643
+        ]
+      },
+      "load_seconds": 9.688434899995627,
+      "smoke_count": 2,
+      "smoke_seconds": [
+        37.313221299998986,
+        43.470885100003215
+      ],
+      "smoke_status": [
+        "selected",
+        "selected"
+      ],
+      "peak_allocated_mib": 3660.4248046875,
+      "peak_reserved_mib": 5248.0,
+      "estimated_hours_330": [
+        3.4230698510832394,
+        3.9875223660836268
+      ],
+      "estimated_hours_110": [
+        1.1428174383055234,
+        1.3309682766389859
+      ]
+    },
+    "metabollm": {
+      "units": 330,
+      "suggested_one_repeat_units": 110,
+      "chat_template_sha256": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326",
+      "tokenizer_reported_max_length": 1010000,
+      "min_prompt_tokens": 3454,
+      "max_prompt_tokens": 5246,
+      "fit_count": 330,
+      "plan_sha256": "f5e296409cc71ab3af3d3d4258ff65ffebde4448991a35e36aef7f3de9c99a1d",
+      "generation": {
+        "do_sample": false,
+        "prefill_chunk_size": 512,
+        "use_cache": true,
+        "num_beams": 1,
+        "max_new_tokens": 512
+      },
+      "load_seconds": 10.659902799998235,
+      "smoke_count": 2,
+      "smoke_seconds": [
+        39.902680999999575,
+        39.6438605000003
+      ],
+      "smoke_status": [
+        "schema_invalid",
+        "selected"
+      ],
+      "peak_allocated_mib": 3891.943359375,
+      "peak_reserved_mib": 5072.0,
+      "estimated_hours_330": [
+        3.6369816299444717,
+        3.660706842444405
+      ],
+      "estimated_hours_110": [
+        1.2143012660555643,
+        1.2222096702222087
+      ]
+    }
+  },
+  "smoke_excluded": true,
+  "primary_requests_executed": 0,
+  "paid_requests_executed": 0,
+  "sampling_seed": null,
+  "decoding": "greedy, schema prompted; strict post-generation validation"
+}

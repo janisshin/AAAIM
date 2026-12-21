@@ -1,0 +1,8 @@
+﻿# Separate 163-reaction follow-up
+
+Use the frozen identifier-only pilot_sample.csv validation manifest. All 163 identities matched the verified validation T1 freeze. The offline pilot cost sidecar binds the T1 candidate digest for each row and computes a planning estimate for S0 plus an upper planning allowance for the selected enriched arm. S0 uses the original Q0/TARGET and document fields from T1. The enriched estimate reserves up to 1,024 extra wire bytes plus 512 per serialized participant and four times the existing eligible-EC suffix byte count. The selected arm cannot be known before May review.
+
+After review, rebuild the exact target variants from the frozen validation participant and EC projection for these identities and verify candidate digest parity with the sidecar. Freeze the exact changed TARGETs and re-estimate tokens and spend before separate follow-up authorization. The budget covers one matched repeat per arm on 163 reactions, or 326 requests. Freeze an interleaved paired sequence, keeping model, tier, structured output, reasoning and 2,048 output ceiling fixed.
+
+Join the original pilot reference definitions only after response intake freezes. Use reaction-paired summaries for exact reference-based selection, appropriate abstention under the existing rubric, noncompliance and operational failures. Report coverage and selective accuracy with denominators and use model-cluster-aware intervals where the pilot supports them. The pilot is reused development data, and historical accuracy involved other retrieval or selector settings. No follow-up request is authorized by this proposal.
+

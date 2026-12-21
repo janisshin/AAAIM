@@ -1,0 +1,16 @@
+{
+  "protocol": "Phase 3E.3 corrected single-pass local selector",
+  "plans": {
+    "qwen": "e703aa261aea1d129b42d062e11582a868cff5ead8d55d78165aacfdaa7266d7",
+    "metabollm": "be4ed20a202a7217b2b00418ab12d73dbca03c4d4299322f5779e38e35cbba7e"
+  },
+  "gate_sha256": "fbc57d816b79909cf56dc9afa4d18d2ffc3818e07f81a85ee9cbd2fc72d2c5b5",
+  "inference_freeze_sha256": "0cbfddfe8d376d22e6e8329c9eda02fea33ef710c530d80d42fdacce2177494c",
+  "reference_source_sha256": "5ad90922838c8e6552eb661a58f6b3e52846a2a91685b2e5b1c2bb8f5e8b79cd",
+  "raw_results_frozen_before_labels": true,
+  "primary_terminal_count": 220,
+  "smoke_used": false,
+  "held_out_access": false,
+  "paid_calls": 0,
+  "report_time": "2026-12-21T01:04:57.120632+00:00"
+}

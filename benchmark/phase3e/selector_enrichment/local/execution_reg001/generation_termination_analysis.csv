@@ -1,0 +1,12 @@
+model,arm,termination,n
+qwen,S0,eos,22
+qwen,S1,eos,22
+qwen,S2,eos,22
+qwen,S3,eos,22
+qwen,S4,eos,22
+metabollm,S0,eos,22
+metabollm,S1,eos,21
+metabollm,S1,generation_limit,1
+metabollm,S2,eos,22
+metabollm,S3,eos,22
+metabollm,S4,eos,22

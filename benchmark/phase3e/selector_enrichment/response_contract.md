@@ -1,0 +1,8 @@
+﻿# Response contract and scoring
+
+An abstention requires abstain=true, predicted_kegg_id=null, selected_evidence_rank=null and supporting_evidence_ids=[]. It also requires a nonblank abstention_reason and reasoning_summary and numeric confidence in [0,1]. A selection requires abstain=false, a supplied candidate, its exact rank, and distinct support IDs that include the selected evidence. The abstention reason must be null or blank on selection. The strict existing schema rejects malformed objects and unknown keys. Its semantic validator rejects evidence-noncompliant attempts without repair.
+
+Later scoring preserves all 22 reactions per repeat. On the 15 positives, a valid reference-matching selection counts as correct. Other selections, valid abstentions, contract failures and operational failures remain distinct. On seven reviewed no-match reactions, valid abstention counts as appropriate and a selection as incorrect. Report successful-retrieval conditional accuracy separately. For valid selected predictions, precision and selective accuracy use the same selected denominator in this single-label setting. Coverage divides valid selections by all reactions. The metric denominators remain explicit for cohort-specific results.
+
+Abstention compliance divides valid abstentions by parsed attempts claiming abstain=true. Overall schema compliance measures strict JSON/schema compliance separately from semantic evidence compliance. Incomplete, refusal, invalid provider identity, missing body, and transport errors retain their operational statuses. Reports preserve input and output usage, returned model and fingerprint when available, and per-unit runtime. Unavailable usage remains unknown, with a full conservative reservation retained.
+

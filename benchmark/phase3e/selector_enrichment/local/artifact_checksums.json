@@ -1,0 +1,16 @@
+{
+  "evaluation_protocol.md": "eb7964c17102daedd149071c287da81b094f3f9d13faa1d16afff7194fcf55ae",
+  "local_plan_manifest.json": "8424920ede3bb44e7fbc19e4aa96388095f173db31a8e5c9055f827dcf3d6faf",
+  "metabollm_plan.jsonl.gz": "f5e296409cc71ab3af3d3d4258ff65ffebde4448991a35e36aef7f3de9c99a1d",
+  "metabollm_smoke.jsonl.gz": "072a9b5d499985e5816012bc87671ef8c4a8b0fda5cba710e93f9e5ff79851b3",
+  "metabollm_token_lengths.csv": "1c5784314637b8226cfe2b0e8e4091348bb20be30402f33aed109ef6737ae7be",
+  "prepare_local.py": "54d1a110a1d5b998b26e7f16c0a38bb8bdc4a8b82f8352d7db4ede87bf163585",
+  "proposed_roadmap_update.md": "ff61924c80cfe7f27bfc9bd99b37ea40b49cedab70c46fd1d3d685aa74addb8e",
+  "qwen_plan.jsonl.gz": "9a6698be9466420fe413fdef59ca3f8685cd2c7eeda815f39be07f7e92e3d8e1",
+  "qwen_smoke.jsonl.gz": "98044062c2071f7d426560b73b7afabbd185bdcb9ea740ddae39a840ad4086bf",
+  "qwen_token_lengths.csv": "0619efd2e61c10433f42fcfb1c9643cdd6fec114076f6aa4f594e7ff0d6de89b",
+  "README.md": "1e05358623268658807906f212c8f329fe55a28fb3297964bb43c9dc9aeb46e3",
+  "report_local.py": "a1f382ab9e37a6f70151aad418a0a18bb565cb8a4b51957da496ac49b0f7e038",
+  "test_local.py": "58980155b2a7636cc990890b09fa90c0edefa0642bd302f70bc5fae35bdcc56b",
+  "verified_models.json": "813ef3016ad3b82a0b481d6431225ad37ad651dcab3235448d0d5d433323ca70"
+}

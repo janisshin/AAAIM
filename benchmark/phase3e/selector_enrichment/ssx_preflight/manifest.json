@@ -1,0 +1,49 @@
+{
+  "gate_sha256": "fbc57d816b79909cf56dc9afa4d18d2ffc3818e07f81a85ee9cbd2fc72d2c5b5",
+  "models": {
+    "qwen": {
+      "units": 110,
+      "plan_sha256": "e703aa261aea1d129b42d062e11582a868cff5ead8d55d78165aacfdaa7266d7",
+      "estimated_hours": [
+        1.1428174383055234,
+        1.3309682766389859
+      ],
+      "generation": {
+        "do_sample": false,
+        "prefill_chunk_size": 512,
+        "use_cache": true,
+        "num_beams": 1,
+        "max_new_tokens": 2048,
+        "pad_token_id": 151643,
+        "eos_token_id": [
+          151645,
+          151643
+        ]
+      },
+      "historical_plan_sha256": "9a6698be9466420fe413fdef59ca3f8685cd2c7eeda815f39be07f7e92e3d8e1"
+    },
+    "metabollm": {
+      "units": 110,
+      "plan_sha256": "be4ed20a202a7217b2b00418ab12d73dbca03c4d4299322f5779e38e35cbba7e",
+      "estimated_hours": [
+        1.2143012660555643,
+        1.2222096702222087
+      ],
+      "generation": {
+        "do_sample": false,
+        "prefill_chunk_size": 512,
+        "use_cache": true,
+        "num_beams": 1,
+        "max_new_tokens": 512
+      },
+      "historical_plan_sha256": "f5e296409cc71ab3af3d3d4258ff65ffebde4448991a35e36aef7f3de9c99a1d"
+    }
+  },
+  "total_reactions": 22,
+  "eligible_reference_positive": 15,
+  "eligible_no_match": 7,
+  "exchange_skipped": 0,
+  "total_local_requests": 220,
+  "historical_paid_plan_sha256": "f68ddd20eb9f25181cf8763cbadb187ad21b721046c1b0e0d657deb17345ca07",
+  "execution_authorized": false
+}

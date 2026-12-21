@@ -1,0 +1,37 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\janis\Documents\software_projects\janisshin\AAAIM
+plugins: anyio-4.14.2
+collected 154 items
+
+benchmark\integration_worktrees\phase3e\benchmark\phase3e\selector_enrichment\local\execution_reg001\test_execution_reg001.py . [  0%]
+..                                                                       [  1%]
+benchmark\integration_worktrees\phase3e\benchmark\phase3e\selector_enrichment\ssx_preflight\test_ssx_preflight.py . [  2%]
+..                                                                       [  3%]
+benchmark\integration_worktrees\phase3e\benchmark\phase3e\selector_enrichment\test_selector.py . [  4%]
+...............                                                          [ 14%]
+benchmark\integration_worktrees\phase3e\benchmark\phase3e\selector_enrichment\local\test_local.py . [ 14%]
+....                                                                     [ 17%]
+benchmark\integration_worktrees\phase3e\tests\test_public_rrf_grounded.py . [ 18%]
+........................................................................ [ 64%]
+........s.s..........................                                    [ 88%]
+benchmark\integration_worktrees\phase3e\tests\test_phase3_retrieval.py . [ 89%]
+................                                                         [100%]
+
+============================== warnings summary ===============================
+aaaim\Lib\site-packages\anyio\pytest_plugin.py:14
+  C:\Users\janis\Documents\software_projects\janisshin\AAAIM\aaaim\Lib\site-packages\anyio\pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+benchmark/integration_worktrees/phase3e/benchmark/phase3e/selector_enrichment/ssx_preflight/test_ssx_preflight.py::test_actual_may_preflight_reuses_evidence_without_inference
+  C:\Users\janis\Documents\software_projects\janisshin\AAAIM\benchmark\integration_worktrees\phase3e\benchmark\phase3e\query_simplification\ablation\run_ablation.py:49: FutureWarning: GzipFile was opened for writing, but this will change in future Python releases.  Specify the mode argument for opening it for writing.
+    with path.open("wb") as stream, gzip.GzipFile(filename="", fileobj=stream, mtime=0) as zipped:
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+SKIPPED [1] benchmark\integration_worktrees\phase3e\tests\test_public_rrf_grounded.py:826: Set AAAIM_TEST_ENCODER_DIR to an explicitly installed selected archive
+SKIPPED [1] benchmark\integration_worktrees\phase3e\tests\test_public_rrf_grounded.py:872: Explicit full-catalog CPU smoke test not requested
+================= 152 passed, 2 skipped, 2 warnings in 18.74s =================
