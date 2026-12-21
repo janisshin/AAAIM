@@ -1,5 +1,11 @@
 # Phase 3E.4 final integration and offline verification
 
+This report records the original 22-reaction offline integration freeze.
+For the final REG-002 behavior and 21-reaction local evaluation, see the
+[implementation report](REG002_IMPLEMENTATION_REPORT.md) and
+[execution report](REG002_MAY_EXECUTION_REPORT.md). The
+[final PR summary](proposed_pull_request.md) covers the complete branch.
+
 The default grounded reaction workflow uses T1 retrieval, S3 biological TARGET
 evidence, and the S4 clarification of the existing JSON abstention contract.
 The production response schema, strict semantic validation, provider backend and

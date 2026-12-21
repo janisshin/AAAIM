@@ -502,27 +502,17 @@ Final implementation merged in fork PR #2 and upstream PR #27 (post-merge collab
 
 Distinguish explicit model evidence, deterministic derived evidence and inferred identities. Exclude confirmed target-derived evidence from benchmark queries; report uncertain EC provenance separately. Preserve historical experiments and checkpoints, no rule-based matching, no new database acquisition, no paid inference or held-out access. Completion requires documented EC policy selection, compact-query evaluation, fine-tuning comparison, selected default integration and regression review. This roadmap records the agreed direction; it does not itself execute experiments or merge code.
 
-### Phase 3E: Reaction query simplification and selector evidence enrichment — integration ready for review
+### Phase 3E: Reaction query simplification and selector evidence enrichment
 
-Motivation: post-PR #27 May–Sershen collaborator report, with reviewed species inputs, reports 15/15 reference retrieval, 12/15 correct selections in run 1 and 11/15 in runs 2–3, seven appropriate no-match abstentions each run, no false selections. v3/v4 have distinguishing model-local EC evidence omitted from selector TARGET; v6 shares EC across cofactor alternatives and is underdetermined from SBML alone; v13 varies with omitted ammonia. Three attempted abstentions per run violate the current empty-support contract. These are development case-study observations, not independent test results.
+- [x] **3E.1 / 3E.2** Identifier-removal ablation and matched checkpoint comparison complete. Keep identifier-free T1 and the existing Phase 3B epoch-1 checkpoint.
+- [x] **3E.3** Selector enrichment and structured abstention study complete. The 220 outcomes, reporting correction and historical proposals remain archived at `7e44b74500e2908ce8531038b6fd73c92ba7463a`.
+- [x] **3E.4 / REG-001 / REG-002** Integration and offline verification complete. Preserve the one-sided exclusion and override, deterministic biomass exclusion, and exact artificial-sink instruction. The revised execution used `292bda7bc082fb38508e4588c9fe6fdf15cc518e`.
+- [x] **Final May-Sershen local case study and publication** 42 requests completed on 21 eligible reactions. The [verified replacement publication](https://github.com/janisshin/AAAIM/tree/results/may-sershen-case-study/benchmark/case_studies/may_sershen_final_local) supersedes the previous package in place. It retains the reviewed inputs, raw journals, exports and historical matched-set comparison.
+- [x] **Production PR preparation** The [production PR summary](docs/phase3e_final/proposed_pull_request.md) is ready for review.
+- [ ] **Production merge** pending explicit review and authorization.
+- [ ] **GPT case-study evaluation** deferred.
 
-#### 3E.1 — Offline identifier removal ablation (complete)
-
-- [x] Verified Phase 3D resources and compared removal of serialized ChEBI from each retrieval representation on the 969 development reactions and 22 May reactions. Retained chemical identity resolution, canonical lookup, mapping, and eligible EC evidence.
-
-#### 3E.2 — Matched identifier-free fine-tuning (complete)
-
-- [x] Completed matched training, checkpoint comparisons and validation. Selected T1 with identifier-free P1/Q2 and the existing Phase 3B epoch-1 weights. Preserved the experimental checkpoints and rank freezes on the research branch and in the local archive.
-
-#### 3E.3 — Selector evidence and abstention contract (complete within experimental scope)
-
-- [x] Completed and froze 220 local JSON outcomes across the 22 May reactions, five arms and two models. S3 and S4 tied for Qwen strict accuracy. S4 improved MetaboLLM response compliance. All arms recorded zero appropriate abstentions on the seven no-match reactions.
-- [x] Published historical plans, the raw ledger, results and reporting correction on `benchmark/phase3e/query_simplification`. The 88-request output-format follow-up and 163-reaction pilot remain archived proposals outside the immediate schedule.
-
-#### 3E.4 — Production integration and offline verification
-
-- [x] Integrated T1 retrieval, S3 TARGET, the S4 JSON clarification, and upstream REG-001 on an isolated branch. Completed exact retrieval, selector evidence, and regression verification. See [the verification report](docs/phase3e_final/README.md).
-- [ ] Review the integration and the frozen two-model case-study plan before authorizing execution. Published benchmark results retain their original configurations.
+On the matched 21 reactions Qwen stayed at 14/21. MetaboLLM went from 17/21 to 16/21 after abstaining on reference-positive v19. Both revised formats were 21/21 compliant. Remaining no-match errors and the omitted v6 cofactor are case-study findings. Held-out evaluation remains sealed and Phase 5 remains paused within its existing scope.
 
 ## Phase 4: Routed hybrid system, uncertainty, and abstention — bounded study complete
 
@@ -783,11 +773,10 @@ Assuming focused work begins now and LunaStarr can review asynchronously:
 
 This is feasible for an October **writing start**, not necessarily an October submission. A realistic first complete draft is late October to November if collaboration and compute are available. A polished submission is more plausibly November to December. The schedule should be revisited after the integration tests and EM subset ablation, because those are the largest near-term uncertainty reducers.
 
-## Immediate next actions — current
+## Immediate next actions
 
-1. Review Phase 3E.4 and authorize the [final May–Sershen local execution](docs/phase3e_final/may_local_plan.md). Run one pass over the reviewed 22 reactions with grammar-constrained Qwen JSON and MetaboLLM MCQA, 44 requests total.
-2. Seal the response ledgers, score the reviewed positives and no-match reactions, and finalize the May–Sershen deliverables.
-3. Consider GPT evaluation later under separate authorization. Preserve Luna and Phase 5 plans, the sealed held-out inputs, historical archives and pending MetaboLLM work.
+1. Review the verified May-Sershen replacement publication and the prepared Phase 3E production PR. Opening and merging the PR require separate authorization.
+2. Preserve the sealed held-out evaluation and the existing Phase 5 pause. GPT case-study evaluation is deferred.
 
 ### LunaStarr MODEL2507280001 request — local status, updated 2026-11-07
 

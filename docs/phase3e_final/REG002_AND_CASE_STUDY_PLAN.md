@@ -1,12 +1,13 @@
 # REG-002 and final May–Sershen case-study plan
 
 Implementation starts from `feature/phase3e-final-integration` at
-`2ca3097f2871e03b8c29a9c33b3c0fab522061b1`. The current results publication is
-`results/may-sershen-case-study` at `ddcdf510e2a15601f1cf681d1bd0a601bc556e15`.
+`2ca3097f2871e03b8c29a9c33b3c0fab522061b1`. The preceding results publication
+was `ddcdf510e2a15601f1cf681d1bd0a601bc556e15`. The verified replacement on
+`results/may-sershen-case-study` is `afbddd125567ae853b1993e44fd4ab42c5817940`.
 The earlier research and 44-request final case study are complete and preserved.
 The original authorization covered Steps 0–4. Separate authorization covered
-exactly 42 local requests and their evaluation in Steps 5–6. Steps 7–9 await
-separate authorization.
+exactly 42 local requests and their evaluation in Steps 5–6, then publication
+and PR preparation in Steps 7–8. Step 9 awaits separate authorization.
 
 - [x] Step 0. Persist and separately commit the agreed plan.
 - [x] Step 1. Implement deterministic biomass filtering.
@@ -15,8 +16,8 @@ separate authorization.
 - [x] Step 4. Complete offline implementation verification.
 - [x] Step 5. Rerun May–Sershen using Qwen and MetaboLLM.
 - [x] Step 6. Evaluate the updated case-study results.
-- [ ] Step 7. Replace the published May–Sershen results package.
-- [ ] Step 8. Reconcile the roadmap and prepare the production PR.
+- [x] Step 7. Replace the published May–Sershen results package.
+- [x] Step 8. Reconcile the roadmap and prepare the production PR.
 - [ ] Step 9. Review and merge production after explicit authorization.
 
 ## Steps 1–4
@@ -85,7 +86,10 @@ The verified code and tests are at `8a93abc721f1a7c189af397a84f51a16f9268cc2`. S
 Steps 5 and 6 completed exactly 21 Qwen and 21 MetaboLLM attempts with one
 deterministic exclusion, v20. The [execution and evaluation report](REG002_MAY_EXECUTION_REPORT.md)
 records validation, matched-set findings, and the verified local staging
-package. Publication and production PR work remain pending.
+package. The [replacement publication](https://github.com/janisshin/AAAIM/tree/afbddd125567ae853b1993e44fd4ab42c5817940/benchmark/case_studies/may_sershen_final_local)
+was pushed and verified in place. All 48 local and 57 published payload
+checksums verified. The [PR summary](proposed_pull_request.md) is prepared
+against verified upstream main. No PR has been opened or merged.
 
 After approval, execute one pass per eligible reaction per model (21 Qwen
 grammar-constrained JSON and 21 MetaboLLM MCQA, 42 total). Use the pinned
