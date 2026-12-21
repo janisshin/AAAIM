@@ -1,13 +1,20 @@
 ﻿# Cook–Antotate roadmap — revised execution gates
 
-**Current checkpoint: Prompt 14C quantitative reaction evaluation complete.**
+**Current checkpoint: Prompt 15 integrated species and reaction error analysis complete.**
+
+The [integrated analysis](staged/integrated_error_analysis_report.md) examined
+the four discordant comparisons and joined all 57 eligible reactions to the
+frozen species evidence. The RRF top ten hit all 27 strict references with
+missing or mapping-disagreeing chemical evidence, and Qwen selected 26 of
+those references. The single strict selection disagreement concerned
+stereochemical specificity. Prompt 16 publication packaging remains separate.
 
 The [reaction evaluation](staged/reaction_evaluation_report.md) scored 49
 strict reference transformations. RRF rank one matched 46 and grounded
 Qwen selection matched 48, with three paired gains and one loss. All 57
 eligible transformations received an annotation. The eight unresolved cases
 contributed to coverage only. The 37 verified sinks were evaluated separately
-as deterministic structural exclusions. Prompt 15 remains a separate checkpoint.
+as deterministic structural exclusions.
 
 The [corrected Phase 3D baseline](staged/corrected_reaction_baseline_report.md)
 is now primary for reaction evaluation and manuscript reporting. It retains all
@@ -23,8 +30,7 @@ Cook–Antotate run predates the restored filter and remains the historical
 baseline.
 Reference construction used the original equations, published model annotations,
 model-implied EC numbers and the full frozen KEGG reaction catalog. The
-row-level reference and evidence remain local. Reaction accuracy is pending
-a separate evaluation checkpoint.
+row-level reference and evidence remain local. Prompt 14C reports reaction accuracy.
 
 The [offline reviewer preparation report](staged/reaction_review_preparation_report.md)
 records the verified source-ordered dataset of 94 reactions and the separate
@@ -65,7 +71,7 @@ or model export was executed in Prompt 13.
 | Prompt 14B.2 — source-based KEGG reaction reference | Original model equations, published species annotations, model-implied ECs and full KEGG catalog, with independent sink verification | Complete; 94 reference rows, 49 supported identifiers and eight unresolved transformations. Accuracy evaluation is a later checkpoint |
 | Prompt 14B.3 — corrected primary reaction baseline | Integrate REG-001, verify structural exclusion and reuse equivalent eligible predictions | Complete; 37 structural exclusions, 57 verified reused predictions, zero new retrieval or inference |
 | Prompt 14C — reaction evaluation | Evaluate the corrected baseline against the separately constructed reaction reference | Complete. Strict Qwen exact-match accuracy 48/49 and RRF rank-one accuracy 46/49. All 37 modeling sinks were structurally excluded |
-| Prompt 15 — error analysis | Species failures, rejected reaction annotations, degradation sinks, zero abstention, confidence and manual curation burden | Separate checkpoint; no optimization or prediction changes implied |
+| Prompt 15 — error analysis | Species-to-reaction evidence, paired selection changes, unresolved references and equation-group sensitivity | Complete. Verified analysis of frozen outputs, with no retrieval, inference or adjudication |
 | Prompt 16 — final deliverables | Publication figures/manuscript results, separate automated and reviewed annotated model exports, reproducibility archive | Separate approval; no export in Prompt 13 |
 
 Prompt 14B.2 authorizes a source-based KEGG reaction reference for this model.

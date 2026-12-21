@@ -31,3 +31,8 @@ reaction_evaluation_results.json -text
 reaction_evaluation_figures/*.svg -text
 reaction_evaluation_figures/*.png binary
 reaction_evaluation_figures/manifest.json -text
+# Prompt 15 binds generated figures to the exact aggregate bytes.
+integrated_error_analysis_results.json -text
+integrated_error_analysis_figures/*.svg -text
+integrated_error_analysis_figures/*.png binary
+integrated_error_analysis_figures/manifest.json -text

@@ -1,0 +1,14 @@
+{
+  "results_sha256": "83e21524ccd4314d549640f807269566fff11a32ad76d17bd67a0e4006dbf481",
+  "matplotlib": "3.11.2",
+  "figures": {
+    "supplement1_stratified_reaction_performance": {
+      "png": "701c83c004c1805fbad21ed60ab2fc14a003d473e6819aa80590da7b11f79625",
+      "svg": "eec667f09ea11f399167f4176f145f23ebfb5ddb97ec35faf458917a72ae0bba"
+    },
+    "supplement2_species_to_reaction_evidence": {
+      "png": "0f38e15faf6fd5940d5dec3a979c58690397eb64e5a58e4d8ae045825539025c",
+      "svg": "1797f70e5f5ff67b9e4dfc3f6e6ffce26b715e30491c104a2df61ceb6e15e945"
+    }
+  }
+}
