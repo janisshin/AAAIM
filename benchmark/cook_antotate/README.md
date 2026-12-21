@@ -1,79 +1,27 @@
-﻿# Cook–Antotate evaluation case study
+# Cook–Antotate evaluation case study
 
-**Staged preparation is complete:** [runner and execution gates](staged/README.md),
-[preparation report](staged/preparation_report.md). The planned attempt population
-is **all 101 S001 species**, using established AAAIM AUTO normalization and
-classification before retrieval. The Phase 1 categories below are inventory,
-not an allowlist.
+Experimental execution and evaluation are complete. Prompt 16A prepared the canonical branch and verified the private archive. Manuscript packaging remains a separate checkpoint. [Archive manifest](ARCHIVE_MANIFEST.md) · [Artifact inventory](artifact_inventory.json) · [Reproducibility manifest](reproducibility_manifest.json) · [Cleanup plan](repository_cleanup_plan.md) · [Roadmap](roadmap.md)
 
-**Current state:** the [formal S001 normalization report](staged/qwen_normalization_report.md)
-records Prompt 6's exact NF4 profile and sealed result: all 101 rows retained,
-51 normalized and 50 failed/unknown. The previous
-interrupted attempt and INT8/NF4 comparison are historical
-[hardware evidence](staged/qwen_execution_report.md), not part of this run.
-The GPT-6 Luna plan remains suspended. Species retrieval and all later
-execution require separate authorization.
+## Results and implementation
 
-Phases 0 and 1 are complete. No species or reaction retrieval or selection
-has run. **No selection model is approved**, including free/local models.
-The [roadmap](roadmap.md) preserves separate retrieval, candidate-freeze and
-selection-approval checkpoints.
+- **Primary reaction baseline.** `cook-antotate-phase3d-reg001-reuse-v1` retains 94 audit rows with 37 deterministic exclusions and 57 verified reused predictions. Prompt 11-R and Prompt 12B are the sealed all-94 historical retrieval and selection. An additional local REG-001 rerun is preserved privately as a separate historical artifact. [Corrected baseline](staged/corrected_reaction_baseline_report.md) · [Historical retrieval](staged/reaction_retrieval_recovery_report.md) · [Historical selection](staged/reaction_selection_report.md)
+- **Species evaluation.** Prompt 13 reports published-identifier cross-reference agreement and coverage. [Species results](staged/species_evaluation_report.md) · [Species figures](staged/prompt13_figures/)
+- **Reaction reference and quantitative evaluation.** Prompt 14B.2 established 49 strict reaction references, with eight unresolved transformations. Prompt 14C compares RRF rank one with frozen grounded Qwen on the strict set and evaluates structural exclusions separately. [Reference method](staged/reaction_reference_construction_report.md) · [Reaction results](staged/reaction_evaluation_report.md) · [Reaction figures](staged/reaction_evaluation_figures/)
+- **Integrated error analysis.** Prompt 15 joins the frozen species and reaction records and reports paired changes, evidence availability and equation-group sensitivity. [Analysis](staged/integrated_error_analysis_report.md) · [Supplementary figures](staged/integrated_error_analysis_figures/)
+- **Code and protocol.** Case-stage implementations, software regressions, checkpoint configuration, approvals documentation and result generators live under [staged](staged/). Original source setup and inventory are described in the [setup report](setup_report.md), [Phase 1 report](metadata_audit/phase1_report.md), and [historical roadmaps](roadmap_phase0.md).
 
-Correct input roles:
+The dedicated worktree is `benchmark/integration_worktrees/cook_antotate`, on `benchmark/cook-antotate-case-study`. The original model files live under `benchmark/case_studies/cook_antotate` in the primary checkout. S001 supplied prediction context, S004 supplied the primary evaluation annotations, and S005 was secondary reference evidence. The derived unannotated S001 SBML is a private staged input. Raw outputs, detailed references, row-level records, and resource copies are preserved in the sibling archive.
 
-- `pcbi.1014227.s001.txt`: sole source of model-specific prediction information.
-- `pcbi.1014227.s004.txt`: primary annotated evaluation reference only.
-- `pcbi.1014227.s005.sbml`: secondary annotated evaluation reference only.
+## Verify existing results
 
-All originals remain untracked and unchanged in the primary checkout at
-`benchmark/case_studies/cook_antotate/`. S005 was incorrectly called the
-annotation input in Phase 0; the manifest and current protocol correct that
-error. Derived S001 SBML is kept separately under ignored `prediction_inputs/`.
-Its checksum and reproducible conversion command are in the inventory.
-
-The model contains 101 species and 94 reactions. All three versions have
-matching audited structure. S001 has no CV annotations; S004/S005 have 63
-species reference links (KEGG compound/drug/glycan) and no reaction reference
-links. Species eligibility, namespace/mapping limitations and unavailable
-reaction performance denominators are explicit in the Phase 1 report.
-
-- [Phase 1 report](metadata_audit/phase1_report.md)
-- [Model inventory](metadata_audit/model_inventory.json) and [version comparison](metadata_audit/model_version_comparison.md)
-- [Species inventory](metadata_audit/species_inventory.csv), [reaction inventory](metadata_audit/reaction_inventory.csv), [eligibility](metadata_audit/evaluation_eligibility.csv)
-- [Reference annotations — evaluation only](metadata_audit/reference_annotations.csv)
-- [Evaluation denominators](metadata_audit/evaluation_protocol.md), [leakage audit](metadata_audit/leakage_audit.md)
-- [Retrieval/selection separation and handoff](metadata_audit/species_reaction_handoff.md)
-- [Selection model inventory](metadata_audit/selection_model_inventory.md)
-- [Manifest](manifest.json), [corrected Phase 0 report](setup_report.md), [original roadmap](roadmap_phase0.md)
-
-Dedicated branch: `benchmark/cook-antotate-case-study`; base:
-`eccd71efb1987700d98da22069df7c86125db63f`. The worktree is
-`benchmark/integration_worktrees/cook_antotate` under the primary repository.
-Artifacts use the requested `benchmark/cook_antotate/` path. Final Phase 3D
-P1/Q2 retrieval is already integrated; annotation algorithms are unchanged.
-The primary condition uses S001 context and actual automated selected species
-identities, without May–Sershen's manual species corrections.
-
-The authorized case-study staged runner now separates the existing lower-level
-functions, candidate freezes and model approvals. The high-level API remains
-unchanged. Invalid/fallback selections cannot enter accepted primary handoff;
-valid deterministic bypasses require explicit configuration and retain their
-origin labels. Unknown taxonomy never silently invokes human/mouse searches.
-GPT defaults remain historical behavior, not approved Cook models. Plain Qwen's
-species task quality remains unverified. Missing published reaction
-references do not prevent subsequent reaction annotation; independent curation
-is deferred. Direct species assets are local; CPU encoder fixture/ranking
-parity with the current environment remains to be verified before Phase 3D.
-
-All Python work must use the primary repository's existing
-`aaaim/Scripts/python.exe`. Rebuild audit/conversion evidence from its root:
+Use the primary checkout's existing `aaaim` Python environment. From the dedicated worktree, these commands check the existing files and reproduce aggregate metrics without running models:
 
 ```powershell
-& .\aaaim\Scripts\python.exe benchmark/integration_worktrees/cook_antotate/benchmark/cook_antotate/metadata_audit/inventory.py
+$casePython = '../../../aaaim/Scripts/python.exe'
+& $casePython benchmark/cook_antotate/archive_cook_antotate.py '<private-archive-root>' --verify
+& $casePython benchmark/cook_antotate/staged/prompt14b2_reference.py --verify
+& $casePython benchmark/cook_antotate/staged/prompt14c_evaluate.py --verify
+& $casePython benchmark/cook_antotate/staged/prompt15_analysis.py --verify
 ```
 
-This compiles/inventories S001, extracts reference data separately and refreshes
-metadata only. The old `phase0_audit.py` is historical and refuses to overwrite
-the corrected manifest. Missing runtime dependencies and reference limitations
-must be resolved before relevant future phases. Original/derived models,
-weights, credentials and unrelated experiments are excluded from publication.
+The archive verifier runs directly against the private copy. The three case-study verifiers expect the documented original input layout. For restoration, use the manifest's `restore_relative_path` without overwriting an existing working tree. Keep publication approvals, artifacts, and credentials separate. Fresh environment or model execution is outside archival verification.

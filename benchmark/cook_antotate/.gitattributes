@@ -1,0 +1,3 @@
+# Preserve the serialized archival inventories across checkout platforms.
+artifact_inventory.json -text
+reproducibility_manifest.json -text

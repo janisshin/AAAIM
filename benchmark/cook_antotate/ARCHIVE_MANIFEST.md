@@ -1,0 +1,36 @@
+# Cook–Antotate archive manifest
+
+The canonical branch is `benchmark/cook-antotate-case-study` in `janisshin/AAAIM`. Its pre-archive revision is `0567e46ccd9378037fff75e34b00717cd0ef7539`. The branch preserves all 26 Cook–Antotate checkpoint commits with the code, approved aggregate results, figures, protocols, tests and scientific reports. [Tracked artifact inventory](artifact_inventory.json) · [Repository cleanup plan](repository_cleanup_plan.md)
+
+The private archive is the local sibling directory `Cook-Antotate-private-archive-0567e46`, beside the primary AAAIM directory and outside every Git worktree. It has **1,311 payload files and 375,969,826 bytes (358.55 MiB)**. The private `archive-manifest.json` records original locations, archive and restore paths, sizes, individual SHA-256 values, checkpoint ownership, associated Git revisions and the dependency manifest binding. Its SHA-256 is `f454b21d7a7cd1ef0ceddc5c10284e4dabc43c8858802042baa0517ec65191cd`.
+
+The copy pass compared every archived byte stream to its original. A separate process rechecked all files from the destination manifest. Another check recomputed 11 scientific canonical seals directly from the archived copies, including the corrected baseline and both evaluations. The checks verified the archived baseline's 94 rows and the expected strict evaluation tally. These checks require no model execution. [Reproducibility manifest](reproducibility_manifest.json)
+
+| Payload group | Files | Bytes | Examples |
+|---|---:|---:|---|
+| Source preparation and archives of preliminary and final references | 11 | 2,168,465 | Original Antimony/SBML, unannotated prediction SBML, reference CSVs and evidence |
+| Local feasibility and Prompt 5–8 normalization | 26 | 1,722,488 | Raw journals, frozen exact-ID output, interrupted and superseded attempts, failure studies |
+| Prompts 9–10C species stages | 37 | 3,448,755 | Retrieved candidates, ranking, support, qualifiers, approvals |
+| Prompt 11 handoff and reaction retrieval | 206 | 35,125,854 | Frozen handoff, first failed retrieval journals, recovery checkpoints and document matrix |
+| Prompt 12 preparation and historical selection | 542 | 32,054,321 | Original evidence, schemas, raw responses, validation, approvals and freeze |
+| Prompt 13 species evaluation and Prompt 14A reviewer | 12 | 3,633,740 | Sealed proxy evaluation and reference mapping, initial review dataset |
+| Prompt 14B.3, Prompt 14C and Prompt 15 | 12 | 6,729,286 | Corrected freeze and audits, scored reaction evaluation, integrated row-level analysis |
+| Separate local REG-001 rerun | 410 | 9,834,576 | Existing untracked runner, checkpoints, outputs and alternate SBML, outside the primary scientific condition |
+| Pinned resource and runtime files | 55 | 281,252,341 | Encoder ZIP and verified extracted files, database snapshots, tokenizer files and isolated LLGuidance |
+
+Files were copied with their original contents. The two directory prefixes `case-study-worktree/` and `primary-checkout/` preserve ownership and relative structure. Qwen tokenizer files use the shorter `resources/qwen-tokenizer/` path to fit Windows path limits. The private manifest records each original restore path. The archive resides on the local disk. It has no separately verified second-device backup.
+
+## Publication boundaries
+
+- **A · Public.** Case-study software under the repository MIT license, approved aggregate outcomes, plots, protocols and existing reference-construction methodology. Git binds the prior published files. This archival commit adds the inventory, restore instructions and archive utility. [Repository license](../../LICENSE)
+- **B · Private.** Exact source inputs, detailed references, per-entity prompts and responses, raw candidate evidence, full local outputs, private approvals, archived database resources, the extracted encoder and the installed decoder. The PLOS paper uses CC BY and makes source materials discoverable. That does not establish permission for every local derivative, bundled identifier table or third-party database payload. This checkpoint retains the previously agreed non-public treatment of source copies and rich row-level records. [Article and supplements](https://doi.org/10.1371/journal.pcbi.1014227)
+- **C · Reconstructible or temporary.** Pinned Qwen weight shards are recorded with hashes and remain in the primary cache. The archive includes the tokenizer, config, and upstream license. The environment itself, transient software fixtures, logs that only duplicated tested aggregate evidence, and interpreter or plotting caches were excluded. The exact Phase 3B archive is privately preserved because a proposed public release note alone does not prove a permanent download is available. [Pinned Qwen revision](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/tree/cdbee75f17c01a7cc42f958dc650907174af0554)
+- **D · Sensitive.** Credentials, environment secrets, and credential stores were outside the archive allowlist and public commit. The copy tool screens allowed text files for common credential signatures and fails closed on a hit. The scoped committed-history scan found no common token signatures across 292 text blobs. This scan is a check for recognizable patterns. It cannot establish that every historical byte is free of sensitive information.
+
+The inherited repository already contains data snapshots and previously published Phase 1 derived row metadata, including a species reference-link table. Earlier reports and manifests also contain machine-specific paths. These pre-existing materials should be reviewed before separate redistribution. The archival commit adds none of the original models, finalized row tables, candidate dumps, raw responses, checkpoint weights or database snapshot copies. Free academic website access is distinct from blanket redistribution permission. Any future redistribution of an extracted KEGG dataset, embedded candidate corpus, or model bundle containing that material needs a terms and attribution review. [KEGG copyright and licensing](https://www.genome.jp/kegg/legal.html) · [KEGG academic FTP terms](https://www.genome.jp/kegg/download/ftp.html)
+
+## Known gaps
+
+The first reaction retrieval attempt failed before its final artifact sealed. Its surviving logs and diagnostics were copied, but its full candidate arrays were already unavailable. Prompt 11-R is the recovered, sealed historical retrieval result. Early aborted execution likewise does not become a completed run because its surviving journals are archived. The separately discovered local REG-001 rerun was byte-preserved as a historical alternative. The primary baseline remains the documented verified-reuse artifact from Prompt 14B.3. [Retrieval recovery report](staged/reaction_retrieval_recovery_report.md) · [Corrected baseline report](staged/corrected_reaction_baseline_report.md)
+
+Current saved-result verification was demonstrated. A clean-room relocation of every legacy verifier and installation of every historical package has not been demonstrated. Some legacy evidence hashes incorporate machine-specific paths or inspect isolated native packages. Requiring exact Windows, runtime or GPU behavior for a fresh inference execution introduces additional dependencies. No experimental rerun is part of this archive.

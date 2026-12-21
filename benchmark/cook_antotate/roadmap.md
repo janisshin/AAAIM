@@ -1,6 +1,13 @@
 ﻿# Cook–Antotate roadmap — revised execution gates
 
-**Current checkpoint: Prompt 15 integrated species and reaction error analysis complete.**
+**Current checkpoint: Prompt 16A archival preparation complete.**
+
+The [archive manifest](ARCHIVE_MANIFEST.md) records the verified private
+archive and publication boundaries. The [artifact inventory](artifact_inventory.json)
+and [reproducibility manifest](reproducibility_manifest.json) map the retained
+data, code and dependencies. The [cleanup plan](repository_cleanup_plan.md)
+is conditional on separate approval and successful restoration checks.
+Prompt 16B manuscript preparation remains separate.
 
 The [integrated analysis](staged/integrated_error_analysis_report.md) examined
 the four discordant comparisons and joined all 57 eligible reactions to the
@@ -72,7 +79,8 @@ or model export was executed in Prompt 13.
 | Prompt 14B.3 — corrected primary reaction baseline | Integrate REG-001, verify structural exclusion and reuse equivalent eligible predictions | Complete; 37 structural exclusions, 57 verified reused predictions, zero new retrieval or inference |
 | Prompt 14C — reaction evaluation | Evaluate the corrected baseline against the separately constructed reaction reference | Complete. Strict Qwen exact-match accuracy 48/49 and RRF rank-one accuracy 46/49. All 37 modeling sinks were structurally excluded |
 | Prompt 15 — error analysis | Species-to-reaction evidence, paired selection changes, unresolved references and equation-group sensitivity | Complete. Verified analysis of frozen outputs, with no retrieval, inference or adjudication |
-| Prompt 16 — final deliverables | Publication figures/manuscript results, separate automated and reviewed annotated model exports, reproducibility archive | Separate approval; no export in Prompt 13 |
+| Prompt 16A — archival preparation | Canonical publication, verified private archive, provenance, recovery and cleanup plan | Complete. Retain worktree through manuscript work |
+| Prompt 16B — manuscript preparation | Final manuscript packaging and approved publication materials | Separate checkpoint |
 
 Prompt 14B.2 authorizes a source-based KEGG reaction reference for this model.
 Its unresolved chemistry remains available for adjudication. The practical

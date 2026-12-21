@@ -1,0 +1,3864 @@
+{
+  "schema": "cook-antotate-artifact-inventory-v1",
+  "starting_commit": "0567e46ccd9378037fff75e34b00717cd0ef7539",
+  "github_verified_start": "refs/heads/benchmark/cook-antotate-case-study",
+  "published_starting_tree": {
+    "case_project_files": [
+      {
+        "path": "benchmark/cook_antotate/.gitignore",
+        "git_blob": "9e6cebc8530e0019c8774bc9844c1358059000f6",
+        "git_bytes": 465,
+        "checkpoint_commit": "5453670640e09a395bb8142cd35fcac7ed95f16c",
+        "purpose": "review_interface_or_support",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/README.md",
+        "git_blob": "359f5130e0665cd9de0030b990841d5c658d06a7",
+        "git_bytes": 4885,
+        "checkpoint_commit": "5453670640e09a395bb8142cd35fcac7ed95f16c",
+        "purpose": "report_or_roadmap",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/environment_recovery/code_integrity_policy_events.json",
+        "git_blob": "02e9e530c965b6a547fbd84ab6b5fef4b4511192",
+        "git_bytes": 97031,
+        "checkpoint_commit": "e3bea6e3df9a965868cedc0a82e45139b4c772db",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/environment_recovery/collect_policy_events.ps1",
+        "git_blob": "3f447a9d77eccc99a0fc5939845533ba88d51659",
+        "git_bytes": 1823,
+        "checkpoint_commit": "e3bea6e3df9a965868cedc0a82e45139b4c772db",
+        "purpose": "review_interface_or_support",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/environment_recovery/diagnose_libsbml.py",
+        "git_blob": "ba0df4bf0013caca3a13759217634636e6b794b7",
+        "git_bytes": 3163,
+        "checkpoint_commit": "a3f86ec462dcb75b269aec99e3bef80c31c2c246",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/environment_recovery/inspect_policies.ps1",
+        "git_blob": "3d77c04d57e66a933d3f1f409cbe2beb003e2426",
+        "git_bytes": 959,
+        "checkpoint_commit": "e3bea6e3df9a965868cedc0a82e45139b4c772db",
+        "purpose": "review_interface_or_support",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/environment_recovery/policy_inventory.json",
+        "git_blob": "3a9c4f9a0cb93fb1b8ddb3a6d37a8bc314a3fcf6",
+        "git_bytes": 22009,
+        "checkpoint_commit": "e3bea6e3df9a965868cedc0a82e45139b4c772db",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/environment_recovery/policy_report.md",
+        "git_blob": "3bff3ca3e8f50c5d5277a11ca40646d9b4fb3a68",
+        "git_bytes": 11803,
+        "checkpoint_commit": "e3bea6e3df9a965868cedc0a82e45139b4c772db",
+        "purpose": "report_or_roadmap",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/environment_recovery/remediation_options/.gitattributes",
+        "git_blob": "bbfe6373cd5807e9258c49d04bde55f53b772289",
+        "git_bytes": 114,
+        "checkpoint_commit": "5d70d712fa4e04e7aeb1a0cbc402142b9878bb08",
+        "purpose": "review_interface_or_support",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/environment_recovery/remediation_options/.gitignore",
+        "git_blob": "9685c3d31adc02e0d67d937816155c00e1242db3",
+        "git_bytes": 12,
+        "checkpoint_commit": "5d70d712fa4e04e7aeb1a0cbc402142b9878bb08",
+        "purpose": "review_interface_or_support",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/environment_recovery/remediation_options/audit_conda.py",
+        "git_blob": "caccd649541f02f9165e428571ab2957fb0e9f0d",
+        "git_bytes": 2395,
+        "checkpoint_commit": "5d70d712fa4e04e7aeb1a0cbc402142b9878bb08",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/environment_recovery/remediation_options/audit_pypi.py",
+        "git_blob": "f1b6285c5a89a683d68285618bb31ebce77c36c8",
+        "git_bytes": 5170,
+        "checkpoint_commit": "5d70d712fa4e04e7aeb1a0cbc402142b9878bb08",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/environment_recovery/remediation_options/authenticode_audit.json",
+        "git_blob": "b7ed2275085e3f37ae6bab2b78dd9423cd13dbda",
+        "git_bytes": 7853,
+        "checkpoint_commit": "5d70d712fa4e04e7aeb1a0cbc402142b9878bb08",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/environment_recovery/remediation_options/channel_survey.json",
+        "git_blob": "927856f48121313aa4df954e5f2a1a392a750ce7",
+        "git_bytes": 9905,
+        "checkpoint_commit": "5d70d712fa4e04e7aeb1a0cbc402142b9878bb08",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/environment_recovery/remediation_options/conda_artifact_audit.json",
+        "git_blob": "a62ea4fad1e330981511f40711816588d37e14ff",
+        "git_bytes": 4676,
+        "checkpoint_commit": "5d70d712fa4e04e7aeb1a0cbc402142b9878bb08",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/environment_recovery/remediation_options/github_release_survey.json",
+        "git_blob": "680debf80886b359ba8e24b158b7004c5f66fd85",
+        "git_bytes": 10520,
+        "checkpoint_commit": "5d70d712fa4e04e7aeb1a0cbc402142b9878bb08",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/environment_recovery/remediation_options/host_readiness.json",
+        "git_blob": "16d08091f7b3621ea4ccc0bc7d689a06e1ebede3",
+        "git_bytes": 769,
+        "checkpoint_commit": "5d70d712fa4e04e7aeb1a0cbc402142b9878bb08",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/environment_recovery/remediation_options/inspect_signatures.ps1",
+        "git_blob": "bb67e3239b506170143ab861a21fd655b2830858",
+        "git_bytes": 1451,
+        "checkpoint_commit": "5d70d712fa4e04e7aeb1a0cbc402142b9878bb08",
+        "purpose": "review_interface_or_support",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/environment_recovery/remediation_options/pypi_artifact_audit.json",
+        "git_blob": "5e86931b5986f5bf18583f41435c2ba8e292bba2",
+        "git_bytes": 5310,
+        "checkpoint_commit": "5d70d712fa4e04e7aeb1a0cbc402142b9878bb08",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/environment_recovery/remediation_options/report.md",
+        "git_blob": "9df6cccc7a75b5760493f1c26ec44c30656b2747",
+        "git_bytes": 27277,
+        "checkpoint_commit": "5d70d712fa4e04e7aeb1a0cbc402142b9878bb08",
+        "purpose": "report_or_roadmap",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/environment_recovery/remediation_options/submission_draft.md",
+        "git_blob": "0f5d311353334e74fd6db3fe2e98098942c763c1",
+        "git_bytes": 2530,
+        "checkpoint_commit": "5d70d712fa4e04e7aeb1a0cbc402142b9878bb08",
+        "purpose": "report_or_roadmap",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/environment_recovery/remediation_options/survey_channels.py",
+        "git_blob": "0eb1e6270677f8512ddc28c7e59c2d6ffd80a9f0",
+        "git_bytes": 3708,
+        "checkpoint_commit": "5d70d712fa4e04e7aeb1a0cbc402142b9878bb08",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/environment_recovery/remediation_options/verification.json",
+        "git_blob": "698239edd6e29bbbcb0e71cf8d0f80e169ed6d75",
+        "git_bytes": 1078,
+        "checkpoint_commit": "5d70d712fa4e04e7aeb1a0cbc402142b9878bb08",
+        "purpose": "tests_or_verification",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/environment_recovery/remediation_options/verify_findings.py",
+        "git_blob": "28514a66b34d8832eda251594e0799bb47e9864b",
+        "git_bytes": 3280,
+        "checkpoint_commit": "5d70d712fa4e04e7aeb1a0cbc402142b9878bb08",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/environment_recovery/report.md",
+        "git_blob": "1f6fa5b9c03ff4f1f2a120a9f086357c1e743a8c",
+        "git_bytes": 11885,
+        "checkpoint_commit": "a3f86ec462dcb75b269aec99e3bef80c31c2c246",
+        "purpose": "report_or_roadmap",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/environment_recovery/results.json",
+        "git_blob": "12680e18f2091a555302d034867a9b1d5a5e96d1",
+        "git_bytes": 7440,
+        "checkpoint_commit": "a3f86ec462dcb75b269aec99e3bef80c31c2c246",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/environment_recovery/resume_r3/.gitattributes",
+        "git_blob": "81354f69d7020c5aaa10cc31c2ed0907c33e7c94",
+        "git_bytes": 166,
+        "checkpoint_commit": "83e54fef2c8c9bd11fccb831b87c96c234ead38d",
+        "purpose": "review_interface_or_support",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/environment_recovery/resume_r3/.gitignore",
+        "git_blob": "2eb91f9cee694f7f1779830861be956d0da5217d",
+        "git_bytes": 12,
+        "checkpoint_commit": "83e54fef2c8c9bd11fccb831b87c96c234ead38d",
+        "purpose": "review_interface_or_support",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/environment_recovery/resume_r3/bind_resume.py",
+        "git_blob": "626dcf3d5a30e63575811403170379d6db47200a",
+        "git_bytes": 3410,
+        "checkpoint_commit": "83e54fef2c8c9bd11fccb831b87c96c234ead38d",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/environment_recovery/resume_r3/completion_verification.json",
+        "git_blob": "80d0bd9203df9bf75885399a31abd8183f609633",
+        "git_bytes": 2289,
+        "checkpoint_commit": "83e54fef2c8c9bd11fccb831b87c96c234ead38d",
+        "purpose": "tests_or_verification",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/environment_recovery/resume_r3/environment_verification.json",
+        "git_blob": "11b88feab9ee82957c8b2d07ddd8796b0d598f12",
+        "git_bytes": 2413,
+        "checkpoint_commit": "83e54fef2c8c9bd11fccb831b87c96c234ead38d",
+        "purpose": "tests_or_verification",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/environment_recovery/resume_r3/fresh_production_preflight.json",
+        "git_blob": "38726e8b52e4763db968a47dcf771dbc01b50c52",
+        "git_bytes": 10666,
+        "checkpoint_commit": "83e54fef2c8c9bd11fccb831b87c96c234ead38d",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/environment_recovery/resume_r3/identity_results.json",
+        "git_blob": "bbed16e8f5e2e9f9ea6af73e09fb45a235e3a71f",
+        "git_bytes": 25087,
+        "checkpoint_commit": "83e54fef2c8c9bd11fccb831b87c96c234ead38d",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/environment_recovery/resume_r3/prompt10b_optin_tests.log",
+        "git_blob": "c2e6a0e175bcf27b5ac63a9917db782dc4ef3869",
+        "git_bytes": 1992,
+        "checkpoint_commit": "83e54fef2c8c9bd11fccb831b87c96c234ead38d",
+        "purpose": "review_interface_or_support",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/environment_recovery/resume_r3/qualifier_feasibility.json",
+        "git_blob": "eb677aa91b1fef732013351d1b17bdef99909154",
+        "git_bytes": 11401,
+        "checkpoint_commit": "83e54fef2c8c9bd11fccb831b87c96c234ead38d",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/environment_recovery/resume_r3/qualifier_feasibility.py",
+        "git_blob": "ed6a23d692d0aa8b826eeca980c61e80941d2a35",
+        "git_bytes": 6192,
+        "checkpoint_commit": "83e54fef2c8c9bd11fccb831b87c96c234ead38d",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/environment_recovery/resume_r3/report.md",
+        "git_blob": "cafb840fc7d32652da19de3ba2d78ad694913105",
+        "git_bytes": 7634,
+        "checkpoint_commit": "83e54fef2c8c9bd11fccb831b87c96c234ead38d",
+        "purpose": "report_or_roadmap",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/environment_recovery/resume_r3/resume_gate.json",
+        "git_blob": "075932e9dfd79f4c12408199b856be559b42fc4f",
+        "git_bytes": 1284,
+        "checkpoint_commit": "83e54fef2c8c9bd11fccb831b87c96c234ead38d",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/environment_recovery/resume_r3/staged_regression.xml",
+        "git_blob": "9d9d14a74f24fc53a4cdd67443e7d61edb27bd2a",
+        "git_bytes": 17665,
+        "checkpoint_commit": "83e54fef2c8c9bd11fccb831b87c96c234ead38d",
+        "purpose": "tests_or_verification",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/environment_recovery/resume_r3/staged_regression_outside.xml",
+        "git_blob": "f59f658eb3291e22540a18de825c0fd03e3b7d11",
+        "git_bytes": 9739,
+        "checkpoint_commit": "83e54fef2c8c9bd11fccb831b87c96c234ead38d",
+        "purpose": "tests_or_verification",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/environment_recovery/resume_r3/verify_completion.py",
+        "git_blob": "84af04ca9d74b791fdf25892e2b7e54900da6a4c",
+        "git_bytes": 7130,
+        "checkpoint_commit": "83e54fef2c8c9bd11fccb831b87c96c234ead38d",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/environment_recovery/resume_r3/verify_environment.py",
+        "git_blob": "7073950d28ea004a4fa43481de917d0b3d1648ad",
+        "git_bytes": 4649,
+        "checkpoint_commit": "83e54fef2c8c9bd11fccb831b87c96c234ead38d",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/environment_recovery/snapshot_metadata.py",
+        "git_blob": "8781645eee4cd7793de4ca65be6f63b2702c8943",
+        "git_bytes": 8355,
+        "checkpoint_commit": "a3f86ec462dcb75b269aec99e3bef80c31c2c246",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/local_qwen_feasibility/report.md",
+        "git_blob": "bcf4c661443b7bbf4ffaabbdac5417899cd81334",
+        "git_bytes": 34619,
+        "checkpoint_commit": "56d439971d4f903fab0b68fb64023468f16370dc",
+        "purpose": "report_or_roadmap",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/manifest.json",
+        "git_blob": "7c19f69ef13cfffaef7107c81c3ac997e75681d6",
+        "git_bytes": 14170,
+        "checkpoint_commit": "5453670640e09a395bb8142cd35fcac7ed95f16c",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/manifest_phase1.json",
+        "git_blob": "e4ab0dd6d47cd4da6cc2df9f93847dab332717be",
+        "git_bytes": 10220,
+        "checkpoint_commit": "ac246e91bf517fe840a994c16e90fc42607a765e",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/metadata_audit/evaluation_eligibility.csv",
+        "git_blob": "5e35e3dbc850fda9efa170f0261acdf57e08bbbd",
+        "git_bytes": 37346,
+        "checkpoint_commit": "5453670640e09a395bb8142cd35fcac7ed95f16c",
+        "purpose": "legacy_source_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "earlier tracked model metadata and machine paths require review before separate redistribution"
+      },
+      {
+        "path": "benchmark/cook_antotate/metadata_audit/evaluation_protocol.md",
+        "git_blob": "34717b50c7c369b826680f92cb2c983c54642257",
+        "git_bytes": 5313,
+        "checkpoint_commit": "5453670640e09a395bb8142cd35fcac7ed95f16c",
+        "purpose": "report_or_roadmap",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/metadata_audit/inventory.py",
+        "git_blob": "42142459db538491039d87b56efd880bad9f3ee2",
+        "git_bytes": 22551,
+        "checkpoint_commit": "5453670640e09a395bb8142cd35fcac7ed95f16c",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/metadata_audit/leakage_audit.md",
+        "git_blob": "8a8a66de120073eef9e6fd2c5f00ed0308371c1c",
+        "git_bytes": 2693,
+        "checkpoint_commit": "5453670640e09a395bb8142cd35fcac7ed95f16c",
+        "purpose": "report_or_roadmap",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/metadata_audit/model_inventory.json",
+        "git_blob": "3ff3c1ea1c415220fd57366ba5a58a0c1e029c59",
+        "git_bytes": 4565,
+        "checkpoint_commit": "5453670640e09a395bb8142cd35fcac7ed95f16c",
+        "purpose": "legacy_source_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "earlier tracked model metadata and machine paths require review before separate redistribution"
+      },
+      {
+        "path": "benchmark/cook_antotate/metadata_audit/model_version_comparison.md",
+        "git_blob": "cc1e534344f626765dd3029fe5e41a107065ecb9",
+        "git_bytes": 2801,
+        "checkpoint_commit": "5453670640e09a395bb8142cd35fcac7ed95f16c",
+        "purpose": "report_or_roadmap",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/metadata_audit/overlap_evidence.json",
+        "git_blob": "ee5bc587a9a5034cf42947de8de194d026296530",
+        "git_bytes": 890,
+        "checkpoint_commit": "5453670640e09a395bb8142cd35fcac7ed95f16c",
+        "purpose": "legacy_source_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "earlier tracked model metadata and machine paths require review before separate redistribution"
+      },
+      {
+        "path": "benchmark/cook_antotate/metadata_audit/phase1_report.md",
+        "git_blob": "af1cc76bb462367b1756894df7ef28a8fa5109db",
+        "git_bytes": 12340,
+        "checkpoint_commit": "5453670640e09a395bb8142cd35fcac7ed95f16c",
+        "purpose": "report_or_roadmap",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/metadata_audit/reaction_id_mapping.csv",
+        "git_blob": "be014d926683ebbe4cf0c7544a5fdaa6a27efe8b",
+        "git_bytes": 14882,
+        "checkpoint_commit": "5453670640e09a395bb8142cd35fcac7ed95f16c",
+        "purpose": "legacy_source_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "earlier tracked model metadata and machine paths require review before separate redistribution"
+      },
+      {
+        "path": "benchmark/cook_antotate/metadata_audit/reaction_inventory.csv",
+        "git_blob": "639cfaf2f3e6f1a185159e25cdc4a4daa11f6d94",
+        "git_bytes": 37679,
+        "checkpoint_commit": "5453670640e09a395bb8142cd35fcac7ed95f16c",
+        "purpose": "legacy_source_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "earlier tracked model metadata and machine paths require review before separate redistribution"
+      },
+      {
+        "path": "benchmark/cook_antotate/metadata_audit/reference_annotations.csv",
+        "git_blob": "2964d0c59c026d9dc9121d4798f225969b1f440a",
+        "git_bytes": 23521,
+        "checkpoint_commit": "5453670640e09a395bb8142cd35fcac7ed95f16c",
+        "purpose": "legacy_source_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "earlier tracked model metadata and machine paths require review before separate redistribution"
+      },
+      {
+        "path": "benchmark/cook_antotate/metadata_audit/selection_asset_inventory.json",
+        "git_blob": "76de8ff2ea898040f550a1724e7f53b8ecff0775",
+        "git_bytes": 3120,
+        "checkpoint_commit": "5453670640e09a395bb8142cd35fcac7ed95f16c",
+        "purpose": "legacy_source_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "earlier tracked model metadata and machine paths require review before separate redistribution"
+      },
+      {
+        "path": "benchmark/cook_antotate/metadata_audit/selection_model_inventory.md",
+        "git_blob": "cfae4ca9f2330b906932c94c269a4ff987b51a27",
+        "git_bytes": 8649,
+        "checkpoint_commit": "5453670640e09a395bb8142cd35fcac7ed95f16c",
+        "purpose": "report_or_roadmap",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/metadata_audit/species_id_mapping.csv",
+        "git_blob": "32d65bdcbdea0595b6cca867288d3a2e24011858",
+        "git_bytes": 16548,
+        "checkpoint_commit": "5453670640e09a395bb8142cd35fcac7ed95f16c",
+        "purpose": "legacy_source_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "earlier tracked model metadata and machine paths require review before separate redistribution"
+      },
+      {
+        "path": "benchmark/cook_antotate/metadata_audit/species_inventory.csv",
+        "git_blob": "a424201f2c35fe738ef2514944a45f281c12af9c",
+        "git_bytes": 25056,
+        "checkpoint_commit": "5453670640e09a395bb8142cd35fcac7ed95f16c",
+        "purpose": "legacy_source_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "earlier tracked model metadata and machine paths require review before separate redistribution"
+      },
+      {
+        "path": "benchmark/cook_antotate/metadata_audit/species_reaction_handoff.md",
+        "git_blob": "99e2e168687253dd3a0089ce36f190118534674a",
+        "git_bytes": 6282,
+        "checkpoint_commit": "5453670640e09a395bb8142cd35fcac7ed95f16c",
+        "purpose": "report_or_roadmap",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/metadata_audit/structural_comparison.json",
+        "git_blob": "d902fc157d5efb02e56eef2b855ae2d584007622",
+        "git_bytes": 1189,
+        "checkpoint_commit": "5453670640e09a395bb8142cd35fcac7ed95f16c",
+        "purpose": "legacy_source_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "earlier tracked model metadata and machine paths require review before separate redistribution"
+      },
+      {
+        "path": "benchmark/cook_antotate/metadata_audit/update_manifest.py",
+        "git_blob": "f81491864ea3f43c80706d5a6ed417fd2ae9db8f",
+        "git_bytes": 3619,
+        "checkpoint_commit": "5453670640e09a395bb8142cd35fcac7ed95f16c",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/metadata_audit/verification.json",
+        "git_blob": "1874457557140833a58d38dfca252a12ee42b4d8",
+        "git_bytes": 869,
+        "checkpoint_commit": "5453670640e09a395bb8142cd35fcac7ed95f16c",
+        "purpose": "tests_or_verification",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/metadata_audit/verify_phase1.py",
+        "git_blob": "d7db1666953555bdaf4ceffeba9565fbc9501147",
+        "git_bytes": 5500,
+        "checkpoint_commit": "5453670640e09a395bb8142cd35fcac7ed95f16c",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/phase0_audit.py",
+        "git_blob": "614feb2024943e5178e22aa11f7c82124d48d43c",
+        "git_bytes": 8737,
+        "checkpoint_commit": "5453670640e09a395bb8142cd35fcac7ed95f16c",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/readiness.json",
+        "git_blob": "883cce7d9b271eb6467d07ec882507808f220400",
+        "git_bytes": 8360,
+        "checkpoint_commit": "5453670640e09a395bb8142cd35fcac7ed95f16c",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/repository_setup.json",
+        "git_blob": "f6ffbb778f7117771353c38603812d4aca70c677",
+        "git_bytes": 13310,
+        "checkpoint_commit": "5453670640e09a395bb8142cd35fcac7ed95f16c",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/roadmap.md",
+        "git_blob": "9c9c6a781893a78202fca5956ce749d63e58b934",
+        "git_bytes": 35912,
+        "checkpoint_commit": "5453670640e09a395bb8142cd35fcac7ed95f16c",
+        "purpose": "report_or_roadmap",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/roadmap_phase0.md",
+        "git_blob": "82014dc97ca6b755449d311e408b4f9b12a69578",
+        "git_bytes": 5452,
+        "checkpoint_commit": "5453670640e09a395bb8142cd35fcac7ed95f16c",
+        "purpose": "report_or_roadmap",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/roadmap_phase1.md",
+        "git_blob": "f3cc92e2b0bcebda82a15a2df1bfc811833bd677",
+        "git_bytes": 4267,
+        "checkpoint_commit": "ac246e91bf517fe840a994c16e90fc42607a765e",
+        "purpose": "report_or_roadmap",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/setup_report.md",
+        "git_blob": "7867f01d072a54dd96578cbb8c0d8d52228fd4ce",
+        "git_bytes": 20714,
+        "checkpoint_commit": "5453670640e09a395bb8142cd35fcac7ed95f16c",
+        "purpose": "report_or_roadmap",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/.gitattributes",
+        "git_blob": "841ad9e66659a5a5c30275fa0b2ed62ae59ad6cc",
+        "git_bytes": 2038,
+        "checkpoint_commit": "83e54fef2c8c9bd11fccb831b87c96c234ead38d",
+        "purpose": "review_interface_or_support",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/README.md",
+        "git_blob": "5ebcec7583779462eced415b24c63a171efafabb",
+        "git_bytes": 14142,
+        "checkpoint_commit": "ac246e91bf517fe840a994c16e90fc42607a765e",
+        "purpose": "report_or_roadmap",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/algorithm_manifest.json",
+        "git_blob": "6e95ccf31431c4ab88f8b48a1e73ce4aa217eabf",
+        "git_bytes": 4622,
+        "checkpoint_commit": "ac246e91bf517fe840a994c16e90fc42607a765e",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/audit_normalization.py",
+        "git_blob": "77afcff57e1778a266354fd8960b61f9bbaa73eb",
+        "git_bytes": 17945,
+        "checkpoint_commit": "f447e75f2972a1e44419437730e54e5fe6585df9",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/compare_exact_id_normalization.py",
+        "git_blob": "7ef3411d11140a649e7bcb07031e2ce9f8ea170f",
+        "git_bytes": 14390,
+        "checkpoint_commit": "48eac56cbcd89a5882f7c251779241e567b2e77a",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/compare_exact_id_normalization_test.py",
+        "git_blob": "a0cbfc435dbea2558be870738604fedfb9ef56ae",
+        "git_bytes": 1328,
+        "checkpoint_commit": "48eac56cbcd89a5882f7c251779241e567b2e77a",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/corrected_reaction_baseline_report.md",
+        "git_blob": "817495af7ed5ffb1972a68f2400ceb073f0b26df",
+        "git_bytes": 6343,
+        "checkpoint_commit": "10aadd606e47cdd977ecaa22392e760d3bb33702",
+        "purpose": "report_or_roadmap",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/corrected_reaction_baseline_verification.json",
+        "git_blob": "424c33a1c5bba257a63898d7065c4319336fcc89",
+        "git_bytes": 5330,
+        "checkpoint_commit": "10aadd606e47cdd977ecaa22392e760d3bb33702",
+        "purpose": "tests_or_verification",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/environment_versions.json",
+        "git_blob": "b8584c70ba516bd2479ff6b5d568ce695093c15d",
+        "git_bytes": 3144,
+        "checkpoint_commit": "ac246e91bf517fe840a994c16e90fc42607a765e",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/evaluate.py",
+        "git_blob": "c69b27b693cebefb621d50ca8487b2ea6db7b1d0",
+        "git_bytes": 4518,
+        "checkpoint_commit": "ac246e91bf517fe840a994c16e90fc42607a765e",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/exact_id_normalization.py",
+        "git_blob": "15ed63fb33978b38dc138fe029f07f2c6271e9c5",
+        "git_bytes": 13841,
+        "checkpoint_commit": "48eac56cbcd89a5882f7c251779241e567b2e77a",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/exact_id_normalization_comparison.json",
+        "git_blob": "45e8c0440e8219cee35f9986f8d5f3e7537ace5d",
+        "git_bytes": 13567,
+        "checkpoint_commit": "48eac56cbcd89a5882f7c251779241e567b2e77a",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/exact_id_normalization_report.md",
+        "git_blob": "5c92d3d218d6964fb7300d8ba975410495b7aed1",
+        "git_bytes": 14710,
+        "checkpoint_commit": "48eac56cbcd89a5882f7c251779241e567b2e77a",
+        "purpose": "report_or_roadmap",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/identity_support_report.md",
+        "git_blob": "230de015d77157a1f6b7bbba853bcabf70e7e367",
+        "git_bytes": 21953,
+        "checkpoint_commit": "6e09f89430f151bef553d86c43926095d47fc213",
+        "purpose": "report_or_roadmap",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/integrated_error_analysis_figures/manifest.json",
+        "git_blob": "a6a1c81e35f6cccf892e48088bccd00942e1ea29",
+        "git_bytes": 575,
+        "checkpoint_commit": "0567e46ccd9378037fff75e34b00717cd0ef7539",
+        "purpose": "aggregate_images",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/integrated_error_analysis_figures/supplement1_stratified_reaction_performance.png",
+        "git_blob": "04a6dd753d655d3b48702b3310d435bcaea6b9b0",
+        "git_bytes": 151370,
+        "checkpoint_commit": "0567e46ccd9378037fff75e34b00717cd0ef7539",
+        "purpose": "aggregate_images",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/integrated_error_analysis_figures/supplement1_stratified_reaction_performance.svg",
+        "git_blob": "77dcafb1d606f5db77fd06f5e38888acd6ead2d2",
+        "git_bytes": 14100,
+        "checkpoint_commit": "0567e46ccd9378037fff75e34b00717cd0ef7539",
+        "purpose": "aggregate_images",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/integrated_error_analysis_figures/supplement2_species_to_reaction_evidence.png",
+        "git_blob": "e3428a5967d6bec1ca9c346af0dc3b1cb20e9538",
+        "git_bytes": 210225,
+        "checkpoint_commit": "0567e46ccd9378037fff75e34b00717cd0ef7539",
+        "purpose": "aggregate_images",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/integrated_error_analysis_figures/supplement2_species_to_reaction_evidence.svg",
+        "git_blob": "06c48bbf10bb21501e88eb3fac433eaf2dd70ba5",
+        "git_bytes": 19191,
+        "checkpoint_commit": "0567e46ccd9378037fff75e34b00717cd0ef7539",
+        "purpose": "aggregate_images",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/integrated_error_analysis_report.md",
+        "git_blob": "7bc70a27cf24d975c585a2abd1ef2c76d7fab3ff",
+        "git_bytes": 14743,
+        "checkpoint_commit": "0567e46ccd9378037fff75e34b00717cd0ef7539",
+        "purpose": "report_or_roadmap",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/integrated_error_analysis_results.json",
+        "git_blob": "6b3ed62f9e97d8d04048fc65254436ef80da249c",
+        "git_bytes": 14364,
+        "checkpoint_commit": "0567e46ccd9378037fff75e34b00717cd0ef7539",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/local_qwen.py",
+        "git_blob": "f16b0c88b5b98e10980e8cc175e9fa90e3a46f8a",
+        "git_bytes": 23882,
+        "checkpoint_commit": "bfd2f10bcb8ac594c2fb16a8143f0ed391be7ceb",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/normalization.approval.proposed.json",
+        "git_blob": "183ba77a96afcae77a125ba7c7e75df4678def3e",
+        "git_bytes": 727,
+        "checkpoint_commit": "ac246e91bf517fe840a994c16e90fc42607a765e",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/normalization.proposed.json",
+        "git_blob": "000c5fb5a5806c4b89ba79497cdd9799a779fcaf",
+        "git_bytes": 269,
+        "checkpoint_commit": "ac246e91bf517fe840a994c16e90fc42607a765e",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/normalization.qwen.json",
+        "git_blob": "5727b5f93733aab4cec0b106e56069d149e5db99",
+        "git_bytes": 570,
+        "checkpoint_commit": "bfd2f10bcb8ac594c2fb16a8143f0ed391be7ceb",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/normalization_estimate.json",
+        "git_blob": "61956f02def610e7c45fb9faf6465c6b4345b60b",
+        "git_bytes": 2146,
+        "checkpoint_commit": "ac246e91bf517fe840a994c16e90fc42607a765e",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/normalization_failure_audit.json",
+        "git_blob": "5a9d2db8c4802282f3096ec55032978546911624",
+        "git_bytes": 17383,
+        "checkpoint_commit": "f447e75f2972a1e44419437730e54e5fe6585df9",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/normalization_failure_audit.md",
+        "git_blob": "d71d67139be31a356f164548d45b0f818084f4c3",
+        "git_bytes": 19788,
+        "checkpoint_commit": "f447e75f2972a1e44419437730e54e5fe6585df9",
+        "purpose": "report_or_roadmap",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/preparation_checks.json",
+        "git_blob": "d5e3a51ed32f750595a79eab6c070e90ae137344",
+        "git_bytes": 430,
+        "checkpoint_commit": "ac246e91bf517fe840a994c16e90fc42607a765e",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/preparation_report.md",
+        "git_blob": "b3f8817b7cd1e8f7b8c7a0acbbe71a601357556b",
+        "git_bytes": 10698,
+        "checkpoint_commit": "ac246e91bf517fe840a994c16e90fc42607a765e",
+        "purpose": "report_or_roadmap",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prepare.py",
+        "git_blob": "a7c809d19ff6437d6678c64e9f5181ec4d13d684",
+        "git_bytes": 7599,
+        "checkpoint_commit": "ac246e91bf517fe840a994c16e90fc42607a765e",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prepare_evaluation.py",
+        "git_blob": "81b3e074ef17f8ef83175ce0e9b366d369e2bcb7",
+        "git_bytes": 1958,
+        "checkpoint_commit": "ac246e91bf517fe840a994c16e90fc42607a765e",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/production_adapter.py",
+        "git_blob": "412e683f24f9117dc610066dc57d9ac9643e1239",
+        "git_bytes": 20889,
+        "checkpoint_commit": "ac246e91bf517fe840a994c16e90fc42607a765e",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt10a_analysis.py",
+        "git_blob": "35ba704e4aa530fed6dd809dccc74309dbf531b5",
+        "git_bytes": 14762,
+        "checkpoint_commit": "352181403be47b27ea465e5f73c4d18b9b437001",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt10a_rank.py",
+        "git_blob": "8f8b066606dce0eeb805f7b693285f1c8a12cf09",
+        "git_bytes": 18892,
+        "checkpoint_commit": "352181403be47b27ea465e5f73c4d18b9b437001",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt10a_ranking_config.json",
+        "git_blob": "c1322ebb046664e826d1ae25762f740c8dfdaa4c",
+        "git_bytes": 2931,
+        "checkpoint_commit": "352181403be47b27ea465e5f73c4d18b9b437001",
+        "purpose": "pinned_configuration",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt10a_ranking_results.json",
+        "git_blob": "07b5963317939a4e94c79ac7e2e123c984cf6896",
+        "git_bytes": 9221,
+        "checkpoint_commit": "352181403be47b27ea465e5f73c4d18b9b437001",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt10a_reference_review.json",
+        "git_blob": "1187c2cbf0461cc9cd52c54531418dc5c4ba63c9",
+        "git_bytes": 464,
+        "checkpoint_commit": "352181403be47b27ea465e5f73c4d18b9b437001",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt10a_reference_review.py",
+        "git_blob": "395d3e6b9046630ba0e5b6399734a73d190b63e2",
+        "git_bytes": 11442,
+        "checkpoint_commit": "352181403be47b27ea465e5f73c4d18b9b437001",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt10b_analysis.py",
+        "git_blob": "0a07f18ac96d4d3481b03709c3e703142a5017c1",
+        "git_bytes": 8518,
+        "checkpoint_commit": "6e09f89430f151bef553d86c43926095d47fc213",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt10b_identity.py",
+        "git_blob": "5e74806f46762426945c24a5c9d97ef82c75b581",
+        "git_bytes": 24175,
+        "checkpoint_commit": "6e09f89430f151bef553d86c43926095d47fc213",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt10b_identity_config.json",
+        "git_blob": "9642cff7dcff7fc4a21518e934ca13eec3c0552b",
+        "git_bytes": 10461,
+        "checkpoint_commit": "83e54fef2c8c9bd11fccb831b87c96c234ead38d",
+        "purpose": "pinned_configuration",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt10b_preflight_results.json",
+        "git_blob": "0e16216ee50cf387ff77df36fce99cc87ca2185c",
+        "git_bytes": 3130,
+        "checkpoint_commit": "6e09f89430f151bef553d86c43926095d47fc213",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt10b_qualifier_sizing.py",
+        "git_blob": "413c1f7c7487a9d37c752e870396f785289f8bd2",
+        "git_bytes": 5264,
+        "checkpoint_commit": "6e09f89430f151bef553d86c43926095d47fc213",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt10c_analysis.py",
+        "git_blob": "a1ef120df66b9e249fd10542eed375c13acc9651",
+        "git_bytes": 14594,
+        "checkpoint_commit": "63e15db1ac4b4a981a4868f775a55c4c55653f74",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt10c_evidence/.gitattributes",
+        "git_blob": "074d30e3a7309ecaf9849d39fe72f7251369adf1",
+        "git_bytes": 83,
+        "checkpoint_commit": "63e15db1ac4b4a981a4868f775a55c4c55653f74",
+        "purpose": "review_interface_or_support",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt10c_evidence/.gitignore",
+        "git_blob": "2eb91f9cee694f7f1779830861be956d0da5217d",
+        "git_bytes": 12,
+        "checkpoint_commit": "63e15db1ac4b4a981a4868f775a55c4c55653f74",
+        "purpose": "review_interface_or_support",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt10c_evidence/analyze.py",
+        "git_blob": "e5e841690fd99dd407e8b584c5533098118c9027",
+        "git_bytes": 533,
+        "checkpoint_commit": "63e15db1ac4b4a981a4868f775a55c4c55653f74",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt10c_evidence/bind.py",
+        "git_blob": "72b76c84482ee8af42b820e8a451e02fd1c00453",
+        "git_bytes": 3987,
+        "checkpoint_commit": "63e15db1ac4b4a981a4868f775a55c4c55653f74",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt10c_evidence/completion.json",
+        "git_blob": "7c2e3d4035a170138728670ec5784ae194396709",
+        "git_bytes": 1433,
+        "checkpoint_commit": "63e15db1ac4b4a981a4868f775a55c4c55653f74",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt10c_evidence/identity_optin_tests.log",
+        "git_blob": "4cab4a8ab869229ac53c84c098646dc04fdd5fe7",
+        "git_bytes": 1992,
+        "checkpoint_commit": "63e15db1ac4b4a981a4868f775a55c4c55653f74",
+        "purpose": "review_interface_or_support",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt10c_evidence/preflight.json",
+        "git_blob": "5cb4a173389ba67853603e28bc59bc49198d470c",
+        "git_bytes": 5105,
+        "checkpoint_commit": "63e15db1ac4b4a981a4868f775a55c4c55653f74",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt10c_evidence/regression.xml",
+        "git_blob": "6c9f3b26ea466685fce6cee63ab763e3b32b6979",
+        "git_bytes": 13396,
+        "checkpoint_commit": "63e15db1ac4b4a981a4868f775a55c4c55653f74",
+        "purpose": "tests_or_verification",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt10c_evidence/results.json",
+        "git_blob": "ca18229a46a1debda003283015b258036b07f68d",
+        "git_bytes": 15587,
+        "checkpoint_commit": "63e15db1ac4b4a981a4868f775a55c4c55653f74",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt10c_evidence/verification.json",
+        "git_blob": "825111f8f6d2187eeb193166b23a32152c27e7e0",
+        "git_bytes": 2613,
+        "checkpoint_commit": "63e15db1ac4b4a981a4868f775a55c4c55653f74",
+        "purpose": "tests_or_verification",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt10c_evidence/verify_completion.py",
+        "git_blob": "8c8241e5fce6e8e834a8e915b524622d5688ebb7",
+        "git_bytes": 3840,
+        "checkpoint_commit": "63e15db1ac4b4a981a4868f775a55c4c55653f74",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt10c_qualifier_config.json",
+        "git_blob": "6de13e4015c84693165b086ced7a23b213b59eaf",
+        "git_bytes": 5008,
+        "checkpoint_commit": "63e15db1ac4b4a981a4868f775a55c4c55653f74",
+        "purpose": "pinned_configuration",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt10c_qualifiers.py",
+        "git_blob": "c9b6495020ac4a866e374a5513b9e85a18d39dc2",
+        "git_bytes": 28583,
+        "checkpoint_commit": "63e15db1ac4b4a981a4868f775a55c4c55653f74",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt11_analysis.py",
+        "git_blob": "c762f809502f3929a9e1fc3fdee19112a8455362",
+        "git_bytes": 20941,
+        "checkpoint_commit": "f56bc6715128762dee24cb6f42f6b7e041b90738",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt11_completion.py",
+        "git_blob": "5539586323201569921bb333ab53f4fd6a92eec8",
+        "git_bytes": 4021,
+        "checkpoint_commit": "f56bc6715128762dee24cb6f42f6b7e041b90738",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt11_evidence/.gitattributes",
+        "git_blob": "074d30e3a7309ecaf9849d39fe72f7251369adf1",
+        "git_bytes": 83,
+        "checkpoint_commit": "f56bc6715128762dee24cb6f42f6b7e041b90738",
+        "purpose": "review_interface_or_support",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt11_evidence/.gitignore",
+        "git_blob": "724206ba05277ecefc80dfaf8bf6f609133e2915",
+        "git_bytes": 117,
+        "checkpoint_commit": "f56bc6715128762dee24cb6f42f6b7e041b90738",
+        "purpose": "review_interface_or_support",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt11_evidence/completion.json",
+        "git_blob": "51bc4812f2c30a9f6f244f79edbba23f7d194fc4",
+        "git_bytes": 2087,
+        "checkpoint_commit": "f56bc6715128762dee24cb6f42f6b7e041b90738",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt11_evidence/cpu_parity.json",
+        "git_blob": "2140dee198a81e013658bb748c987b00172619bc",
+        "git_bytes": 8448,
+        "checkpoint_commit": "f56bc6715128762dee24cb6f42f6b7e041b90738",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt11_evidence/failure_results.json",
+        "git_blob": "1d2ff8256c9e20eff6af0434195da4a3db360857",
+        "git_bytes": 13241,
+        "checkpoint_commit": "f56bc6715128762dee24cb6f42f6b7e041b90738",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt11_evidence/handoff_verification.json",
+        "git_blob": "18bd6d3ea3dfa259294fd8fd0f691fe8ece6a5c7",
+        "git_bytes": 2314,
+        "checkpoint_commit": "f56bc6715128762dee24cb6f42f6b7e041b90738",
+        "purpose": "tests_or_verification",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt11_evidence/recovery-tests.xml",
+        "git_blob": "66988b3a5a33629f7956db4cf5136935acc3632c",
+        "git_bytes": 1026,
+        "checkpoint_commit": "f56bc6715128762dee24cb6f42f6b7e041b90738",
+        "purpose": "review_interface_or_support",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt11_evidence/regression.xml",
+        "git_blob": "0a1d8678db9f9bfc36619f85abd93a4ebace24a5",
+        "git_bytes": 31561,
+        "checkpoint_commit": "f56bc6715128762dee24cb6f42f6b7e041b90738",
+        "purpose": "tests_or_verification",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt11_evidence/retrieval_preflight.json",
+        "git_blob": "18dc546c0de20e5642593cc057678dc021240893",
+        "git_bytes": 99760,
+        "checkpoint_commit": "f56bc6715128762dee24cb6f42f6b7e041b90738",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt11_handoff.py",
+        "git_blob": "26a52f04c0c091c37e29a809bf07ba7086be5667",
+        "git_bytes": 13063,
+        "checkpoint_commit": "f56bc6715128762dee24cb6f42f6b7e041b90738",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt11_recovery.py",
+        "git_blob": "32eb178d67cbbca3579fe799ed207390ed02237d",
+        "git_bytes": 8562,
+        "checkpoint_commit": "f56bc6715128762dee24cb6f42f6b7e041b90738",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt11_recovery_proposal.md",
+        "git_blob": "2cdf43c69890ecc94ecf4d1e59810512dcc30fbb",
+        "git_bytes": 3034,
+        "checkpoint_commit": "f56bc6715128762dee24cb6f42f6b7e041b90738",
+        "purpose": "report_or_roadmap",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt11_recovery_proposal.patch",
+        "git_blob": "56ae6b325c8919f4fa7a8064ae22a4fda4174170",
+        "git_bytes": 5395,
+        "checkpoint_commit": "f56bc6715128762dee24cb6f42f6b7e041b90738",
+        "purpose": "review_interface_or_support",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt11_retrieval.py",
+        "git_blob": "c2878012b907f86f46bcfd23bd579949930b507c",
+        "git_bytes": 14845,
+        "checkpoint_commit": "f56bc6715128762dee24cb6f42f6b7e041b90738",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt11_retrieval_config.json",
+        "git_blob": "18dc546c0de20e5642593cc057678dc021240893",
+        "git_bytes": 99760,
+        "checkpoint_commit": "f56bc6715128762dee24cb6f42f6b7e041b90738",
+        "purpose": "pinned_configuration",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt11_retrieval_recovery_v1_config.json",
+        "git_blob": "a7effe8b068953565b45fbb374b5b17cf56da757",
+        "git_bytes": 100646,
+        "checkpoint_commit": "d2f2c2b03844dfd292be3f1e75d8aa8bba79287a",
+        "purpose": "pinned_configuration",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt11_run.py",
+        "git_blob": "70761e61b117525fc0992e30900a7bd17e8bfef8",
+        "git_bytes": 18198,
+        "checkpoint_commit": "f56bc6715128762dee24cb6f42f6b7e041b90738",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt11r.py",
+        "git_blob": "84d8bc5a46d539fa444681fa783ee9a062c005ed",
+        "git_bytes": 13848,
+        "checkpoint_commit": "d2f2c2b03844dfd292be3f1e75d8aa8bba79287a",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt11r_analysis.py",
+        "git_blob": "6226c5aa9ae232ba988ac1b65836b8a5334eb56b",
+        "git_bytes": 8544,
+        "checkpoint_commit": "d2f2c2b03844dfd292be3f1e75d8aa8bba79287a",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt11r_evidence/cpu_parity.json",
+        "git_blob": "cbd3a7569805311e3fd0c360ec0b4c823a65c3d2",
+        "git_bytes": 8176,
+        "checkpoint_commit": "d2f2c2b03844dfd292be3f1e75d8aa8bba79287a",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt11r_evidence/parent_verification.json",
+        "git_blob": "307a031aa8868c7aa0ae163b526a8000feabc0a9",
+        "git_bytes": 515,
+        "checkpoint_commit": "d2f2c2b03844dfd292be3f1e75d8aa8bba79287a",
+        "purpose": "tests_or_verification",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt11r_evidence/regression.xml",
+        "git_blob": "28301f53f50e2260394773014b515fe1a6a59739",
+        "git_bytes": 32810,
+        "checkpoint_commit": "d2f2c2b03844dfd292be3f1e75d8aa8bba79287a",
+        "purpose": "tests_or_verification",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt11r_evidence/regression_evidence_final.json",
+        "git_blob": "6ea4e4cdbf94d684a88fd1097bb38e1878ed3443",
+        "git_bytes": 1919,
+        "checkpoint_commit": "d2f2c2b03844dfd292be3f1e75d8aa8bba79287a",
+        "purpose": "tests_or_verification",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt11r_evidence/results.json",
+        "git_blob": "79d7f1afb06e17c3e3b0603d77f840a93122c5a5",
+        "git_bytes": 27849,
+        "checkpoint_commit": "d2f2c2b03844dfd292be3f1e75d8aa8bba79287a",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt12a.py",
+        "git_blob": "a4f68d31c8d369d125cb48c52322fa71517b5fb0",
+        "git_bytes": 17196,
+        "checkpoint_commit": "33dd192b45191fecb0ab8492cb74cf9dda8517e0",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt12a_persistence.py",
+        "git_blob": "2724349d3be24e3220933d8d5e1d30211b0ccd12",
+        "git_bytes": 9347,
+        "checkpoint_commit": "33dd192b45191fecb0ab8492cb74cf9dda8517e0",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt12a_positional_support_results.json",
+        "git_blob": "6212abcd8e0102f2a88afcf77d874eac39818e73",
+        "git_bytes": 675,
+        "checkpoint_commit": "33dd192b45191fecb0ab8492cb74cf9dda8517e0",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt12a_regression.xml",
+        "git_blob": "ecb51bb1dd8f4b47a6d9420c6d9cc577e030139d",
+        "git_bytes": 33537,
+        "checkpoint_commit": "33dd192b45191fecb0ab8492cb74cf9dda8517e0",
+        "purpose": "tests_or_verification",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt12a_results.json",
+        "git_blob": "f1d93b4a4e8c825d2cdc490c90749d6c90f22f61",
+        "git_bytes": 14077,
+        "checkpoint_commit": "33dd192b45191fecb0ab8492cb74cf9dda8517e0",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt12a_support_probe.py",
+        "git_blob": "ec2f05ddfba714a9de0cdf14901d500d7c28dcbf",
+        "git_bytes": 3154,
+        "checkpoint_commit": "33dd192b45191fecb0ab8492cb74cf9dda8517e0",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt12b.py",
+        "git_blob": "0120b4558476317e3d428951b28b1c21daee6fe6",
+        "git_bytes": 20942,
+        "checkpoint_commit": "14ee766635754740fe8fc7a555922848a138f8a3",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt12b_analysis.py",
+        "git_blob": "b83dcbf3f879b0d7a2fecd9e5ad94a370294052d",
+        "git_bytes": 30645,
+        "checkpoint_commit": "14ee766635754740fe8fc7a555922848a138f8a3",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt12b_evidence/approval_manifest.json",
+        "git_blob": "71603f4e18ae3ba2f3aceed5422ae21c7e13e5c2",
+        "git_bytes": 63375,
+        "checkpoint_commit": "14ee766635754740fe8fc7a555922848a138f8a3",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt12b_evidence/final_verification.json",
+        "git_blob": "2909fccde0bd16f85121f4206e06514bff3a2d1b",
+        "git_bytes": 1692,
+        "checkpoint_commit": "14ee766635754740fe8fc7a555922848a138f8a3",
+        "purpose": "tests_or_verification",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt12b_evidence/preflight.json",
+        "git_blob": "961412bcce29a067898288631eb0485ee3c32c46",
+        "git_bytes": 17053,
+        "checkpoint_commit": "14ee766635754740fe8fc7a555922848a138f8a3",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt12b_evidence/regression.json",
+        "git_blob": "c5e4bf6fecdd07efa79803828f4b4c2ad0f67ab9",
+        "git_bytes": 1131,
+        "checkpoint_commit": "14ee766635754740fe8fc7a555922848a138f8a3",
+        "purpose": "tests_or_verification",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt12b_evidence/regression.xml",
+        "git_blob": "f6a4812bb797cd20dce41a35e24d58723c9da858",
+        "git_bytes": 35455,
+        "checkpoint_commit": "14ee766635754740fe8fc7a555922848a138f8a3",
+        "purpose": "tests_or_verification",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt12b_evidence/results.json",
+        "git_blob": "ab77ed9422eeede5bedab0572fabfaab2cc2b941",
+        "git_bytes": 23243,
+        "checkpoint_commit": "14ee766635754740fe8fc7a555922848a138f8a3",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt12b_persistence.py",
+        "git_blob": "1d750558f64e4d37b6edb2d04ed32edeb5f5d5d7",
+        "git_bytes": 10063,
+        "checkpoint_commit": "14ee766635754740fe8fc7a555922848a138f8a3",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt13_common.py",
+        "git_blob": "3ceb064000d0c840fb5af326a881bb9bdc1a0930",
+        "git_bytes": 4261,
+        "checkpoint_commit": "855029a6205632088c8d38ca758de13ba5b4d502",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt13_evaluate.py",
+        "git_blob": "e25a64edd309b6b19288ce3abc25da945f0e0396",
+        "git_bytes": 15269,
+        "checkpoint_commit": "855029a6205632088c8d38ca758de13ba5b4d502",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt13_evidence/figures.json",
+        "git_blob": "447fbf94ec34d027a9905c106e44a44b828e3ca1",
+        "git_bytes": 2140,
+        "checkpoint_commit": "855029a6205632088c8d38ca758de13ba5b4d502",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt13_evidence/reference_populations.json",
+        "git_blob": "ef9895d0fc099a29d170903bae484e7591157365",
+        "git_bytes": 1385,
+        "checkpoint_commit": "855029a6205632088c8d38ca758de13ba5b4d502",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt13_evidence/regression.xml",
+        "git_blob": "38104df12d1124c13effec93ef72491391ccc502",
+        "git_bytes": 38671,
+        "checkpoint_commit": "855029a6205632088c8d38ca758de13ba5b4d502",
+        "purpose": "tests_or_verification",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt13_evidence/verification.json",
+        "git_blob": "3cd628d3837f3f91c096fd2064dd8de8b6ea81af",
+        "git_bytes": 1680,
+        "checkpoint_commit": "855029a6205632088c8d38ca758de13ba5b4d502",
+        "purpose": "tests_or_verification",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt13_figures.py",
+        "git_blob": "a43685ab98c9587f49eebebb4b16daaab0d75f24",
+        "git_bytes": 9996,
+        "checkpoint_commit": "855029a6205632088c8d38ca758de13ba5b4d502",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt13_figures/aggregate_source.json",
+        "git_blob": "c5c0608926d8fef4e51b9d1940ff21795e8d6598",
+        "git_bytes": 131220,
+        "checkpoint_commit": "855029a6205632088c8d38ca758de13ba5b4d502",
+        "purpose": "aggregate_images",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt13_figures/figure1_coverage_funnel.png",
+        "git_blob": "1da2873501e273a170848a95b1700b9095b4f418",
+        "git_bytes": 131790,
+        "checkpoint_commit": "855029a6205632088c8d38ca758de13ba5b4d502",
+        "purpose": "aggregate_images",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt13_figures/figure1_coverage_funnel.svg",
+        "git_blob": "98326b6649059961175d55db194611cce65b3e0d",
+        "git_bytes": 12998,
+        "checkpoint_commit": "855029a6205632088c8d38ca758de13ba5b4d502",
+        "purpose": "aggregate_images",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt13_figures/figure2_retrieval_recall.png",
+        "git_blob": "d170472052bb748bfc1c7fb87b6d8d8e813b3571",
+        "git_bytes": 146658,
+        "checkpoint_commit": "855029a6205632088c8d38ca758de13ba5b4d502",
+        "purpose": "aggregate_images",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt13_figures/figure2_retrieval_recall.svg",
+        "git_blob": "c4545876ec0cb874ddee5697df188ba325eaecd3",
+        "git_bytes": 14562,
+        "checkpoint_commit": "855029a6205632088c8d38ca758de13ba5b4d502",
+        "purpose": "aggregate_images",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt13_figures/figure3_selection_contribution.png",
+        "git_blob": "33c87102d8a1ad740abba8b723507d121c95286c",
+        "git_bytes": 182350,
+        "checkpoint_commit": "855029a6205632088c8d38ca758de13ba5b4d502",
+        "purpose": "aggregate_images",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt13_figures/figure3_selection_contribution.svg",
+        "git_blob": "5c527d65a00e15e80dec7c4248feebff0697d54d",
+        "git_bytes": 23709,
+        "checkpoint_commit": "855029a6205632088c8d38ca758de13ba5b4d502",
+        "purpose": "aggregate_images",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt13_figures/figure4_final_agreement.png",
+        "git_blob": "c9666dfae6f4562b6dfb58bdafdf7b7c7a09aa90",
+        "git_bytes": 211695,
+        "checkpoint_commit": "855029a6205632088c8d38ca758de13ba5b4d502",
+        "purpose": "aggregate_images",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt13_figures/figure4_final_agreement.svg",
+        "git_blob": "5a95853a7c2f1b8a086b7cc09b316bac1565389a",
+        "git_bytes": 23876,
+        "checkpoint_commit": "855029a6205632088c8d38ca758de13ba5b4d502",
+        "purpose": "aggregate_images",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt13_figures/figure5_failure_attribution.png",
+        "git_blob": "48157871edfb73f072d4fa972ed7ceef9067d99c",
+        "git_bytes": 217421,
+        "checkpoint_commit": "855029a6205632088c8d38ca758de13ba5b4d502",
+        "purpose": "aggregate_images",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt13_figures/figure5_failure_attribution.svg",
+        "git_blob": "01afae8d6ec6cf25844444c87b71b03c66e82634",
+        "git_bytes": 20029,
+        "checkpoint_commit": "855029a6205632088c8d38ca758de13ba5b4d502",
+        "purpose": "aggregate_images",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt13_metrics.py",
+        "git_blob": "c03b7c88ca88f2f62ff3f739360b45c0073a7026",
+        "git_bytes": 8235,
+        "checkpoint_commit": "855029a6205632088c8d38ca758de13ba5b4d502",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt13_reference.py",
+        "git_blob": "fac9ec332f4cd5a1f26b9399dcdaf0e91655ad41",
+        "git_bytes": 10342,
+        "checkpoint_commit": "855029a6205632088c8d38ca758de13ba5b4d502",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt13_report.py",
+        "git_blob": "b40166b1be845101dc79de41dbe2a0e10dfd4fe7",
+        "git_bytes": 18748,
+        "checkpoint_commit": "855029a6205632088c8d38ca758de13ba5b4d502",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt13_verify.py",
+        "git_blob": "bb4426420c00dd55a6ec3aedb5e81e7d0d1be16d",
+        "git_bytes": 6673,
+        "checkpoint_commit": "855029a6205632088c8d38ca758de13ba5b4d502",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt14a.py",
+        "git_blob": "5841229674676af509f4fc079333778af81e95da",
+        "git_bytes": 8492,
+        "checkpoint_commit": "88dfb2be6e3b991bbdc6c854914504ddedc3ef96",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt14a_validate.py",
+        "git_blob": "4799cd34845df3ebfb5d3908fbcb20f5f8c51191",
+        "git_bytes": 6099,
+        "checkpoint_commit": "88dfb2be6e3b991bbdc6c854914504ddedc3ef96",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt14a_verification.json",
+        "git_blob": "452cb45c05b021cf2f0e060881d6485c0ac9333a",
+        "git_bytes": 5360,
+        "checkpoint_commit": "88dfb2be6e3b991bbdc6c854914504ddedc3ef96",
+        "purpose": "tests_or_verification",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt14b2_reference.py",
+        "git_blob": "cddcf95524cb4e4d4f8a9473cd7e96de9c97c1c8",
+        "git_bytes": 38415,
+        "checkpoint_commit": "cb264ecd98f6b7f4c5e2aab3014e4143dccfec5d",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt14b3_baseline.py",
+        "git_blob": "6b69c26bb4ae942703564fb761a707cac55acd51",
+        "git_bytes": 21766,
+        "checkpoint_commit": "10aadd606e47cdd977ecaa22392e760d3bb33702",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt14c_evaluate.py",
+        "git_blob": "147ec6a230c620e34f10d50803158d26f36ce0ac",
+        "git_bytes": 26957,
+        "checkpoint_commit": "7ccaa339d0fc879c0f6af485083ed477082db5ac",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt14c_figures.py",
+        "git_blob": "ac7ef6e3816df9f618b6b4a95176fa2e68b53f32",
+        "git_bytes": 7969,
+        "checkpoint_commit": "7ccaa339d0fc879c0f6af485083ed477082db5ac",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt15_analysis.py",
+        "git_blob": "7bfc512077525fddfcd4197c09145818d11626dd",
+        "git_bytes": 26421,
+        "checkpoint_commit": "0567e46ccd9378037fff75e34b00717cd0ef7539",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt15_figures.py",
+        "git_blob": "83aff479707fa629c5104bc44df560a6bf795c44",
+        "git_bytes": 5224,
+        "checkpoint_commit": "0567e46ccd9378037fff75e34b00717cd0ef7539",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt8-qwen-nf4-exact-id.config.json",
+        "git_blob": "4028a14de896bc32ba9a89245f29abc3f59b404e",
+        "git_bytes": 4730,
+        "checkpoint_commit": "48eac56cbcd89a5882f7c251779241e567b2e77a",
+        "purpose": "pinned_configuration",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt9_analysis.py",
+        "git_blob": "e038892c73f0a6a88692d86451d12ad714da8499",
+        "git_bytes": 11566,
+        "checkpoint_commit": "4ea582e549c5f750df5e04ce0258bd4869267d2e",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt9_evaluation.py",
+        "git_blob": "ea7ad952a5336e2946e305bc963bb396d40500d5",
+        "git_bytes": 7806,
+        "checkpoint_commit": "4ea582e549c5f750df5e04ce0258bd4869267d2e",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/prompt9_retrieval.py",
+        "git_blob": "33625ebc4713675f7293f96fd66cb2930fc3f69f",
+        "git_bytes": 13978,
+        "checkpoint_commit": "4ea582e549c5f750df5e04ce0258bd4869267d2e",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/qwen_checkpoint.json",
+        "git_blob": "d0eb582eac2f422dbebf70f5b67f611f4beb25c1",
+        "git_bytes": 2066,
+        "checkpoint_commit": "bfd2f10bcb8ac594c2fb16a8143f0ed391be7ceb",
+        "purpose": "pinned_configuration",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/qwen_execution_report.md",
+        "git_blob": "df15433cdf83c5d9cfc58f97cf914325529e9f69",
+        "git_bytes": 16691,
+        "checkpoint_commit": "bfd2f10bcb8ac594c2fb16a8143f0ed391be7ceb",
+        "purpose": "report_or_roadmap",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/qwen_hardware_probe.py",
+        "git_blob": "db2ac26597c4b8b9a9d9b4db3890f9e7834b3361",
+        "git_bytes": 8253,
+        "checkpoint_commit": "bfd2f10bcb8ac594c2fb16a8143f0ed391be7ceb",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/qwen_normalization_report.md",
+        "git_blob": "a15fa83c7bc5d7cd7cf2a24c359c90878e6cd543",
+        "git_bytes": 8348,
+        "checkpoint_commit": "f63bab42c5c52534d5ffc432268adb9f0f9f077d",
+        "purpose": "report_or_roadmap",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/qwen_runtime.json",
+        "git_blob": "f432e74da224bbe1dad1908a057fac06c6887e4a",
+        "git_bytes": 1342,
+        "checkpoint_commit": "bfd2f10bcb8ac594c2fb16a8143f0ed391be7ceb",
+        "purpose": "pinned_configuration",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/reaction_evaluation_figures/figure1_retrieval_recall.png",
+        "git_blob": "e4fc724704fccca9a5ff28e7a0b321ba70869bb7",
+        "git_bytes": 179606,
+        "checkpoint_commit": "7ccaa339d0fc879c0f6af485083ed477082db5ac",
+        "purpose": "aggregate_images",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/reaction_evaluation_figures/figure1_retrieval_recall.svg",
+        "git_blob": "9a53e091420744964b94515f203f3bf5e15f9894",
+        "git_bytes": 22072,
+        "checkpoint_commit": "7ccaa339d0fc879c0f6af485083ed477082db5ac",
+        "purpose": "aggregate_images",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/reaction_evaluation_figures/figure2_selection_accuracy.png",
+        "git_blob": "cda84a6fbb0dcadd493d43442daeacd384d9e70d",
+        "git_bytes": 104206,
+        "checkpoint_commit": "7ccaa339d0fc879c0f6af485083ed477082db5ac",
+        "purpose": "aggregate_images",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/reaction_evaluation_figures/figure2_selection_accuracy.svg",
+        "git_blob": "3546cb7bbb994933d85394d2ed300821bf90cb88",
+        "git_bytes": 9198,
+        "checkpoint_commit": "7ccaa339d0fc879c0f6af485083ed477082db5ac",
+        "purpose": "aggregate_images",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/reaction_evaluation_figures/figure3_paired_gains_losses.png",
+        "git_blob": "7f388f575e1c5ddbabb7753a2b4c3ae53bf7063b",
+        "git_bytes": 97951,
+        "checkpoint_commit": "7ccaa339d0fc879c0f6af485083ed477082db5ac",
+        "purpose": "aggregate_images",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/reaction_evaluation_figures/figure3_paired_gains_losses.svg",
+        "git_blob": "4b6efffc7d47ca331bc138a19f3c323373bf474d",
+        "git_bytes": 9941,
+        "checkpoint_commit": "7ccaa339d0fc879c0f6af485083ed477082db5ac",
+        "purpose": "aggregate_images",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/reaction_evaluation_figures/figure4_outcome_attribution.png",
+        "git_blob": "1676bdad2aa95f92e15bfc1d1e27767b81a61e77",
+        "git_bytes": 122539,
+        "checkpoint_commit": "7ccaa339d0fc879c0f6af485083ed477082db5ac",
+        "purpose": "aggregate_images",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/reaction_evaluation_figures/figure4_outcome_attribution.svg",
+        "git_blob": "1eeb969513b25a52a74fd000811345c53e541821",
+        "git_bytes": 10376,
+        "checkpoint_commit": "7ccaa339d0fc879c0f6af485083ed477082db5ac",
+        "purpose": "aggregate_images",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/reaction_evaluation_figures/figure5_population_flow.png",
+        "git_blob": "194d1d9f24e99c36735086991bc0afc65ea512e5",
+        "git_bytes": 141982,
+        "checkpoint_commit": "7ccaa339d0fc879c0f6af485083ed477082db5ac",
+        "purpose": "aggregate_images",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/reaction_evaluation_figures/figure5_population_flow.svg",
+        "git_blob": "70f7e4307a5b831dfaa0e3a08e749d513af99b1f",
+        "git_bytes": 7235,
+        "checkpoint_commit": "7ccaa339d0fc879c0f6af485083ed477082db5ac",
+        "purpose": "aggregate_images",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/reaction_evaluation_figures/manifest.json",
+        "git_blob": "322af038ee5b58126c125e9011797ef0ecfa5552",
+        "git_bytes": 1153,
+        "checkpoint_commit": "7ccaa339d0fc879c0f6af485083ed477082db5ac",
+        "purpose": "aggregate_images",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/reaction_evaluation_report.md",
+        "git_blob": "5dcf610123f92383de680f8fbb38bf64dfabfb23",
+        "git_bytes": 7747,
+        "checkpoint_commit": "7ccaa339d0fc879c0f6af485083ed477082db5ac",
+        "purpose": "report_or_roadmap",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/reaction_evaluation_results.json",
+        "git_blob": "e299e5b196f148cee136540104116d33a4b1578c",
+        "git_bytes": 9967,
+        "checkpoint_commit": "7ccaa339d0fc879c0f6af485083ed477082db5ac",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/reaction_reference_construction_report.md",
+        "git_blob": "c9bb70c6bbdb3601c4e82766c13e34911dcf34ca",
+        "git_bytes": 13953,
+        "checkpoint_commit": "cb264ecd98f6b7f4c5e2aab3014e4143dccfec5d",
+        "purpose": "report_or_roadmap",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/reaction_reference_construction_results.json",
+        "git_blob": "1465dfb128d3cb32bf92b141e95eae0451cac5c2",
+        "git_bytes": 1667,
+        "checkpoint_commit": "cb264ecd98f6b7f4c5e2aab3014e4143dccfec5d",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/reaction_retrieval_recovery_report.md",
+        "git_blob": "85beaf4ed3b7a139edbd795aaadf5b9dd23ac3b6",
+        "git_bytes": 9801,
+        "checkpoint_commit": "d2f2c2b03844dfd292be3f1e75d8aa8bba79287a",
+        "purpose": "report_or_roadmap",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/reaction_retrieval_report.md",
+        "git_blob": "573211689df15f02cf1c709eedcd7e95746e26e4",
+        "git_bytes": 12652,
+        "checkpoint_commit": "f56bc6715128762dee24cb6f42f6b7e041b90738",
+        "purpose": "report_or_roadmap",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/reaction_review_preparation_report.md",
+        "git_blob": "659dfb78a5188779eddc6903840c83696d648b98",
+        "git_bytes": 5532,
+        "checkpoint_commit": "88dfb2be6e3b991bbdc6c854914504ddedc3ef96",
+        "purpose": "report_or_roadmap",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/reaction_reviewer/README.md",
+        "git_blob": "8e9d3cbeb6d95f26f8c78213336d23aa13701b39",
+        "git_bytes": 3006,
+        "checkpoint_commit": "88dfb2be6e3b991bbdc6c854914504ddedc3ef96",
+        "purpose": "report_or_roadmap",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/reaction_reviewer/browser_smoke.py",
+        "git_blob": "d4a23bf8189fc71cc65a35793e64a0eec63cccd8",
+        "git_bytes": 5300,
+        "checkpoint_commit": "88dfb2be6e3b991bbdc6c854914504ddedc3ef96",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/reaction_reviewer/review.css",
+        "git_blob": "e3e372a741df718ebc1ea3a562796f2d9a8c26e3",
+        "git_bytes": 1917,
+        "checkpoint_commit": "88dfb2be6e3b991bbdc6c854914504ddedc3ef96",
+        "purpose": "review_interface_or_support",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/reaction_reviewer/review.js",
+        "git_blob": "1856ff09843b12b0c06237d97cd2ebad64bbbc28",
+        "git_bytes": 15032,
+        "checkpoint_commit": "88dfb2be6e3b991bbdc6c854914504ddedc3ef96",
+        "purpose": "review_interface_or_support",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/reaction_reviewer/template.html",
+        "git_blob": "34b6a19619e9ca5d8054cd2db545f6baa48fa2a7",
+        "git_bytes": 2793,
+        "checkpoint_commit": "88dfb2be6e3b991bbdc6c854914504ddedc3ef96",
+        "purpose": "review_interface_or_support",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/reaction_selection_feasibility_report.md",
+        "git_blob": "e8b7d84c040a3e415ac10828a7dd61c2affa98eb",
+        "git_bytes": 13299,
+        "checkpoint_commit": "33dd192b45191fecb0ab8492cb74cf9dda8517e0",
+        "purpose": "report_or_roadmap",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/reaction_selection_report.md",
+        "git_blob": "fc7bb389677ee9bca7b5cdb78c383b23d1d8c57b",
+        "git_bytes": 12074,
+        "checkpoint_commit": "14ee766635754740fe8fc7a555922848a138f8a3",
+        "purpose": "report_or_roadmap",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/record_preparation.py",
+        "git_blob": "da2b8eb55416789aae38f6e64b457ef57d517d85",
+        "git_bytes": 4613,
+        "checkpoint_commit": "ac246e91bf517fe840a994c16e90fc42607a765e",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/requirements-local-qwen.txt",
+        "git_blob": "c39b60cf0ff47507d1c9474129cf34ba150d9087",
+        "git_bytes": 337,
+        "checkpoint_commit": "bfd2f10bcb8ac594c2fb16a8143f0ed391be7ceb",
+        "purpose": "review_interface_or_support",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/requirements-species-current.txt",
+        "git_blob": "6a611f9f56622c6eadfed2f75fcb69874afe6a0d",
+        "git_bytes": 262,
+        "checkpoint_commit": "ac246e91bf517fe840a994c16e90fc42607a765e",
+        "purpose": "review_interface_or_support",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/runner.py",
+        "git_blob": "3c8a0675238fe20b3bd986be9b8ebf694c8eb2af",
+        "git_bytes": 16643,
+        "checkpoint_commit": "ac246e91bf517fe840a994c16e90fc42607a765e",
+        "purpose": "implementation_or_reproduction",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/runtime_assessment.json",
+        "git_blob": "91e7dc129d67e7fed6b648c20eab22417ff83614",
+        "git_bytes": 883,
+        "checkpoint_commit": "ac246e91bf517fe840a994c16e90fc42607a765e",
+        "purpose": "pinned_configuration",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/species_evaluation_report.md",
+        "git_blob": "25850470439c57394b38a419a73a06f1ac8c5eb9",
+        "git_bytes": 16960,
+        "checkpoint_commit": "855029a6205632088c8d38ca758de13ba5b4d502",
+        "purpose": "report_or_roadmap",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/species_evaluation_results.json",
+        "git_blob": "6e929609e564e918d33b6fa31d32628c32a78177",
+        "git_bytes": 136289,
+        "checkpoint_commit": "855029a6205632088c8d38ca758de13ba5b4d502",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/species_handoff_report.md",
+        "git_blob": "ec0679ee9f9f7159dfa7e7fe2a925705c1c6e694",
+        "git_bytes": 4398,
+        "checkpoint_commit": "f56bc6715128762dee24cb6f42f6b7e041b90738",
+        "purpose": "report_or_roadmap",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/species_qualifier_report.md",
+        "git_blob": "c34fd474ed145d6a19b97bb13fb7210edf333cdb",
+        "git_bytes": 17980,
+        "checkpoint_commit": "63e15db1ac4b4a981a4868f775a55c4c55653f74",
+        "purpose": "report_or_roadmap",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/species_ranking_report.md",
+        "git_blob": "565fa927df5e5ab9d8d9081944efbab946b654cc",
+        "git_bytes": 13445,
+        "checkpoint_commit": "352181403be47b27ea465e5f73c4d18b9b437001",
+        "purpose": "report_or_roadmap",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/species_retrieval.json",
+        "git_blob": "5eaacbc5cad717b2212c696ed227f2987b8a48e0",
+        "git_bytes": 172,
+        "checkpoint_commit": "ac246e91bf517fe840a994c16e90fc42607a765e",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/species_retrieval_evaluation.json",
+        "git_blob": "7c49b27f875f1c94c231e662b948c35436ce1c78",
+        "git_bytes": 2848,
+        "checkpoint_commit": "4ea582e549c5f750df5e04ce0258bd4869267d2e",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/species_retrieval_report.md",
+        "git_blob": "d41920fd7bd0050e78cfc174fb6e80f694b247b4",
+        "git_bytes": 14784,
+        "checkpoint_commit": "4ea582e549c5f750df5e04ce0258bd4869267d2e",
+        "purpose": "report_or_roadmap",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/species_retrieval_results.json",
+        "git_blob": "a6763e6c680ee1408bafa309f313bf65fdbbff61",
+        "git_bytes": 10044,
+        "checkpoint_commit": "4ea582e549c5f750df5e04ce0258bd4869267d2e",
+        "purpose": "aggregate_protocol_or_metadata",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "documentation_or_verification",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/test_exact_id_normalization.py",
+        "git_blob": "07e94a4894c6de06232bf19b7a5566d6d406b434",
+        "git_bytes": 3231,
+        "checkpoint_commit": "48eac56cbcd89a5882f7c251779241e567b2e77a",
+        "purpose": "tests_or_verification",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/test_local_qwen.py",
+        "git_blob": "2a06a16963913d0e69f1eb90f1cec043b28eefc1",
+        "git_bytes": 11592,
+        "checkpoint_commit": "bfd2f10bcb8ac594c2fb16a8143f0ed391be7ceb",
+        "purpose": "tests_or_verification",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/test_prompt10a.py",
+        "git_blob": "de1e77cb86f13b26bd6e15d45f43273b730002df",
+        "git_bytes": 2699,
+        "checkpoint_commit": "352181403be47b27ea465e5f73c4d18b9b437001",
+        "purpose": "tests_or_verification",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/test_prompt10b_identity.py",
+        "git_blob": "8a8b95480500ff5a0a232e7924e2aad80b64d356",
+        "git_bytes": 7579,
+        "checkpoint_commit": "6e09f89430f151bef553d86c43926095d47fc213",
+        "purpose": "tests_or_verification",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/test_prompt10c.py",
+        "git_blob": "535af2656aa1d0b8d5ffadf057b87624bc21438f",
+        "git_bytes": 13026,
+        "checkpoint_commit": "63e15db1ac4b4a981a4868f775a55c4c55653f74",
+        "purpose": "tests_or_verification",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/test_prompt11.py",
+        "git_blob": "367f954f2b3ac33ea7cfec5af5b3ff88ff6d2591",
+        "git_bytes": 9691,
+        "checkpoint_commit": "f56bc6715128762dee24cb6f42f6b7e041b90738",
+        "purpose": "tests_or_verification",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/test_prompt11_recovery.py",
+        "git_blob": "78694221a06d6d8539ad7b509d920850e3ca25e9",
+        "git_bytes": 2883,
+        "checkpoint_commit": "f56bc6715128762dee24cb6f42f6b7e041b90738",
+        "purpose": "tests_or_verification",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/test_prompt11r.py",
+        "git_blob": "ddc2de729e50b7907d5e429a22a30277cc19d8c0",
+        "git_bytes": 1431,
+        "checkpoint_commit": "d2f2c2b03844dfd292be3f1e75d8aa8bba79287a",
+        "purpose": "tests_or_verification",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/test_prompt12a.py",
+        "git_blob": "ce214866715226630bd1d047022e4b8df6d84352",
+        "git_bytes": 6244,
+        "checkpoint_commit": "33dd192b45191fecb0ab8492cb74cf9dda8517e0",
+        "purpose": "tests_or_verification",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/test_prompt12b.py",
+        "git_blob": "b934fc7d86f6d48b599ec0c7d60874542670083f",
+        "git_bytes": 7739,
+        "checkpoint_commit": "14ee766635754740fe8fc7a555922848a138f8a3",
+        "purpose": "tests_or_verification",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/test_prompt13.py",
+        "git_blob": "cf8f9097347cc10712a18418078a938252c3958a",
+        "git_bytes": 8426,
+        "checkpoint_commit": "855029a6205632088c8d38ca758de13ba5b4d502",
+        "purpose": "tests_or_verification",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/test_prompt14a.py",
+        "git_blob": "848fe05ade7641d0094ccad3b4f6fc98bd1a749a",
+        "git_bytes": 5857,
+        "checkpoint_commit": "88dfb2be6e3b991bbdc6c854914504ddedc3ef96",
+        "purpose": "tests_or_verification",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/test_prompt14b2_reference.py",
+        "git_blob": "5679914ef039012b0ed6b042b041a3652168560b",
+        "git_bytes": 2056,
+        "checkpoint_commit": "cb264ecd98f6b7f4c5e2aab3014e4143dccfec5d",
+        "purpose": "tests_or_verification",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/test_prompt14b3_baseline.py",
+        "git_blob": "89f45dd7a6d5d33412997a7bb152aa03136a78e6",
+        "git_bytes": 1743,
+        "checkpoint_commit": "10aadd606e47cdd977ecaa22392e760d3bb33702",
+        "purpose": "tests_or_verification",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/test_prompt14c_evaluate.py",
+        "git_blob": "cdc6137579d083516bd8d6cdeb049525d9979518",
+        "git_bytes": 3456,
+        "checkpoint_commit": "7ccaa339d0fc879c0f6af485083ed477082db5ac",
+        "purpose": "tests_or_verification",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/test_prompt15_analysis.py",
+        "git_blob": "94722a425f1292abbc8eb674f746818794e58f87",
+        "git_bytes": 2045,
+        "checkpoint_commit": "0567e46ccd9378037fff75e34b00717cd0ef7539",
+        "purpose": "tests_or_verification",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/test_prompt9.py",
+        "git_blob": "f9804192fffba9d521663c80749968037fc887f0",
+        "git_bytes": 2350,
+        "checkpoint_commit": "4ea582e549c5f750df5e04ce0258bd4869267d2e",
+        "purpose": "tests_or_verification",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/test_results.xml",
+        "git_blob": "d7744e8aa2846f901d3e54af4848917e1dec4dba",
+        "git_bytes": 5129,
+        "checkpoint_commit": "ac246e91bf517fe840a994c16e90fc42607a765e",
+        "purpose": "tests_or_verification",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      },
+      {
+        "path": "benchmark/cook_antotate/staged/test_runner.py",
+        "git_blob": "8527a527e5970ad0d0a1453749f0686981b03e55",
+        "git_bytes": 20590,
+        "checkpoint_commit": "ac246e91bf517fe840a994c16e90fc42607a765e",
+        "purpose": "tests_or_verification",
+        "tracked": true,
+        "present_on_github_at_start": true,
+        "destination": "canonical Git branch",
+        "reproduction_role": "core",
+        "scope_note": "existing published casing retained"
+      }
+    ],
+    "count": 270,
+    "additional_dependencies": "Repository-wide sources, tests, licensing and snapshots are pinned by the starting commit. Prompt 16A additions are identified by the subsequent archival commit."
+  },
+  "local_git_snapshot": {
+    "worktrees": [
+      {
+        "path_within_repository": ".",
+        "commit": "05118d35e4ea26eaa5acba064a3f0172a4aac617",
+        "branch": "benchmark/phase3-metabolm-work"
+      },
+      {
+        "path_within_repository": "benchmark/integration_worktrees/auto_annotate_agent",
+        "commit": "e7d77f63a230c713896fbb9d099c664b1e7142df",
+        "branch": "feature/auto-annotate-agent"
+      },
+      {
+        "path_within_repository": "benchmark/integration_worktrees/cook_antotate",
+        "commit": "0567e46ccd9378037fff75e34b00717cd0ef7539",
+        "branch": "benchmark/cook-antotate-case-study"
+      },
+      {
+        "path_within_repository": "benchmark/integration_worktrees/manuscript_results",
+        "commit": "673a5c771c44be519bd8c9e90bf5280cad60d0db",
+        "branch": "analysis/manuscript-reaction-results-20261109"
+      },
+      {
+        "path_within_repository": "benchmark/integration_worktrees/phase3c",
+        "commit": "1fb44ed39e5de0b1d485449e5c11345d4e5e98d9",
+        "branch": null
+      },
+      {
+        "path_within_repository": "benchmark/integration_worktrees/phase3d_enrichment",
+        "commit": "47086c7e76b96bbcea51f4c7e2eae6b9a267362d",
+        "branch": "feature/phase3d-retrieval-enrichment"
+      },
+      {
+        "path_within_repository": "benchmark/integration_worktrees/phase3d_query_representation",
+        "commit": "b46a0a44c5ac15e231ee4a42a93b44fe0af46de2",
+        "branch": "benchmark/phase3d/query_representation"
+      },
+      {
+        "path_within_repository": "benchmark/integration_worktrees/phase3e",
+        "commit": "7e44b74500e2908ce8531038b6fd73c92ba7463a",
+        "branch": "benchmark/phase3e/query_simplification"
+      },
+      {
+        "path_within_repository": "benchmark/integration_worktrees/phase3e_final",
+        "commit": "b8291e0b2734fbd9ad07460fc32a5d1f17f3a179",
+        "branch": "feature/phase3e-final-integration"
+      },
+      {
+        "path_within_repository": "benchmark/integration_worktrees/phase4",
+        "commit": "89cb4033183a5b5387b2e2b6b344550335466ad2",
+        "branch": null
+      },
+      {
+        "path_within_repository": "benchmark/integration_worktrees/phase5",
+        "commit": "ec8e4055cebf1f70a56e07945f1334a8db4e8237",
+        "branch": null
+      },
+      {
+        "path_within_repository": "benchmark/integration_worktrees/reaction_results_publication",
+        "commit": "ba1576697bc3ddcb349f5272b1d73352c17bc7f3",
+        "branch": "results/reaction-annotation-manuscript"
+      },
+      {
+        "path_within_repository": "benchmark/integration_worktrees/reference_sensitivity",
+        "commit": "9d8e14c0584ac4bb6b35844d6a4e43ca150fb062",
+        "branch": "analysis/review-informed-reference-v1"
+      },
+      {
+        "path_within_repository": "benchmark/integration_worktrees/reg001_integration",
+        "commit": "276414364aa6e30ed923e4eed3fd3822f592f8fe",
+        "branch": "fix/reg-001-ssx-filtering"
+      },
+      {
+        "path_within_repository": "benchmark/integration_worktrees/results_generation",
+        "commit": "cbc3675843600d33ad7d28568078cb4d06bae848",
+        "branch": "results/phase-a2-protocol"
+      },
+      {
+        "path_within_repository": "benchmark/integration_worktrees/results_publication",
+        "commit": "301b227879d0afa8cb7273424775a0c1e96724b0",
+        "branch": "results/phase-d1-publication"
+      },
+      {
+        "path_within_repository": "benchmark/integration_worktrees/species_propagation",
+        "commit": "673a5c771c44be519bd8c9e90bf5280cad60d0db",
+        "branch": "analysis/species-propagation-guarded-v2"
+      }
+    ],
+    "refs": [
+      {
+        "ref": "refs/heads/analysis/manuscript-reaction-results-20261109",
+        "commit": "673a5c771c44be519bd8c9e90bf5280cad60d0db",
+        "tracking": "origin/analysis/manuscript-reaction-results-20261109",
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/heads/analysis/review-informed-reference-v1",
+        "commit": "9d8e14c0584ac4bb6b35844d6a4e43ca150fb062",
+        "tracking": "origin/analysis/review-informed-reference-v1",
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/heads/analysis/species-propagation-guarded-v2",
+        "commit": "673a5c771c44be519bd8c9e90bf5280cad60d0db",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/heads/backup/phase-1-before-rollback",
+        "commit": "aef9d9ce7a572767a1576734d68829dd01b2eea3",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/heads/benchmark/cook-antotate-case-study",
+        "commit": "0567e46ccd9378037fff75e34b00717cd0ef7539",
+        "tracking": "origin/benchmark/cook-antotate-case-study",
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/heads/benchmark/phase3-metabolm-work",
+        "commit": "05118d35e4ea26eaa5acba064a3f0172a4aac617",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/heads/benchmark/phase3d/query_representation",
+        "commit": "b46a0a44c5ac15e231ee4a42a93b44fe0af46de2",
+        "tracking": "origin/benchmark/phase3d/query_representation",
+        "tracking_delta": "[gone]"
+      },
+      {
+        "ref": "refs/heads/benchmark/phase3e/query_simplification",
+        "commit": "7e44b74500e2908ce8531038b6fd73c92ba7463a",
+        "tracking": "origin/benchmark/phase3e/query_simplification",
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/heads/feature/auto-annotate-agent",
+        "commit": "e7d77f63a230c713896fbb9d099c664b1e7142df",
+        "tracking": "origin/feature/auto-annotate-agent",
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/heads/feature/phase3d-retrieval-enrichment",
+        "commit": "47086c7e76b96bbcea51f4c7e2eae6b9a267362d",
+        "tracking": "origin/feature/phase3d-retrieval-enrichment",
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/heads/feature/phase3e-final-integration",
+        "commit": "b8291e0b2734fbd9ad07460fc32a5d1f17f3a179",
+        "tracking": "origin/main",
+        "tracking_delta": "[ahead 10]"
+      },
+      {
+        "ref": "refs/heads/fix/reg-001-ssx-filtering",
+        "commit": "276414364aa6e30ed923e4eed3fd3822f592f8fe",
+        "tracking": "origin/fix/reg-001-ssx-filtering",
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/heads/main",
+        "commit": "866be205d45eb7c3f7eb1ab3be05e97af1dfb311",
+        "tracking": "origin/main",
+        "tracking_delta": "[behind 32]"
+      },
+      {
+        "ref": "refs/heads/results/phase-a2-protocol",
+        "commit": "cbc3675843600d33ad7d28568078cb4d06bae848",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/heads/results/phase-d1-publication",
+        "commit": "301b227879d0afa8cb7273424775a0c1e96724b0",
+        "tracking": "origin/results/phase-d1-publication",
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/heads/results/reaction-annotation-manuscript",
+        "commit": "ba1576697bc3ddcb349f5272b1d73352c17bc7f3",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/codex-audit/fork-error-audit",
+        "commit": "67fe41e77fce1f0a87cd404bbd2e41b1be21830a",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/codex-audit/fork-phase-2",
+        "commit": "bbe072247b48b56f0e5eebff001beccc4712b2dc",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/codex-audit/fork-phase-3",
+        "commit": "f1e9caa10a5ba221e243dcc36f58084022ad248f",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/codex-audit/fork-phase-3c",
+        "commit": "67fe41e77fce1f0a87cd404bbd2e41b1be21830a",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/codex-audit/fork-phase-4",
+        "commit": "df5ee9c6a9fc7df4630881a4f8fc2fc105c5280d",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/codex-audit/fork-phase-5",
+        "commit": "9990ccfd5145c8f840bc2a32dc8db82f42bef8b4",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/codex-audit/upstream-error-audit",
+        "commit": "264881ea250dc6b8293d1878bb0528037389587e",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/codex-audit/upstream-iterative",
+        "commit": "e7c1daa97c906195d6678bf0d51ff8634f222135",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/codex-audit/upstream-main",
+        "commit": "866be205d45eb7c3f7eb1ab3be05e97af1dfb311",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/codex-audit/upstream-model250728",
+        "commit": "27cfe4f243d658bb5fc9391a95ada90c11e42bbf",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/codex-audit/upstream-no-rule",
+        "commit": "e0bb6289991d8a9eae6ff5c1be2daf2caddfacd4",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/codex-audit/upstream-phase-2",
+        "commit": "bc4030df124a0e73288882606be4c4b4291d46fc",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/codex-audit/upstream-phase-3",
+        "commit": "f851d8fd979e1851e01118580a2a315f24f6f672",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/codex-audit/upstream-phase-3c",
+        "commit": "debc52978603532fe8cc25a1c9e1e4b3070df836",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/codex-audit/upstream-reaction-tests",
+        "commit": "051aea4b4c89ff0dfe1685be40d6348bf8a17e70",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/origin/HEAD",
+        "commit": "540c8399b14214897c34743a4be4fb60b3a6220c",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/origin/analysis/manuscript-reaction-results-20261109",
+        "commit": "673a5c771c44be519bd8c9e90bf5280cad60d0db",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/origin/analysis/review-informed-reference-v1",
+        "commit": "9d8e14c0584ac4bb6b35844d6a4e43ca150fb062",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/origin/benchmark/cook-antotate-case-study",
+        "commit": "0567e46ccd9378037fff75e34b00717cd0ef7539",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/origin/benchmark/error-audit",
+        "commit": "7478d4eee1511d5ede75bd41b80a065b48ef37f9",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/origin/benchmark/phase-1",
+        "commit": "baac094e4b78eedfa9ea3d6cfe91ddbc7634088a",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/origin/benchmark/phase-2",
+        "commit": "bbe072247b48b56f0e5eebff001beccc4712b2dc",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/origin/benchmark/phase-3",
+        "commit": "f1e9caa10a5ba221e243dcc36f58084022ad248f",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/origin/benchmark/phase-3c",
+        "commit": "139e765641c9e779a2d78ee948f69d3e65fe90f4",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/origin/benchmark/phase-4",
+        "commit": "66387df0bde0f7c03a8727f279dcc5df39043fba",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/origin/benchmark/phase-5",
+        "commit": "e16d09d24b6d03c0a84d32aff141fe7ef1c8bc78",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/origin/benchmark/phase3e/query_simplification",
+        "commit": "7e44b74500e2908ce8531038b6fd73c92ba7463a",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/origin/feature/auto-annotate-agent",
+        "commit": "e7d77f63a230c713896fbb9d099c664b1e7142df",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/origin/feature/luna-model2507280001",
+        "commit": "d0797a556749299dc9b3a5e77ce9fbb04260ad16",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/origin/feature/phase3d-retrieval-enrichment",
+        "commit": "47086c7e76b96bbcea51f4c7e2eae6b9a267362d",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/origin/feature/rag-default-reaction-method",
+        "commit": "85b212e1e8b6b1fd2c82194519698fef6b068760",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/origin/feature/rrf-grounded-public-api",
+        "commit": "9f86dcc6def72070b3f8ac4ff8fc3f1e57d386d5",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/origin/fix/reg-001-ssx-filtering",
+        "commit": "276414364aa6e30ed923e4eed3fd3822f592f8fe",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/origin/main",
+        "commit": "540c8399b14214897c34743a4be4fb60b3a6220c",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/origin/results/phase-d1-publication",
+        "commit": "301b227879d0afa8cb7273424775a0c1e96724b0",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/origin/results/reaction-annotation-manuscript",
+        "commit": "ba1576697bc3ddcb349f5272b1d73352c17bc7f3",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/upstream/HEAD",
+        "commit": "ba906649e201096bbad6a9b5ab0d7b581af847ec",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/upstream/codex/benchmark-error-audit",
+        "commit": "fb48235931e46a7703e3b702a0805b2a7c269bb5",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/upstream/codex/benchmark-phase-2",
+        "commit": "bc4030df124a0e73288882606be4c4b4291d46fc",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/upstream/codex/benchmark-phase-3",
+        "commit": "f851d8fd979e1851e01118580a2a315f24f6f672",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/upstream/codex/benchmark-phase-3c",
+        "commit": "debc52978603532fe8cc25a1c9e1e4b3070df836",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/upstream/codex/phase3c-support-clarification",
+        "commit": "ccdfef600a2f100dd58ab51735073d6773a1947a",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/upstream/codex/phase4-routing-validation",
+        "commit": "eacfeba75a16784622b172faf9287967d6c8bdef",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/upstream/codex/phase5-paused-robustness",
+        "commit": "eacfeba75a16784622b172faf9287967d6c8bdef",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/upstream/feature/iterative-rxn-identifier",
+        "commit": "e7c1daa97c906195d6678bf0d51ff8634f222135",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/upstream/main",
+        "commit": "ba906649e201096bbad6a9b5ab0d7b581af847ec",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/upstream/stack/pr25-rrf-grounded-public-api",
+        "commit": "85b212e1e8b6b1fd2c82194519698fef6b068760",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/upstream/test/MODEL2507280001-reaction-review",
+        "commit": "27cfe4f243d658bb5fc9391a95ada90c11e42bbf",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/upstream/test/no-rule-evals",
+        "commit": "e0bb6289991d8a9eae6ff5c1be2daf2caddfacd4",
+        "tracking": null,
+        "tracking_delta": null
+      },
+      {
+        "ref": "refs/remotes/upstream/tests/reaction-annotation-test-scripts",
+        "commit": "051aea4b4c89ff0dfe1685be40d6348bf8a17e70",
+        "tracking": null,
+        "tracking_delta": null
+      }
+    ],
+    "case_commits": [
+      {
+        "sha": "5453670640e09a395bb8142cd35fcac7ed95f16c",
+        "subject": "Prepare Cook-Antotate inventory and gated evaluation protocol"
+      },
+      {
+        "sha": "ac246e91bf517fe840a994c16e90fc42607a765e",
+        "subject": "Prepare gated Cook-Antotate annotation stages"
+      },
+      {
+        "sha": "56d439971d4f903fab0b68fb64023468f16370dc",
+        "subject": "Assess local Qwen feasibility for Cook-Antotate"
+      },
+      {
+        "sha": "bfd2f10bcb8ac594c2fb16a8143f0ed391be7ceb",
+        "subject": "Integrate local Qwen and measure INT8 versus NF4 headroom"
+      },
+      {
+        "sha": "f63bab42c5c52534d5ffc432268adb9f0f9f077d",
+        "subject": "Record formal NF4 Qwen normalization results"
+      },
+      {
+        "sha": "f447e75f2972a1e44419437730e54e5fe6585df9",
+        "subject": "Audit Cook–Antotate normalization ID failures offline"
+      },
+      {
+        "sha": "48eac56cbcd89a5882f7c251779241e567b2e77a",
+        "subject": "Run Cook–Antotate fixed-order exact-ID normalization experiment"
+      },
+      {
+        "sha": "4ea582e549c5f750df5e04ce0258bd4869267d2e",
+        "subject": "Freeze and evaluate Cook–Antotate species retrieval candidates"
+      },
+      {
+        "sha": "352181403be47b27ea465e5f73c4d18b9b437001",
+        "subject": "Freeze Cook–Antotate exact-ID species ranking"
+      },
+      {
+        "sha": "6e09f89430f151bef553d86c43926095d47fc213",
+        "subject": "Prepare Cook Antotate identity support checkpoint"
+      },
+      {
+        "sha": "a3f86ec462dcb75b269aec99e3bef80c31c2c246",
+        "subject": "Diagnose libSBML policy block before identity support resume"
+      },
+      {
+        "sha": "933c05336f7fb0c66f6e2f450e3c1db5c36a45be",
+        "subject": "Record interactive confirmation of Application Control block"
+      },
+      {
+        "sha": "e3bea6e3df9a965868cedc0a82e45139b4c772db",
+        "subject": "Identify Smart App Control policy blocking libSBML"
+      },
+      {
+        "sha": "5d70d712fa4e04e7aeb1a0cbc402142b9878bb08",
+        "subject": "Assess supported libSBML remediation and WSL2 contingency"
+      },
+      {
+        "sha": "83e54fef2c8c9bd11fccb831b87c96c234ead38d",
+        "subject": "Complete recovered Prompt 10B identity support assessment"
+      },
+      {
+        "sha": "63e15db1ac4b4a981a4868f775a55c4c55653f74",
+        "subject": "Complete guarded low-effort species qualifier assessment"
+      },
+      {
+        "sha": "f56bc6715128762dee24cb6f42f6b7e041b90738",
+        "subject": "Freeze species handoff and document reaction persistence failure"
+      },
+      {
+        "sha": "d2f2c2b03844dfd292be3f1e75d8aa8bba79287a",
+        "subject": "Recover and verify Cook Antotate reaction retrieval persistence"
+      },
+      {
+        "sha": "33dd192b45191fecb0ab8492cb74cf9dda8517e0",
+        "subject": "Verify frozen grounded reaction selection feasibility"
+      },
+      {
+        "sha": "14ee766635754740fe8fc7a555922848a138f8a3",
+        "subject": "Complete grounded Cook Antotate reaction selection"
+      },
+      {
+        "sha": "855029a6205632088c8d38ca758de13ba5b4d502",
+        "subject": "Evaluate Cook Antotate species cross-reference agreement"
+      },
+      {
+        "sha": "88dfb2be6e3b991bbdc6c854914504ddedc3ef96",
+        "subject": "Prepare offline Cook Antotate reaction reviewer"
+      },
+      {
+        "sha": "cb264ecd98f6b7f4c5e2aab3014e4143dccfec5d",
+        "subject": "Construct Cook Antotate KEGG reaction references"
+      },
+      {
+        "sha": "10aadd606e47cdd977ecaa22392e760d3bb33702",
+        "subject": "Integrate REG-001 and freeze corrected Cook Antotate baseline"
+      },
+      {
+        "sha": "7ccaa339d0fc879c0f6af485083ed477082db5ac",
+        "subject": "Evaluate corrected Cook Antotate reaction annotations"
+      },
+      {
+        "sha": "0567e46ccd9378037fff75e34b00717cd0ef7539",
+        "subject": "Analyze Cook Antotate species and reaction errors"
+      }
+    ],
+    "excluded_remote_objects_note": "Actual GitHub branch lists were checked with git ls-remote on origin and upstream. Local auxiliary and stale remote-tracking refs are included in this snapshot."
+  },
+  "private_archive": {
+    "manifest_sha256": "f454b21d7a7cd1ef0ceddc5c10284e4dabc43c8858802042baa0517ec65191cd",
+    "payload_files": 1311,
+    "payload_bytes": 375969826,
+    "per_file_paths_sizes_sha256_source_and_checkpoint": "archive-manifest.json in private sibling archive",
+    "classification": "essential private evidence plus pinned verification resources"
+  },
+  "checked_case_history": {
+    "text_blobs": 292,
+    "common_token_signature_hits": 0,
+    "machine_path_file_count": 25,
+    "new_private_paths_published": false,
+    "untracked_case_paths_preserved": 5,
+    "legacy_derived_row_metadata": "metadata_audit contains previously tracked model metadata and species reference links. Review before redistribution beyond existing repository."
+  },
+  "excluded_categories": {
+    "reconstructible": "Qwen weight shards, virtual environment, compiled and pytest scratch and Matplotlib caches",
+    "restricted": "Credential stores, environment secrets, private raw payloads, source model copies, and standalone data or weights are outside this public inventory."
+  }
+}
