@@ -8,10 +8,10 @@ This authorization covers Steps 0–4, including commits and push to the
 implementation branch. Steps 5–9 await separate authorization.
 
 - [x] Step 0. Persist and separately commit the agreed plan.
-- [ ] Step 1. Implement deterministic biomass filtering.
-- [ ] Step 2. Add REG-002 regression tests and CI coverage.
-- [ ] Step 3. Update the selector instructions.
-- [ ] Step 4. Complete offline implementation verification.
+- [x] Step 1. Implement deterministic biomass filtering.
+- [x] Step 2. Add REG-002 regression tests and CI coverage.
+- [x] Step 3. Update the selector instructions.
+- [x] Step 4. Complete offline implementation verification.
 - [ ] Step 5. Rerun May–Sershen using Qwen and MetaboLLM.
 - [ ] Step 6. Evaluate the updated case-study results.
 - [ ] Step 7. Replace the published May–Sershen results package.
@@ -72,6 +72,12 @@ Verify v21/v22 remain eligible for selector judgment. Publish the
 implementation, verification artifacts, updated selector instructions and
 May preflight to the existing implementation branch. Verify the fork ref
 and stop before inference.
+
+The verified code and tests are at `8a93abc721f1a7c189af397a84f51a16f9268cc2`. See
+[implementation](REG002_IMPLEMENTATION_REPORT.md),
+[regression results](REG002_REGRESSION_REPORT.md),
+[selector instructions](UPDATED_SELECTOR_INSTRUCTIONS.md), and
+[May preflight](UPDATED_MAY_SERSHEN_PREFLIGHT.md).
 
 ## Future Steps 5–9
 
