@@ -1,3 +1,7 @@
 # Preserve the serialized archival inventories across checkout platforms.
 artifact_inventory.json -text
 reproducibility_manifest.json -text
+# The publication verification record binds exact package bytes.
+manuscript/*.md -text
+manuscript/*.csv -text
+manuscript/*.json -text

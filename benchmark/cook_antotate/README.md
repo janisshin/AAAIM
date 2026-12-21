@@ -1,6 +1,8 @@
 # Cook–Antotate evaluation case study
 
-Experimental execution and evaluation are complete. Prompt 16A prepared the canonical branch and verified the private archive. Manuscript packaging remains a separate checkpoint. [Archive manifest](ARCHIVE_MANIFEST.md) · [Artifact inventory](artifact_inventory.json) · [Reproducibility manifest](reproducibility_manifest.json) · [Cleanup plan](repository_cleanup_plan.md) · [Roadmap](roadmap.md)
+Experimental execution and evaluation are complete. The manuscript package is ready for author review and uses the existing frozen results. [Final report](manuscript/FINAL_CASE_STUDY_REPORT.md) · [Manuscript draft](manuscript/MANUSCRIPT_CASE_STUDY_DRAFT.md) · [Supplementary methods](manuscript/SUPPLEMENTARY_METHODS.md) · [Figure and table index](manuscript/FIGURE_AND_TABLE_INDEX.md) · [Quantitative claims ledger](manuscript/QUANTITATIVE_CLAIMS_LEDGER.csv) · [Publication verification](manuscript/publication_verification.json)
+
+The archival checkpoint consolidated the canonical branch and verified the private archive. Worktree cleanup remains conditional on private backup, restoration checks and explicit approval. [Archive manifest](ARCHIVE_MANIFEST.md) · [Artifact inventory](artifact_inventory.json) · [Reproducibility manifest](reproducibility_manifest.json) · [Cleanup plan](repository_cleanup_plan.md) · [Roadmap](roadmap.md)
 
 ## Results and implementation
 

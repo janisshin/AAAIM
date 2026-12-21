@@ -1,0 +1,92 @@
+{
+  "schema": "cook-antotate-manuscript-publication-verification-v1",
+  "starting_commit": "8b2e5696fc36a5945ce66ffa0db6732890e4d36e",
+  "branch": "benchmark/cook-antotate-case-study",
+  "primary_reaction_baseline": "cook-antotate-phase3d-reg001-reuse-v1",
+  "primary_reaction_baseline_sha256": "0d52a6baa71aeebb1806faf495d19a165de6f92941ba6ae644f860c9ed94e364",
+  "canonical_seals": {
+    "species_evaluation": "131bea3dbaa521a27e327b041c113e409593d6cf1389c24ba6ba573a49822473",
+    "reaction_evaluation": "408931bfd36bca0a9d310f252e3a1f84f1ee8d54020698788bb5c170ef59a4c8",
+    "corrected_baseline": "12d2cf79717e7dbe987b3d14490ab203885090cbe397fd48a1c0193b30011a8c"
+  },
+  "public_source_sha256": {
+    "benchmark/cook_antotate/metadata_audit/model_inventory.json": "37ddb85c2549a8367553a5d25c1c751c5fd6dae96cd02dbe3f302ae6625690bc",
+    "benchmark/cook_antotate/staged/species_evaluation_results.json": "cf049cad72a7d7477edc2726376c623b502f0a480f94e5fd6200a3fd3b93ffb8",
+    "benchmark/cook_antotate/staged/reaction_evaluation_results.json": "66440392c8494b86b29d4fadd6836cff1a62f1ea941343aec4e98a86f9ee0e95",
+    "benchmark/cook_antotate/staged/reaction_reference_construction_results.json": "b1aee96db63bd7d8d00d1cbd2faa738a81f34adedf87ac889b2a1cf0b74749f1",
+    "benchmark/cook_antotate/staged/corrected_reaction_baseline_verification.json": "90d89a3d0bf78b36030599944e42d12e780f2ad5fd5c39feed8384823c3c41eb",
+    "benchmark/cook_antotate/staged/qwen_runtime.json": "d24099b9f9c5ca2509e982bbd0ff34d179bccdc6ce1259179d23390982a7ba5e",
+    "benchmark/cook_antotate/staged/species_retrieval.json": "5d32f1e7e9c8c445a2e40952c8078a0ab2788a7b3179424a1dc25e2155857125",
+    "benchmark/cook_antotate/staged/integrated_error_analysis_results.json": "83e21524ccd4314d549640f807269566fff11a32ad76d17bd67a0e4006dbf481"
+  },
+  "claims": {
+    "unique_verified": 191,
+    "document_occurrences": 291,
+    "method": "Field-level lookup against frozen published sources, exact count and denominator checks, independent row-level species and reaction recounts, and numeric recomputation of proportions, MRR, Wilson intervals and exact McNemar.",
+    "discrepancies": [
+      "Historical species and selection reports describe earlier checkpoint states. The manuscript uses the exact-ID species condition and corrected REG-001 reaction baseline. Historical denominators and unavailable historical metrics were not substituted.",
+      "The journal release uses approved publication aggregates. Existing local row-level material and the separately archived alternate REG-001 run were excluded."
+    ]
+  },
+  "checks": {
+    "frozen_reference_verified": true,
+    "frozen_reaction_evaluation_verified": true,
+    "frozen_integrated_analysis_verified": true,
+    "frozen_species_evaluation_verified": true,
+    "archive_payload_verified": true,
+    "archive_scientific_seals_recomputed": 11,
+    "figure_files_verified": 24,
+    "no_inference_or_retrieval": true
+  },
+  "scientific_consistency": {
+    "corrected_primary_reaction_baseline": true,
+    "historical_predictions_reused": true,
+    "species_cross_reference_proxy_separate_from_reaction_exact_match": true,
+    "coverage_recall_accuracy_and_precision_defined_separately": true,
+    "unresolved_not_scored": true,
+    "structural_exclusion_distinct_from_biological_abstention": true,
+    "descriptive_uncertainty_and_paired_caveats": true,
+    "causal_propagation_claim_avoided": true,
+    "case_study_adapters_distinct_from_production": true,
+    "restricted_row_level_files_not_in_package": true
+  },
+  "author_review": [
+    "Confirm wording for D-lactate, pyruvate-water dikinase and acetolactate specificity examples. The main manuscript uses no row IDs and preserves accepted references.",
+    "Confirm manuscript fig/table numbering and citation style, and attribution for original model supplements.",
+    "Keep cross-reference and strict exact-match claims distinct; do not imply independent held-out model status or a causal species-to-reaction effect.",
+    "Confirm permissions before any separate redistribution of database payloads, source-model copies, or richly annotated supplementary records."
+  ],
+  "original_figure_sha256": {
+    "benchmark/cook_antotate/staged/prompt13_figures/figure1_coverage_funnel.png": "c32d2eeaeccfbbe1cc1bd096d871dc0f188f02f139e35f394b86d37b9aa7e3a7",
+    "benchmark/cook_antotate/staged/prompt13_figures/figure1_coverage_funnel.svg": "56c5321ecaf95628292986953c36f31a58f404d941357b70e99cbfb39cafd3fb",
+    "benchmark/cook_antotate/staged/prompt13_figures/figure2_retrieval_recall.png": "9a454cc647ad3c427739993c315478f61c8514bf99c2b084adcf0d9a66a3576b",
+    "benchmark/cook_antotate/staged/prompt13_figures/figure2_retrieval_recall.svg": "8a3f9a5dfd18df4929f2ff7ec689753e2b40235c49fcdebf2a7add8e5729e4b7",
+    "benchmark/cook_antotate/staged/prompt13_figures/figure3_selection_contribution.png": "6b2ee663c29140f22c6b0ec68c9ba0934707a0daa9f9577003696372b4ab4e1e",
+    "benchmark/cook_antotate/staged/prompt13_figures/figure3_selection_contribution.svg": "3baf75c90a01eacf4c98e8d6abcda90ab57b054caed9c90173f514b29205eda3",
+    "benchmark/cook_antotate/staged/prompt13_figures/figure4_final_agreement.png": "323fb067719e710f820ce6c1058792431e7dd25ffd700ebb400e8bb557e71fda",
+    "benchmark/cook_antotate/staged/prompt13_figures/figure4_final_agreement.svg": "9f396ecdd829047c26729e4fcdfff37228d9bd6dcc8a4b2262dad6c90023f9a2",
+    "benchmark/cook_antotate/staged/prompt13_figures/figure5_failure_attribution.png": "ce8ac4587853b74874fe7c1edc825ad13cc58c863c6fee8f545a9c7b464611c8",
+    "benchmark/cook_antotate/staged/prompt13_figures/figure5_failure_attribution.svg": "35a1159177205db4370dc94f4cf7b21bb75fb18198f67c831976b92335fb0f91",
+    "benchmark/cook_antotate/staged/reaction_evaluation_figures/figure1_retrieval_recall.png": "c11f712cba8544b577b844daef40edbfc0fa733d92413d36040a3a97faa1b4d1",
+    "benchmark/cook_antotate/staged/reaction_evaluation_figures/figure1_retrieval_recall.svg": "fc2e08dd75142ab4c580755b1418ca04a6559f03438ce7204c094168cc47a905",
+    "benchmark/cook_antotate/staged/reaction_evaluation_figures/figure2_selection_accuracy.png": "429d979286092c1577700352d2cba59eaafcde319f6e8dfc131fa4a3316d6d49",
+    "benchmark/cook_antotate/staged/reaction_evaluation_figures/figure2_selection_accuracy.svg": "3e0a63455113d35a0a2c0251bacba0c4f339b18a299e0c2fd1e01d10d9722321",
+    "benchmark/cook_antotate/staged/reaction_evaluation_figures/figure3_paired_gains_losses.png": "a0b4ff1bd65b7e8818f9b8904e49d7de5de4720cd2611d504be2afce048c0d41",
+    "benchmark/cook_antotate/staged/reaction_evaluation_figures/figure3_paired_gains_losses.svg": "7afccbabd1a3c79c799a7c56bdbd8e24c5c0f056f3b0a0a16471cabf1ba71f63",
+    "benchmark/cook_antotate/staged/reaction_evaluation_figures/figure4_outcome_attribution.png": "a31275ef790556d9a78465148e66a7df4f2b621de169b99f2a2e6ee62916bba0",
+    "benchmark/cook_antotate/staged/reaction_evaluation_figures/figure4_outcome_attribution.svg": "b8223aa130f1f691cc4de68a7fa6908a98a1497ffc59c7e06808abcdb7d89615",
+    "benchmark/cook_antotate/staged/reaction_evaluation_figures/figure5_population_flow.png": "975f1ec16506778ecdd112e3b998d50e622c431b819a36867117d25c423a8c12",
+    "benchmark/cook_antotate/staged/reaction_evaluation_figures/figure5_population_flow.svg": "b4a4f27940c1def06cc2720898208d1e020df26654c219af47e4d608cbdd90b4",
+    "benchmark/cook_antotate/staged/integrated_error_analysis_figures/supplement1_stratified_reaction_performance.png": "701c83c004c1805fbad21ed60ab2fc14a003d473e6819aa80590da7b11f79625",
+    "benchmark/cook_antotate/staged/integrated_error_analysis_figures/supplement1_stratified_reaction_performance.svg": "eec667f09ea11f399167f4176f145f23ebfb5ddb97ec35faf458917a72ae0bba",
+    "benchmark/cook_antotate/staged/integrated_error_analysis_figures/supplement2_species_to_reaction_evidence.png": "0f38e15faf6fd5940d5dec3a979c58690397eb64e5a58e4d8ae045825539025c",
+    "benchmark/cook_antotate/staged/integrated_error_analysis_figures/supplement2_species_to_reaction_evidence.svg": "1797f70e5f5ff67b9e4dfc3f6e6ffce26b715e30491c104a2df61ceb6e15e945"
+  },
+  "package_sha256": {
+    "FINAL_CASE_STUDY_REPORT.md": "e6ec4eb1d219f882ded534dee7fc7cd998146cc30157c727f25f859fbac626c6",
+    "MANUSCRIPT_CASE_STUDY_DRAFT.md": "5c2251d12c15745657021f3c645b21dd8b52a939138d4b9a29953f117e4d8b1e",
+    "SUPPLEMENTARY_METHODS.md": "54fed90108af72a03cc77b7a88d3a3c06229709494e9a8f2ae72dd975fced6f6",
+    "FIGURE_AND_TABLE_INDEX.md": "80eb4cff667695001b9dce24add685787d40108bff41d311c71f1e08914920fb",
+    "QUANTITATIVE_CLAIMS_LEDGER.csv": "ab23f5a6b75ecc993aec0b56c1abae9f2daead7f9fa9e1bc21fb4e9b71d4498d"
+  }
+}

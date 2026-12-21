@@ -1,13 +1,21 @@
 ﻿# Cook–Antotate roadmap — revised execution gates
 
-**Current checkpoint: Prompt 16A archival preparation complete.**
+**Current checkpoint: Prompt 16B manuscript package complete and ready for author review.**
+
+The [final report](manuscript/FINAL_CASE_STUDY_REPORT.md), [manuscript draft](manuscript/MANUSCRIPT_CASE_STUDY_DRAFT.md),
+[supplementary methods](manuscript/SUPPLEMENTARY_METHODS.md), and
+[publication index](manuscript/FIGURE_AND_TABLE_INDEX.md) use the frozen
+species and corrected reaction results throughout. The
+[quantitative claims ledger](manuscript/QUANTITATIVE_CLAIMS_LEDGER.csv)
+traces the reported numbers to their sources.
 
 The [archive manifest](ARCHIVE_MANIFEST.md) records the verified private
 archive and publication boundaries. The [artifact inventory](artifact_inventory.json)
 and [reproducibility manifest](reproducibility_manifest.json) map the retained
 data, code and dependencies. The [cleanup plan](repository_cleanup_plan.md)
 is conditional on separate approval and successful restoration checks.
-Prompt 16B manuscript preparation remains separate.
+Prompt 16C remains separate. Retain the worktree until manuscript review,
+a second private backup, a demonstrated restore, and explicit cleanup approval.
 
 The [integrated analysis](staged/integrated_error_analysis_report.md) examined
 the four discordant comparisons and joined all 57 eligible reactions to the
@@ -80,7 +88,8 @@ or model export was executed in Prompt 13.
 | Prompt 14C — reaction evaluation | Evaluate the corrected baseline against the separately constructed reaction reference | Complete. Strict Qwen exact-match accuracy 48/49 and RRF rank-one accuracy 46/49. All 37 modeling sinks were structurally excluded |
 | Prompt 15 — error analysis | Species-to-reaction evidence, paired selection changes, unresolved references and equation-group sensitivity | Complete. Verified analysis of frozen outputs, with no retrieval, inference or adjudication |
 | Prompt 16A — archival preparation | Canonical publication, verified private archive, provenance, recovery and cleanup plan | Complete. Retain worktree through manuscript work |
-| Prompt 16B — manuscript preparation | Final manuscript packaging and approved publication materials | Separate checkpoint |
+| Prompt 16B — manuscript preparation | Final report, manuscript draft, supplementary methods, figure and table index, and verified claims ledger | Complete. Author review remains |
+| Prompt 16C — cleanup decision | Review the published package, verify recovery and backup, and confirm authorized cleanup scope | Separate explicit approval required |
 
 Prompt 14B.2 authorizes a source-based KEGG reaction reference for this model.
 Its unresolved chemistry remains available for adjudication. The practical
