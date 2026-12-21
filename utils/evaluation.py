@@ -105,7 +105,7 @@ from core.model_info import find_species_with_chebi_annotations, find_species_wi
 from core.llm_interface import SYSTEM_PROMPT, query_llm, parse_llm_response, get_system_prompt
 from core.annotation_workflow import _search_complex_species, annotate_model
 from core.data_types import Recommendation
-from core.database_search import get_species_recommendations_direct, get_species_recommendations_rag, clear_chromadb_cache
+from core.database_search import get_species_recommendations_direct, get_species_recommendations_rag, clear_chromadb_cache, use_uniprot_reference_dir
 from utils.constants import REF_CHEBI2LABEL, REF_NCBIGENE2LABEL, REF_UNIPROT2LABEL, REF_CHEBI2FORMULA, CHEBI_URI_PATTERNS, NCBIGENE_URI_PATTERNS, UNIPROT_URI_PATTERNS, ModelType, EntityType, DatabaseID, get_database_for_entity_type
 
 REF_RESULTS = "/Users/luna/Desktop/CRBM/AMAS_proj/Results/biomd_species_accuracy_AMAS.csv"
@@ -838,7 +838,11 @@ def evaluate_single_model(model_file: str,
                          validation: bool = False,
                          source_fidelity: bool = False,
                          max_completion_tokens: int = None,
-                         message: str = "") -> Optional[pd.DataFrame]:
+                         message: str = "",
+                         uniprot_reference_dir: str = None,
+                         context_ranking: bool = False,
+                         force_ranking: bool = False,
+                         ranking_chunk_size: int = None) -> Optional[pd.DataFrame]:
     """
     Score one model by annotating species that already have database IDs.
 
@@ -883,27 +887,31 @@ def evaluate_single_model(model_file: str,
         folder = save_llm_results_folder or time.strftime("annotation_%Y%m%d_%H%M%S")
         save_to = Path(output_dir) / folder / Path(model_file).stem
         save_to.parent.mkdir(parents=True, exist_ok=True)
-        recommendations_df, metrics = annotate_model(
-            model_file,
-            llm_model=llm_model,
-            method=method,
-            top_k=top_k,
-            n_return=top_k if n_return is None else n_return,
-            max_entities=None,
-            entity_type=entity_type,
-            database=database,
-            tax_id=tax_id,
-            chunk_size=chunk_size,
-            annotate="species",
-            save_to=str(save_to),
-            verbose=verbose,
-            message=message,
-            max_completion_tokens=max_completion_tokens,
-            validation=validation,
-            source_fidelity=source_fidelity,
-            species_ids=species_ids,
-            context=context,
-        )
+        with use_uniprot_reference_dir(uniprot_reference_dir):
+            recommendations_df, metrics = annotate_model(
+                model_file,
+                llm_model=llm_model,
+                method=method,
+                top_k=top_k,
+                n_return=top_k if n_return is None else n_return,
+                max_entities=None,
+                entity_type=entity_type,
+                database=database,
+                tax_id=tax_id,
+                chunk_size=chunk_size,
+                annotate="species",
+                save_to=str(save_to),
+                verbose=verbose,
+                message=message,
+                max_completion_tokens=max_completion_tokens,
+                validation=validation,
+                source_fidelity=source_fidelity,
+                species_ids=species_ids,
+                context=context,
+                context_ranking=context_ranking,
+                force_ranking=force_ranking,
+                ranking_chunk_size=ranking_chunk_size,
+            )
         if not isinstance(metrics, dict) or metrics.get("error"):
             print(f"Failed to evaluate {model_name}: {(metrics or {}).get('error', 'no result')}")
             return None
@@ -963,7 +971,11 @@ def evaluate_models_in_folder(model_dir: str,
                              validation: bool = False,
                              source_fidelity: bool = False,
                              max_completion_tokens: int = None,
-                             message: str = "") -> pd.DataFrame:
+                             message: str = "",
+                             uniprot_reference_dir: str = None,
+                             context_ranking: bool = False,
+                             force_ranking: bool = False,
+                             ranking_chunk_size: int = None) -> pd.DataFrame:
     """
     Generate species evaluation statistics for multiple models in a directory.
     
@@ -996,12 +1008,30 @@ def evaluate_models_in_folder(model_dir: str,
         source_fidelity: Keep literal SBML chemical names and prefer their exact ChEBI hits. Requires validation.
         max_completion_tokens: Optional per-request output-token ceiling.
         message: Optional note included in LLM prompts.
+        uniprot_reference_dir: Optional directory of alternate UniProt direct-search
+            dictionaries. This changes candidate retrieval, not the gold labels.
+        context_ranking: Include each species' reactions in the final ranking prompt.
+        force_ranking: Rank even when the candidate pool fits within n_return.
+        ranking_chunk_size: Maximum number of species in one ranking request.
         
     Returns:
         Combined DataFrame with all evaluation results
     """
     if source_fidelity and not validation:
         raise ValueError("source_fidelity requires validation=True")
+    if uniprot_reference_dir and (method != "direct" or entity_type != "protein" or database != "uniprot"):
+        raise ValueError("uniprot_reference_dir currently supports direct protein/UniProt evaluation only")
+    if uniprot_reference_dir:
+        if not tax_id or tax_dict_file:
+            raise ValueError("uniprot_reference_dir requires one fixed tax_id")
+        reference_dir = Path(uniprot_reference_dir).expanduser().resolve()
+        required = (
+            reference_dir / f"{stem}_tax{tax_id}.lzma"
+            for stem in ("names2uniprot", "uniprot2names", "uniprot2label")
+        )
+        missing = [str(path) for path in required if not path.is_file()]
+        if missing:
+            raise FileNotFoundError(f"Missing UniProt reference files: {missing}")
 
     # Configure verbosity
     _configure_verbosity(verbose)
@@ -1094,6 +1124,10 @@ def evaluate_models_in_folder(model_dir: str,
             f.write(f"source_fidelity: {source_fidelity}\n")
             f.write(f"max_completion_tokens: {max_completion_tokens}\n")
             f.write(f"message: {message}\n")
+            f.write(f"uniprot_reference_dir: {uniprot_reference_dir}\n")
+            f.write(f"context_ranking: {context_ranking}\n")
+            f.write(f"force_ranking: {force_ranking}\n")
+            f.write(f"ranking_chunk_size: {ranking_chunk_size}\n")
             f.write(f"\nTimestamp: {time.strftime('%Y-%m-%d %H:%M:%S')}\n")
         
         print(f"Saved configuration to {config_file}")
@@ -1145,6 +1179,10 @@ def evaluate_models_in_folder(model_dir: str,
             source_fidelity=source_fidelity,
             max_completion_tokens=max_completion_tokens,
             message=message,
+            uniprot_reference_dir=uniprot_reference_dir,
+            context_ranking=context_ranking,
+            force_ranking=force_ranking,
+            ranking_chunk_size=ranking_chunk_size,
         )
         
         if result_df is not None:
