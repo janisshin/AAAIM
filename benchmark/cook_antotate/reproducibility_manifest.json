@@ -205,6 +205,14 @@
   },
   "verification_commands_from_case_worktree": [
     {
+      "entry": "benchmark/cook_antotate/verify_archival.py",
+      "args": "--repo <case-study-checkout> --archive <private-archive-root>",
+      "role": "Portable read-only reproduction of the species and reaction evaluations, integrated analysis, REG-001 freeze lineage and quantitative manuscript claims",
+      "relocated_restore_args": "--verify-restored --primary-inputs <restored-primary-layout> --resources <case-study-checkout>",
+      "optional_supplement_arg": "--supplement <verified-manuscript-support-folder>",
+      "instructions": "ARCHIVAL_RESTORE.md"
+    },
+    {
       "entry": "benchmark/cook_antotate/archive_cook_antotate.py",
       "args": "<private-archive-root> --verify",
       "role": "Read archived bytes only"
@@ -227,7 +235,8 @@
   ],
   "limits": [
     "No fresh inference or retrieval was performed.",
-    "Legacy verification gates can encode the original Windows paths. A full relocated restoration has not been demonstrated.",
+    "The portable verifier reproduces frozen evaluation results after relocation. Historical entry points retain their original branch, inventory and Windows path safeguards.",
+    "Historical execution reproducibility and fresh inference require separate validation of the pinned native environment, accelerator, model weights and resources.",
     "The failed first Prompt 11 retrieval attempt did not leave its complete candidate arrays. The Prompt 11-R recovery is the historical sealed retrieval.",
     "The Qwen shards and reinstallable packages are external recovery dependencies. Availability and an identical future native runtime are conditional."
   ]

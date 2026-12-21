@@ -1,6 +1,6 @@
 ﻿# Cook–Antotate roadmap — revised execution gates
 
-**Current checkpoint: Prompt 16C verified the archive and reproduced the published results. Worktree cleanup is on hold.**
+**Current checkpoint: Prompt 16D added portable archival verification. Worktree cleanup is on hold.**
 
 The [final report](manuscript/FINAL_CASE_STUDY_REPORT.md), [manuscript draft](manuscript/MANUSCRIPT_CASE_STUDY_DRAFT.md),
 [supplementary methods](manuscript/SUPPLEMENTARY_METHODS.md), and
@@ -15,9 +15,9 @@ and [reproducibility manifest](reproducibility_manifest.json) map the retained
 data, code and dependencies. The [cleanup plan](repository_cleanup_plan.md)
 is conditional on separate approval and successful restoration checks.
 The owner waived the second private backup. Retain the worktree through
-author review and until the remaining verifier and inventory issues have
-been resolved, the final checkpoint has been tagged, and removal has been
-explicitly approved. [Archival verification](FINAL_ARCHIVAL_VERIFICATION.md)
+author review and until the six unreadable paths have been inventoried,
+the final checkpoint has been tagged, and removal has been explicitly
+approved. [Archival verification](FINAL_ARCHIVAL_VERIFICATION.md)
 
 The [integrated analysis](staged/integrated_error_analysis_report.md) examined
 the four discordant comparisons and joined all 57 eligible reactions to the
@@ -92,6 +92,7 @@ or model export was executed in Prompt 13.
 | Prompt 16A — archival preparation | Canonical publication, verified private archive, provenance, recovery and cleanup plan | Complete. Retain worktree through manuscript work |
 | Prompt 16B — manuscript preparation | Final report, manuscript draft, supplementary methods, figure and table index, and verified claims ledger | Complete. Author review remains |
 | Prompt 16C — cleanup decision | Verify publication, private archival recovery and relocated evaluation | Archive and results verified. Historical verifier portability and final preflight remain open. The second backup was waived. Removal requires separate approval. |
+| Prompt 16D — portable archival verification | Verify saved results from a detached checkout and resolve the ignored-directory inventory | Portable verification implemented. Six ignored paths remain unreadable. Tagging and removal remain on hold. |
 
 Prompt 14B.2 authorizes a source-based KEGG reaction reference for this model.
 Its unresolved chemistry remains available for adjudication. The practical

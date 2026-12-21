@@ -1,6 +1,6 @@
 # Cook–Antotate archival verification and cleanup hold
 
-The private archive passed checksum verification and all archived payload files were restored in an isolated checkout. Frozen evaluation results and manuscript claims were reproduced from restored inputs. Several historical verification commands still depend on the original checkout or historical Git and path metadata. The dedicated worktree remains in place and the archival tag is pending.
+The private archive passed checksum verification and all archived payload files were restored in an isolated checkout. The new portable verifier reproduces the frozen results and manuscript claims without requiring the original checkout or branch name. Historical entry points retain their original safeguards. Six ignored directories are still inaccessible, so cleanup and the archival tag remain on hold. [Portable restoration](ARCHIVAL_RESTORE.md) · [Ignored-directory inventory](IGNORED_DIRECTORY_INVENTORY.md)
 
 ## Canonical publication
 
@@ -13,7 +13,11 @@ The restoration target was manuscript commit `86dea0cc97724a62ba984142100faa16e2
 - The owner explicitly waived the second backup. One local archival copy remains, including the manuscript support supplement. Disk or site loss could destroy that copy. The temporary restoration checkout is an expendable test copy.
 - The failed initial reaction retrieval did not retain complete candidate arrays. Its surviving records were archived. The recovered retrieval freeze remains the basis of the historical experiment. No newly missing essential artifact was found. [Retrieval recovery report](staged/reaction_retrieval_recovery_report.md)
 
-## Relocated verification
+## Portable verification
+
+`verify_archival.py` checks the original payload and supplement, the restored files when requested, and all published evaluation aggregates and manuscript claims. It checks the frozen REG-001 equivalence records against the original retrieval and selection artifacts and the reaction structure against the S001-derived SBML. It uses the pinned catalog and compound mapping. The portable procedure verifies saved results without re-running the historical tokenization, raw request preparation, retrieval or inference. [Verifier](verify_archival.py) · [Restore and verification commands](ARCHIVAL_RESTORE.md)
+
+## Historical restoration results
 
 The detached checkout used the existing AAAIM Python environment and restored archived inputs into its own case and primary-layout directories. All 1,311 files matched their archived SHA-256 values in the restored layout. Eight were already identical at checkout and 1,303 were copied. The first attempt hit the Windows path-length limit. A shorter temporary path allowed checkout and restoration. Git converted two tracked verification JSON files to CRLF in the temporary checkout. Both were restored from their verified LF Git blobs before checking the manuscript digests.
 
@@ -32,14 +36,15 @@ This establishes frozen-file recovery and reproduction of the listed evaluation 
 
 ## Worktree disposition
 
-There were 17 original worktrees and one isolated detached restoration checkout at preflight. The dedicated case checkout had no unpublished tracked changes. All five pre-existing untracked files were checksum-matched to the private archive. The inventory found four newer non-cache files, all copied into the private manuscript supplement. Some ignored directories could not be enumerated. Their inaccessible contents remain a preflight limitation. The detached checkout has no unique commits or tracked changes. Both checkouts remain in place.
+At the preceding checkpoint, all five pre-existing untracked files were checksum-matched to the private archive. Four later files were preserved in the private manuscript supplement. The new read-only inventory resolved 28 directories, including both LLGuidance directories, but six Windows error 5 failures remain. The accessible files needed for verification are preserved. The contents of the six denied paths could not be certified. Both checkouts remain in place. [Ignored-directory inventory](IGNORED_DIRECTORY_INVENTORY.md)
 
 Authors still need to review the biological examples, figure and table numbering, citations and redistribution permissions for source-model and database materials. Possible training overlap remains unresolved. [Publication verification](manuscript/publication_verification.json)
 
-Historical verifier portability and the ignored-file inventory need review before the final preflight. Once the final verified checkpoint is tagged and separate removal approval is granted, the proposed command from the primary checkout is:
+The ignored-directory inventory must be resolved before the final preflight passes. Once the tag and worktree removals are separately approved, the proposed commands from the primary checkout are:
 
 ```powershell
 git worktree remove benchmark/integration_worktrees/cook_antotate
+git worktree remove (Join-Path $env:TEMP 'cook16c/benchmark/wt/r')
 ```
 
 If Git refuses, stop and inventory the reported files. No removal was attempted.

@@ -19,7 +19,7 @@ Other listed refs and worktrees include manuscript analyses, May–Sershen, Phas
 
 The dedicated Cook–Antotate worktree is the removal candidate. Before approving removal, verify the publication commit against GitHub, check the private archive, test restoration in a supported checkout, and confirm preservation of local files. Retain any ignored or untracked files Git reports.
 
-The owner waived the second private copy after the primary archive passed checksum verification. The relocated copy reproduced published evaluation results. Historical entry points still fail their path, inventory or branch checks, and several ignored directories could not be enumerated. The archival tag and removal remain pending. Both the dedicated worktree and the detached restoration checkout are retained. [Archival verification](FINAL_ARCHIVAL_VERIFICATION.md)
+The owner waived the second private copy after checksum verification. The portable verifier supports the relocated checkout and reproduces the frozen results. Six ignored directories remain unreadable and block cleanup. The archival tag is pending, and both worktrees are retained. [Archival verification](FINAL_ARCHIVAL_VERIFICATION.md) · [Ignored-directory inventory](IGNORED_DIRECTORY_INVENTORY.md)
 
 From the primary checkout, verify the exact worktree and remote tip first:
 
@@ -33,6 +33,7 @@ Once the preconditions and separate approval are satisfied, the proposed removal
 
 ```powershell
 git worktree remove benchmark/integration_worktrees/cook_antotate
+git worktree remove (Join-Path $env:TEMP 'cook16c/benchmark/wt/r')
 ```
 
 Git may refuse while local files remain. Treat a refusal as a new inventory finding and stop for review. The canonical branch and archive remain independent of the disposable worktree. No deletion, force push, branch reset, or worktree removal was performed.

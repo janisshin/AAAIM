@@ -2,7 +2,7 @@
 
 Experimental execution and evaluation are complete. The manuscript package is ready for author review and uses the existing frozen results. [Final report](manuscript/FINAL_CASE_STUDY_REPORT.md) · [Manuscript draft](manuscript/MANUSCRIPT_CASE_STUDY_DRAFT.md) · [Supplementary methods](manuscript/SUPPLEMENTARY_METHODS.md) · [Figure and table index](manuscript/FIGURE_AND_TABLE_INDEX.md) · [Quantitative claims ledger](manuscript/QUANTITATIVE_CLAIMS_LEDGER.csv) · [Publication verification](manuscript/publication_verification.json)
 
-The archived payload was restored and the published analyses were reproduced from the restored files. Historical verifier portability remains open, and the owner waived the second private backup. Worktree removal still requires a passing preflight and explicit approval. [Archival verification](FINAL_ARCHIVAL_VERIFICATION.md) · [Archive manifest](ARCHIVE_MANIFEST.md) · [Artifact inventory](artifact_inventory.json) · [Reproducibility manifest](reproducibility_manifest.json) · [Cleanup plan](repository_cleanup_plan.md) · [Roadmap](roadmap.md)
+The portable verifier reproduces the published analyses from the checksum-verified private archive or a relocated checkout. The owner waived the second backup. Six unreadable ignored directories still block cleanup. [Portable restoration](ARCHIVAL_RESTORE.md) · [Archival verification](FINAL_ARCHIVAL_VERIFICATION.md) · [Ignored-directory inventory](IGNORED_DIRECTORY_INVENTORY.md) · [Archive manifest](ARCHIVE_MANIFEST.md) · [Artifact inventory](artifact_inventory.json) · [Reproducibility manifest](reproducibility_manifest.json) · [Cleanup plan](repository_cleanup_plan.md) · [Roadmap](roadmap.md)
 
 ## Results and implementation
 
