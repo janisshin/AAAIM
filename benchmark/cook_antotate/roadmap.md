@@ -1,13 +1,19 @@
 ﻿# Cook–Antotate roadmap — revised execution gates
 
-**Current checkpoint: Prompt 14B.3 corrected reaction baseline frozen.**
+**Current checkpoint: Prompt 14C quantitative reaction evaluation complete.**
+
+The [reaction evaluation](staged/reaction_evaluation_report.md) scored 49
+strict reference transformations. RRF rank one matched 46 and grounded
+Qwen selection matched 48, with three paired gains and one loss. All 57
+eligible transformations received an annotation. The eight unresolved cases
+contributed to coverage only. The 37 verified sinks were evaluated separately
+as deterministic structural exclusions. Prompt 15 remains a separate checkpoint.
 
 The [corrected Phase 3D baseline](staged/corrected_reaction_baseline_report.md)
 is now primary for reaction evaluation and manuscript reporting. It retains all
 94 audit rows, with 37 deterministic structural exclusions and verified reuse
 of all 57 eligible reaction predictions. The pre-REG-001 Prompt 11-R and 12B
-freezes remain the historical experiment for reproducibility. Reaction
-accuracy remains a separate checkpoint.
+freezes remain the historical experiment for reproducibility.
 
 The [reference construction report](staged/reaction_reference_construction_report.md)
 records 49 supported KEGG matches among 57 transformations, eight unresolved
@@ -58,7 +64,7 @@ or model export was executed in Prompt 13.
 | Prompt 14B — end-user reaction review | Prediction-visible accept, reject, correct or uncertain outcomes | Explicit approval required; post-annotation user review, not a blinded independent benchmark |
 | Prompt 14B.2 — source-based KEGG reaction reference | Original model equations, published species annotations, model-implied ECs and full KEGG catalog, with independent sink verification | Complete; 94 reference rows, 49 supported identifiers and eight unresolved transformations. Accuracy evaluation is a later checkpoint |
 | Prompt 14B.3 — corrected primary reaction baseline | Integrate REG-001, verify structural exclusion and reuse equivalent eligible predictions | Complete; 37 structural exclusions, 57 verified reused predictions, zero new retrieval or inference |
-| Prompt 14C — reaction evaluation | Evaluate the corrected baseline against the separately constructed reaction reference | Separate checkpoint |
+| Prompt 14C — reaction evaluation | Evaluate the corrected baseline against the separately constructed reaction reference | Complete. Strict Qwen exact-match accuracy 48/49 and RRF rank-one accuracy 46/49. All 37 modeling sinks were structurally excluded |
 | Prompt 15 — error analysis | Species failures, rejected reaction annotations, degradation sinks, zero abstention, confidence and manual curation burden | Separate checkpoint; no optimization or prediction changes implied |
 | Prompt 16 — final deliverables | Publication figures/manuscript results, separate automated and reviewed annotated model exports, reproducibility archive | Separate approval; no export in Prompt 13 |
 

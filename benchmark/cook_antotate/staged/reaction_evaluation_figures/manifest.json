@@ -1,0 +1,26 @@
+{
+  "results_sha256": "66440392c8494b86b29d4fadd6836cff1a62f1ea941343aec4e98a86f9ee0e95",
+  "matplotlib": "3.11.2",
+  "figures": {
+    "figure1_retrieval_recall": {
+      "png": "c11f712cba8544b577b844daef40edbfc0fa733d92413d36040a3a97faa1b4d1",
+      "svg": "fc2e08dd75142ab4c580755b1418ca04a6559f03438ce7204c094168cc47a905"
+    },
+    "figure2_selection_accuracy": {
+      "png": "429d979286092c1577700352d2cba59eaafcde319f6e8dfc131fa4a3316d6d49",
+      "svg": "3e0a63455113d35a0a2c0251bacba0c4f339b18a299e0c2fd1e01d10d9722321"
+    },
+    "figure3_paired_gains_losses": {
+      "png": "a0b4ff1bd65b7e8818f9b8904e49d7de5de4720cd2611d504be2afce048c0d41",
+      "svg": "7afccbabd1a3c79c799a7c56bdbd8e24c5c0f056f3b0a0a16471cabf1ba71f63"
+    },
+    "figure4_outcome_attribution": {
+      "png": "a31275ef790556d9a78465148e66a7df4f2b621de169b99f2a2e6ee62916bba0",
+      "svg": "b8223aa130f1f691cc4de68a7fa6908a98a1497ffc59c7e06808abcdb7d89615"
+    },
+    "figure5_population_flow": {
+      "png": "975f1ec16506778ecdd112e3b998d50e622c431b819a36867117d25c423a8c12",
+      "svg": "b4a4f27940c1def06cc2720898208d1e020df26654c219af47e4d608cbdd90b4"
+    }
+  }
+}
