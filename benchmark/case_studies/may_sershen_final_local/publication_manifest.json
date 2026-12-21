@@ -1,0 +1,19 @@
+{
+  "repository": "janisshin/AAAIM",
+  "results_branch": "results/may-sershen-case-study",
+  "verified_fork_base_commit": "540c8399b14214897c34743a4be4fb60b3a6220c",
+  "production_commit": "2ca3097f2871e03b8c29a9c33b3c0fab522061b1",
+  "production_branch": "feature/phase3e-final-integration",
+  "original_artifacts_verified": 48,
+  "original_package_checksums_sha256": "b333b4dc92cf726ab4620d5379d9a7212338281212250ae699d1ae93785e013e",
+  "artifact_checksums_sha256": "79a34e70f5d4fda7b830d8902920b61010dc08bb10e905f93dbfc301b0d3c98c",
+  "root_goals_sha256_lf": "ab78ec67f22d88733356563c61cd346c3273aac2271b8e2818fdbc34887a3b05",
+  "adapted_original_paths": {
+    "README.md": "Added publication and roadmap links.",
+    "REPRODUCIBILITY.md": "Added standalone verification and public runner identity guidance.",
+    "proposed_goals_update.md": "Reconciled publication, merge pending and deferred GPT statuses.",
+    "provenance/original_may_pipeline_report.md": "Removed one private absolute path prefix from a historical example."
+  },
+  "scientific_artifacts_modified": false,
+  "inference_executed_for_publication": false
+}

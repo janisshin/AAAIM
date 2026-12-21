@@ -1,0 +1,3 @@
+model,recall_at_1_hits,recall_at_5_hits,recall_at_10_hits,positive_denominator,no_match_denominator,reactions,correct_positive,wrong_positive,appropriate_abstention,wrong_no_match,positive_abstention,contract_violation,operational_failure,overall_correct,valid_selections,precision,coverage,response_compliance,fully_compliant,input_tokens,output_tokens,request_compute_seconds,prepare_and_load_seconds,terminal_seconds
+Qwen,15,15,15,15,7,22,14,1,0,7,0,0,0,14,22,0.6363636363636364,1.0,1.0,22,86051,8606,897.292,18.756,897.536
+MetaboLLM,15,15,15,15,7,22,15,0,2,5,0,0,0,17,20,0.75,0.9090909090909091,1.0,22,86249,64,56.298,13.942,57.006

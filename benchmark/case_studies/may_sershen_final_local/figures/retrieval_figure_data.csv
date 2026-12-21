@@ -1,0 +1,10 @@
+method,k,hits,positives
+BM25,1,11,15
+BM25,5,12,15
+BM25,10,15,15
+Dense,1,9,15
+Dense,5,13,15
+Dense,10,15,15
+Fused,1,15,15
+Fused,5,15,15
+Fused,10,15,15

@@ -1,0 +1,11 @@
+{
+  "historical_execution_base_commit": "cbc3675843600d33ad7d28568078cb4d06bae848",
+  "historical_validation_config_sha256": "3606e4e517e6c18e4ba19c97b7e5127efa6c8595ccb71e12d64aaae3524a2197",
+  "original_model_resources_sha256": "ea41282b2712ef70e32fd1d3f4de2efc09f1b1159d0f241a5c6ea363c2ff0a21",
+  "original_runner_implementation_manifest_sha256": "ebc860f769ed049c4958885264f24717ca8a59814845aec9de824deb142a2ded",
+  "exact_sources": {
+    "backend.py": "77b2c53ab8d11d746a3c3262e48fae21e8778be8918db69613e8f9600e3da98c",
+    "checkpoint.py": "26f35afae51f2e8de56f8e7fcb3faacaf22bb6aceb73c3edfd99ce59b7417ba5",
+    "validation.py": "563595c47d56b74ff37eee0991025e25b408f44bb0de8afced94b2f24bb318e5"
+  }
+}

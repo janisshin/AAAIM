@@ -1,0 +1,2905 @@
+{
+  "qwen_constrained_json": {
+    "v1": {
+      "attempt_started_record": {
+        "key": "[\"qwen_constrained_json\",\"May-Sershen\",\"v1\"]",
+        "request_sha256": "5464c5c8affa9275eb436ce377120548622876d72d27870b479ee83a2ae1077a",
+        "started_unix": 1797838803.5359037
+      },
+      "generation_success": true,
+      "raw_response": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.98,\n  \"predicted_kegg_id\": \"R00351\",\n  \"reasoning_summary\": \"The target reaction is OA + ACCOA ⇌ CIT + COA, with canonical names: oxaloacetate + acetyl-CoA ⇌ citrate + coenzyme A. Among the evidence records, only R00351 (E01) matches this stoichiometry and direction. The equation in E01 is explicitly: Citrate + CoA ⇌ Acetyl-CoA + H2O + Oxaloacetate, which is equivalent to the target reaction when water is considered a byproduct. The reaction is catalyzed by EC 2.3.3.1, which is explicitly listed in the target as a modifier. The other evidence records (e.g., E02, E03, E04, etc.) involve different substrates, products, or stoichiometries (e.g., ATP, ADP, or other acyl-CoA species), and do not match the specific participants or reaction direction. R00351 is the only one that correctly represents the citrate lyase-like reaction where acetyl-CoA and oxaloacetate are interconverted with citrate and CoA. The reaction is well-documented in KEGG as R00351, and the species annotations align exactly with the provided canonical names. Therefore, R00351 is the correct and only matching reaction.\",\n  \"selected_evidence_rank\": 1,\n  \"supporting_evidence_ids\": [\n    \"E01\"\n  ]\n}",
+      "request_sha256": "5464c5c8affa9275eb436ce377120548622876d72d27870b479ee83a2ae1077a",
+      "runtime_failure": false,
+      "strict": {
+        "answer": {
+          "abstain": false,
+          "abstention_reason": "",
+          "confidence": 0.98,
+          "predicted_kegg_id": "R00351",
+          "reasoning_summary": "The target reaction is OA + ACCOA ⇌ CIT + COA, with canonical names: oxaloacetate + acetyl-CoA ⇌ citrate + coenzyme A. Among the evidence records, only R00351 (E01) matches this stoichiometry and direction. The equation in E01 is explicitly: Citrate + CoA ⇌ Acetyl-CoA + H2O + Oxaloacetate, which is equivalent to the target reaction when water is considered a byproduct. The reaction is catalyzed by EC 2.3.3.1, which is explicitly listed in the target as a modifier. The other evidence records (e.g., E02, E03, E04, etc.) involve different substrates, products, or stoichiometries (e.g., ATP, ADP, or other acyl-CoA species), and do not match the specific participants or reaction direction. R00351 is the only one that correctly represents the citrate lyase-like reaction where acetyl-CoA and oxaloacetate are interconverted with citrate and CoA. The reaction is well-documented in KEGG as R00351, and the species annotations align exactly with the provided canonical names. Therefore, R00351 is the correct and only matching reaction.",
+          "selected_evidence_rank": 1,
+          "supporting_evidence_ids": [
+            "E01"
+          ]
+        },
+        "application": "selected",
+        "application_errors": [],
+        "candidate_schema": true,
+        "evidence_diagnostics": [],
+        "failure_category": null,
+        "original_schema": true,
+        "production_classification": "selected",
+        "semantic_diagnostics": [],
+        "status": "selected",
+        "stop": "eos",
+        "strict_json": true,
+        "transport_identity": true
+      },
+      "transport": {
+        "attempt": 1,
+        "decode_seconds": 34.84894549999444,
+        "generation_seconds": 38.63017720000062,
+        "logical_stage": "reaction_selection",
+        "memory_after": {
+          "allocated": 2562.6328125,
+          "free": 2726.0,
+          "peak_allocated": 3477.3564453125,
+          "peak_reserved": 4344.0,
+          "reserved": 4344.0,
+          "total": 8191.5
+        },
+        "memory_before": {
+          "allocated": 2554.4716796875,
+          "free": 4494.0,
+          "peak_allocated": 2554.4716796875,
+          "peak_reserved": 2594.0,
+          "reserved": 2594.0,
+          "total": 8191.5
+        },
+        "messages_sha256": "b34e983de6f32551637bcc443f069edb597ae0e104621155bcc37dec56e9eac2",
+        "model": "Qwen/Qwen3-4B-Instruct-2507",
+        "prefill_seconds": 3.781231700006174,
+        "raw": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.98,\n  \"predicted_kegg_id\": \"R00351\",\n  \"reasoning_summary\": \"The target reaction is OA + ACCOA ⇌ CIT + COA, with canonical names: oxaloacetate + acetyl-CoA ⇌ citrate + coenzyme A. Among the evidence records, only R00351 (E01) matches this stoichiometry and direction. The equation in E01 is explicitly: Citrate + CoA ⇌ Acetyl-CoA + H2O + Oxaloacetate, which is equivalent to the target reaction when water is considered a byproduct. The reaction is catalyzed by EC 2.3.3.1, which is explicitly listed in the target as a modifier. The other evidence records (e.g., E02, E03, E04, etc.) involve different substrates, products, or stoichiometries (e.g., ATP, ADP, or other acyl-CoA species), and do not match the specific participants or reaction direction. R00351 is the only one that correctly represents the citrate lyase-like reaction where acetyl-CoA and oxaloacetate are interconverted with citrate and CoA. The reaction is well-documented in KEGG as R00351, and the species annotations align exactly with the provided canonical names. Therefore, R00351 is the correct and only matching reaction.\",\n  \"selected_evidence_rank\": 1,\n  \"supporting_evidence_ids\": [\n    \"E01\"\n  ]\n}",
+        "rendered_sha256": "6a66047aaf6904d6e33f60b38eec68cbc36c3b416f5fd154e58ec92bc1a43724",
+        "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+        "schema_sha256": "44ea2e2bbd5a274bb5941368188b88d89fc583d0527f4864a2fb7035d943768f",
+        "schema_status": "valid",
+        "seconds": 38.78724269999657,
+        "stop": "eos",
+        "usage": {
+          "input_tokens": 4307,
+          "output_tokens": 361
+        }
+      }
+    },
+    "v2": {
+      "attempt_started_record": {
+        "key": "[\"qwen_constrained_json\",\"May-Sershen\",\"v2\"]",
+        "request_sha256": "ba64ee87f9e662c5f45d227da5f45e6d08f24a2f030c21ae15a8ce0816e63ae3",
+        "started_unix": 1797838842.3321228
+      },
+      "generation_success": true,
+      "raw_response": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.99,\n  \"predicted_kegg_id\": \"R01324\",\n  \"reasoning_summary\": \"The query specifies the reaction: CIT <=> ICIT, with canonical names citrate(3-) and isocitric acid. Among the EVIDENCE records, only those with a direct equation involving C00158 (citrate) and C00311 (isocitrate) are relevant. Evidence E01 (R01324) explicitly states the reaction 'Citrate <=> Isocitrate' with equation 'C00158 <=> C00311', matching both the query and the species annotations. The reaction is classified under 4.2.1.3, which is also cited in the target as a modifier with EC 4.2.1.3. Although other entries (e.g., E03, E05) involve isocitrate or citrate and water, they do not represent the direct interconversion of citrate and isocitrate. Only E01 provides the exact reaction and correct species mapping. Therefore, R01324 is the only KEGG reaction that matches both the equation and the species identities.\",\n  \"selected_evidence_rank\": 1,\n  \"supporting_evidence_ids\": [\n    \"E01\"\n  ]\n}",
+      "request_sha256": "ba64ee87f9e662c5f45d227da5f45e6d08f24a2f030c21ae15a8ce0816e63ae3",
+      "runtime_failure": false,
+      "strict": {
+        "answer": {
+          "abstain": false,
+          "abstention_reason": "",
+          "confidence": 0.99,
+          "predicted_kegg_id": "R01324",
+          "reasoning_summary": "The query specifies the reaction: CIT <=> ICIT, with canonical names citrate(3-) and isocitric acid. Among the EVIDENCE records, only those with a direct equation involving C00158 (citrate) and C00311 (isocitrate) are relevant. Evidence E01 (R01324) explicitly states the reaction 'Citrate <=> Isocitrate' with equation 'C00158 <=> C00311', matching both the query and the species annotations. The reaction is classified under 4.2.1.3, which is also cited in the target as a modifier with EC 4.2.1.3. Although other entries (e.g., E03, E05) involve isocitrate or citrate and water, they do not represent the direct interconversion of citrate and isocitrate. Only E01 provides the exact reaction and correct species mapping. Therefore, R01324 is the only KEGG reaction that matches both the equation and the species identities.",
+          "selected_evidence_rank": 1,
+          "supporting_evidence_ids": [
+            "E01"
+          ]
+        },
+        "application": "selected",
+        "application_errors": [],
+        "candidate_schema": true,
+        "evidence_diagnostics": [],
+        "failure_category": null,
+        "original_schema": true,
+        "production_classification": "selected",
+        "semantic_diagnostics": [],
+        "status": "selected",
+        "stop": "eos",
+        "strict_json": true,
+        "transport_identity": true
+      },
+      "transport": {
+        "attempt": 2,
+        "decode_seconds": 26.882748400006676,
+        "generation_seconds": 29.274044200006756,
+        "logical_stage": "reaction_selection",
+        "memory_after": {
+          "allocated": 2562.61376953125,
+          "free": 2726.0,
+          "peak_allocated": 3306.958984375,
+          "peak_reserved": 4344.0,
+          "reserved": 4344.0,
+          "total": 8191.5
+        },
+        "memory_before": {
+          "allocated": 2562.583984375,
+          "free": 2726.0,
+          "peak_allocated": 2562.583984375,
+          "peak_reserved": 4344.0,
+          "reserved": 4344.0,
+          "total": 8191.5
+        },
+        "messages_sha256": "07c43e041b5e925aeee68d26d6d7c94edc11a7db322d75eeac8baa373cf3c4c7",
+        "model": "Qwen/Qwen3-4B-Instruct-2507",
+        "prefill_seconds": 2.39129580000008,
+        "raw": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.99,\n  \"predicted_kegg_id\": \"R01324\",\n  \"reasoning_summary\": \"The query specifies the reaction: CIT <=> ICIT, with canonical names citrate(3-) and isocitric acid. Among the EVIDENCE records, only those with a direct equation involving C00158 (citrate) and C00311 (isocitrate) are relevant. Evidence E01 (R01324) explicitly states the reaction 'Citrate <=> Isocitrate' with equation 'C00158 <=> C00311', matching both the query and the species annotations. The reaction is classified under 4.2.1.3, which is also cited in the target as a modifier with EC 4.2.1.3. Although other entries (e.g., E03, E05) involve isocitrate or citrate and water, they do not represent the direct interconversion of citrate and isocitrate. Only E01 provides the exact reaction and correct species mapping. Therefore, R01324 is the only KEGG reaction that matches both the equation and the species identities.\",\n  \"selected_evidence_rank\": 1,\n  \"supporting_evidence_ids\": [\n    \"E01\"\n  ]\n}",
+        "rendered_sha256": "61c0d56b98dfd302b37f5389ac0c4ad6523268209763f873552a3a77f24b205f",
+        "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+        "schema_sha256": "e3e9826a27b1e8afabe0a899c544d835494a8b95b8f58db748e639c7cad5219d",
+        "schema_status": "valid",
+        "seconds": 29.42294389999006,
+        "stop": "eos",
+        "usage": {
+          "input_tokens": 3492,
+          "output_tokens": 311
+        }
+      }
+    },
+    "v3": {
+      "attempt_started_record": {
+        "key": "[\"qwen_constrained_json\",\"May-Sershen\",\"v3\"]",
+        "request_sha256": "3f4e7866376532b330f44df2227701f6361ea9d1075e80240163a1181f03d273",
+        "started_unix": 1797838871.7648516
+      },
+      "generation_success": true,
+      "raw_response": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.99,\n  \"predicted_kegg_id\": \"R00267\",\n  \"reasoning_summary\": \"The query specifies the reaction: ICIT ⇌ AKG, with canonical names isocitric acid (ICIT) and 2-oxoglutarate (AKG). Among the evidence records, only R00267 (E01) directly matches this transformation: isocitrate + NADP+ ⇌ 2-oxoglutarate + CO2 + NADPH + H+. This reaction involves isocitrate (ICIT) decarboxylating to 2-oxoglutarate (AKG), which aligns exactly with the query's equation. The EC number 1.1.1.42 is explicitly associated with this reaction in the evidence, and the species annotations confirm the correct identities. Other entries either involve different substrates (e.g., amino acids, hydroxyglutarates) or different cofactors (e.g., NAD+, NADP+, or no cofactor), and do not represent the direct isocitrate-to-2-oxoglutarate conversion. Therefore, R00267 is the only evidence that satisfies the query's chemical and biological context.\",\n  \"selected_evidence_rank\": 1,\n  \"supporting_evidence_ids\": [\n    \"E01\"\n  ]\n}",
+      "request_sha256": "3f4e7866376532b330f44df2227701f6361ea9d1075e80240163a1181f03d273",
+      "runtime_failure": false,
+      "strict": {
+        "answer": {
+          "abstain": false,
+          "abstention_reason": "",
+          "confidence": 0.99,
+          "predicted_kegg_id": "R00267",
+          "reasoning_summary": "The query specifies the reaction: ICIT ⇌ AKG, with canonical names isocitric acid (ICIT) and 2-oxoglutarate (AKG). Among the evidence records, only R00267 (E01) directly matches this transformation: isocitrate + NADP+ ⇌ 2-oxoglutarate + CO2 + NADPH + H+. This reaction involves isocitrate (ICIT) decarboxylating to 2-oxoglutarate (AKG), which aligns exactly with the query's equation. The EC number 1.1.1.42 is explicitly associated with this reaction in the evidence, and the species annotations confirm the correct identities. Other entries either involve different substrates (e.g., amino acids, hydroxyglutarates) or different cofactors (e.g., NAD+, NADP+, or no cofactor), and do not represent the direct isocitrate-to-2-oxoglutarate conversion. Therefore, R00267 is the only evidence that satisfies the query's chemical and biological context.",
+          "selected_evidence_rank": 1,
+          "supporting_evidence_ids": [
+            "E01"
+          ]
+        },
+        "application": "selected",
+        "application_errors": [],
+        "candidate_schema": true,
+        "evidence_diagnostics": [],
+        "failure_category": null,
+        "original_schema": true,
+        "production_classification": "selected",
+        "semantic_diagnostics": [],
+        "status": "selected",
+        "stop": "eos",
+        "strict_json": true,
+        "transport_identity": true
+      },
+      "transport": {
+        "attempt": 3,
+        "decode_seconds": 29.83341890000156,
+        "generation_seconds": 32.46735209999315,
+        "logical_stage": "reaction_selection",
+        "memory_after": {
+          "allocated": 2562.62255859375,
+          "free": 2726.0,
+          "peak_allocated": 3386.32275390625,
+          "peak_reserved": 4344.0,
+          "reserved": 4344.0,
+          "total": 8191.5
+        },
+        "memory_before": {
+          "allocated": 2562.58984375,
+          "free": 2726.0,
+          "peak_allocated": 2562.58984375,
+          "peak_reserved": 4344.0,
+          "reserved": 4344.0,
+          "total": 8191.5
+        },
+        "messages_sha256": "3aad7f492d045af5b574cc392edb10300a2ad4650a0a00025a3ef4ecfb0a9179",
+        "model": "Qwen/Qwen3-4B-Instruct-2507",
+        "prefill_seconds": 2.6339331999915885,
+        "raw": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.99,\n  \"predicted_kegg_id\": \"R00267\",\n  \"reasoning_summary\": \"The query specifies the reaction: ICIT ⇌ AKG, with canonical names isocitric acid (ICIT) and 2-oxoglutarate (AKG). Among the evidence records, only R00267 (E01) directly matches this transformation: isocitrate + NADP+ ⇌ 2-oxoglutarate + CO2 + NADPH + H+. This reaction involves isocitrate (ICIT) decarboxylating to 2-oxoglutarate (AKG), which aligns exactly with the query's equation. The EC number 1.1.1.42 is explicitly associated with this reaction in the evidence, and the species annotations confirm the correct identities. Other entries either involve different substrates (e.g., amino acids, hydroxyglutarates) or different cofactors (e.g., NAD+, NADP+, or no cofactor), and do not represent the direct isocitrate-to-2-oxoglutarate conversion. Therefore, R00267 is the only evidence that satisfies the query's chemical and biological context.\",\n  \"selected_evidence_rank\": 1,\n  \"supporting_evidence_ids\": [\n    \"E01\"\n  ]\n}",
+        "rendered_sha256": "96bd10984422a1de01842c8299f047a2140d8127495dd2c93548784c2fec29a3",
+        "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+        "schema_sha256": "02323088a8bec6c221ec9d2a19ee6af915740206b2280d5987827354ad004da4",
+        "schema_status": "valid",
+        "seconds": 32.61618319999252,
+        "stop": "eos",
+        "usage": {
+          "input_tokens": 3893,
+          "output_tokens": 316
+        }
+      }
+    },
+    "v4": {
+      "attempt_started_record": {
+        "key": "[\"qwen_constrained_json\",\"May-Sershen\",\"v4\"]",
+        "request_sha256": "0155104bd5684c7104773c69f884f34fed17c52fb2a5a861d7fcf8c12da69463",
+        "started_unix": 1797838904.3892267
+      },
+      "generation_success": true,
+      "raw_response": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.99,\n  \"predicted_kegg_id\": \"R00267\",\n  \"reasoning_summary\": \"The target reaction is defined as ICIT <=> AKG, with canonical names isocitric acid and 2-oxoglutarate. Among the evidence records, only R00267 (E01) directly matches the reaction: isocitrate + NADP+ <=> 2-Oxoglutarate + CO2 + NADPH + H+. This reaction involves the decarboxylation of isocitrate to 2-oxoglutarate, which aligns with the query's equation (ICIT <=> AKG), as the NADP+ and CO2 are cofactors and byproducts, not participants in the core stoichiometry. The reaction is catalyzed by enzyme 1.1.1.42, which is explicitly linked in the evidence as 'isocitrate:NADP+ oxidoreductase (decarboxylating)', and is annotated under the BRITE category of oxidoreductase reactions. Other entries (e.g., E02, E03, E04, E07) involve transamination with 2-oxoglutarate as a reactant but not as a product of isocitrate decarboxylation. R00268 (E08) involves oxalosuccinate, not isocitrate. R00709 (E05) uses NAD+ and is a similar decarboxylation but with NAD+ instead of NADP+. However, the query does not specify cofactor involvement, and the only reaction that directly involves isocitrate and 2-oxoglutarate as the core pair is R00267. The EC number 1.1.1.42 is explicitly associated with the species 'EC1p1p1p42_2' in the target, which matches the enzyme class in E01. Therefore, R00267 is the most directly supported and relevant reaction.\",\n  \"selected_evidence_rank\": 1,\n  \"supporting_evidence_ids\": [\n    \"E01\"\n  ]\n}",
+      "request_sha256": "0155104bd5684c7104773c69f884f34fed17c52fb2a5a861d7fcf8c12da69463",
+      "runtime_failure": false,
+      "strict": {
+        "answer": {
+          "abstain": false,
+          "abstention_reason": "",
+          "confidence": 0.99,
+          "predicted_kegg_id": "R00267",
+          "reasoning_summary": "The target reaction is defined as ICIT <=> AKG, with canonical names isocitric acid and 2-oxoglutarate. Among the evidence records, only R00267 (E01) directly matches the reaction: isocitrate + NADP+ <=> 2-Oxoglutarate + CO2 + NADPH + H+. This reaction involves the decarboxylation of isocitrate to 2-oxoglutarate, which aligns with the query's equation (ICIT <=> AKG), as the NADP+ and CO2 are cofactors and byproducts, not participants in the core stoichiometry. The reaction is catalyzed by enzyme 1.1.1.42, which is explicitly linked in the evidence as 'isocitrate:NADP+ oxidoreductase (decarboxylating)', and is annotated under the BRITE category of oxidoreductase reactions. Other entries (e.g., E02, E03, E04, E07) involve transamination with 2-oxoglutarate as a reactant but not as a product of isocitrate decarboxylation. R00268 (E08) involves oxalosuccinate, not isocitrate. R00709 (E05) uses NAD+ and is a similar decarboxylation but with NAD+ instead of NADP+. However, the query does not specify cofactor involvement, and the only reaction that directly involves isocitrate and 2-oxoglutarate as the core pair is R00267. The EC number 1.1.1.42 is explicitly associated with the species 'EC1p1p1p42_2' in the target, which matches the enzyme class in E01. Therefore, R00267 is the most directly supported and relevant reaction.",
+          "selected_evidence_rank": 1,
+          "supporting_evidence_ids": [
+            "E01"
+          ]
+        },
+        "application": "selected",
+        "application_errors": [],
+        "candidate_schema": true,
+        "evidence_diagnostics": [],
+        "failure_category": null,
+        "original_schema": true,
+        "production_classification": "selected",
+        "semantic_diagnostics": [],
+        "status": "selected",
+        "stop": "eos",
+        "strict_json": true,
+        "transport_identity": true
+      },
+      "transport": {
+        "attempt": 4,
+        "decode_seconds": 48.09301749999577,
+        "generation_seconds": 50.672753699996974,
+        "logical_stage": "reaction_selection",
+        "memory_after": {
+          "allocated": 2562.6240234375,
+          "free": 2726.0,
+          "peak_allocated": 3420.91943359375,
+          "peak_reserved": 4344.0,
+          "reserved": 4344.0,
+          "total": 8191.5
+        },
+        "memory_before": {
+          "allocated": 2562.58984375,
+          "free": 2726.0,
+          "peak_allocated": 2562.58984375,
+          "peak_reserved": 4344.0,
+          "reserved": 4344.0,
+          "total": 8191.5
+        },
+        "messages_sha256": "15e9916d08409e1d5a51aa57da95b7dc6d9c137335156358b3128df8fc66283e",
+        "model": "Qwen/Qwen3-4B-Instruct-2507",
+        "prefill_seconds": 2.579736200001207,
+        "raw": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.99,\n  \"predicted_kegg_id\": \"R00267\",\n  \"reasoning_summary\": \"The target reaction is defined as ICIT <=> AKG, with canonical names isocitric acid and 2-oxoglutarate. Among the evidence records, only R00267 (E01) directly matches the reaction: isocitrate + NADP+ <=> 2-Oxoglutarate + CO2 + NADPH + H+. This reaction involves the decarboxylation of isocitrate to 2-oxoglutarate, which aligns with the query's equation (ICIT <=> AKG), as the NADP+ and CO2 are cofactors and byproducts, not participants in the core stoichiometry. The reaction is catalyzed by enzyme 1.1.1.42, which is explicitly linked in the evidence as 'isocitrate:NADP+ oxidoreductase (decarboxylating)', and is annotated under the BRITE category of oxidoreductase reactions. Other entries (e.g., E02, E03, E04, E07) involve transamination with 2-oxoglutarate as a reactant but not as a product of isocitrate decarboxylation. R00268 (E08) involves oxalosuccinate, not isocitrate. R00709 (E05) uses NAD+ and is a similar decarboxylation but with NAD+ instead of NADP+. However, the query does not specify cofactor involvement, and the only reaction that directly involves isocitrate and 2-oxoglutarate as the core pair is R00267. The EC number 1.1.1.42 is explicitly associated with the species 'EC1p1p1p42_2' in the target, which matches the enzyme class in E01. Therefore, R00267 is the most directly supported and relevant reaction.\",\n  \"selected_evidence_rank\": 1,\n  \"supporting_evidence_ids\": [\n    \"E01\"\n  ]\n}",
+        "rendered_sha256": "ef109ea425f46989fc86f94e595a58433e474cd3182413a733ab497f2f47a9cc",
+        "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+        "schema_sha256": "02323088a8bec6c221ec9d2a19ee6af915740206b2280d5987827354ad004da4",
+        "schema_status": "valid",
+        "seconds": 50.825427200004924,
+        "stop": "eos",
+        "usage": {
+          "input_tokens": 3893,
+          "output_tokens": 493
+        }
+      }
+    },
+    "v5": {
+      "attempt_started_record": {
+        "key": "[\"qwen_constrained_json\",\"May-Sershen\",\"v5\"]",
+        "request_sha256": "0eb040f9ed23a76541ae67f6d3db85f8fbb4e3af38a375de4b1d63a7019de3d1",
+        "started_unix": 1797838955.2273018
+      },
+      "generation_success": true,
+      "raw_response": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.98,\n  \"predicted_kegg_id\": \"R00272\",\n  \"reasoning_summary\": \"The query specifies the reaction: AKG (2-oxoglutarate) ⇌ SUCCSAL (succinic semialdehyde). Among the provided evidence, only E01 describes a reaction where 2-oxoglutarate (AKG) is directly converted to succinate semialdehyde (SUCCSAL) with the release of CO₂, matching the query equation exactly. The reaction is explicitly defined as '2-Oxoglutarate <=> Succinate semialdehyde + CO2' and is associated with EC 4.1.1.71, which is also cited in the target as a modifier. This reaction is directly aligned with the canonical names provided (2-oxoglutarate and succinic semialdehyde) and matches the stoichiometry and participants. No other evidence involves a direct conversion of 2-oxoglutarate to succinic semialdehyde without additional substrates or products. Therefore, E01 is the only evidence that satisfies the query. The KEGG ID R00272 is the correct KEGG reaction ID for this transformation, and it is ranked first (bm25_rank: 1), confirming its relevance.\",\n  \"selected_evidence_rank\": 1,\n  \"supporting_evidence_ids\": [\n    \"E01\"\n  ]\n}",
+      "request_sha256": "0eb040f9ed23a76541ae67f6d3db85f8fbb4e3af38a375de4b1d63a7019de3d1",
+      "runtime_failure": false,
+      "strict": {
+        "answer": {
+          "abstain": false,
+          "abstention_reason": "",
+          "confidence": 0.98,
+          "predicted_kegg_id": "R00272",
+          "reasoning_summary": "The query specifies the reaction: AKG (2-oxoglutarate) ⇌ SUCCSAL (succinic semialdehyde). Among the provided evidence, only E01 describes a reaction where 2-oxoglutarate (AKG) is directly converted to succinate semialdehyde (SUCCSAL) with the release of CO₂, matching the query equation exactly. The reaction is explicitly defined as '2-Oxoglutarate <=> Succinate semialdehyde + CO2' and is associated with EC 4.1.1.71, which is also cited in the target as a modifier. This reaction is directly aligned with the canonical names provided (2-oxoglutarate and succinic semialdehyde) and matches the stoichiometry and participants. No other evidence involves a direct conversion of 2-oxoglutarate to succinic semialdehyde without additional substrates or products. Therefore, E01 is the only evidence that satisfies the query. The KEGG ID R00272 is the correct KEGG reaction ID for this transformation, and it is ranked first (bm25_rank: 1), confirming its relevance.",
+          "selected_evidence_rank": 1,
+          "supporting_evidence_ids": [
+            "E01"
+          ]
+        },
+        "application": "selected",
+        "application_errors": [],
+        "candidate_schema": true,
+        "evidence_diagnostics": [],
+        "failure_category": null,
+        "original_schema": true,
+        "production_classification": "selected",
+        "semantic_diagnostics": [],
+        "status": "selected",
+        "stop": "eos",
+        "strict_json": true,
+        "transport_identity": true
+      },
+      "transport": {
+        "attempt": 5,
+        "decode_seconds": 29.564176100000623,
+        "generation_seconds": 32.0188605000003,
+        "logical_stage": "reaction_selection",
+        "memory_after": {
+          "allocated": 2562.61669921875,
+          "free": 2726.0,
+          "peak_allocated": 3329.83056640625,
+          "peak_reserved": 4344.0,
+          "reserved": 4344.0,
+          "total": 8191.5
+        },
+        "memory_before": {
+          "allocated": 2562.5859375,
+          "free": 2726.0,
+          "peak_allocated": 2562.5859375,
+          "peak_reserved": 4344.0,
+          "reserved": 4344.0,
+          "total": 8191.5
+        },
+        "messages_sha256": "1c2da5dcc7548e720165074addc179afbf18c0459da77bf41831095e0f1275cb",
+        "model": "Qwen/Qwen3-4B-Instruct-2507",
+        "prefill_seconds": 2.454684399999678,
+        "raw": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.98,\n  \"predicted_kegg_id\": \"R00272\",\n  \"reasoning_summary\": \"The query specifies the reaction: AKG (2-oxoglutarate) ⇌ SUCCSAL (succinic semialdehyde). Among the provided evidence, only E01 describes a reaction where 2-oxoglutarate (AKG) is directly converted to succinate semialdehyde (SUCCSAL) with the release of CO₂, matching the query equation exactly. The reaction is explicitly defined as '2-Oxoglutarate <=> Succinate semialdehyde + CO2' and is associated with EC 4.1.1.71, which is also cited in the target as a modifier. This reaction is directly aligned with the canonical names provided (2-oxoglutarate and succinic semialdehyde) and matches the stoichiometry and participants. No other evidence involves a direct conversion of 2-oxoglutarate to succinic semialdehyde without additional substrates or products. Therefore, E01 is the only evidence that satisfies the query. The KEGG ID R00272 is the correct KEGG reaction ID for this transformation, and it is ranked first (bm25_rank: 1), confirming its relevance.\",\n  \"selected_evidence_rank\": 1,\n  \"supporting_evidence_ids\": [\n    \"E01\"\n  ]\n}",
+        "rendered_sha256": "11eb9053b7d7667278bdadd8f2c8820e1a373805287a260a71d36c0c584ec17a",
+        "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+        "schema_sha256": "daadb4525d5c7ed7003238364cf46a9c7a489201f078c3f115b8567323680256",
+        "schema_status": "valid",
+        "seconds": 32.16799779998837,
+        "stop": "eos",
+        "usage": {
+          "input_tokens": 3596,
+          "output_tokens": 324
+        }
+      }
+    },
+    "v6": {
+      "attempt_started_record": {
+        "key": "[\"qwen_constrained_json\",\"May-Sershen\",\"v6\"]",
+        "request_sha256": "22e96960b4db1c9af38dae61528b6a17f51d3f250ecd022d43020b5ca9237998",
+        "started_unix": 1797838987.4083698
+      },
+      "generation_success": true,
+      "raw_response": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.99,\n  \"predicted_kegg_id\": \"R00713\",\n  \"reasoning_summary\": \"The query specifies the reaction: SUCCSAL ⇌ SUCC, with canonical names succinate(2-) and succinic semialdehyde. The evidence includes multiple reactions involving succinate semialdehyde. Among the candidates, R00713 (E01) explicitly describes the reaction: succinate semialdehyde + NAD+ + H2O ⇌ succinate + NADH + H+, which matches the query's direction and participants (SUCCSAL ⇌ SUCC). The EC number 1.2.1.16 is associated with this reaction in the evidence, and it is listed under the same EC classification as the query's origin. The reaction in E02 (R00714) uses NADP+ and is not consistent with the species annotation provided (which specifies NAD+ via the species 'SUCC' and 'SUCCSAL'). E03, E04, E05, E06, E07, E08, E09, and E10 involve different substrates, products, or stoichiometries and do not match the query. Only R00713 correctly reflects the transformation of succinate semialdehyde to succinate with the correct cofactor (NAD+) and matches the species-specific names. Therefore, R00713 is the only reaction that satisfies both the chemical and species-level annotations.\",\n  \"selected_evidence_rank\": 1,\n  \"supporting_evidence_ids\": [\n    \"E01\"\n  ]\n}",
+      "request_sha256": "22e96960b4db1c9af38dae61528b6a17f51d3f250ecd022d43020b5ca9237998",
+      "runtime_failure": false,
+      "strict": {
+        "answer": {
+          "abstain": false,
+          "abstention_reason": "",
+          "confidence": 0.99,
+          "predicted_kegg_id": "R00713",
+          "reasoning_summary": "The query specifies the reaction: SUCCSAL ⇌ SUCC, with canonical names succinate(2-) and succinic semialdehyde. The evidence includes multiple reactions involving succinate semialdehyde. Among the candidates, R00713 (E01) explicitly describes the reaction: succinate semialdehyde + NAD+ + H2O ⇌ succinate + NADH + H+, which matches the query's direction and participants (SUCCSAL ⇌ SUCC). The EC number 1.2.1.16 is associated with this reaction in the evidence, and it is listed under the same EC classification as the query's origin. The reaction in E02 (R00714) uses NADP+ and is not consistent with the species annotation provided (which specifies NAD+ via the species 'SUCC' and 'SUCCSAL'). E03, E04, E05, E06, E07, E08, E09, and E10 involve different substrates, products, or stoichiometries and do not match the query. Only R00713 correctly reflects the transformation of succinate semialdehyde to succinate with the correct cofactor (NAD+) and matches the species-specific names. Therefore, R00713 is the only reaction that satisfies both the chemical and species-level annotations.",
+          "selected_evidence_rank": 1,
+          "supporting_evidence_ids": [
+            "E01"
+          ]
+        },
+        "application": "selected",
+        "application_errors": [],
+        "candidate_schema": true,
+        "evidence_diagnostics": [],
+        "failure_category": null,
+        "original_schema": true,
+        "production_classification": "selected",
+        "semantic_diagnostics": [],
+        "status": "selected",
+        "stop": "eos",
+        "strict_json": true,
+        "transport_identity": true
+      },
+      "transport": {
+        "attempt": 6,
+        "decode_seconds": 36.828551500002504,
+        "generation_seconds": 39.27449950001028,
+        "logical_stage": "reaction_selection",
+        "memory_after": {
+          "allocated": 2562.61669921875,
+          "free": 2726.0,
+          "peak_allocated": 3337.64794921875,
+          "peak_reserved": 4344.0,
+          "reserved": 4344.0,
+          "total": 8191.5
+        },
+        "memory_before": {
+          "allocated": 2562.5859375,
+          "free": 2726.0,
+          "peak_allocated": 2562.5859375,
+          "peak_reserved": 4344.0,
+          "reserved": 4344.0,
+          "total": 8191.5
+        },
+        "messages_sha256": "a842ccba08b8139e7253782dc05ab36144f354e35f4b509a24662b840a74e94f",
+        "model": "Qwen/Qwen3-4B-Instruct-2507",
+        "prefill_seconds": 2.4459480000077747,
+        "raw": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.99,\n  \"predicted_kegg_id\": \"R00713\",\n  \"reasoning_summary\": \"The query specifies the reaction: SUCCSAL ⇌ SUCC, with canonical names succinate(2-) and succinic semialdehyde. The evidence includes multiple reactions involving succinate semialdehyde. Among the candidates, R00713 (E01) explicitly describes the reaction: succinate semialdehyde + NAD+ + H2O ⇌ succinate + NADH + H+, which matches the query's direction and participants (SUCCSAL ⇌ SUCC). The EC number 1.2.1.16 is associated with this reaction in the evidence, and it is listed under the same EC classification as the query's origin. The reaction in E02 (R00714) uses NADP+ and is not consistent with the species annotation provided (which specifies NAD+ via the species 'SUCC' and 'SUCCSAL'). E03, E04, E05, E06, E07, E08, E09, and E10 involve different substrates, products, or stoichiometries and do not match the query. Only R00713 correctly reflects the transformation of succinate semialdehyde to succinate with the correct cofactor (NAD+) and matches the species-specific names. Therefore, R00713 is the only reaction that satisfies both the chemical and species-level annotations.\",\n  \"selected_evidence_rank\": 1,\n  \"supporting_evidence_ids\": [\n    \"E01\"\n  ]\n}",
+        "rendered_sha256": "5fc575b65ec16c1a06609160eb242e85333a3d5b02b5c7e43c5c0d87c48497d6",
+        "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+        "schema_sha256": "f58750d697e301524cc1098ae987bf4807b09533611b2a331a8656a85efcb72e",
+        "schema_status": "valid",
+        "seconds": 39.428486399992835,
+        "stop": "eos",
+        "usage": {
+          "input_tokens": 3585,
+          "output_tokens": 375
+        }
+      }
+    },
+    "v7": {
+      "attempt_started_record": {
+        "key": "[\"qwen_constrained_json\",\"May-Sershen\",\"v7\"]",
+        "request_sha256": "27bde64626c3f4f58d0602eed416ddb568213ac2b901ef0d616509d62711b1e1",
+        "started_unix": 1797839026.846455
+      },
+      "generation_success": true,
+      "raw_response": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.99,\n  \"predicted_kegg_id\": \"R00408\",\n  \"reasoning_summary\": \"The target reaction is: SUCC + FAD ⇌ FUM + FADH2, with canonical names fumarate(2-) and succinate(2-). Among the EVIDENCE records, only E01 matches this reaction in both equation and species. E01 has the equation 'C00042 + C00016 <=> C01352 + C00122', which corresponds to succinate (C00042) + FAD (C00016) ⇌ fumarate (C01352) + FADH2 (C00122). This exactly matches the target reaction. The KEGG ID for this reaction is R00408, which is explicitly listed in E01. No other evidence record contains the correct reactants and products involving succinate and fumarate. The reaction is classified under RC00045 (C00042_C00122) and RC00126 (C00016_C01352), confirming the correct stoichiometry. The fused rank of E01 is 1, the best among all, and its BM25 rank is 9, indicating high relevance. All other evidence records involve different substrates (e.g., sucrose, glucose, acyl-CoA) and do not match the target species or reaction. Therefore, R00408 is the only correct and supported KEGG ID.\",\n  \"selected_evidence_rank\": 1,\n  \"supporting_evidence_ids\": [\n    \"E01\"\n  ]\n}",
+      "request_sha256": "27bde64626c3f4f58d0602eed416ddb568213ac2b901ef0d616509d62711b1e1",
+      "runtime_failure": false,
+      "strict": {
+        "answer": {
+          "abstain": false,
+          "abstention_reason": "",
+          "confidence": 0.99,
+          "predicted_kegg_id": "R00408",
+          "reasoning_summary": "The target reaction is: SUCC + FAD ⇌ FUM + FADH2, with canonical names fumarate(2-) and succinate(2-). Among the EVIDENCE records, only E01 matches this reaction in both equation and species. E01 has the equation 'C00042 + C00016 <=> C01352 + C00122', which corresponds to succinate (C00042) + FAD (C00016) ⇌ fumarate (C01352) + FADH2 (C00122). This exactly matches the target reaction. The KEGG ID for this reaction is R00408, which is explicitly listed in E01. No other evidence record contains the correct reactants and products involving succinate and fumarate. The reaction is classified under RC00045 (C00042_C00122) and RC00126 (C00016_C01352), confirming the correct stoichiometry. The fused rank of E01 is 1, the best among all, and its BM25 rank is 9, indicating high relevance. All other evidence records involve different substrates (e.g., sucrose, glucose, acyl-CoA) and do not match the target species or reaction. Therefore, R00408 is the only correct and supported KEGG ID.",
+          "selected_evidence_rank": 1,
+          "supporting_evidence_ids": [
+            "E01"
+          ]
+        },
+        "application": "selected",
+        "application_errors": [],
+        "candidate_schema": true,
+        "evidence_diagnostics": [],
+        "failure_category": null,
+        "original_schema": true,
+        "production_classification": "selected",
+        "semantic_diagnostics": [],
+        "status": "selected",
+        "stop": "eos",
+        "strict_json": true,
+        "transport_identity": true
+      },
+      "transport": {
+        "attempt": 7,
+        "decode_seconds": 46.78709510000772,
+        "generation_seconds": 50.09804599999916,
+        "logical_stage": "reaction_selection",
+        "memory_after": {
+          "allocated": 2562.64794921875,
+          "free": 455.83984375,
+          "peak_allocated": 3611.13623046875,
+          "peak_reserved": 5316.0,
+          "reserved": 5316.0,
+          "total": 8191.5
+        },
+        "memory_before": {
+          "allocated": 2562.6064453125,
+          "free": 2726.0,
+          "peak_allocated": 2562.6064453125,
+          "peak_reserved": 4344.0,
+          "reserved": 4344.0,
+          "total": 8191.5
+        },
+        "messages_sha256": "a0fc4a918646a0de49dd9627929445774ff8620f393b844faeff35d130f5bd54",
+        "model": "Qwen/Qwen3-4B-Instruct-2507",
+        "prefill_seconds": 3.3109508999914397,
+        "raw": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.99,\n  \"predicted_kegg_id\": \"R00408\",\n  \"reasoning_summary\": \"The target reaction is: SUCC + FAD ⇌ FUM + FADH2, with canonical names fumarate(2-) and succinate(2-). Among the EVIDENCE records, only E01 matches this reaction in both equation and species. E01 has the equation 'C00042 + C00016 <=> C01352 + C00122', which corresponds to succinate (C00042) + FAD (C00016) ⇌ fumarate (C01352) + FADH2 (C00122). This exactly matches the target reaction. The KEGG ID for this reaction is R00408, which is explicitly listed in E01. No other evidence record contains the correct reactants and products involving succinate and fumarate. The reaction is classified under RC00045 (C00042_C00122) and RC00126 (C00016_C01352), confirming the correct stoichiometry. The fused rank of E01 is 1, the best among all, and its BM25 rank is 9, indicating high relevance. All other evidence records involve different substrates (e.g., sucrose, glucose, acyl-CoA) and do not match the target species or reaction. Therefore, R00408 is the only correct and supported KEGG ID.\",\n  \"selected_evidence_rank\": 1,\n  \"supporting_evidence_ids\": [\n    \"E01\"\n  ]\n}",
+        "rendered_sha256": "06b66a935e2efd66ecbc458d7cb98017e8a5ceae2cbbe8d599ab9041019a2e01",
+        "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+        "schema_sha256": "faa059b6fd6ba4d27b85a795a7111a5eb5e34fa26a8a23c2d2cc8e6b4d48c904",
+        "schema_status": "valid",
+        "seconds": 50.25333780000801,
+        "stop": "eos",
+        "usage": {
+          "input_tokens": 4929,
+          "output_tokens": 404
+        }
+      }
+    },
+    "v8": {
+      "attempt_started_record": {
+        "key": "[\"qwen_constrained_json\",\"May-Sershen\",\"v8\"]",
+        "request_sha256": "3095b5c1c17e8f7a1f4bd68b09ee474feca3656ffe55733ce1791dfd2facc6d6",
+        "started_unix": 1797839077.1091857
+      },
+      "generation_success": true,
+      "raw_response": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.99,\n  \"predicted_kegg_id\": \"R01082\",\n  \"reasoning_summary\": \"The query targets the reaction FUM <=> MAL, with canonical names fumarate(2-) and (S)-malic acid. Among the evidence records, only R01082 (E01) has a direct equation matching (S)-malate <=> fumarate + H2O, which corresponds to the reverse of the reaction in question (fumarate + H2O <=> (S)-malate). However, the query specifies a reversible reaction without water involvement (FUM <=> MAL), and the only reaction involving fumarate and malate directly is R01082. While R01082 includes water, it is the only reaction that involves both fumarate and (S)-malate as substrates/products. The reaction R01087 (E10) involves maleic acid and fumarate, which is not equivalent to (S)-malic acid. The reaction R00402 and others involve succinate or quinone, not malate. Therefore, despite the water in R01082, it is the only reaction that directly links fumarate and malate. Given that the query specifies the species and canonical names, and that R01082 is the only one with (S)-malate and fumarate, and that the reaction is reversible, we select R01082 as the best match. The EC number 4.2.1.2 is explicitly associated with the species in the target, supporting this choice.\",\n  \"selected_evidence_rank\": 1,\n  \"supporting_evidence_ids\": [\n    \"E01\"\n  ]\n}",
+      "request_sha256": "3095b5c1c17e8f7a1f4bd68b09ee474feca3656ffe55733ce1791dfd2facc6d6",
+      "runtime_failure": false,
+      "strict": {
+        "answer": {
+          "abstain": false,
+          "abstention_reason": "",
+          "confidence": 0.99,
+          "predicted_kegg_id": "R01082",
+          "reasoning_summary": "The query targets the reaction FUM <=> MAL, with canonical names fumarate(2-) and (S)-malic acid. Among the evidence records, only R01082 (E01) has a direct equation matching (S)-malate <=> fumarate + H2O, which corresponds to the reverse of the reaction in question (fumarate + H2O <=> (S)-malate). However, the query specifies a reversible reaction without water involvement (FUM <=> MAL), and the only reaction involving fumarate and malate directly is R01082. While R01082 includes water, it is the only reaction that involves both fumarate and (S)-malate as substrates/products. The reaction R01087 (E10) involves maleic acid and fumarate, which is not equivalent to (S)-malic acid. The reaction R00402 and others involve succinate or quinone, not malate. Therefore, despite the water in R01082, it is the only reaction that directly links fumarate and malate. Given that the query specifies the species and canonical names, and that R01082 is the only one with (S)-malate and fumarate, and that the reaction is reversible, we select R01082 as the best match. The EC number 4.2.1.2 is explicitly associated with the species in the target, supporting this choice.",
+          "selected_evidence_rank": 1,
+          "supporting_evidence_ids": [
+            "E01"
+          ]
+        },
+        "application": "selected",
+        "application_errors": [],
+        "candidate_schema": true,
+        "evidence_diagnostics": [],
+        "failure_category": null,
+        "original_schema": true,
+        "production_classification": "selected",
+        "semantic_diagnostics": [],
+        "status": "selected",
+        "stop": "eos",
+        "strict_json": true,
+        "transport_identity": true
+      },
+      "transport": {
+        "attempt": 8,
+        "decode_seconds": 38.04721980000613,
+        "generation_seconds": 40.36077870000736,
+        "logical_stage": "reaction_selection",
+        "memory_after": {
+          "allocated": 2562.60986328125,
+          "free": 514.453125,
+          "peak_allocated": 3283.30419921875,
+          "peak_reserved": 5316.0,
+          "reserved": 5316.0,
+          "total": 8191.5
+        },
+        "memory_before": {
+          "allocated": 2562.5810546875,
+          "free": 455.96484375,
+          "peak_allocated": 2562.5810546875,
+          "peak_reserved": 5316.0,
+          "reserved": 5316.0,
+          "total": 8191.5
+        },
+        "messages_sha256": "715e86f66b7391a50c1aa1a67f15f6e23d4fd1894c0dabd53dc50897bd5d64d8",
+        "model": "Qwen/Qwen3-4B-Instruct-2507",
+        "prefill_seconds": 2.313558900001226,
+        "raw": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.99,\n  \"predicted_kegg_id\": \"R01082\",\n  \"reasoning_summary\": \"The query targets the reaction FUM <=> MAL, with canonical names fumarate(2-) and (S)-malic acid. Among the evidence records, only R01082 (E01) has a direct equation matching (S)-malate <=> fumarate + H2O, which corresponds to the reverse of the reaction in question (fumarate + H2O <=> (S)-malate). However, the query specifies a reversible reaction without water involvement (FUM <=> MAL), and the only reaction involving fumarate and malate directly is R01082. While R01082 includes water, it is the only reaction that involves both fumarate and (S)-malate as substrates/products. The reaction R01087 (E10) involves maleic acid and fumarate, which is not equivalent to (S)-malic acid. The reaction R00402 and others involve succinate or quinone, not malate. Therefore, despite the water in R01082, it is the only reaction that directly links fumarate and malate. Given that the query specifies the species and canonical names, and that R01082 is the only one with (S)-malate and fumarate, and that the reaction is reversible, we select R01082 as the best match. The EC number 4.2.1.2 is explicitly associated with the species in the target, supporting this choice.\",\n  \"selected_evidence_rank\": 1,\n  \"supporting_evidence_ids\": [\n    \"E01\"\n  ]\n}",
+        "rendered_sha256": "3afb6c74bcde24f9b5b192cfe8ef957a3ae10f00091b7aa0014b9f28c3c7264c",
+        "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+        "schema_sha256": "69f33f6c00beab551b4eefae85f4bd36b385d5dec0e58ea512ee0885dfb2df3e",
+        "schema_status": "valid",
+        "seconds": 40.547496500003035,
+        "stop": "eos",
+        "usage": {
+          "input_tokens": 3284,
+          "output_tokens": 398
+        }
+      }
+    },
+    "v9": {
+      "attempt_started_record": {
+        "key": "[\"qwen_constrained_json\",\"May-Sershen\",\"v9\"]",
+        "request_sha256": "494fa771e41c833b66cece08dbe268000baf8388f369ad46662619a765e300be",
+        "started_unix": 1797839117.669531
+      },
+      "generation_success": true,
+      "raw_response": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.99,\n  \"predicted_kegg_id\": \"R00342\",\n  \"reasoning_summary\": \"The query reaction is (S)-malic acid + NAD+ ⇌ oxaloacetate + NADH + H+. Among the evidence records, E01 (R00342) explicitly matches this reaction with the equation: (S)-Malate + NAD+ ⇌ Oxaloacetate + NADH + H+. The species annotations align with the provided canonical names: (S)-malic acid (MAL), NAD+, oxaloacetate (OA). The reaction is classified under EC 1.1.1.37 and 1.1.1.299, which are listed in the target as associated with the reaction. No other evidence record contains the correct substrates and products involving (S)-malate and oxaloacetate. E02 (R00214) involves pyruvate and CO2, which are not present in the query. All other entries involve different substrates (e.g., hydroxyacyl-CoA, 2-hydroxyacid, etc.) and do not match the query. Therefore, R00342 is the only evidence that matches the query exactly in both reaction and species.\",\n  \"selected_evidence_rank\": 1,\n  \"supporting_evidence_ids\": [\n    \"E01\"\n  ]\n}",
+      "request_sha256": "494fa771e41c833b66cece08dbe268000baf8388f369ad46662619a765e300be",
+      "runtime_failure": false,
+      "strict": {
+        "answer": {
+          "abstain": false,
+          "abstention_reason": "",
+          "confidence": 0.99,
+          "predicted_kegg_id": "R00342",
+          "reasoning_summary": "The query reaction is (S)-malic acid + NAD+ ⇌ oxaloacetate + NADH + H+. Among the evidence records, E01 (R00342) explicitly matches this reaction with the equation: (S)-Malate + NAD+ ⇌ Oxaloacetate + NADH + H+. The species annotations align with the provided canonical names: (S)-malic acid (MAL), NAD+, oxaloacetate (OA). The reaction is classified under EC 1.1.1.37 and 1.1.1.299, which are listed in the target as associated with the reaction. No other evidence record contains the correct substrates and products involving (S)-malate and oxaloacetate. E02 (R00214) involves pyruvate and CO2, which are not present in the query. All other entries involve different substrates (e.g., hydroxyacyl-CoA, 2-hydroxyacid, etc.) and do not match the query. Therefore, R00342 is the only evidence that matches the query exactly in both reaction and species.",
+          "selected_evidence_rank": 1,
+          "supporting_evidence_ids": [
+            "E01"
+          ]
+        },
+        "application": "selected",
+        "application_errors": [],
+        "candidate_schema": true,
+        "evidence_diagnostics": [],
+        "failure_category": null,
+        "original_schema": true,
+        "production_classification": "selected",
+        "semantic_diagnostics": [],
+        "status": "selected",
+        "stop": "eos",
+        "strict_json": true,
+        "transport_identity": true
+      },
+      "transport": {
+        "attempt": 9,
+        "decode_seconds": 34.99188410000352,
+        "generation_seconds": 38.12732460000552,
+        "logical_stage": "reaction_selection",
+        "memory_after": {
+          "allocated": 2562.64306640625,
+          "free": 446.390625,
+          "peak_allocated": 3562.41064453125,
+          "peak_reserved": 5316.0,
+          "reserved": 5316.0,
+          "total": 8191.5
+        },
+        "memory_before": {
+          "allocated": 2562.603515625,
+          "free": 514.453125,
+          "peak_allocated": 2562.603515625,
+          "peak_reserved": 5316.0,
+          "reserved": 5316.0,
+          "total": 8191.5
+        },
+        "messages_sha256": "62052ad3a96512ed15a5ba1c26f27d5f1533c958d056c8157b6b9ae55a679e6c",
+        "model": "Qwen/Qwen3-4B-Instruct-2507",
+        "prefill_seconds": 3.135440500002005,
+        "raw": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.99,\n  \"predicted_kegg_id\": \"R00342\",\n  \"reasoning_summary\": \"The query reaction is (S)-malic acid + NAD+ ⇌ oxaloacetate + NADH + H+. Among the evidence records, E01 (R00342) explicitly matches this reaction with the equation: (S)-Malate + NAD+ ⇌ Oxaloacetate + NADH + H+. The species annotations align with the provided canonical names: (S)-malic acid (MAL), NAD+, oxaloacetate (OA). The reaction is classified under EC 1.1.1.37 and 1.1.1.299, which are listed in the target as associated with the reaction. No other evidence record contains the correct substrates and products involving (S)-malate and oxaloacetate. E02 (R00214) involves pyruvate and CO2, which are not present in the query. All other entries involve different substrates (e.g., hydroxyacyl-CoA, 2-hydroxyacid, etc.) and do not match the query. Therefore, R00342 is the only evidence that matches the query exactly in both reaction and species.\",\n  \"selected_evidence_rank\": 1,\n  \"supporting_evidence_ids\": [\n    \"E01\"\n  ]\n}",
+        "rendered_sha256": "446c708261e2551e65542a4eaeac01dd1c0908635e025e6e8f716e00da3ae8f0",
+        "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+        "schema_sha256": "b4541e3a45cf941e486a10e344a1e0eda68548899711ea1d7be14b3cc579f4d0",
+        "schema_status": "valid",
+        "seconds": 38.29198880000331,
+        "stop": "eos",
+        "usage": {
+          "input_tokens": 4778,
+          "output_tokens": 327
+        }
+      }
+    },
+    "v10": {
+      "attempt_started_record": {
+        "key": "[\"qwen_constrained_json\",\"May-Sershen\",\"v10\"]",
+        "request_sha256": "781c0eeb9c1ef0940f7f108ccf034dcdf9e0a0dfecba4cc10f05be2ce0fb0d79",
+        "started_unix": 1797839155.9727452
+      },
+      "generation_success": true,
+      "raw_response": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.99,\n  \"predicted_kegg_id\": \"R00479\",\n  \"reasoning_summary\": \"The query specifies the reaction: ICIT <=> GLX + SUCC, with canonical names glyoxylate, isocitric acid, and succinate(2-). Among the evidence records, only E01 describes a reaction involving isocitrate (ICIT) splitting into succinate (SUCC) and glyoxylate (GLX), matching exactly with the query equation. The reaction is explicitly defined as 'Isocitrate <=> Succinate + Glyoxylate' and corresponds to KEGG ID R00479. This reaction is catalyzed by enzyme 4.1.3.1, which is explicitly linked in the evidence via the EC association. No other evidence record matches the participants or stoichiometry. Therefore, R00479 is the correct and uniquely supported KEGG reaction.\",\n  \"selected_evidence_rank\": 1,\n  \"supporting_evidence_ids\": [\n    \"E01\"\n  ]\n}",
+      "request_sha256": "781c0eeb9c1ef0940f7f108ccf034dcdf9e0a0dfecba4cc10f05be2ce0fb0d79",
+      "runtime_failure": false,
+      "strict": {
+        "answer": {
+          "abstain": false,
+          "abstention_reason": "",
+          "confidence": 0.99,
+          "predicted_kegg_id": "R00479",
+          "reasoning_summary": "The query specifies the reaction: ICIT <=> GLX + SUCC, with canonical names glyoxylate, isocitric acid, and succinate(2-). Among the evidence records, only E01 describes a reaction involving isocitrate (ICIT) splitting into succinate (SUCC) and glyoxylate (GLX), matching exactly with the query equation. The reaction is explicitly defined as 'Isocitrate <=> Succinate + Glyoxylate' and corresponds to KEGG ID R00479. This reaction is catalyzed by enzyme 4.1.3.1, which is explicitly linked in the evidence via the EC association. No other evidence record matches the participants or stoichiometry. Therefore, R00479 is the correct and uniquely supported KEGG reaction.",
+          "selected_evidence_rank": 1,
+          "supporting_evidence_ids": [
+            "E01"
+          ]
+        },
+        "application": "selected",
+        "application_errors": [],
+        "candidate_schema": true,
+        "evidence_diagnostics": [],
+        "failure_category": null,
+        "original_schema": true,
+        "production_classification": "selected",
+        "semantic_diagnostics": [],
+        "status": "selected",
+        "stop": "eos",
+        "strict_json": true,
+        "transport_identity": true
+      },
+      "transport": {
+        "attempt": 10,
+        "decode_seconds": 21.352547400005278,
+        "generation_seconds": 23.736940899994806,
+        "logical_stage": "reaction_selection",
+        "memory_after": {
+          "allocated": 2562.61181640625,
+          "free": 503.109375,
+          "peak_allocated": 3285.65234375,
+          "peak_reserved": 5316.0,
+          "reserved": 5316.0,
+          "total": 8191.5
+        },
+        "memory_before": {
+          "allocated": 2562.5830078125,
+          "free": 446.390625,
+          "peak_allocated": 2562.5830078125,
+          "peak_reserved": 5316.0,
+          "reserved": 5316.0,
+          "total": 8191.5
+        },
+        "messages_sha256": "0a69122d35ef1c51b49cded58f3b1d86d717ff3f617f422545f1a3094c3779fd",
+        "model": "Qwen/Qwen3-4B-Instruct-2507",
+        "prefill_seconds": 2.384393499989528,
+        "raw": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.99,\n  \"predicted_kegg_id\": \"R00479\",\n  \"reasoning_summary\": \"The query specifies the reaction: ICIT <=> GLX + SUCC, with canonical names glyoxylate, isocitric acid, and succinate(2-). Among the evidence records, only E01 describes a reaction involving isocitrate (ICIT) splitting into succinate (SUCC) and glyoxylate (GLX), matching exactly with the query equation. The reaction is explicitly defined as 'Isocitrate <=> Succinate + Glyoxylate' and corresponds to KEGG ID R00479. This reaction is catalyzed by enzyme 4.1.3.1, which is explicitly linked in the evidence via the EC association. No other evidence record matches the participants or stoichiometry. Therefore, R00479 is the correct and uniquely supported KEGG reaction.\",\n  \"selected_evidence_rank\": 1,\n  \"supporting_evidence_ids\": [\n    \"E01\"\n  ]\n}",
+        "rendered_sha256": "bc37957827512b3af9180dbf0df70fa7cc2e3858e43dffa24873707c3e04b06e",
+        "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+        "schema_sha256": "a560d92a938c142ff2ffdc84d78274c5aedea5853ce6db10a8a47d8f49f7806e",
+        "schema_status": "valid",
+        "seconds": 23.904965900001116,
+        "stop": "eos",
+        "usage": {
+          "input_tokens": 3441,
+          "output_tokens": 253
+        }
+      }
+    },
+    "v11": {
+      "attempt_started_record": {
+        "key": "[\"qwen_constrained_json\",\"May-Sershen\",\"v11\"]",
+        "request_sha256": "97ee9f9bf987c5067b4d21465de66bccedf4b1e13415cb8e65909b7caf5c0502",
+        "started_unix": 1797839179.8913126
+      },
+      "generation_success": true,
+      "raw_response": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.99,\n  \"predicted_kegg_id\": \"R00479\",\n  \"reasoning_summary\": \"The query specifies the reaction: ICIT <=> GLX + SUCC, with canonical names glyoxylate, isocitric acid, and succinate(2-). Among the evidence records, only E01 describes a reaction involving isocitrate (ICIT) splitting into succinate (SUCC) and glyoxylate (GLX), matching exactly with the query equation. The reaction is explicitly defined as 'Isocitrate <=> Succinate + Glyoxylate' and corresponds to KEGG ID R00479. This reaction is catalyzed by enzyme 4.1.3.1, which is also referenced in the target as a modifier with EC 4.1.3.1. No other evidence record matches the specific participants and stoichiometry. Therefore, R00479 is the correct and uniquely supported KEGG reaction.\",\n  \"selected_evidence_rank\": 1,\n  \"supporting_evidence_ids\": [\n    \"E01\"\n  ]\n}",
+      "request_sha256": "97ee9f9bf987c5067b4d21465de66bccedf4b1e13415cb8e65909b7caf5c0502",
+      "runtime_failure": false,
+      "strict": {
+        "answer": {
+          "abstain": false,
+          "abstention_reason": "",
+          "confidence": 0.99,
+          "predicted_kegg_id": "R00479",
+          "reasoning_summary": "The query specifies the reaction: ICIT <=> GLX + SUCC, with canonical names glyoxylate, isocitric acid, and succinate(2-). Among the evidence records, only E01 describes a reaction involving isocitrate (ICIT) splitting into succinate (SUCC) and glyoxylate (GLX), matching exactly with the query equation. The reaction is explicitly defined as 'Isocitrate <=> Succinate + Glyoxylate' and corresponds to KEGG ID R00479. This reaction is catalyzed by enzyme 4.1.3.1, which is also referenced in the target as a modifier with EC 4.1.3.1. No other evidence record matches the specific participants and stoichiometry. Therefore, R00479 is the correct and uniquely supported KEGG reaction.",
+          "selected_evidence_rank": 1,
+          "supporting_evidence_ids": [
+            "E01"
+          ]
+        },
+        "application": "selected",
+        "application_errors": [],
+        "candidate_schema": true,
+        "evidence_diagnostics": [],
+        "failure_category": null,
+        "original_schema": true,
+        "production_classification": "selected",
+        "semantic_diagnostics": [],
+        "status": "selected",
+        "stop": "eos",
+        "strict_json": true,
+        "transport_identity": true
+      },
+      "transport": {
+        "attempt": 11,
+        "decode_seconds": 21.856610500006354,
+        "generation_seconds": 24.165296100007254,
+        "logical_stage": "reaction_selection",
+        "memory_after": {
+          "allocated": 2562.61181640625,
+          "free": 502.640625,
+          "peak_allocated": 3287.6064453125,
+          "peak_reserved": 5316.0,
+          "reserved": 5316.0,
+          "total": 8191.5
+        },
+        "memory_before": {
+          "allocated": 2562.5830078125,
+          "free": 503.109375,
+          "peak_allocated": 2562.5830078125,
+          "peak_reserved": 5316.0,
+          "reserved": 5316.0,
+          "total": 8191.5
+        },
+        "messages_sha256": "c1bd0df9db6da86cd0863342dc55ad31a8080dffd740e550d1c96c19a6ca6f6f",
+        "model": "Qwen/Qwen3-4B-Instruct-2507",
+        "prefill_seconds": 2.3086856000008993,
+        "raw": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.99,\n  \"predicted_kegg_id\": \"R00479\",\n  \"reasoning_summary\": \"The query specifies the reaction: ICIT <=> GLX + SUCC, with canonical names glyoxylate, isocitric acid, and succinate(2-). Among the evidence records, only E01 describes a reaction involving isocitrate (ICIT) splitting into succinate (SUCC) and glyoxylate (GLX), matching exactly with the query equation. The reaction is explicitly defined as 'Isocitrate <=> Succinate + Glyoxylate' and corresponds to KEGG ID R00479. This reaction is catalyzed by enzyme 4.1.3.1, which is also referenced in the target as a modifier with EC 4.1.3.1. No other evidence record matches the specific participants and stoichiometry. Therefore, R00479 is the correct and uniquely supported KEGG reaction.\",\n  \"selected_evidence_rank\": 1,\n  \"supporting_evidence_ids\": [\n    \"E01\"\n  ]\n}",
+        "rendered_sha256": "5873ff80a8d5ad286db408bc7cf315de33b8daffb0ade885fea091fa469d4e99",
+        "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+        "schema_sha256": "a560d92a938c142ff2ffdc84d78274c5aedea5853ce6db10a8a47d8f49f7806e",
+        "schema_status": "valid",
+        "seconds": 24.314254099997925,
+        "stop": "eos",
+        "usage": {
+          "input_tokens": 3441,
+          "output_tokens": 263
+        }
+      }
+    },
+    "v12": {
+      "attempt_started_record": {
+        "key": "[\"qwen_constrained_json\",\"May-Sershen\",\"v12\"]",
+        "request_sha256": "dcd068bbeba0cf0b5d35b61797bacd048a1c46bd4db9c34bec95ea859bf97210",
+        "started_unix": 1797839204.2177925
+      },
+      "generation_success": true,
+      "raw_response": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.98,\n  \"predicted_kegg_id\": \"R00472\",\n  \"reasoning_summary\": \"The target reaction is GLX + ACCOA ⇌ MAL + COA, with canonical names: glyoxylate + acetyl-CoA ⇌ (S)-malic acid + coenzyme A. Among the evidence records, only E01 (R00472) matches this stoichiometry and chemical identity. The definition of E01 is '(S)-Malate + CoA ⇌ Acetyl-CoA + H2O + Glyoxylate', which is equivalent to the target reaction when considering water as a byproduct and reorganization of species. The species mapping is consistent: (S)-malate (MAL), acetyl-CoA (ACCOA), glyoxylate (GLX), and coenzyme A (COA). The reaction is explicitly described as a glyoxylate-lyase with CoA-acetylating activity, which aligns with the biochemical context. No other evidence record contains the correct reactants and products in the correct stoichiometry. E02, E03, E04, E05, E06, E07, E08, E09, E10 do not match the required species or stoichiometry. Therefore, R00472 is the only candidate that matches the target reaction.\",\n  \"selected_evidence_rank\": 1,\n  \"supporting_evidence_ids\": [\n    \"E01\"\n  ]\n}",
+      "request_sha256": "dcd068bbeba0cf0b5d35b61797bacd048a1c46bd4db9c34bec95ea859bf97210",
+      "runtime_failure": false,
+      "strict": {
+        "answer": {
+          "abstain": false,
+          "abstention_reason": "",
+          "confidence": 0.98,
+          "predicted_kegg_id": "R00472",
+          "reasoning_summary": "The target reaction is GLX + ACCOA ⇌ MAL + COA, with canonical names: glyoxylate + acetyl-CoA ⇌ (S)-malic acid + coenzyme A. Among the evidence records, only E01 (R00472) matches this stoichiometry and chemical identity. The definition of E01 is '(S)-Malate + CoA ⇌ Acetyl-CoA + H2O + Glyoxylate', which is equivalent to the target reaction when considering water as a byproduct and reorganization of species. The species mapping is consistent: (S)-malate (MAL), acetyl-CoA (ACCOA), glyoxylate (GLX), and coenzyme A (COA). The reaction is explicitly described as a glyoxylate-lyase with CoA-acetylating activity, which aligns with the biochemical context. No other evidence record contains the correct reactants and products in the correct stoichiometry. E02, E03, E04, E05, E06, E07, E08, E09, E10 do not match the required species or stoichiometry. Therefore, R00472 is the only candidate that matches the target reaction.",
+          "selected_evidence_rank": 1,
+          "supporting_evidence_ids": [
+            "E01"
+          ]
+        },
+        "application": "selected",
+        "application_errors": [],
+        "candidate_schema": true,
+        "evidence_diagnostics": [],
+        "failure_category": null,
+        "original_schema": true,
+        "production_classification": "selected",
+        "semantic_diagnostics": [],
+        "status": "selected",
+        "stop": "eos",
+        "strict_json": true,
+        "transport_identity": true
+      },
+      "transport": {
+        "attempt": 12,
+        "decode_seconds": 30.163087599998107,
+        "generation_seconds": 32.56329839999671,
+        "logical_stage": "reaction_selection",
+        "memory_after": {
+          "allocated": 2562.615234375,
+          "free": 590.62890625,
+          "peak_allocated": 3322.01025390625,
+          "peak_reserved": 5316.0,
+          "reserved": 5316.0,
+          "total": 8191.5
+        },
+        "memory_before": {
+          "allocated": 2562.5849609375,
+          "free": 502.640625,
+          "peak_allocated": 2562.5849609375,
+          "peak_reserved": 5316.0,
+          "reserved": 5316.0,
+          "total": 8191.5
+        },
+        "messages_sha256": "2234fea2dda8932d14205e1253bcfc0b2f8725021038692162981dc40be802aa",
+        "model": "Qwen/Qwen3-4B-Instruct-2507",
+        "prefill_seconds": 2.4002107999986038,
+        "raw": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.98,\n  \"predicted_kegg_id\": \"R00472\",\n  \"reasoning_summary\": \"The target reaction is GLX + ACCOA ⇌ MAL + COA, with canonical names: glyoxylate + acetyl-CoA ⇌ (S)-malic acid + coenzyme A. Among the evidence records, only E01 (R00472) matches this stoichiometry and chemical identity. The definition of E01 is '(S)-Malate + CoA ⇌ Acetyl-CoA + H2O + Glyoxylate', which is equivalent to the target reaction when considering water as a byproduct and reorganization of species. The species mapping is consistent: (S)-malate (MAL), acetyl-CoA (ACCOA), glyoxylate (GLX), and coenzyme A (COA). The reaction is explicitly described as a glyoxylate-lyase with CoA-acetylating activity, which aligns with the biochemical context. No other evidence record contains the correct reactants and products in the correct stoichiometry. E02, E03, E04, E05, E06, E07, E08, E09, E10 do not match the required species or stoichiometry. Therefore, R00472 is the only candidate that matches the target reaction.\",\n  \"selected_evidence_rank\": 1,\n  \"supporting_evidence_ids\": [\n    \"E01\"\n  ]\n}",
+        "rendered_sha256": "37d5a53f17b5f5f730d62af48d8f2af4e1af3c14dd3ea7b2b937d829f56e92be",
+        "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+        "schema_sha256": "60e38fea11b879b8ea3eb0ce7b1992e9f5a5fed2c860dfe00bb5a453999d5c32",
+        "schema_status": "valid",
+        "seconds": 32.71856000000844,
+        "stop": "eos",
+        "usage": {
+          "input_tokens": 3532,
+          "output_tokens": 348
+        }
+      }
+    },
+    "v13": {
+      "attempt_started_record": {
+        "key": "[\"qwen_constrained_json\",\"May-Sershen\",\"v13\"]",
+        "request_sha256": "a5627f58feb40e02c32957b7503f6c904f925cd6bb2b1a9e1b2681f31832807a",
+        "started_unix": 1797839236.9512167
+      },
+      "generation_success": true,
+      "raw_response": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.98,\n  \"predicted_kegg_id\": \"R00365\",\n  \"reasoning_summary\": \"The query targets the reaction: GLX + NADH ⇌ GLY + NAD. Based on the provided species annotations, GLX is glyoxylate, GLY is glycine, NADH is NADH, and NAD is NAD+. The evidence records show that the reaction involving glycine, NAD+, and glyoxylate is captured in R00365: Glycine + H2O + NAD+ ⇌ Glyoxylate + Ammonia + NADH + H+. This reaction matches the query in terms of reactants and products (glycine and glyoxylate, NAD+ and NADH), though it includes water and ammonia as additional components. However, the query does not specify stoichiometry or byproducts, and the reaction in EVIDENCE is the only one involving glycine and glyoxylate with NAD+/NADH. No other evidence records involve both glycine and glyoxylate with NAD+/NADH. The EC number 1.4.1.10 is explicitly associated with R00365 in the target query, confirming its relevance. Therefore, R00365 is the best-supported match.\",\n  \"selected_evidence_rank\": 1,\n  \"supporting_evidence_ids\": [\n    \"E01\"\n  ]\n}",
+      "request_sha256": "a5627f58feb40e02c32957b7503f6c904f925cd6bb2b1a9e1b2681f31832807a",
+      "runtime_failure": false,
+      "strict": {
+        "answer": {
+          "abstain": false,
+          "abstention_reason": "",
+          "confidence": 0.98,
+          "predicted_kegg_id": "R00365",
+          "reasoning_summary": "The query targets the reaction: GLX + NADH ⇌ GLY + NAD. Based on the provided species annotations, GLX is glyoxylate, GLY is glycine, NADH is NADH, and NAD is NAD+. The evidence records show that the reaction involving glycine, NAD+, and glyoxylate is captured in R00365: Glycine + H2O + NAD+ ⇌ Glyoxylate + Ammonia + NADH + H+. This reaction matches the query in terms of reactants and products (glycine and glyoxylate, NAD+ and NADH), though it includes water and ammonia as additional components. However, the query does not specify stoichiometry or byproducts, and the reaction in EVIDENCE is the only one involving glycine and glyoxylate with NAD+/NADH. No other evidence records involve both glycine and glyoxylate with NAD+/NADH. The EC number 1.4.1.10 is explicitly associated with R00365 in the target query, confirming its relevance. Therefore, R00365 is the best-supported match.",
+          "selected_evidence_rank": 1,
+          "supporting_evidence_ids": [
+            "E01"
+          ]
+        },
+        "application": "selected",
+        "application_errors": [],
+        "candidate_schema": true,
+        "evidence_diagnostics": [],
+        "failure_category": null,
+        "original_schema": true,
+        "production_classification": "selected",
+        "semantic_diagnostics": [],
+        "status": "selected",
+        "stop": "eos",
+        "strict_json": true,
+        "transport_identity": true
+      },
+      "transport": {
+        "attempt": 13,
+        "decode_seconds": 39.62745220000215,
+        "generation_seconds": 42.607860999996774,
+        "logical_stage": "reaction_selection",
+        "memory_after": {
+          "allocated": 2562.63720703125,
+          "free": 772.81640625,
+          "peak_allocated": 3517.41015625,
+          "peak_reserved": 5316.0,
+          "reserved": 5316.0,
+          "total": 8191.5
+        },
+        "memory_before": {
+          "allocated": 2562.599609375,
+          "free": 590.62890625,
+          "peak_allocated": 2562.599609375,
+          "peak_reserved": 5316.0,
+          "reserved": 5316.0,
+          "total": 8191.5
+        },
+        "messages_sha256": "25976c06c8017d33e59fec7a33f0338236555fd9bb96bf302d38836818b7933b",
+        "model": "Qwen/Qwen3-4B-Instruct-2507",
+        "prefill_seconds": 2.9804087999946205,
+        "raw": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.98,\n  \"predicted_kegg_id\": \"R00365\",\n  \"reasoning_summary\": \"The query targets the reaction: GLX + NADH ⇌ GLY + NAD. Based on the provided species annotations, GLX is glyoxylate, GLY is glycine, NADH is NADH, and NAD is NAD+. The evidence records show that the reaction involving glycine, NAD+, and glyoxylate is captured in R00365: Glycine + H2O + NAD+ ⇌ Glyoxylate + Ammonia + NADH + H+. This reaction matches the query in terms of reactants and products (glycine and glyoxylate, NAD+ and NADH), though it includes water and ammonia as additional components. However, the query does not specify stoichiometry or byproducts, and the reaction in EVIDENCE is the only one involving glycine and glyoxylate with NAD+/NADH. No other evidence records involve both glycine and glyoxylate with NAD+/NADH. The EC number 1.4.1.10 is explicitly associated with R00365 in the target query, confirming its relevance. Therefore, R00365 is the best-supported match.\",\n  \"selected_evidence_rank\": 1,\n  \"supporting_evidence_ids\": [\n    \"E01\"\n  ]\n}",
+        "rendered_sha256": "5ac8a79f54321e521840ec000d937af75a66e364172f1a5853012183d28d1a35",
+        "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+        "schema_sha256": "a7a334313cb71d8a608ec0e787554fd571676b9f3b3439ac168d0d4f3f10f8bc",
+        "schema_status": "valid",
+        "seconds": 42.75991540000541,
+        "stop": "eos",
+        "usage": {
+          "input_tokens": 4505,
+          "output_tokens": 338
+        }
+      }
+    },
+    "v14": {
+      "attempt_started_record": {
+        "key": "[\"qwen_constrained_json\",\"May-Sershen\",\"v14\"]",
+        "request_sha256": "75965a165cac686d6de902a661b5c2e7afbfb75827d6a76feb7f868c8fdb8f81",
+        "started_unix": 1797839279.7221446
+      },
+      "generation_success": true,
+      "raw_response": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.98,\n  \"predicted_kegg_id\": \"R10517\",\n  \"reasoning_summary\": \"The target reaction is NADH + 0.5 O2 → NAD+ + 2 H, with participants NADH, O2, NAD, and H. The query specifies canonical names: proton (H), NAD(+), and dioxygen (O2). Among the evidence records, only R10517 matches the stoichiometry and reactants/products exactly: 2 NADH + 2 H+ + O2 → 2 NAD+ + 2 H2O. This can be simplified to NADH + 0.5 O2 → NAD+ + H2O (with H+ and H2O implying proton transfer). The H+ and H2O are consistent with the proton (H) species in the canonical names. The reaction is classified under EC 1.6.3.2 and 1.6.3.4, both of which are explicitly listed in the evidence. No other evidence record matches the stoichiometry or the species annotations. R07171 and others produce H2O2 or H2O with different stoichiometry or different acceptors (e.g., peroxide). R05724 and R11007 involve other substrates (nitric oxide, cholesterol). Thus, R10517 is the only one that matches the target reaction in both form and species. The selected evidence record (E02) has the highest fused rank (2) and is the most relevant.\",\n  \"selected_evidence_rank\": 2,\n  \"supporting_evidence_ids\": [\n    \"E02\"\n  ]\n}",
+      "request_sha256": "75965a165cac686d6de902a661b5c2e7afbfb75827d6a76feb7f868c8fdb8f81",
+      "runtime_failure": false,
+      "strict": {
+        "answer": {
+          "abstain": false,
+          "abstention_reason": "",
+          "confidence": 0.98,
+          "predicted_kegg_id": "R10517",
+          "reasoning_summary": "The target reaction is NADH + 0.5 O2 → NAD+ + 2 H, with participants NADH, O2, NAD, and H. The query specifies canonical names: proton (H), NAD(+), and dioxygen (O2). Among the evidence records, only R10517 matches the stoichiometry and reactants/products exactly: 2 NADH + 2 H+ + O2 → 2 NAD+ + 2 H2O. This can be simplified to NADH + 0.5 O2 → NAD+ + H2O (with H+ and H2O implying proton transfer). The H+ and H2O are consistent with the proton (H) species in the canonical names. The reaction is classified under EC 1.6.3.2 and 1.6.3.4, both of which are explicitly listed in the evidence. No other evidence record matches the stoichiometry or the species annotations. R07171 and others produce H2O2 or H2O with different stoichiometry or different acceptors (e.g., peroxide). R05724 and R11007 involve other substrates (nitric oxide, cholesterol). Thus, R10517 is the only one that matches the target reaction in both form and species. The selected evidence record (E02) has the highest fused rank (2) and is the most relevant.",
+          "selected_evidence_rank": 2,
+          "supporting_evidence_ids": [
+            "E02"
+          ]
+        },
+        "application": "selected",
+        "application_errors": [],
+        "candidate_schema": true,
+        "evidence_diagnostics": [],
+        "failure_category": null,
+        "original_schema": true,
+        "production_classification": "selected",
+        "semantic_diagnostics": [],
+        "status": "selected",
+        "stop": "eos",
+        "strict_json": true,
+        "transport_identity": true
+      },
+      "transport": {
+        "attempt": 14,
+        "decode_seconds": 35.47902709999471,
+        "generation_seconds": 37.987552399994456,
+        "logical_stage": "reaction_selection",
+        "memory_after": {
+          "allocated": 2562.6171875,
+          "free": 784.70703125,
+          "peak_allocated": 3348.82861328125,
+          "peak_reserved": 5316.0,
+          "reserved": 5316.0,
+          "total": 8191.5
+        },
+        "memory_before": {
+          "allocated": 2562.5859375,
+          "free": 772.81640625,
+          "peak_allocated": 2562.5859375,
+          "peak_reserved": 5316.0,
+          "reserved": 5316.0,
+          "total": 8191.5
+        },
+        "messages_sha256": "05afc467fb6841caeb3f5b8c8d4382073b419d9abc8a119ac3e1c13094fca868",
+        "model": "Qwen/Qwen3-4B-Instruct-2507",
+        "prefill_seconds": 2.5085252999997465,
+        "raw": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.98,\n  \"predicted_kegg_id\": \"R10517\",\n  \"reasoning_summary\": \"The target reaction is NADH + 0.5 O2 → NAD+ + 2 H, with participants NADH, O2, NAD, and H. The query specifies canonical names: proton (H), NAD(+), and dioxygen (O2). Among the evidence records, only R10517 matches the stoichiometry and reactants/products exactly: 2 NADH + 2 H+ + O2 → 2 NAD+ + 2 H2O. This can be simplified to NADH + 0.5 O2 → NAD+ + H2O (with H+ and H2O implying proton transfer). The H+ and H2O are consistent with the proton (H) species in the canonical names. The reaction is classified under EC 1.6.3.2 and 1.6.3.4, both of which are explicitly listed in the evidence. No other evidence record matches the stoichiometry or the species annotations. R07171 and others produce H2O2 or H2O with different stoichiometry or different acceptors (e.g., peroxide). R05724 and R11007 involve other substrates (nitric oxide, cholesterol). Thus, R10517 is the only one that matches the target reaction in both form and species. The selected evidence record (E02) has the highest fused rank (2) and is the most relevant.\",\n  \"selected_evidence_rank\": 2,\n  \"supporting_evidence_ids\": [\n    \"E02\"\n  ]\n}",
+        "rendered_sha256": "ad1cb659de66172cbb339431d43c788d09c327ae1d77a7e8d73457c904820ef9",
+        "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+        "schema_sha256": "fd5208b85d975aa3750d95192f030aa550ddbc933cee9a6a50e16dab312031d4",
+        "schema_status": "valid",
+        "seconds": 38.141703100001905,
+        "stop": "eos",
+        "usage": {
+          "input_tokens": 3608,
+          "output_tokens": 394
+        }
+      }
+    },
+    "v15": {
+      "attempt_started_record": {
+        "key": "[\"qwen_constrained_json\",\"May-Sershen\",\"v15\"]",
+        "request_sha256": "a3d101c37fc4807254a98aa4b8d3d5d826e33c4d0586011c49304016e2cef901",
+        "started_unix": 1797839317.8766704
+      },
+      "generation_success": true,
+      "raw_response": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.98,\n  \"predicted_kegg_id\": \"R00700\",\n  \"reasoning_summary\": \"The target reaction is NAD + H => NADH. Among the provided evidence, only E02 (R00700) matches the stoichiometry and participants exactly: Hydrogen + NAD+ <=> NADH + H+. This is equivalent to NAD + H => NADH, with H being the proton (H+) and NAD being the oxidized form. The reaction is explicitly defined as hydrogen + NAD+ ⇌ NADH + H+, which aligns with the query. Other reactions involve different substrates (e.g., oxygen, cholesterol, quinones) or different stoichiometries (e.g., 2 NADH, or NADPH). Only R00700 directly and precisely matches the requested reaction. The evidence_id E02 has the lowest fused rank (bm25_rank=79, fused_rank=2), but more importantly, it is the only one that matches the exact species and stoichiometry. The EC number 1.12.1.2 and 1.12.1.5 is associated with this reaction, and the species annotations (NAD, H, NADH) are consistent. Therefore, R00700 is the correct and only matching reaction.\",\n  \"selected_evidence_rank\": 2,\n  \"supporting_evidence_ids\": [\n    \"E02\"\n  ]\n}",
+      "request_sha256": "a3d101c37fc4807254a98aa4b8d3d5d826e33c4d0586011c49304016e2cef901",
+      "runtime_failure": false,
+      "strict": {
+        "answer": {
+          "abstain": false,
+          "abstention_reason": "",
+          "confidence": 0.98,
+          "predicted_kegg_id": "R00700",
+          "reasoning_summary": "The target reaction is NAD + H => NADH. Among the provided evidence, only E02 (R00700) matches the stoichiometry and participants exactly: Hydrogen + NAD+ <=> NADH + H+. This is equivalent to NAD + H => NADH, with H being the proton (H+) and NAD being the oxidized form. The reaction is explicitly defined as hydrogen + NAD+ ⇌ NADH + H+, which aligns with the query. Other reactions involve different substrates (e.g., oxygen, cholesterol, quinones) or different stoichiometries (e.g., 2 NADH, or NADPH). Only R00700 directly and precisely matches the requested reaction. The evidence_id E02 has the lowest fused rank (bm25_rank=79, fused_rank=2), but more importantly, it is the only one that matches the exact species and stoichiometry. The EC number 1.12.1.2 and 1.12.1.5 is associated with this reaction, and the species annotations (NAD, H, NADH) are consistent. Therefore, R00700 is the correct and only matching reaction.",
+          "selected_evidence_rank": 2,
+          "supporting_evidence_ids": [
+            "E02"
+          ]
+        },
+        "application": "selected",
+        "application_errors": [],
+        "candidate_schema": true,
+        "evidence_diagnostics": [],
+        "failure_category": null,
+        "original_schema": true,
+        "production_classification": "selected",
+        "semantic_diagnostics": [],
+        "status": "selected",
+        "stop": "eos",
+        "strict_json": true,
+        "transport_identity": true
+      },
+      "transport": {
+        "attempt": 15,
+        "decode_seconds": 33.3622597999929,
+        "generation_seconds": 36.03532529999211,
+        "logical_stage": "reaction_selection",
+        "memory_after": {
+          "allocated": 2562.62744140625,
+          "free": 822.37890625,
+          "peak_allocated": 3432.80615234375,
+          "peak_reserved": 5316.0,
+          "reserved": 5316.0,
+          "total": 8191.5
+        },
+        "memory_before": {
+          "allocated": 2562.5927734375,
+          "free": 825.44140625,
+          "peak_allocated": 2562.5927734375,
+          "peak_reserved": 5316.0,
+          "reserved": 5316.0,
+          "total": 8191.5
+        },
+        "messages_sha256": "4aafa7ce03725f8603d23816eb70a7bd80f0384a58582c13ba4e0777c360fbb4",
+        "model": "Qwen/Qwen3-4B-Instruct-2507",
+        "prefill_seconds": 2.673065499999211,
+        "raw": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.98,\n  \"predicted_kegg_id\": \"R00700\",\n  \"reasoning_summary\": \"The target reaction is NAD + H => NADH. Among the provided evidence, only E02 (R00700) matches the stoichiometry and participants exactly: Hydrogen + NAD+ <=> NADH + H+. This is equivalent to NAD + H => NADH, with H being the proton (H+) and NAD being the oxidized form. The reaction is explicitly defined as hydrogen + NAD+ ⇌ NADH + H+, which aligns with the query. Other reactions involve different substrates (e.g., oxygen, cholesterol, quinones) or different stoichiometries (e.g., 2 NADH, or NADPH). Only R00700 directly and precisely matches the requested reaction. The evidence_id E02 has the lowest fused rank (bm25_rank=79, fused_rank=2), but more importantly, it is the only one that matches the exact species and stoichiometry. The EC number 1.12.1.2 and 1.12.1.5 is associated with this reaction, and the species annotations (NAD, H, NADH) are consistent. Therefore, R00700 is the correct and only matching reaction.\",\n  \"selected_evidence_rank\": 2,\n  \"supporting_evidence_ids\": [\n    \"E02\"\n  ]\n}",
+        "rendered_sha256": "8c1527293c17dcd4f4daf49282eff3244e07fcbbcd7171c2daa239b3e2197e94",
+        "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+        "schema_sha256": "c14543c2e6e07a4c3109994b7cc510ca6364fb284738bf96e2de703b6d3f9ceb",
+        "schema_status": "valid",
+        "seconds": 36.184828199999174,
+        "stop": "eos",
+        "usage": {
+          "input_tokens": 4091,
+          "output_tokens": 345
+        }
+      }
+    },
+    "v16": {
+      "attempt_started_record": {
+        "key": "[\"qwen_constrained_json\",\"May-Sershen\",\"v16\"]",
+        "request_sha256": "a8600ea85aadf06a7bb922492478607dab5c73e3a2a63ad65fa6b3b490fff6bf",
+        "started_unix": 1797839354.0728855
+      },
+      "generation_success": true,
+      "raw_response": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.98,\n  \"predicted_kegg_id\": \"R07171\",\n  \"reasoning_summary\": \"The query targets the reaction: NADH + 0.5 O2 → NAD. Among the evidence records, only R07171 (E02) matches the stoichiometry and chemical species in the query. The definition of R07171 is 'NADH + H+ + Oxygen ⇌ NAD+ + Hydrogen peroxide', which can be interpreted as NADH + 0.5 O2 → NAD+ when considering the balanced form with H+ and H2O2. Although the query does not explicitly include H+ or H2O2, the reaction is a well-known redox process where NADH donates electrons to oxygen, forming NAD+ and water or hydrogen peroxide. Among the listed reactions, R07171 is the only one that directly involves NADH and O2 with NAD+ as a product and is consistent with the query's species annotations. The other entries either involve different substrates (e.g., cholesterol, fluorenone) or produce H2O2 instead of water. The query does not specify the product form (H2O vs H2O2), but the only reaction with NADH and O2 producing NAD+ is R07171. The EC number 1.6.3.1 and 1.6.3.3 associated with R07171 is consistent with the oxidoreductase class acting on NADH with oxygen as acceptor. Therefore, R07171 is the best-supported match.\",\n  \"selected_evidence_rank\": 2,\n  \"supporting_evidence_ids\": [\n    \"E02\"\n  ]\n}",
+      "request_sha256": "a8600ea85aadf06a7bb922492478607dab5c73e3a2a63ad65fa6b3b490fff6bf",
+      "runtime_failure": false,
+      "strict": {
+        "answer": {
+          "abstain": false,
+          "abstention_reason": "",
+          "confidence": 0.98,
+          "predicted_kegg_id": "R07171",
+          "reasoning_summary": "The query targets the reaction: NADH + 0.5 O2 → NAD. Among the evidence records, only R07171 (E02) matches the stoichiometry and chemical species in the query. The definition of R07171 is 'NADH + H+ + Oxygen ⇌ NAD+ + Hydrogen peroxide', which can be interpreted as NADH + 0.5 O2 → NAD+ when considering the balanced form with H+ and H2O2. Although the query does not explicitly include H+ or H2O2, the reaction is a well-known redox process where NADH donates electrons to oxygen, forming NAD+ and water or hydrogen peroxide. Among the listed reactions, R07171 is the only one that directly involves NADH and O2 with NAD+ as a product and is consistent with the query's species annotations. The other entries either involve different substrates (e.g., cholesterol, fluorenone) or produce H2O2 instead of water. The query does not specify the product form (H2O vs H2O2), but the only reaction with NADH and O2 producing NAD+ is R07171. The EC number 1.6.3.1 and 1.6.3.3 associated with R07171 is consistent with the oxidoreductase class acting on NADH with oxygen as acceptor. Therefore, R07171 is the best-supported match.",
+          "selected_evidence_rank": 2,
+          "supporting_evidence_ids": [
+            "E02"
+          ]
+        },
+        "application": "selected",
+        "application_errors": [],
+        "candidate_schema": true,
+        "evidence_diagnostics": [],
+        "failure_category": null,
+        "original_schema": true,
+        "production_classification": "selected",
+        "semantic_diagnostics": [],
+        "status": "selected",
+        "stop": "eos",
+        "strict_json": true,
+        "transport_identity": true
+      },
+      "transport": {
+        "attempt": 16,
+        "decode_seconds": 43.18542100000195,
+        "generation_seconds": 45.653977800000575,
+        "logical_stage": "reaction_selection",
+        "memory_after": {
+          "allocated": 2562.61865234375,
+          "free": 998.98046875,
+          "peak_allocated": 3363.44873046875,
+          "peak_reserved": 5316.0,
+          "reserved": 5316.0,
+          "total": 8191.5
+        },
+        "memory_before": {
+          "allocated": 2562.5869140625,
+          "free": 881.55078125,
+          "peak_allocated": 2562.5869140625,
+          "peak_reserved": 5316.0,
+          "reserved": 5316.0,
+          "total": 8191.5
+        },
+        "messages_sha256": "144fcea7f15bcfea3d8135bb7a0c2bd1469c3afdf5d7c9ce19d2f8e1292e0b29",
+        "model": "Qwen/Qwen3-4B-Instruct-2507",
+        "prefill_seconds": 2.4685567999986233,
+        "raw": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.98,\n  \"predicted_kegg_id\": \"R07171\",\n  \"reasoning_summary\": \"The query targets the reaction: NADH + 0.5 O2 → NAD. Among the evidence records, only R07171 (E02) matches the stoichiometry and chemical species in the query. The definition of R07171 is 'NADH + H+ + Oxygen ⇌ NAD+ + Hydrogen peroxide', which can be interpreted as NADH + 0.5 O2 → NAD+ when considering the balanced form with H+ and H2O2. Although the query does not explicitly include H+ or H2O2, the reaction is a well-known redox process where NADH donates electrons to oxygen, forming NAD+ and water or hydrogen peroxide. Among the listed reactions, R07171 is the only one that directly involves NADH and O2 with NAD+ as a product and is consistent with the query's species annotations. The other entries either involve different substrates (e.g., cholesterol, fluorenone) or produce H2O2 instead of water. The query does not specify the product form (H2O vs H2O2), but the only reaction with NADH and O2 producing NAD+ is R07171. The EC number 1.6.3.1 and 1.6.3.3 associated with R07171 is consistent with the oxidoreductase class acting on NADH with oxygen as acceptor. Therefore, R07171 is the best-supported match.\",\n  \"selected_evidence_rank\": 2,\n  \"supporting_evidence_ids\": [\n    \"E02\"\n  ]\n}",
+        "rendered_sha256": "c7bbc05a5a8ab0c1314ec957b151755cbb3f6b12928a7ce93ee08f344aeaa904",
+        "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+        "schema_sha256": "e73e54296964b19eb70214e108267b5cfc108e925fdc6db65d92c1e7a8ed8fb9",
+        "schema_status": "valid",
+        "seconds": 45.804475900004036,
+        "stop": "eos",
+        "usage": {
+          "input_tokens": 3678,
+          "output_tokens": 407
+        }
+      }
+    },
+    "v17": {
+      "attempt_started_record": {
+        "key": "[\"qwen_constrained_json\",\"May-Sershen\",\"v17\"]",
+        "request_sha256": "ca5a10ce01fd720938ef3a296fccd06ab30c77fbafe04eb465aa1d182484c469",
+        "started_unix": 1797839399.8902447
+      },
+      "generation_success": true,
+      "raw_response": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.98,\n  \"predicted_kegg_id\": \"R00112\",\n  \"reasoning_summary\": \"The query specifies the reaction: NAD → NADH. Among the provided evidence, only reactions involving NAD+ and NADH are relevant. The reaction NADPH + NAD+ ⇌ NADP+ + NADH (E01, KEGG ID R00112) involves NAD+ and NADH, though it includes NADPH. However, the query does not specify a co-substrate, and the only reaction that directly involves NAD and NADH in a redox pair is not explicitly listed. The reaction NADH + H+ + Oxygen ⇌ NAD+ + Hydrogen peroxide (E02, R07171) and others involve NADH and NAD+ but with other substrates. The only reaction that includes NAD+ and NADH in a 1:1 stoichiometry without other substrates is not present. However, the query does not require a specific stoichiometry or co-substrate. The most relevant reaction involving NAD+ and NADH is R00112, which is the only one with NAD+ and NADH as direct participants. Although the reaction is NADPH + NAD+ ⇌ NADP+ + NADH, the species annotations in the TARGET indicate that NAD and NADH are the only species, and the reaction is defined as NAD → NADH. The only reaction in the evidence that involves NAD+ and NADH in a redox pair is R00112, and it is the only one with a direct NAD+/NADH transformation. Given that the query is for NAD → NADH, and the only reaction with NAD+ and NADH is R00112, and no other reaction matches the species exactly, R00112 is the best match despite the inclusion of NADPH. The EC number 1.6.5.3 is associated with species 'EC1p6p5p3etc_2', which is not directly linked to NAD/NADH, but the query does not require EC number matching. The only reaction with NAD+ and NADH is R00112. Therefore, the predicted KEGG ID is R00112.\",\n  \"selected_evidence_rank\": 1,\n  \"supporting_evidence_ids\": [\n    \"E01\"\n  ]\n}",
+      "request_sha256": "ca5a10ce01fd720938ef3a296fccd06ab30c77fbafe04eb465aa1d182484c469",
+      "runtime_failure": false,
+      "strict": {
+        "answer": {
+          "abstain": false,
+          "abstention_reason": "",
+          "confidence": 0.98,
+          "predicted_kegg_id": "R00112",
+          "reasoning_summary": "The query specifies the reaction: NAD → NADH. Among the provided evidence, only reactions involving NAD+ and NADH are relevant. The reaction NADPH + NAD+ ⇌ NADP+ + NADH (E01, KEGG ID R00112) involves NAD+ and NADH, though it includes NADPH. However, the query does not specify a co-substrate, and the only reaction that directly involves NAD and NADH in a redox pair is not explicitly listed. The reaction NADH + H+ + Oxygen ⇌ NAD+ + Hydrogen peroxide (E02, R07171) and others involve NADH and NAD+ but with other substrates. The only reaction that includes NAD+ and NADH in a 1:1 stoichiometry without other substrates is not present. However, the query does not require a specific stoichiometry or co-substrate. The most relevant reaction involving NAD+ and NADH is R00112, which is the only one with NAD+ and NADH as direct participants. Although the reaction is NADPH + NAD+ ⇌ NADP+ + NADH, the species annotations in the TARGET indicate that NAD and NADH are the only species, and the reaction is defined as NAD → NADH. The only reaction in the evidence that involves NAD+ and NADH in a redox pair is R00112, and it is the only one with a direct NAD+/NADH transformation. Given that the query is for NAD → NADH, and the only reaction with NAD+ and NADH is R00112, and no other reaction matches the species exactly, R00112 is the best match despite the inclusion of NADPH. The EC number 1.6.5.3 is associated with species 'EC1p6p5p3etc_2', which is not directly linked to NAD/NADH, but the query does not require EC number matching. The only reaction with NAD+ and NADH is R00112. Therefore, the predicted KEGG ID is R00112.",
+          "selected_evidence_rank": 1,
+          "supporting_evidence_ids": [
+            "E01"
+          ]
+        },
+        "application": "selected",
+        "application_errors": [],
+        "candidate_schema": true,
+        "evidence_diagnostics": [],
+        "failure_category": null,
+        "original_schema": true,
+        "production_classification": "selected",
+        "semantic_diagnostics": [],
+        "status": "selected",
+        "stop": "eos",
+        "strict_json": true,
+        "transport_identity": true
+      },
+      "transport": {
+        "attempt": 17,
+        "decode_seconds": 56.26825920000556,
+        "generation_seconds": 59.00214300000516,
+        "logical_stage": "reaction_selection",
+        "memory_after": {
+          "allocated": 2562.6318359375,
+          "free": 1162.6640625,
+          "peak_allocated": 3494.8095703125,
+          "peak_reserved": 5316.0,
+          "reserved": 5316.0,
+          "total": 8191.5
+        },
+        "memory_before": {
+          "allocated": 2562.5947265625,
+          "free": 1051.65234375,
+          "peak_allocated": 2562.5947265625,
+          "peak_reserved": 5316.0,
+          "reserved": 5316.0,
+          "total": 8191.5
+        },
+        "messages_sha256": "5dabb8144a8bbaddb97d483cc451fbdd74740594202e6aa7ebc254b3ec9f0a47",
+        "model": "Qwen/Qwen3-4B-Instruct-2507",
+        "prefill_seconds": 2.733883799999603,
+        "raw": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.98,\n  \"predicted_kegg_id\": \"R00112\",\n  \"reasoning_summary\": \"The query specifies the reaction: NAD → NADH. Among the provided evidence, only reactions involving NAD+ and NADH are relevant. The reaction NADPH + NAD+ ⇌ NADP+ + NADH (E01, KEGG ID R00112) involves NAD+ and NADH, though it includes NADPH. However, the query does not specify a co-substrate, and the only reaction that directly involves NAD and NADH in a redox pair is not explicitly listed. The reaction NADH + H+ + Oxygen ⇌ NAD+ + Hydrogen peroxide (E02, R07171) and others involve NADH and NAD+ but with other substrates. The only reaction that includes NAD+ and NADH in a 1:1 stoichiometry without other substrates is not present. However, the query does not require a specific stoichiometry or co-substrate. The most relevant reaction involving NAD+ and NADH is R00112, which is the only one with NAD+ and NADH as direct participants. Although the reaction is NADPH + NAD+ ⇌ NADP+ + NADH, the species annotations in the TARGET indicate that NAD and NADH are the only species, and the reaction is defined as NAD → NADH. The only reaction in the evidence that involves NAD+ and NADH in a redox pair is R00112, and it is the only one with a direct NAD+/NADH transformation. Given that the query is for NAD → NADH, and the only reaction with NAD+ and NADH is R00112, and no other reaction matches the species exactly, R00112 is the best match despite the inclusion of NADPH. The EC number 1.6.5.3 is associated with species 'EC1p6p5p3etc_2', which is not directly linked to NAD/NADH, but the query does not require EC number matching. The only reaction with NAD+ and NADH is R00112. Therefore, the predicted KEGG ID is R00112.\",\n  \"selected_evidence_rank\": 1,\n  \"supporting_evidence_ids\": [\n    \"E01\"\n  ]\n}",
+        "rendered_sha256": "ed11f648b1b3f482db399152e7a1f60db0c7869802164d0b75cec5defc90fdbf",
+        "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+        "schema_sha256": "5aa3ba2074e84b5f80a12897d7954819ea125051496c3123d2df825a80a5fbd7",
+        "schema_status": "valid",
+        "seconds": 59.151608700005454,
+        "stop": "eos",
+        "usage": {
+          "input_tokens": 4193,
+          "output_tokens": 570
+        }
+      }
+    },
+    "v18": {
+      "attempt_started_record": {
+        "key": "[\"qwen_constrained_json\",\"May-Sershen\",\"v18\"]",
+        "request_sha256": "c668e73cb3eff218b9f1a6981367459517800bd89737ac9289810d2efe88656f",
+        "started_unix": 1797839459.0548406
+      },
+      "generation_success": true,
+      "raw_response": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.98,\n  \"predicted_kegg_id\": \"R11106\",\n  \"reasoning_summary\": \"The target reaction is FADH2 + 0.5 O2 → FAD + 2 H, which represents the oxidation of FADH2 with reduction of O2 to water. Among the EVIDENCE records, only R11106 (E07) contains the core reaction pattern: FADH2 + O2 + Cl⁻ + H⁺ → FAD + 2 H₂O, with the net outcome of FADH2 and O2 being consumed and FAD and water (2 H₂O) being produced. Although the full equation includes additional substrates (e.g., monodechloroaminopyrrolnitrin and Cl⁻), the reaction class (1.14.19) explicitly describes oxidation of a donor (FADH2) with incorporation of O2 to form water. The reaction R11106 is the only one that matches the general stoichiometry and functional class of the target, with FADH2 and O2 as paired donors and FAD as the product. The other entries involve tryptophan, tetracycline, or pyrrole derivatives as substrates, which are not present in the target query. Thus, R11106 is the best match, and its KEGG ID is selected based on the reaction pattern and species alignment.\",\n  \"selected_evidence_rank\": 7,\n  \"supporting_evidence_ids\": [\n    \"E07\"\n  ]\n}",
+      "request_sha256": "c668e73cb3eff218b9f1a6981367459517800bd89737ac9289810d2efe88656f",
+      "runtime_failure": false,
+      "strict": {
+        "answer": {
+          "abstain": false,
+          "abstention_reason": "",
+          "confidence": 0.98,
+          "predicted_kegg_id": "R11106",
+          "reasoning_summary": "The target reaction is FADH2 + 0.5 O2 → FAD + 2 H, which represents the oxidation of FADH2 with reduction of O2 to water. Among the EVIDENCE records, only R11106 (E07) contains the core reaction pattern: FADH2 + O2 + Cl⁻ + H⁺ → FAD + 2 H₂O, with the net outcome of FADH2 and O2 being consumed and FAD and water (2 H₂O) being produced. Although the full equation includes additional substrates (e.g., monodechloroaminopyrrolnitrin and Cl⁻), the reaction class (1.14.19) explicitly describes oxidation of a donor (FADH2) with incorporation of O2 to form water. The reaction R11106 is the only one that matches the general stoichiometry and functional class of the target, with FADH2 and O2 as paired donors and FAD as the product. The other entries involve tryptophan, tetracycline, or pyrrole derivatives as substrates, which are not present in the target query. Thus, R11106 is the best match, and its KEGG ID is selected based on the reaction pattern and species alignment.",
+          "selected_evidence_rank": 7,
+          "supporting_evidence_ids": [
+            "E07"
+          ]
+        },
+        "application": "selected",
+        "application_errors": [],
+        "candidate_schema": true,
+        "evidence_diagnostics": [],
+        "failure_category": null,
+        "original_schema": true,
+        "production_classification": "selected",
+        "semantic_diagnostics": [],
+        "status": "selected",
+        "stop": "eos",
+        "strict_json": true,
+        "transport_identity": true
+      },
+      "transport": {
+        "attempt": 18,
+        "decode_seconds": 34.18109149999509,
+        "generation_seconds": 36.932966299995314,
+        "logical_stage": "reaction_selection",
+        "memory_after": {
+          "allocated": 2562.6298828125,
+          "free": 929.4296875,
+          "peak_allocated": 3451.41748046875,
+          "peak_reserved": 5316.0,
+          "reserved": 5316.0,
+          "total": 8191.5
+        },
+        "memory_before": {
+          "allocated": 2562.5947265625,
+          "free": 1169.1640625,
+          "peak_allocated": 2562.5947265625,
+          "peak_reserved": 5316.0,
+          "reserved": 5316.0,
+          "total": 8191.5
+        },
+        "messages_sha256": "767b1a80cea4b447dbff350929097436df572bfd781391f20a4cfa0b0656d753",
+        "model": "Qwen/Qwen3-4B-Instruct-2507",
+        "prefill_seconds": 2.7518748000002233,
+        "raw": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.98,\n  \"predicted_kegg_id\": \"R11106\",\n  \"reasoning_summary\": \"The target reaction is FADH2 + 0.5 O2 → FAD + 2 H, which represents the oxidation of FADH2 with reduction of O2 to water. Among the EVIDENCE records, only R11106 (E07) contains the core reaction pattern: FADH2 + O2 + Cl⁻ + H⁺ → FAD + 2 H₂O, with the net outcome of FADH2 and O2 being consumed and FAD and water (2 H₂O) being produced. Although the full equation includes additional substrates (e.g., monodechloroaminopyrrolnitrin and Cl⁻), the reaction class (1.14.19) explicitly describes oxidation of a donor (FADH2) with incorporation of O2 to form water. The reaction R11106 is the only one that matches the general stoichiometry and functional class of the target, with FADH2 and O2 as paired donors and FAD as the product. The other entries involve tryptophan, tetracycline, or pyrrole derivatives as substrates, which are not present in the target query. Thus, R11106 is the best match, and its KEGG ID is selected based on the reaction pattern and species alignment.\",\n  \"selected_evidence_rank\": 7,\n  \"supporting_evidence_ids\": [\n    \"E07\"\n  ]\n}",
+        "rendered_sha256": "47be891205be82409e9384b9b6b88a10b587c16df75cfbfc38a663a199aecc79",
+        "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+        "schema_sha256": "f5445205b6ebc9506f70e397629931f7b41f70b40f981fa8894cbd9db6b2d33a",
+        "schema_status": "valid",
+        "seconds": 37.10017940000398,
+        "stop": "eos",
+        "usage": {
+          "input_tokens": 4182,
+          "output_tokens": 360
+        }
+      }
+    },
+    "v19": {
+      "attempt_started_record": {
+        "key": "[\"qwen_constrained_json\",\"May-Sershen\",\"v19\"]",
+        "request_sha256": "fc692de492dd51e4a9b6c54e792846738e3709f1039666b93d5a1cacd2a7a87e",
+        "started_unix": 1797839496.168747
+      },
+      "generation_success": true,
+      "raw_response": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.98,\n  \"predicted_kegg_id\": \"R00086\",\n  \"reasoning_summary\": \"The target reaction is ADP + PI⁻ + 4H → ATP. The evidence records provide multiple enzymatic reactions involving ATP and ADP. The most relevant reaction is R00086: ATP + H₂O ⇌ ADP + Orthophosphate (PI⁻). This reaction is explicitly listed under the BRITE hierarchy in the 3.6.1 class (hydrolase acting on acid anhydrides), which matches the phosphoanhydride hydrolysis mechanism. The species 'H' in the query is interpreted as protons (H⁺), and 'PI⁻' is orthophosphate (a form of inorganic phosphate). The reaction R00086 is the canonical ATP hydrolysis reaction, and its reverse (ADP + Pi + H₂O → ATP) is the well-known ATP synthesis reaction. Although the query specifies 4H, this is consistent with the hydrolysis of water (H₂O) and the proton balance in the reaction. The reaction R00086 is the only one that directly involves ADP, Pi, and H⁺ (via H₂O), and is explicitly categorized under hydrolase reactions with phosphoanhydride cleavage. No other evidence record matches the stoichiometry or participants exactly. The EC number 3.6.1.5 is associated with this reaction and is explicitly linked in the evidence. Therefore, R00086 is the correct and only supported KEGG reaction matching the query.\",\n  \"selected_evidence_rank\": 1,\n  \"supporting_evidence_ids\": [\n    \"E01\"\n  ]\n}",
+      "request_sha256": "fc692de492dd51e4a9b6c54e792846738e3709f1039666b93d5a1cacd2a7a87e",
+      "runtime_failure": false,
+      "strict": {
+        "answer": {
+          "abstain": false,
+          "abstention_reason": "",
+          "confidence": 0.98,
+          "predicted_kegg_id": "R00086",
+          "reasoning_summary": "The target reaction is ADP + PI⁻ + 4H → ATP. The evidence records provide multiple enzymatic reactions involving ATP and ADP. The most relevant reaction is R00086: ATP + H₂O ⇌ ADP + Orthophosphate (PI⁻). This reaction is explicitly listed under the BRITE hierarchy in the 3.6.1 class (hydrolase acting on acid anhydrides), which matches the phosphoanhydride hydrolysis mechanism. The species 'H' in the query is interpreted as protons (H⁺), and 'PI⁻' is orthophosphate (a form of inorganic phosphate). The reaction R00086 is the canonical ATP hydrolysis reaction, and its reverse (ADP + Pi + H₂O → ATP) is the well-known ATP synthesis reaction. Although the query specifies 4H, this is consistent with the hydrolysis of water (H₂O) and the proton balance in the reaction. The reaction R00086 is the only one that directly involves ADP, Pi, and H⁺ (via H₂O), and is explicitly categorized under hydrolase reactions with phosphoanhydride cleavage. No other evidence record matches the stoichiometry or participants exactly. The EC number 3.6.1.5 is associated with this reaction and is explicitly linked in the evidence. Therefore, R00086 is the correct and only supported KEGG reaction matching the query.",
+          "selected_evidence_rank": 1,
+          "supporting_evidence_ids": [
+            "E01"
+          ]
+        },
+        "application": "selected",
+        "application_errors": [],
+        "candidate_schema": true,
+        "evidence_diagnostics": [],
+        "failure_category": null,
+        "original_schema": true,
+        "production_classification": "selected",
+        "semantic_diagnostics": [],
+        "status": "selected",
+        "stop": "eos",
+        "strict_json": true,
+        "transport_identity": true
+      },
+      "transport": {
+        "attempt": 19,
+        "decode_seconds": 39.36978000000818,
+        "generation_seconds": 42.32285039999988,
+        "logical_stage": "reaction_selection",
+        "memory_after": {
+          "allocated": 2562.63623046875,
+          "free": 923.7421875,
+          "peak_allocated": 3516.62060546875,
+          "peak_reserved": 5316.0,
+          "reserved": 5316.0,
+          "total": 8191.5
+        },
+        "memory_before": {
+          "allocated": 2562.5986328125,
+          "free": 929.4296875,
+          "peak_allocated": 2562.5986328125,
+          "peak_reserved": 5316.0,
+          "reserved": 5316.0,
+          "total": 8191.5
+        },
+        "messages_sha256": "a49fbbbbf987b69b353c562126b9c88ed2381f9b2527929161c0b0a1984a4118",
+        "model": "Qwen/Qwen3-4B-Instruct-2507",
+        "prefill_seconds": 2.9530703999917023,
+        "raw": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.98,\n  \"predicted_kegg_id\": \"R00086\",\n  \"reasoning_summary\": \"The target reaction is ADP + PI⁻ + 4H → ATP. The evidence records provide multiple enzymatic reactions involving ATP and ADP. The most relevant reaction is R00086: ATP + H₂O ⇌ ADP + Orthophosphate (PI⁻). This reaction is explicitly listed under the BRITE hierarchy in the 3.6.1 class (hydrolase acting on acid anhydrides), which matches the phosphoanhydride hydrolysis mechanism. The species 'H' in the query is interpreted as protons (H⁺), and 'PI⁻' is orthophosphate (a form of inorganic phosphate). The reaction R00086 is the canonical ATP hydrolysis reaction, and its reverse (ADP + Pi + H₂O → ATP) is the well-known ATP synthesis reaction. Although the query specifies 4H, this is consistent with the hydrolysis of water (H₂O) and the proton balance in the reaction. The reaction R00086 is the only one that directly involves ADP, Pi, and H⁺ (via H₂O), and is explicitly categorized under hydrolase reactions with phosphoanhydride cleavage. No other evidence record matches the stoichiometry or participants exactly. The EC number 3.6.1.5 is associated with this reaction and is explicitly linked in the evidence. Therefore, R00086 is the correct and only supported KEGG reaction matching the query.\",\n  \"selected_evidence_rank\": 1,\n  \"supporting_evidence_ids\": [\n    \"E01\"\n  ]\n}",
+        "rendered_sha256": "0e637958d6129ebfd315e6e7ad9758efb2aabb9cd4335e4237f9c90d4dd5d909",
+        "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+        "schema_sha256": "bd542081c9885aedfb9bfa7c431df984d463d5edffc2a85311aa9bb47b1581a6",
+        "schema_status": "valid",
+        "seconds": 42.47535219999554,
+        "stop": "eos",
+        "usage": {
+          "input_tokens": 4439,
+          "output_tokens": 396
+        }
+      }
+    },
+    "v20": {
+      "attempt_started_record": {
+        "key": "[\"qwen_constrained_json\",\"May-Sershen\",\"v20\"]",
+        "request_sha256": "ab27c59e48a1ad158b50b2c70f2e5a81d91b872cf5ce1753456de22abdaf6389",
+        "started_unix": 1797839538.6499858
+      },
+      "generation_success": true,
+      "raw_response": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.98,\n  \"predicted_kegg_id\": \"R00086\",\n  \"reasoning_summary\": \"The target reaction is 47 ATP → Biomass. The only reaction in EVIDENCE that involves ATP hydrolysis and produces ADP and orthophosphate (a common step in energy metabolism leading to biomass formation) is R00086: ATP + H2O ⇌ ADP + Orthophosphate. This reaction is explicitly listed under multiple EC numbers (3.6.1.5, 3.6.1.8, 3.6.1.15, 3.6.1.-) and is associated with the hydrolase class acting on acid anhydrides. The reaction is directly relevant to ATP consumption in cellular processes such as biosynthesis, where ATP is hydrolyzed to ADP and inorganic phosphate to fuel biomass production. No other evidence supports a direct conversion of ATP to biomass without intermediate products or water involvement. The query specifies ATP as a reactant and biomass as a product, and R00086 is the only reaction that matches the biochemical logic of ATP hydrolysis as a step in energy-driven biosynthesis. The reaction is also linked to oxygenic photosynthesis and energy transduction pathways, further supporting its relevance. The evidence ranking of E01 (bm25_rank=1) and the presence of multiple EC associations confirm its prominence. Therefore, R00086 is the most appropriate and directly supported reaction.\",\n  \"selected_evidence_rank\": 1,\n  \"supporting_evidence_ids\": [\n    \"E01\"\n  ]\n}",
+      "request_sha256": "ab27c59e48a1ad158b50b2c70f2e5a81d91b872cf5ce1753456de22abdaf6389",
+      "runtime_failure": false,
+      "strict": {
+        "answer": {
+          "abstain": false,
+          "abstention_reason": "",
+          "confidence": 0.98,
+          "predicted_kegg_id": "R00086",
+          "reasoning_summary": "The target reaction is 47 ATP → Biomass. The only reaction in EVIDENCE that involves ATP hydrolysis and produces ADP and orthophosphate (a common step in energy metabolism leading to biomass formation) is R00086: ATP + H2O ⇌ ADP + Orthophosphate. This reaction is explicitly listed under multiple EC numbers (3.6.1.5, 3.6.1.8, 3.6.1.15, 3.6.1.-) and is associated with the hydrolase class acting on acid anhydrides. The reaction is directly relevant to ATP consumption in cellular processes such as biosynthesis, where ATP is hydrolyzed to ADP and inorganic phosphate to fuel biomass production. No other evidence supports a direct conversion of ATP to biomass without intermediate products or water involvement. The query specifies ATP as a reactant and biomass as a product, and R00086 is the only reaction that matches the biochemical logic of ATP hydrolysis as a step in energy-driven biosynthesis. The reaction is also linked to oxygenic photosynthesis and energy transduction pathways, further supporting its relevance. The evidence ranking of E01 (bm25_rank=1) and the presence of multiple EC associations confirm its prominence. Therefore, R00086 is the most appropriate and directly supported reaction.",
+          "selected_evidence_rank": 1,
+          "supporting_evidence_ids": [
+            "E01"
+          ]
+        },
+        "application": "selected",
+        "application_errors": [],
+        "candidate_schema": true,
+        "evidence_diagnostics": [],
+        "failure_category": null,
+        "original_schema": true,
+        "production_classification": "selected",
+        "semantic_diagnostics": [],
+        "status": "selected",
+        "stop": "eos",
+        "strict_json": true,
+        "transport_identity": true
+      },
+      "transport": {
+        "attempt": 20,
+        "decode_seconds": 32.63608890000614,
+        "generation_seconds": 35.21161660000507,
+        "logical_stage": "reaction_selection",
+        "memory_after": {
+          "allocated": 2562.62109375,
+          "free": 918.5546875,
+          "peak_allocated": 3376.74365234375,
+          "peak_reserved": 5316.0,
+          "reserved": 5316.0,
+          "total": 8191.5
+        },
+        "memory_before": {
+          "allocated": 2562.5888671875,
+          "free": 923.7421875,
+          "peak_allocated": 2562.5888671875,
+          "peak_reserved": 5316.0,
+          "reserved": 5316.0,
+          "total": 8191.5
+        },
+        "messages_sha256": "69b355e74881490de21972483e05c48d9d93f56efd9e3e286bbd1804f6251814",
+        "model": "Qwen/Qwen3-4B-Instruct-2507",
+        "prefill_seconds": 2.575527699998929,
+        "raw": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.98,\n  \"predicted_kegg_id\": \"R00086\",\n  \"reasoning_summary\": \"The target reaction is 47 ATP → Biomass. The only reaction in EVIDENCE that involves ATP hydrolysis and produces ADP and orthophosphate (a common step in energy metabolism leading to biomass formation) is R00086: ATP + H2O ⇌ ADP + Orthophosphate. This reaction is explicitly listed under multiple EC numbers (3.6.1.5, 3.6.1.8, 3.6.1.15, 3.6.1.-) and is associated with the hydrolase class acting on acid anhydrides. The reaction is directly relevant to ATP consumption in cellular processes such as biosynthesis, where ATP is hydrolyzed to ADP and inorganic phosphate to fuel biomass production. No other evidence supports a direct conversion of ATP to biomass without intermediate products or water involvement. The query specifies ATP as a reactant and biomass as a product, and R00086 is the only reaction that matches the biochemical logic of ATP hydrolysis as a step in energy-driven biosynthesis. The reaction is also linked to oxygenic photosynthesis and energy transduction pathways, further supporting its relevance. The evidence ranking of E01 (bm25_rank=1) and the presence of multiple EC associations confirm its prominence. Therefore, R00086 is the most appropriate and directly supported reaction.\",\n  \"selected_evidence_rank\": 1,\n  \"supporting_evidence_ids\": [\n    \"E01\"\n  ]\n}",
+        "rendered_sha256": "ecc8995ec6ee6590058572fd91f45026982468341bdc20b4a9111fa43e6367de",
+        "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+        "schema_sha256": "56da1d9757755362fb1bd779417df6efe427b271650a5449fa910362b4d59894",
+        "schema_status": "valid",
+        "seconds": 35.36491709999973,
+        "stop": "eos",
+        "usage": {
+          "input_tokens": 3792,
+          "output_tokens": 368
+        }
+      }
+    },
+    "v21": {
+      "attempt_started_record": {
+        "key": "[\"qwen_constrained_json\",\"May-Sershen\",\"v21\"]",
+        "request_sha256": "459398165996d82619199feef78a4bfa67fc00b682dbf4fb3777a9a51a39309e",
+        "started_unix": 1797839574.021569
+      },
+      "generation_success": true,
+      "raw_response": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.98,\n  \"predicted_kegg_id\": \"R07182\",\n  \"reasoning_summary\": \"The query specifies a reaction where 'H' degrades, with 'H' annotated as 'proton' (C00080). The target reaction is a degradation process involving the proton. Among the evidence records, only one reaction explicitly involves H+ as a product and includes a degradation context. Evidence record E02 describes the reaction: Hydrogen + Acceptor <=> Reduced acceptor, with equation C00282 + C00028 <=> C00030. However, the equation in E02 does not clearly show H+ as a product. But in E06, the reaction 'Hydrogen + NAD+ <=> NADH + H+' (R00700) explicitly produces H+ and involves hydrogen as a reactant. This matches the degradation of H (proton) as a product. Among all candidates, only E06 has H+ as a product, and the reaction is consistent with a degradation process. Although E02 is ranked higher in BM25, it lacks explicit H+ production. E06 is the only one with H+ as a product and is directly relevant to the degradation of proton. Therefore, the most appropriate reaction is R00700, but the evidence does not explicitly list 'H' as a degrader. However, the query states 'H => Degrade' with H being proton. The only reaction producing H+ is E06. Thus, the degradation of proton (H) is best represented by the reaction where H+ is a product. The reaction R00700 (E06) is the only one that matches the proton degradation context. Despite the lack of explicit 'degradation' in the name, the reaction produces H+ and involves hydrogen as a reactant, which aligns with the degradation of H. Therefore, the correct KEGG reaction is R00700, which is E06. However, in the provided evidence, E06 has kegg_id R00700, and its equation is C00282 + C00003 <=> C00004 + C00080. This shows hydrogen (C00282) reacting with NAD+ to form NADH (C00004) and H+ (C00080). This matches the query: H (proton) is produced, i.e., degraded. Thus, the reaction is consistent with the degradation of H. The only reaction that produces H+ is E06. Therefore, the correct KEGG ID is R00700, which is E06. However, in the list, E06 is not the one with the lowest rank. The ranking shows E02 (E02) at rank null, E03 at rank 3, E04 at 4, etc. But E06 has bm25_rank null, and fused_rank 6. The only reaction that produces H+ is E06. Therefore, the correct reaction is R00700. The query is about H degrading, meaning H+ is released. Only E06 produces H+. Thus, the correct KEGG ID is R00700. The selected evidence record is E06, which has kegg_id R00700. The selected_evidence_rank is 6. However, the query does not specify the acceptor. But the only reaction that produces H+ is E06. Therefore, the correct answer is R00700.\",\n  \"selected_evidence_rank\": 2,\n  \"supporting_evidence_ids\": [\n    \"E06\"\n  \t,\n    \"E02\"\n  ]\n}",
+      "request_sha256": "459398165996d82619199feef78a4bfa67fc00b682dbf4fb3777a9a51a39309e",
+      "runtime_failure": false,
+      "strict": {
+        "answer": {
+          "abstain": false,
+          "abstention_reason": "",
+          "confidence": 0.98,
+          "predicted_kegg_id": "R07182",
+          "reasoning_summary": "The query specifies a reaction where 'H' degrades, with 'H' annotated as 'proton' (C00080). The target reaction is a degradation process involving the proton. Among the evidence records, only one reaction explicitly involves H+ as a product and includes a degradation context. Evidence record E02 describes the reaction: Hydrogen + Acceptor <=> Reduced acceptor, with equation C00282 + C00028 <=> C00030. However, the equation in E02 does not clearly show H+ as a product. But in E06, the reaction 'Hydrogen + NAD+ <=> NADH + H+' (R00700) explicitly produces H+ and involves hydrogen as a reactant. This matches the degradation of H (proton) as a product. Among all candidates, only E06 has H+ as a product, and the reaction is consistent with a degradation process. Although E02 is ranked higher in BM25, it lacks explicit H+ production. E06 is the only one with H+ as a product and is directly relevant to the degradation of proton. Therefore, the most appropriate reaction is R00700, but the evidence does not explicitly list 'H' as a degrader. However, the query states 'H => Degrade' with H being proton. The only reaction producing H+ is E06. Thus, the degradation of proton (H) is best represented by the reaction where H+ is a product. The reaction R00700 (E06) is the only one that matches the proton degradation context. Despite the lack of explicit 'degradation' in the name, the reaction produces H+ and involves hydrogen as a reactant, which aligns with the degradation of H. Therefore, the correct KEGG reaction is R00700, which is E06. However, in the provided evidence, E06 has kegg_id R00700, and its equation is C00282 + C00003 <=> C00004 + C00080. This shows hydrogen (C00282) reacting with NAD+ to form NADH (C00004) and H+ (C00080). This matches the query: H (proton) is produced, i.e., degraded. Thus, the reaction is consistent with the degradation of H. The only reaction that produces H+ is E06. Therefore, the correct KEGG ID is R00700, which is E06. However, in the list, E06 is not the one with the lowest rank. The ranking shows E02 (E02) at rank null, E03 at rank 3, E04 at 4, etc. But E06 has bm25_rank null, and fused_rank 6. The only reaction that produces H+ is E06. Therefore, the correct reaction is R00700. The query is about H degrading, meaning H+ is released. Only E06 produces H+. Thus, the correct KEGG ID is R00700. The selected evidence record is E06, which has kegg_id R00700. The selected_evidence_rank is 6. However, the query does not specify the acceptor. But the only reaction that produces H+ is E06. Therefore, the correct answer is R00700.",
+          "selected_evidence_rank": 2,
+          "supporting_evidence_ids": [
+            "E06",
+            "E02"
+          ]
+        },
+        "application": "selected",
+        "application_errors": [],
+        "candidate_schema": true,
+        "evidence_diagnostics": [],
+        "failure_category": null,
+        "original_schema": true,
+        "production_classification": "selected",
+        "semantic_diagnostics": [],
+        "status": "selected",
+        "stop": "eos",
+        "strict_json": true,
+        "transport_identity": true
+      },
+      "transport": {
+        "attempt": 21,
+        "decode_seconds": 84.55504279999877,
+        "generation_seconds": 87.05913600001077,
+        "logical_stage": "reaction_selection",
+        "memory_after": {
+          "allocated": 2562.625,
+          "free": 832.515625,
+          "peak_allocated": 3472.93359375,
+          "peak_reserved": 5316.0,
+          "reserved": 5316.0,
+          "total": 8191.5
+        },
+        "memory_before": {
+          "allocated": 2562.5888671875,
+          "free": 918.5546875,
+          "peak_allocated": 2562.5888671875,
+          "peak_reserved": 5316.0,
+          "reserved": 5316.0,
+          "total": 8191.5
+        },
+        "messages_sha256": "170572c8360283aa2cffae934672d6540f2335322e86ac8ac42db25c17598f6a",
+        "model": "Qwen/Qwen3-4B-Instruct-2507",
+        "prefill_seconds": 2.5040932000119938,
+        "raw": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.98,\n  \"predicted_kegg_id\": \"R07182\",\n  \"reasoning_summary\": \"The query specifies a reaction where 'H' degrades, with 'H' annotated as 'proton' (C00080). The target reaction is a degradation process involving the proton. Among the evidence records, only one reaction explicitly involves H+ as a product and includes a degradation context. Evidence record E02 describes the reaction: Hydrogen + Acceptor <=> Reduced acceptor, with equation C00282 + C00028 <=> C00030. However, the equation in E02 does not clearly show H+ as a product. But in E06, the reaction 'Hydrogen + NAD+ <=> NADH + H+' (R00700) explicitly produces H+ and involves hydrogen as a reactant. This matches the degradation of H (proton) as a product. Among all candidates, only E06 has H+ as a product, and the reaction is consistent with a degradation process. Although E02 is ranked higher in BM25, it lacks explicit H+ production. E06 is the only one with H+ as a product and is directly relevant to the degradation of proton. Therefore, the most appropriate reaction is R00700, but the evidence does not explicitly list 'H' as a degrader. However, the query states 'H => Degrade' with H being proton. The only reaction producing H+ is E06. Thus, the degradation of proton (H) is best represented by the reaction where H+ is a product. The reaction R00700 (E06) is the only one that matches the proton degradation context. Despite the lack of explicit 'degradation' in the name, the reaction produces H+ and involves hydrogen as a reactant, which aligns with the degradation of H. Therefore, the correct KEGG reaction is R00700, which is E06. However, in the provided evidence, E06 has kegg_id R00700, and its equation is C00282 + C00003 <=> C00004 + C00080. This shows hydrogen (C00282) reacting with NAD+ to form NADH (C00004) and H+ (C00080). This matches the query: H (proton) is produced, i.e., degraded. Thus, the reaction is consistent with the degradation of H. The only reaction that produces H+ is E06. Therefore, the correct KEGG ID is R00700, which is E06. However, in the list, E06 is not the one with the lowest rank. The ranking shows E02 (E02) at rank null, E03 at rank 3, E04 at 4, etc. But E06 has bm25_rank null, and fused_rank 6. The only reaction that produces H+ is E06. Therefore, the correct reaction is R00700. The query is about H degrading, meaning H+ is released. Only E06 produces H+. Thus, the correct KEGG ID is R00700. The selected evidence record is E06, which has kegg_id R00700. The selected_evidence_rank is 6. However, the query does not specify the acceptor. But the only reaction that produces H+ is E06. Therefore, the correct answer is R00700.\",\n  \"selected_evidence_rank\": 2,\n  \"supporting_evidence_ids\": [\n    \"E06\"\n  \t,\n    \"E02\"\n  ]\n}",
+        "rendered_sha256": "a254bc81f93ac6c976738a520d2d1d445071c3008788e97233b7316488faef7d",
+        "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+        "schema_sha256": "1b1cfc57c560b9a2597b9cb3b2af26b9521e56ecd4ccf684900ea3243c122197",
+        "schema_status": "valid",
+        "seconds": 87.20876119998866,
+        "stop": "eos",
+        "usage": {
+          "input_tokens": 3796,
+          "output_tokens": 848
+        }
+      }
+    },
+    "v22": {
+      "attempt_started_record": {
+        "key": "[\"qwen_constrained_json\",\"May-Sershen\",\"v22\"]",
+        "request_sha256": "cd564948bc08e8c9f34691d17b1ee6b4263cea34e56f0194df0dcf479a3b94e4",
+        "started_unix": 1797839661.241083
+      },
+      "generation_success": true,
+      "raw_response": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.98,\n  \"predicted_kegg_id\": \"R00086\",\n  \"reasoning_summary\": \"The query specifies the reaction: ATP => Degrade. Among the provided evidence, only reactions involving ATP degradation are relevant. The most directly relevant reactions are those that hydrolyze ATP into ADP and orthophosphate (R00086), or into AMP and diphosphate (R00087), or into cyclic AMP and diphosphate (R00089). However, the query uses the term 'degrade' as a general term for ATP breakdown. R00086 is the most commonly referenced and well-established ATP hydrolysis reaction, occurring under physiological conditions and classified under hydrolase activity (3.6.1.5, 3.6.1.8, 3.6.1.15). It is explicitly listed in multiple contexts (IUBMB, BRITE, overall reaction) and has the highest BM25 and fused ranks. R00087 and R00089 are also degradation pathways, but they produce different products (AMP or cyclic AMP), and are less common in general ATP degradation contexts. The query does not specify the product, so the most general and well-supported degradation pathway—ATP hydrolysis to ADP and phosphate—is selected. R00086 is the most supported by evidence, with the highest rank (bm25_rank=8, fused_rank=1), and is explicitly associated with ATP degradation in multiple reaction hierarchies. Therefore, R00086 is the best-supported and most appropriate KEGG reaction ID for ATP degradation.\",\n  \"selected_evidence_rank\": 1,\n  \"supporting_evidence_ids\": [\n    \"E01\"\n  ]\n}",
+      "request_sha256": "cd564948bc08e8c9f34691d17b1ee6b4263cea34e56f0194df0dcf479a3b94e4",
+      "runtime_failure": false,
+      "strict": {
+        "answer": {
+          "abstain": false,
+          "abstention_reason": "",
+          "confidence": 0.98,
+          "predicted_kegg_id": "R00086",
+          "reasoning_summary": "The query specifies the reaction: ATP => Degrade. Among the provided evidence, only reactions involving ATP degradation are relevant. The most directly relevant reactions are those that hydrolyze ATP into ADP and orthophosphate (R00086), or into AMP and diphosphate (R00087), or into cyclic AMP and diphosphate (R00089). However, the query uses the term 'degrade' as a general term for ATP breakdown. R00086 is the most commonly referenced and well-established ATP hydrolysis reaction, occurring under physiological conditions and classified under hydrolase activity (3.6.1.5, 3.6.1.8, 3.6.1.15). It is explicitly listed in multiple contexts (IUBMB, BRITE, overall reaction) and has the highest BM25 and fused ranks. R00087 and R00089 are also degradation pathways, but they produce different products (AMP or cyclic AMP), and are less common in general ATP degradation contexts. The query does not specify the product, so the most general and well-supported degradation pathway—ATP hydrolysis to ADP and phosphate—is selected. R00086 is the most supported by evidence, with the highest rank (bm25_rank=8, fused_rank=1), and is explicitly associated with ATP degradation in multiple reaction hierarchies. Therefore, R00086 is the best-supported and most appropriate KEGG reaction ID for ATP degradation.",
+          "selected_evidence_rank": 1,
+          "supporting_evidence_ids": [
+            "E01"
+          ]
+        },
+        "application": "selected",
+        "application_errors": [],
+        "candidate_schema": true,
+        "evidence_diagnostics": [],
+        "failure_category": null,
+        "original_schema": true,
+        "production_classification": "selected",
+        "semantic_diagnostics": [],
+        "status": "selected",
+        "stop": "eos",
+        "strict_json": true,
+        "transport_identity": true
+      },
+      "transport": {
+        "attempt": 22,
+        "decode_seconds": 37.14893409999786,
+        "generation_seconds": 39.6696946999873,
+        "logical_stage": "reaction_selection",
+        "memory_after": {
+          "allocated": 2562.6171875,
+          "free": 626.79296875,
+          "peak_allocated": 3348.99462890625,
+          "peak_reserved": 5316.0,
+          "reserved": 5316.0,
+          "total": 8191.5
+        },
+        "memory_before": {
+          "allocated": 2562.5859375,
+          "free": 832.515625,
+          "peak_allocated": 2562.5859375,
+          "peak_reserved": 5316.0,
+          "reserved": 5316.0,
+          "total": 8191.5
+        },
+        "messages_sha256": "e0fb8dd6674d83bd7ec3b5a42bcb947a42883226aa88dc0ab8ccf57fffb62545",
+        "model": "Qwen/Qwen3-4B-Instruct-2507",
+        "prefill_seconds": 2.520760599989444,
+        "raw": "{\n  \"abstain\": false,\n  \"abstention_reason\": \"\",\n  \"confidence\": 0.98,\n  \"predicted_kegg_id\": \"R00086\",\n  \"reasoning_summary\": \"The query specifies the reaction: ATP => Degrade. Among the provided evidence, only reactions involving ATP degradation are relevant. The most directly relevant reactions are those that hydrolyze ATP into ADP and orthophosphate (R00086), or into AMP and diphosphate (R00087), or into cyclic AMP and diphosphate (R00089). However, the query uses the term 'degrade' as a general term for ATP breakdown. R00086 is the most commonly referenced and well-established ATP hydrolysis reaction, occurring under physiological conditions and classified under hydrolase activity (3.6.1.5, 3.6.1.8, 3.6.1.15). It is explicitly listed in multiple contexts (IUBMB, BRITE, overall reaction) and has the highest BM25 and fused ranks. R00087 and R00089 are also degradation pathways, but they produce different products (AMP or cyclic AMP), and are less common in general ATP degradation contexts. The query does not specify the product, so the most general and well-supported degradation pathway—ATP hydrolysis to ADP and phosphate—is selected. R00086 is the most supported by evidence, with the highest rank (bm25_rank=8, fused_rank=1), and is explicitly associated with ATP degradation in multiple reaction hierarchies. Therefore, R00086 is the best-supported and most appropriate KEGG reaction ID for ATP degradation.\",\n  \"selected_evidence_rank\": 1,\n  \"supporting_evidence_ids\": [\n    \"E01\"\n  ]\n}",
+        "rendered_sha256": "4a157b957428b565272226ee15bf04db8b5b00cabff5c1d9cb312ab7e316a96e",
+        "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+        "schema_sha256": "c010e95611567a45ad7478b83a1ff4dd1869a189e5ee5fc24fe83a831a7c23a2",
+        "schema_status": "valid",
+        "seconds": 39.8210001999978,
+        "stop": "eos",
+        "usage": {
+          "input_tokens": 3596,
+          "output_tokens": 407
+        }
+      }
+    }
+  },
+  "metabolm_mcqa": {
+    "v1": {
+      "attempt_started_record": {
+        "key": "[\"metabolm_mcqa\",\"May-Sershen\",\"v1\"]",
+        "request_sha256": "b62f6903eb47b11e057261470fa39bea442a35d735b90924eafe9bcd990e37d8",
+        "started_unix": 1797839964.102931
+      },
+      "decode_gpu_seconds": 0.21318246459960938,
+      "effective_configuration_sha256": "3606e4e517e6c18e4ba19c97b7e5127efa6c8595ccb71e12d64aaae3524a2197",
+      "generation_success": true,
+      "output_token_ids": [
+        32,
+        13,
+        151645
+      ],
+      "output_tokens": 3,
+      "peak_allocated_bytes": 3845722112,
+      "peak_reserved_bytes": 4188012544,
+      "prefill_gpu_seconds": 4.140320785522461,
+      "process_rss_bytes": 2086436864,
+      "ram_available_bytes": 8078098432,
+      "raw_response": "A.",
+      "request_sha256": "b62f6903eb47b11e057261470fa39bea442a35d735b90924eafe9bcd990e37d8",
+      "runtime": {
+        "actual_parameter_devices": [
+          "cuda:0"
+        ],
+        "cuda": "12.8",
+        "deterministic_algorithms": false,
+        "flash_sdp_enabled": true,
+        "gpu": "NVIDIA GeForce RTX 3070",
+        "math_sdp_enabled": true,
+        "memory_efficient_sdp_enabled": true
+      },
+      "stopping_reason": "eos",
+      "strict": {
+        "annotation_correctness": null,
+        "errors": [],
+        "format": "mcqa",
+        "generation_success": true,
+        "mcqa": {
+          "exact_single_letter": false,
+          "invalid_category": null,
+          "letter": "A",
+          "optional_period_compliant": true,
+          "punctuation_normalized": true
+        },
+        "parsed": {
+          "abstain": false,
+          "letter": "A",
+          "predicted_kegg_id": "R00351",
+          "selected_evidence_rank": 1
+        },
+        "parsing_success": true,
+        "primary_failure": null,
+        "schema_compliant": null,
+        "semantic_compliant": true,
+        "status": "selected"
+      },
+      "total_generation_seconds": 4.485876799997641
+    },
+    "v2": {
+      "attempt_started_record": {
+        "key": "[\"metabolm_mcqa\",\"May-Sershen\",\"v2\"]",
+        "request_sha256": "0bc3c69e880db4faf964e59d1aee565beaf9355890b0864c8e056b001c9f595f",
+        "started_unix": 1797839968.6400428
+      },
+      "decode_gpu_seconds": 0.182129638671875,
+      "effective_configuration_sha256": "3606e4e517e6c18e4ba19c97b7e5127efa6c8595ccb71e12d64aaae3524a2197",
+      "generation_success": true,
+      "output_token_ids": [
+        32,
+        13,
+        151645
+      ],
+      "output_tokens": 3,
+      "peak_allocated_bytes": 3679785984,
+      "peak_reserved_bytes": 3927965696,
+      "prefill_gpu_seconds": 2.035037109375,
+      "process_rss_bytes": 2088427520,
+      "ram_available_bytes": 8051539968,
+      "raw_response": "A.",
+      "request_sha256": "0bc3c69e880db4faf964e59d1aee565beaf9355890b0864c8e056b001c9f595f",
+      "runtime": {
+        "actual_parameter_devices": [
+          "cuda:0"
+        ],
+        "cuda": "12.8",
+        "deterministic_algorithms": false,
+        "flash_sdp_enabled": true,
+        "gpu": "NVIDIA GeForce RTX 3070",
+        "math_sdp_enabled": true,
+        "memory_efficient_sdp_enabled": true
+      },
+      "stopping_reason": "eos",
+      "strict": {
+        "annotation_correctness": null,
+        "errors": [],
+        "format": "mcqa",
+        "generation_success": true,
+        "mcqa": {
+          "exact_single_letter": false,
+          "invalid_category": null,
+          "letter": "A",
+          "optional_period_compliant": true,
+          "punctuation_normalized": true
+        },
+        "parsed": {
+          "abstain": false,
+          "letter": "A",
+          "predicted_kegg_id": "R01324",
+          "selected_evidence_rank": 1
+        },
+        "parsing_success": true,
+        "primary_failure": null,
+        "schema_compliant": null,
+        "semantic_compliant": true,
+        "status": "selected"
+      },
+      "total_generation_seconds": 2.2202833000046667
+    },
+    "v3": {
+      "attempt_started_record": {
+        "key": "[\"metabolm_mcqa\",\"May-Sershen\",\"v3\"]",
+        "request_sha256": "bdd932013ffe964d10dc18861df40d220390c3d85661164c993684866d37f6ab",
+        "started_unix": 1797839970.8870244
+      },
+      "decode_gpu_seconds": 0.1814074935913086,
+      "effective_configuration_sha256": "3606e4e517e6c18e4ba19c97b7e5127efa6c8595ccb71e12d64aaae3524a2197",
+      "generation_success": true,
+      "output_token_ids": [
+        32,
+        13,
+        151645
+      ],
+      "output_tokens": 3,
+      "peak_allocated_bytes": 3762373632,
+      "peak_reserved_bytes": 4034920448,
+      "prefill_gpu_seconds": 2.1487933044433594,
+      "process_rss_bytes": 2089357312,
+      "ram_available_bytes": 8049319936,
+      "raw_response": "A.",
+      "request_sha256": "bdd932013ffe964d10dc18861df40d220390c3d85661164c993684866d37f6ab",
+      "runtime": {
+        "actual_parameter_devices": [
+          "cuda:0"
+        ],
+        "cuda": "12.8",
+        "deterministic_algorithms": false,
+        "flash_sdp_enabled": true,
+        "gpu": "NVIDIA GeForce RTX 3070",
+        "math_sdp_enabled": true,
+        "memory_efficient_sdp_enabled": true
+      },
+      "stopping_reason": "eos",
+      "strict": {
+        "annotation_correctness": null,
+        "errors": [],
+        "format": "mcqa",
+        "generation_success": true,
+        "mcqa": {
+          "exact_single_letter": false,
+          "invalid_category": null,
+          "letter": "A",
+          "optional_period_compliant": true,
+          "punctuation_normalized": true
+        },
+        "parsed": {
+          "abstain": false,
+          "letter": "A",
+          "predicted_kegg_id": "R00267",
+          "selected_evidence_rank": 1
+        },
+        "parsing_success": true,
+        "primary_failure": null,
+        "schema_compliant": null,
+        "semantic_compliant": true,
+        "status": "selected"
+      },
+      "total_generation_seconds": 2.3325715999962995
+    },
+    "v4": {
+      "attempt_started_record": {
+        "key": "[\"metabolm_mcqa\",\"May-Sershen\",\"v4\"]",
+        "request_sha256": "c3dbe2402753ec07194a6797b3f7c30770294dac1591780bf99f83e450456671",
+        "started_unix": 1797839973.2575092
+      },
+      "decode_gpu_seconds": 0.19220464324951173,
+      "effective_configuration_sha256": "3606e4e517e6c18e4ba19c97b7e5127efa6c8595ccb71e12d64aaae3524a2197",
+      "generation_success": true,
+      "output_token_ids": [
+        32,
+        13,
+        151645
+      ],
+      "output_tokens": 3,
+      "peak_allocated_bytes": 3762373632,
+      "peak_reserved_bytes": 4034920448,
+      "prefill_gpu_seconds": 2.122387466430664,
+      "process_rss_bytes": 2089537536,
+      "ram_available_bytes": 8052674560,
+      "raw_response": "A.",
+      "request_sha256": "c3dbe2402753ec07194a6797b3f7c30770294dac1591780bf99f83e450456671",
+      "runtime": {
+        "actual_parameter_devices": [
+          "cuda:0"
+        ],
+        "cuda": "12.8",
+        "deterministic_algorithms": false,
+        "flash_sdp_enabled": true,
+        "gpu": "NVIDIA GeForce RTX 3070",
+        "math_sdp_enabled": true,
+        "memory_efficient_sdp_enabled": true
+      },
+      "stopping_reason": "eos",
+      "strict": {
+        "annotation_correctness": null,
+        "errors": [],
+        "format": "mcqa",
+        "generation_success": true,
+        "mcqa": {
+          "exact_single_letter": false,
+          "invalid_category": null,
+          "letter": "A",
+          "optional_period_compliant": true,
+          "punctuation_normalized": true
+        },
+        "parsed": {
+          "abstain": false,
+          "letter": "A",
+          "predicted_kegg_id": "R00267",
+          "selected_evidence_rank": 1
+        },
+        "parsing_success": true,
+        "primary_failure": null,
+        "schema_compliant": null,
+        "semantic_compliant": true,
+        "status": "selected"
+      },
+      "total_generation_seconds": 2.3171159000048647
+    },
+    "v5": {
+      "attempt_started_record": {
+        "key": "[\"metabolm_mcqa\",\"May-Sershen\",\"v5\"]",
+        "request_sha256": "85c1dc35fa17bd66bbb1048b200395fd818d24117d713145870479c362db436a",
+        "started_unix": 1797839975.6031277
+      },
+      "decode_gpu_seconds": 0.17621878051757814,
+      "effective_configuration_sha256": "3606e4e517e6c18e4ba19c97b7e5127efa6c8595ccb71e12d64aaae3524a2197",
+      "generation_success": true,
+      "output_token_ids": [
+        32,
+        13,
+        151645
+      ],
+      "output_tokens": 3,
+      "peak_allocated_bytes": 3701690368,
+      "peak_reserved_bytes": 4018143232,
+      "prefill_gpu_seconds": 2.0178082809448243,
+      "process_rss_bytes": 2089627648,
+      "ram_available_bytes": 8053387264,
+      "raw_response": "A.",
+      "request_sha256": "85c1dc35fa17bd66bbb1048b200395fd818d24117d713145870479c362db436a",
+      "runtime": {
+        "actual_parameter_devices": [
+          "cuda:0"
+        ],
+        "cuda": "12.8",
+        "deterministic_algorithms": false,
+        "flash_sdp_enabled": true,
+        "gpu": "NVIDIA GeForce RTX 3070",
+        "math_sdp_enabled": true,
+        "memory_efficient_sdp_enabled": true
+      },
+      "stopping_reason": "eos",
+      "strict": {
+        "annotation_correctness": null,
+        "errors": [],
+        "format": "mcqa",
+        "generation_success": true,
+        "mcqa": {
+          "exact_single_letter": false,
+          "invalid_category": null,
+          "letter": "A",
+          "optional_period_compliant": true,
+          "punctuation_normalized": true
+        },
+        "parsed": {
+          "abstain": false,
+          "letter": "A",
+          "predicted_kegg_id": "R00272",
+          "selected_evidence_rank": 1
+        },
+        "parsing_success": true,
+        "primary_failure": null,
+        "schema_compliant": null,
+        "semantic_compliant": true,
+        "status": "selected"
+      },
+      "total_generation_seconds": 2.1962236000108533
+    },
+    "v6": {
+      "attempt_started_record": {
+        "key": "[\"metabolm_mcqa\",\"May-Sershen\",\"v6\"]",
+        "request_sha256": "e1a1ab61554ea0f8758ccf8d38bc091546115f58aa8fdce739fc59548c692209",
+        "started_unix": 1797839977.8202724
+      },
+      "decode_gpu_seconds": 0.17291263580322266,
+      "effective_configuration_sha256": "3606e4e517e6c18e4ba19c97b7e5127efa6c8595ccb71e12d64aaae3524a2197",
+      "generation_success": true,
+      "output_token_ids": [
+        32,
+        13,
+        151645
+      ],
+      "output_tokens": 3,
+      "peak_allocated_bytes": 3699819008,
+      "peak_reserved_bytes": 4018143232,
+      "prefill_gpu_seconds": 2.0326860504150392,
+      "process_rss_bytes": 2093465600,
+      "ram_available_bytes": 8058826752,
+      "raw_response": "A.",
+      "request_sha256": "e1a1ab61554ea0f8758ccf8d38bc091546115f58aa8fdce739fc59548c692209",
+      "runtime": {
+        "actual_parameter_devices": [
+          "cuda:0"
+        ],
+        "cuda": "12.8",
+        "deterministic_algorithms": false,
+        "flash_sdp_enabled": true,
+        "gpu": "NVIDIA GeForce RTX 3070",
+        "math_sdp_enabled": true,
+        "memory_efficient_sdp_enabled": true
+      },
+      "stopping_reason": "eos",
+      "strict": {
+        "annotation_correctness": null,
+        "errors": [],
+        "format": "mcqa",
+        "generation_success": true,
+        "mcqa": {
+          "exact_single_letter": false,
+          "invalid_category": null,
+          "letter": "A",
+          "optional_period_compliant": true,
+          "punctuation_normalized": true
+        },
+        "parsed": {
+          "abstain": false,
+          "letter": "A",
+          "predicted_kegg_id": "R00713",
+          "selected_evidence_rank": 1
+        },
+        "parsing_success": true,
+        "primary_failure": null,
+        "schema_compliant": null,
+        "semantic_compliant": true,
+        "status": "selected"
+      },
+      "total_generation_seconds": 2.2081340000004275
+    },
+    "v7": {
+      "attempt_started_record": {
+        "key": "[\"metabolm_mcqa\",\"May-Sershen\",\"v7\"]",
+        "request_sha256": "fcd31bb54866973109fa7b72e4930a607947673049b3d36f2db7532f97fee3b0",
+        "started_unix": 1797839980.069411
+      },
+      "decode_gpu_seconds": 0.21501747131347657,
+      "effective_configuration_sha256": "3606e4e517e6c18e4ba19c97b7e5127efa6c8595ccb71e12d64aaae3524a2197",
+      "generation_success": true,
+      "output_token_ids": [
+        32,
+        13,
+        151645
+      ],
+      "output_tokens": 3,
+      "peak_allocated_bytes": 3975429632,
+      "peak_reserved_bytes": 4324327424,
+      "prefill_gpu_seconds": 2.7759093322753907,
+      "process_rss_bytes": 2095157248,
+      "ram_available_bytes": 8078041088,
+      "raw_response": "A.",
+      "request_sha256": "fcd31bb54866973109fa7b72e4930a607947673049b3d36f2db7532f97fee3b0",
+      "runtime": {
+        "actual_parameter_devices": [
+          "cuda:0"
+        ],
+        "cuda": "12.8",
+        "deterministic_algorithms": false,
+        "flash_sdp_enabled": true,
+        "gpu": "NVIDIA GeForce RTX 3070",
+        "math_sdp_enabled": true,
+        "memory_efficient_sdp_enabled": true
+      },
+      "stopping_reason": "eos",
+      "strict": {
+        "annotation_correctness": null,
+        "errors": [],
+        "format": "mcqa",
+        "generation_success": true,
+        "mcqa": {
+          "exact_single_letter": false,
+          "invalid_category": null,
+          "letter": "A",
+          "optional_period_compliant": true,
+          "punctuation_normalized": true
+        },
+        "parsed": {
+          "abstain": false,
+          "letter": "A",
+          "predicted_kegg_id": "R00408",
+          "selected_evidence_rank": 1
+        },
+        "parsing_success": true,
+        "primary_failure": null,
+        "schema_compliant": null,
+        "semantic_compliant": true,
+        "status": "selected"
+      },
+      "total_generation_seconds": 2.993418099998962
+    },
+    "v8": {
+      "attempt_started_record": {
+        "key": "[\"metabolm_mcqa\",\"May-Sershen\",\"v8\"]",
+        "request_sha256": "54af7aeb6aca888a6753b50f0e0aab7c64978d6dce5ba22211b6e3f239bc7404",
+        "started_unix": 1797839983.1030529
+      },
+      "decode_gpu_seconds": 0.17451923370361327,
+      "effective_configuration_sha256": "3606e4e517e6c18e4ba19c97b7e5127efa6c8595ccb71e12d64aaae3524a2197",
+      "generation_success": true,
+      "output_token_ids": [
+        32,
+        13,
+        151645
+      ],
+      "output_tokens": 3,
+      "peak_allocated_bytes": 3639097344,
+      "peak_reserved_bytes": 3883925504,
+      "prefill_gpu_seconds": 1.8105712890625,
+      "process_rss_bytes": 2095214592,
+      "ram_available_bytes": 8084979712,
+      "raw_response": "A.",
+      "request_sha256": "54af7aeb6aca888a6753b50f0e0aab7c64978d6dce5ba22211b6e3f239bc7404",
+      "runtime": {
+        "actual_parameter_devices": [
+          "cuda:0"
+        ],
+        "cuda": "12.8",
+        "deterministic_algorithms": false,
+        "flash_sdp_enabled": true,
+        "gpu": "NVIDIA GeForce RTX 3070",
+        "math_sdp_enabled": true,
+        "memory_efficient_sdp_enabled": true
+      },
+      "stopping_reason": "eos",
+      "strict": {
+        "annotation_correctness": null,
+        "errors": [],
+        "format": "mcqa",
+        "generation_success": true,
+        "mcqa": {
+          "exact_single_letter": false,
+          "invalid_category": null,
+          "letter": "A",
+          "optional_period_compliant": true,
+          "punctuation_normalized": true
+        },
+        "parsed": {
+          "abstain": false,
+          "letter": "A",
+          "predicted_kegg_id": "R01082",
+          "selected_evidence_rank": 1
+        },
+        "parsing_success": true,
+        "primary_failure": null,
+        "schema_compliant": null,
+        "semantic_compliant": true,
+        "status": "selected"
+      },
+      "total_generation_seconds": 1.9872960999928182
+    },
+    "v9": {
+      "attempt_started_record": {
+        "key": "[\"metabolm_mcqa\",\"May-Sershen\",\"v9\"]",
+        "request_sha256": "93d922b063519d2cd00db4754742481f41f17bc3b4c5ca42623669fb9c75c77f",
+        "started_unix": 1797839985.1231873
+      },
+      "decode_gpu_seconds": 0.2111979522705078,
+      "effective_configuration_sha256": "3606e4e517e6c18e4ba19c97b7e5127efa6c8595ccb71e12d64aaae3524a2197",
+      "generation_success": true,
+      "output_token_ids": [
+        32,
+        13,
+        151645
+      ],
+      "output_tokens": 3,
+      "peak_allocated_bytes": 3940323328,
+      "peak_reserved_bytes": 4232052736,
+      "prefill_gpu_seconds": 2.725142517089844,
+      "process_rss_bytes": 2095267840,
+      "ram_available_bytes": 8077471744,
+      "raw_response": "A.",
+      "request_sha256": "93d922b063519d2cd00db4754742481f41f17bc3b4c5ca42623669fb9c75c77f",
+      "runtime": {
+        "actual_parameter_devices": [
+          "cuda:0"
+        ],
+        "cuda": "12.8",
+        "deterministic_algorithms": false,
+        "flash_sdp_enabled": true,
+        "gpu": "NVIDIA GeForce RTX 3070",
+        "math_sdp_enabled": true,
+        "memory_efficient_sdp_enabled": true
+      },
+      "stopping_reason": "eos",
+      "strict": {
+        "annotation_correctness": null,
+        "errors": [],
+        "format": "mcqa",
+        "generation_success": true,
+        "mcqa": {
+          "exact_single_letter": false,
+          "invalid_category": null,
+          "letter": "A",
+          "optional_period_compliant": true,
+          "punctuation_normalized": true
+        },
+        "parsed": {
+          "abstain": false,
+          "letter": "A",
+          "predicted_kegg_id": "R00342",
+          "selected_evidence_rank": 1
+        },
+        "parsing_success": true,
+        "primary_failure": null,
+        "schema_compliant": null,
+        "semantic_compliant": true,
+        "status": "selected"
+      },
+      "total_generation_seconds": 2.9386978999973508
+    },
+    "v10": {
+      "attempt_started_record": {
+        "key": "[\"metabolm_mcqa\",\"May-Sershen\",\"v10\"]",
+        "request_sha256": "d5c5171af0834b9beb18961ddf8ba3da61e48a03849baef8901612d391ce5777",
+        "started_unix": 1797839988.086841
+      },
+      "decode_gpu_seconds": 0.17318809509277344,
+      "effective_configuration_sha256": "3606e4e517e6c18e4ba19c97b7e5127efa6c8595ccb71e12d64aaae3524a2197",
+      "generation_success": true,
+      "output_token_ids": [
+        32,
+        13,
+        151645
+      ],
+      "output_tokens": 3,
+      "peak_allocated_bytes": 3673488896,
+      "peak_reserved_bytes": 3921674240,
+      "prefill_gpu_seconds": 1.8528040771484375,
+      "process_rss_bytes": 2095665152,
+      "ram_available_bytes": 8077656064,
+      "raw_response": "A.",
+      "request_sha256": "d5c5171af0834b9beb18961ddf8ba3da61e48a03849baef8901612d391ce5777",
+      "runtime": {
+        "actual_parameter_devices": [
+          "cuda:0"
+        ],
+        "cuda": "12.8",
+        "deterministic_algorithms": false,
+        "flash_sdp_enabled": true,
+        "gpu": "NVIDIA GeForce RTX 3070",
+        "math_sdp_enabled": true,
+        "memory_efficient_sdp_enabled": true
+      },
+      "stopping_reason": "eos",
+      "strict": {
+        "annotation_correctness": null,
+        "errors": [],
+        "format": "mcqa",
+        "generation_success": true,
+        "mcqa": {
+          "exact_single_letter": false,
+          "invalid_category": null,
+          "letter": "A",
+          "optional_period_compliant": true,
+          "punctuation_normalized": true
+        },
+        "parsed": {
+          "abstain": false,
+          "letter": "A",
+          "predicted_kegg_id": "R00479",
+          "selected_evidence_rank": 1
+        },
+        "parsing_success": true,
+        "primary_failure": null,
+        "schema_compliant": null,
+        "semantic_compliant": true,
+        "status": "selected"
+      },
+      "total_generation_seconds": 2.028280700003961
+    },
+    "v11": {
+      "attempt_started_record": {
+        "key": "[\"metabolm_mcqa\",\"May-Sershen\",\"v11\"]",
+        "request_sha256": "0bbf402cfaf129124440883ca2ce74fad31fd27acdce91cab850124aaadc07d7",
+        "started_unix": 1797839990.1537304
+      },
+      "decode_gpu_seconds": 0.17892828369140626,
+      "effective_configuration_sha256": "3606e4e517e6c18e4ba19c97b7e5127efa6c8595ccb71e12d64aaae3524a2197",
+      "generation_success": true,
+      "output_token_ids": [
+        32,
+        13,
+        151645
+      ],
+      "output_tokens": 3,
+      "peak_allocated_bytes": 3673488896,
+      "peak_reserved_bytes": 3921674240,
+      "prefill_gpu_seconds": 1.867554656982422,
+      "process_rss_bytes": 2095665152,
+      "ram_available_bytes": 8076894208,
+      "raw_response": "A.",
+      "request_sha256": "0bbf402cfaf129124440883ca2ce74fad31fd27acdce91cab850124aaadc07d7",
+      "runtime": {
+        "actual_parameter_devices": [
+          "cuda:0"
+        ],
+        "cuda": "12.8",
+        "deterministic_algorithms": false,
+        "flash_sdp_enabled": true,
+        "gpu": "NVIDIA GeForce RTX 3070",
+        "math_sdp_enabled": true,
+        "memory_efficient_sdp_enabled": true
+      },
+      "stopping_reason": "eos",
+      "strict": {
+        "annotation_correctness": null,
+        "errors": [],
+        "format": "mcqa",
+        "generation_success": true,
+        "mcqa": {
+          "exact_single_letter": false,
+          "invalid_category": null,
+          "letter": "A",
+          "optional_period_compliant": true,
+          "punctuation_normalized": true
+        },
+        "parsed": {
+          "abstain": false,
+          "letter": "A",
+          "predicted_kegg_id": "R00479",
+          "selected_evidence_rank": 1
+        },
+        "parsing_success": true,
+        "primary_failure": null,
+        "schema_compliant": null,
+        "semantic_compliant": true,
+        "status": "selected"
+      },
+      "total_generation_seconds": 2.048820500000147
+    },
+    "v12": {
+      "attempt_started_record": {
+        "key": "[\"metabolm_mcqa\",\"May-Sershen\",\"v12\"]",
+        "request_sha256": "93ca5b0af4ddca12ac213fadbe1c6ada9c85b7c74f6f2ab849d5069816cbf019",
+        "started_unix": 1797839992.2305512
+      },
+      "decode_gpu_seconds": 0.17407056427001952,
+      "effective_configuration_sha256": "3606e4e517e6c18e4ba19c97b7e5127efa6c8595ccb71e12d64aaae3524a2197",
+      "generation_success": true,
+      "output_token_ids": [
+        32,
+        13,
+        151645
+      ],
+      "output_tokens": 3,
+      "peak_allocated_bytes": 3689120768,
+      "peak_reserved_bytes": 3957325824,
+      "prefill_gpu_seconds": 1.953003204345703,
+      "process_rss_bytes": 2095603712,
+      "ram_available_bytes": 8077664256,
+      "raw_response": "A.",
+      "request_sha256": "93ca5b0af4ddca12ac213fadbe1c6ada9c85b7c74f6f2ab849d5069816cbf019",
+      "runtime": {
+        "actual_parameter_devices": [
+          "cuda:0"
+        ],
+        "cuda": "12.8",
+        "deterministic_algorithms": false,
+        "flash_sdp_enabled": true,
+        "gpu": "NVIDIA GeForce RTX 3070",
+        "math_sdp_enabled": true,
+        "memory_efficient_sdp_enabled": true
+      },
+      "stopping_reason": "eos",
+      "strict": {
+        "annotation_correctness": null,
+        "errors": [],
+        "format": "mcqa",
+        "generation_success": true,
+        "mcqa": {
+          "exact_single_letter": false,
+          "invalid_category": null,
+          "letter": "A",
+          "optional_period_compliant": true,
+          "punctuation_normalized": true
+        },
+        "parsed": {
+          "abstain": false,
+          "letter": "A",
+          "predicted_kegg_id": "R00472",
+          "selected_evidence_rank": 1
+        },
+        "parsing_success": true,
+        "primary_failure": null,
+        "schema_compliant": null,
+        "semantic_compliant": true,
+        "status": "selected"
+      },
+      "total_generation_seconds": 2.129798399997526
+    },
+    "v13": {
+      "attempt_started_record": {
+        "key": "[\"metabolm_mcqa\",\"May-Sershen\",\"v13\"]",
+        "request_sha256": "5c646e5b40d87a7c7e5e849a17655cc23cd36bbcb1077cc1358b3340aa151238",
+        "started_unix": 1797839994.387783
+      },
+      "decode_gpu_seconds": 0.2032906265258789,
+      "effective_configuration_sha256": "3606e4e517e6c18e4ba19c97b7e5127efa6c8595ccb71e12d64aaae3524a2197",
+      "generation_success": true,
+      "output_token_ids": [
+        32,
+        13,
+        151645
+      ],
+      "output_tokens": 3,
+      "peak_allocated_bytes": 3886003712,
+      "peak_reserved_bytes": 4179623936,
+      "prefill_gpu_seconds": 2.5028751525878907,
+      "process_rss_bytes": 2095722496,
+      "ram_available_bytes": 8057421824,
+      "raw_response": "A.",
+      "request_sha256": "5c646e5b40d87a7c7e5e849a17655cc23cd36bbcb1077cc1358b3340aa151238",
+      "runtime": {
+        "actual_parameter_devices": [
+          "cuda:0"
+        ],
+        "cuda": "12.8",
+        "deterministic_algorithms": false,
+        "flash_sdp_enabled": true,
+        "gpu": "NVIDIA GeForce RTX 3070",
+        "math_sdp_enabled": true,
+        "memory_efficient_sdp_enabled": true
+      },
+      "stopping_reason": "eos",
+      "strict": {
+        "annotation_correctness": null,
+        "errors": [],
+        "format": "mcqa",
+        "generation_success": true,
+        "mcqa": {
+          "exact_single_letter": false,
+          "invalid_category": null,
+          "letter": "A",
+          "optional_period_compliant": true,
+          "punctuation_normalized": true
+        },
+        "parsed": {
+          "abstain": false,
+          "letter": "A",
+          "predicted_kegg_id": "R00365",
+          "selected_evidence_rank": 1
+        },
+        "parsing_success": true,
+        "primary_failure": null,
+        "schema_compliant": null,
+        "semantic_compliant": true,
+        "status": "selected"
+      },
+      "total_generation_seconds": 2.7085966000013286
+    },
+    "v14": {
+      "attempt_started_record": {
+        "key": "[\"metabolm_mcqa\",\"May-Sershen\",\"v14\"]",
+        "request_sha256": "f1c9db02504e72a3be872306814392837e8b5e16c47805ecb1db9d444f08b1e3",
+        "started_unix": 1797839997.1200824
+      },
+      "decode_gpu_seconds": 0.22834278106689454,
+      "effective_configuration_sha256": "3606e4e517e6c18e4ba19c97b7e5127efa6c8595ccb71e12d64aaae3524a2197",
+      "generation_success": true,
+      "output_token_ids": [
+        33,
+        13,
+        151645
+      ],
+      "output_tokens": 3,
+      "peak_allocated_bytes": 3703731712,
+      "peak_reserved_bytes": 4018143232,
+      "prefill_gpu_seconds": 2.0343886795043944,
+      "process_rss_bytes": 2095767552,
+      "ram_available_bytes": 8056823808,
+      "raw_response": "B.",
+      "request_sha256": "f1c9db02504e72a3be872306814392837e8b5e16c47805ecb1db9d444f08b1e3",
+      "runtime": {
+        "actual_parameter_devices": [
+          "cuda:0"
+        ],
+        "cuda": "12.8",
+        "deterministic_algorithms": false,
+        "flash_sdp_enabled": true,
+        "gpu": "NVIDIA GeForce RTX 3070",
+        "math_sdp_enabled": true,
+        "memory_efficient_sdp_enabled": true
+      },
+      "stopping_reason": "eos",
+      "strict": {
+        "annotation_correctness": null,
+        "errors": [],
+        "format": "mcqa",
+        "generation_success": true,
+        "mcqa": {
+          "exact_single_letter": false,
+          "invalid_category": null,
+          "letter": "B",
+          "optional_period_compliant": true,
+          "punctuation_normalized": true
+        },
+        "parsed": {
+          "abstain": false,
+          "letter": "B",
+          "predicted_kegg_id": "R10517",
+          "selected_evidence_rank": 2
+        },
+        "parsing_success": true,
+        "primary_failure": null,
+        "schema_compliant": null,
+        "semantic_compliant": true,
+        "status": "selected"
+      },
+      "total_generation_seconds": 2.265185600001132
+    },
+    "v15": {
+      "attempt_started_record": {
+        "key": "[\"metabolm_mcqa\",\"May-Sershen\",\"v15\"]",
+        "request_sha256": "ee0851722b6841042c38c7f49b62cccd7ef241b52746e7c2b28bb6f510bf9bdf",
+        "started_unix": 1797839999.4221404
+      },
+      "decode_gpu_seconds": 0.21672525024414063,
+      "effective_configuration_sha256": "3606e4e517e6c18e4ba19c97b7e5127efa6c8595ccb71e12d64aaae3524a2197",
+      "generation_success": true,
+      "output_token_ids": [
+        32,
+        13,
+        151645
+      ],
+      "output_tokens": 3,
+      "peak_allocated_bytes": 3799904256,
+      "peak_reserved_bytes": 4154458112,
+      "prefill_gpu_seconds": 2.809053161621094,
+      "process_rss_bytes": 2096140288,
+      "ram_available_bytes": 8058798080,
+      "raw_response": "A.",
+      "request_sha256": "ee0851722b6841042c38c7f49b62cccd7ef241b52746e7c2b28bb6f510bf9bdf",
+      "runtime": {
+        "actual_parameter_devices": [
+          "cuda:0"
+        ],
+        "cuda": "12.8",
+        "deterministic_algorithms": false,
+        "flash_sdp_enabled": true,
+        "gpu": "NVIDIA GeForce RTX 3070",
+        "math_sdp_enabled": true,
+        "memory_efficient_sdp_enabled": true
+      },
+      "stopping_reason": "eos",
+      "strict": {
+        "annotation_correctness": null,
+        "errors": [],
+        "format": "mcqa",
+        "generation_success": true,
+        "mcqa": {
+          "exact_single_letter": false,
+          "invalid_category": null,
+          "letter": "A",
+          "optional_period_compliant": true,
+          "punctuation_normalized": true
+        },
+        "parsed": {
+          "abstain": false,
+          "letter": "A",
+          "predicted_kegg_id": "R07171",
+          "selected_evidence_rank": 1
+        },
+        "parsing_success": true,
+        "primary_failure": null,
+        "schema_compliant": null,
+        "semantic_compliant": true,
+        "status": "selected"
+      },
+      "total_generation_seconds": 3.028896400006488
+    },
+    "v16": {
+      "attempt_started_record": {
+        "key": "[\"metabolm_mcqa\",\"May-Sershen\",\"v16\"]",
+        "request_sha256": "4838b941eb37892769270aba10ce18dea8acdb4aa394698bd4775a013955d418",
+        "started_unix": 1797840002.4908798
+      },
+      "decode_gpu_seconds": 0.2178136978149414,
+      "effective_configuration_sha256": "3606e4e517e6c18e4ba19c97b7e5127efa6c8595ccb71e12d64aaae3524a2197",
+      "generation_success": true,
+      "output_token_ids": [
+        32,
+        13,
+        151645
+      ],
+      "output_tokens": 3,
+      "peak_allocated_bytes": 3716830208,
+      "peak_reserved_bytes": 4018143232,
+      "prefill_gpu_seconds": 2.1460213775634767,
+      "process_rss_bytes": 2097283072,
+      "ram_available_bytes": 8067039232,
+      "raw_response": "A.",
+      "request_sha256": "4838b941eb37892769270aba10ce18dea8acdb4aa394698bd4775a013955d418",
+      "runtime": {
+        "actual_parameter_devices": [
+          "cuda:0"
+        ],
+        "cuda": "12.8",
+        "deterministic_algorithms": false,
+        "flash_sdp_enabled": true,
+        "gpu": "NVIDIA GeForce RTX 3070",
+        "math_sdp_enabled": true,
+        "memory_efficient_sdp_enabled": true
+      },
+      "stopping_reason": "eos",
+      "strict": {
+        "annotation_correctness": null,
+        "errors": [],
+        "format": "mcqa",
+        "generation_success": true,
+        "mcqa": {
+          "exact_single_letter": false,
+          "invalid_category": null,
+          "letter": "A",
+          "optional_period_compliant": true,
+          "punctuation_normalized": true
+        },
+        "parsed": {
+          "abstain": false,
+          "letter": "A",
+          "predicted_kegg_id": "R10517",
+          "selected_evidence_rank": 1
+        },
+        "parsing_success": true,
+        "primary_failure": null,
+        "schema_compliant": null,
+        "semantic_compliant": true,
+        "status": "selected"
+      },
+      "total_generation_seconds": 2.366543099997216
+    },
+    "v17": {
+      "attempt_started_record": {
+        "key": "[\"metabolm_mcqa\",\"May-Sershen\",\"v17\"]",
+        "request_sha256": "8216bbb021e6ebd38817735c4b6aedea7948bd03733bdaa2e465f440cf635149",
+        "started_unix": 1797840004.8869703
+      },
+      "decode_gpu_seconds": 0.2368153305053711,
+      "effective_configuration_sha256": "3606e4e517e6c18e4ba19c97b7e5127efa6c8595ccb71e12d64aaae3524a2197",
+      "generation_success": true,
+      "output_token_ids": [
+        32,
+        13,
+        151645
+      ],
+      "output_tokens": 3,
+      "peak_allocated_bytes": 3821166080,
+      "peak_reserved_bytes": 4154458112,
+      "prefill_gpu_seconds": 2.497608688354492,
+      "process_rss_bytes": 2097410048,
+      "ram_available_bytes": 8050630656,
+      "raw_response": "A.",
+      "request_sha256": "8216bbb021e6ebd38817735c4b6aedea7948bd03733bdaa2e465f440cf635149",
+      "runtime": {
+        "actual_parameter_devices": [
+          "cuda:0"
+        ],
+        "cuda": "12.8",
+        "deterministic_algorithms": false,
+        "flash_sdp_enabled": true,
+        "gpu": "NVIDIA GeForce RTX 3070",
+        "math_sdp_enabled": true,
+        "memory_efficient_sdp_enabled": true
+      },
+      "stopping_reason": "eos",
+      "strict": {
+        "annotation_correctness": null,
+        "errors": [],
+        "format": "mcqa",
+        "generation_success": true,
+        "mcqa": {
+          "exact_single_letter": false,
+          "invalid_category": null,
+          "letter": "A",
+          "optional_period_compliant": true,
+          "punctuation_normalized": true
+        },
+        "parsed": {
+          "abstain": false,
+          "letter": "A",
+          "predicted_kegg_id": "R00112",
+          "selected_evidence_rank": 1
+        },
+        "parsing_success": true,
+        "primary_failure": null,
+        "schema_compliant": null,
+        "semantic_compliant": true,
+        "status": "selected"
+      },
+      "total_generation_seconds": 2.7370589999918593
+    },
+    "v18": {
+      "attempt_started_record": {
+        "key": "[\"metabolm_mcqa\",\"May-Sershen\",\"v18\"]",
+        "request_sha256": "451d4e69408a852f8615a7caed91639a058ba4921c0741c9960c2679060ea4c8",
+        "started_unix": 1797840007.653426
+      },
+      "decode_gpu_seconds": 0.11617558288574219,
+      "effective_configuration_sha256": "3606e4e517e6c18e4ba19c97b7e5127efa6c8595ccb71e12d64aaae3524a2197",
+      "generation_success": true,
+      "output_token_ids": [
+        42,
+        151645
+      ],
+      "output_tokens": 2,
+      "peak_allocated_bytes": 3819370496,
+      "peak_reserved_bytes": 4154458112,
+      "prefill_gpu_seconds": 2.5024296646118165,
+      "process_rss_bytes": 2097422336,
+      "ram_available_bytes": 8061984768,
+      "raw_response": "K",
+      "request_sha256": "451d4e69408a852f8615a7caed91639a058ba4921c0741c9960c2679060ea4c8",
+      "runtime": {
+        "actual_parameter_devices": [
+          "cuda:0"
+        ],
+        "cuda": "12.8",
+        "deterministic_algorithms": false,
+        "flash_sdp_enabled": true,
+        "gpu": "NVIDIA GeForce RTX 3070",
+        "math_sdp_enabled": true,
+        "memory_efficient_sdp_enabled": true
+      },
+      "stopping_reason": "eos",
+      "strict": {
+        "annotation_correctness": null,
+        "errors": [],
+        "format": "mcqa",
+        "generation_success": true,
+        "mcqa": {
+          "exact_single_letter": true,
+          "invalid_category": null,
+          "letter": "K",
+          "optional_period_compliant": true,
+          "punctuation_normalized": false
+        },
+        "parsed": {
+          "abstain": true,
+          "letter": "K"
+        },
+        "parsing_success": true,
+        "primary_failure": null,
+        "schema_compliant": null,
+        "semantic_compliant": true,
+        "status": "abstained"
+      },
+      "total_generation_seconds": 2.6209756000025664
+    },
+    "v19": {
+      "attempt_started_record": {
+        "key": "[\"metabolm_mcqa\",\"May-Sershen\",\"v19\"]",
+        "request_sha256": "4cb4a4313d087461fe25cc7a0e7c5e3f1fe40f03b2e1aaac627663ce93760abe",
+        "started_unix": 1797840010.3035069
+      },
+      "decode_gpu_seconds": 0.2572305908203125,
+      "effective_configuration_sha256": "3606e4e517e6c18e4ba19c97b7e5127efa6c8595ccb71e12d64aaae3524a2197",
+      "generation_success": true,
+      "output_token_ids": [
+        32,
+        13,
+        151645
+      ],
+      "output_tokens": 3,
+      "peak_allocated_bytes": 3871697408,
+      "peak_reserved_bytes": 4173332480,
+      "prefill_gpu_seconds": 2.501115905761719,
+      "process_rss_bytes": 2097905664,
+      "ram_available_bytes": 8071630848,
+      "raw_response": "A.",
+      "request_sha256": "4cb4a4313d087461fe25cc7a0e7c5e3f1fe40f03b2e1aaac627663ce93760abe",
+      "runtime": {
+        "actual_parameter_devices": [
+          "cuda:0"
+        ],
+        "cuda": "12.8",
+        "deterministic_algorithms": false,
+        "flash_sdp_enabled": true,
+        "gpu": "NVIDIA GeForce RTX 3070",
+        "math_sdp_enabled": true,
+        "memory_efficient_sdp_enabled": true
+      },
+      "stopping_reason": "eos",
+      "strict": {
+        "annotation_correctness": null,
+        "errors": [],
+        "format": "mcqa",
+        "generation_success": true,
+        "mcqa": {
+          "exact_single_letter": false,
+          "invalid_category": null,
+          "letter": "A",
+          "optional_period_compliant": true,
+          "punctuation_normalized": true
+        },
+        "parsed": {
+          "abstain": false,
+          "letter": "A",
+          "predicted_kegg_id": "R00086",
+          "selected_evidence_rank": 1
+        },
+        "parsing_success": true,
+        "primary_failure": null,
+        "schema_compliant": null,
+        "semantic_compliant": true,
+        "status": "selected"
+      },
+      "total_generation_seconds": 2.761257399994065
+    },
+    "v20": {
+      "attempt_started_record": {
+        "key": "[\"metabolm_mcqa\",\"May-Sershen\",\"v20\"]",
+        "request_sha256": "4f2ee18aae3e2885c06b78a523213d6bb9764e6aa476801e829d731ad8e0c523",
+        "started_unix": 1797840013.1043491
+      },
+      "decode_gpu_seconds": 0.27867544555664064,
+      "effective_configuration_sha256": "3606e4e517e6c18e4ba19c97b7e5127efa6c8595ccb71e12d64aaae3524a2197",
+      "generation_success": true,
+      "output_token_ids": [
+        32,
+        13,
+        151645
+      ],
+      "output_tokens": 3,
+      "peak_allocated_bytes": 3740495360,
+      "peak_reserved_bytes": 4024434688,
+      "prefill_gpu_seconds": 2.3019376373291016,
+      "process_rss_bytes": 2097905664,
+      "ram_available_bytes": 8067989504,
+      "raw_response": "A.",
+      "request_sha256": "4f2ee18aae3e2885c06b78a523213d6bb9764e6aa476801e829d731ad8e0c523",
+      "runtime": {
+        "actual_parameter_devices": [
+          "cuda:0"
+        ],
+        "cuda": "12.8",
+        "deterministic_algorithms": false,
+        "flash_sdp_enabled": true,
+        "gpu": "NVIDIA GeForce RTX 3070",
+        "math_sdp_enabled": true,
+        "memory_efficient_sdp_enabled": true
+      },
+      "stopping_reason": "eos",
+      "strict": {
+        "annotation_correctness": null,
+        "errors": [],
+        "format": "mcqa",
+        "generation_success": true,
+        "mcqa": {
+          "exact_single_letter": false,
+          "invalid_category": null,
+          "letter": "A",
+          "optional_period_compliant": true,
+          "punctuation_normalized": true
+        },
+        "parsed": {
+          "abstain": false,
+          "letter": "A",
+          "predicted_kegg_id": "R00086",
+          "selected_evidence_rank": 1
+        },
+        "parsing_success": true,
+        "primary_failure": null,
+        "schema_compliant": null,
+        "semantic_compliant": true,
+        "status": "selected"
+      },
+      "total_generation_seconds": 2.5841767999954754
+    },
+    "v21": {
+      "attempt_started_record": {
+        "key": "[\"metabolm_mcqa\",\"May-Sershen\",\"v21\"]",
+        "request_sha256": "fa9068490c3272affd008c2190d4e64eae39596b576cb2a9d5e6767f55fed6bd",
+        "started_unix": 1797840015.7200286
+      },
+      "decode_gpu_seconds": 0.13153280639648438,
+      "effective_configuration_sha256": "3606e4e517e6c18e4ba19c97b7e5127efa6c8595ccb71e12d64aaae3524a2197",
+      "generation_success": true,
+      "output_token_ids": [
+        42,
+        151645
+      ],
+      "output_tokens": 2,
+      "peak_allocated_bytes": 3741036544,
+      "peak_reserved_bytes": 4024434688,
+      "prefill_gpu_seconds": 2.6610309295654297,
+      "process_rss_bytes": 2097905664,
+      "ram_available_bytes": 8057298944,
+      "raw_response": "K",
+      "request_sha256": "fa9068490c3272affd008c2190d4e64eae39596b576cb2a9d5e6767f55fed6bd",
+      "runtime": {
+        "actual_parameter_devices": [
+          "cuda:0"
+        ],
+        "cuda": "12.8",
+        "deterministic_algorithms": false,
+        "flash_sdp_enabled": true,
+        "gpu": "NVIDIA GeForce RTX 3070",
+        "math_sdp_enabled": true,
+        "memory_efficient_sdp_enabled": true
+      },
+      "stopping_reason": "eos",
+      "strict": {
+        "annotation_correctness": null,
+        "errors": [],
+        "format": "mcqa",
+        "generation_success": true,
+        "mcqa": {
+          "exact_single_letter": true,
+          "invalid_category": null,
+          "letter": "K",
+          "optional_period_compliant": true,
+          "punctuation_normalized": false
+        },
+        "parsed": {
+          "abstain": true,
+          "letter": "K"
+        },
+        "parsing_success": true,
+        "primary_failure": null,
+        "schema_compliant": null,
+        "semantic_compliant": true,
+        "status": "abstained"
+      },
+      "total_generation_seconds": 2.7951540000067325
+    },
+    "v22": {
+      "attempt_started_record": {
+        "key": "[\"metabolm_mcqa\",\"May-Sershen\",\"v22\"]",
+        "request_sha256": "f0ee25ba632d2ec8a938dc8eeec3c3951e446fc20770c932a981118814965010",
+        "started_unix": 1797840018.5413313
+      },
+      "decode_gpu_seconds": 0.24373616027832032,
+      "effective_configuration_sha256": "3606e4e517e6c18e4ba19c97b7e5127efa6c8595ccb71e12d64aaae3524a2197",
+      "generation_success": true,
+      "output_token_ids": [
+        32,
+        13,
+        151645
+      ],
+      "output_tokens": 3,
+      "peak_allocated_bytes": 3701690368,
+      "peak_reserved_bytes": 4018143232,
+      "prefill_gpu_seconds": 2.2970255279541014,
+      "process_rss_bytes": 2097905664,
+      "ram_available_bytes": 8063586304,
+      "raw_response": "A.",
+      "request_sha256": "f0ee25ba632d2ec8a938dc8eeec3c3951e446fc20770c932a981118814965010",
+      "runtime": {
+        "actual_parameter_devices": [
+          "cuda:0"
+        ],
+        "cuda": "12.8",
+        "deterministic_algorithms": false,
+        "flash_sdp_enabled": true,
+        "gpu": "NVIDIA GeForce RTX 3070",
+        "math_sdp_enabled": true,
+        "memory_efficient_sdp_enabled": true
+      },
+      "stopping_reason": "eos",
+      "strict": {
+        "annotation_correctness": null,
+        "errors": [],
+        "format": "mcqa",
+        "generation_success": true,
+        "mcqa": {
+          "exact_single_letter": false,
+          "invalid_category": null,
+          "letter": "A",
+          "optional_period_compliant": true,
+          "punctuation_normalized": true
+        },
+        "parsed": {
+          "abstain": false,
+          "letter": "A",
+          "predicted_kegg_id": "R00086",
+          "selected_evidence_rank": 1
+        },
+        "parsing_success": true,
+        "primary_failure": null,
+        "schema_compliant": null,
+        "semantic_compliant": true,
+        "status": "selected"
+      },
+      "total_generation_seconds": 2.5434490999905393
+    }
+  }
+}

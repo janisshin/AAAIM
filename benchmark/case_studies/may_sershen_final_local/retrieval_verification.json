@@ -1,0 +1,12 @@
+{
+  "query_parity": 22,
+  "token_length_parity": 22,
+  "truncated": 0,
+  "bm25_saved_positions_compared": 270864,
+  "dense_saved_positions_compared": 270864,
+  "fused_saved_positions_compared": 4400,
+  "ranking_differences": [],
+  "production_depth_differences": [],
+  "eligible": 22,
+  "provider_calls": 0
+}

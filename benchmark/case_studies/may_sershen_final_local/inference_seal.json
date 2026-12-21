@@ -1,0 +1,37 @@
+{
+  "models": {
+    "qwen_constrained_json": {
+      "attempts": 22,
+      "raw_captures": 22,
+      "terminal_records": 22,
+      "event_chain_tip": "87e43a1acbe962931361ba85ea1f774f5f34c94a148ff677bebfd92dca962e1c",
+      "database_sha256": "bb1f73f32b70ab5e5406f70d6d20082630518917c880674dea6c41b02b05ee56",
+      "identity": {
+        "configuration_sha256": "53c1c6a432b5c8cdcb42ba49966b32db1b736af4108f4217edc027d76be5d058",
+        "finalized_production_commit": "2ca3097f2871e03b8c29a9c33b3c0fab522061b1",
+        "model": "qwen_constrained_json",
+        "model_request_file": "1984c040e009307c7209ec07b477b4bf57e973f8ca31a77e4f01aa3f05045391",
+        "runtime_manifest_sha256": "be7d708e118632615f8daa86629a80ab1b37578496c4abb6fad76084422c8db0",
+        "shared_evidence_sha256": "0451e4657aff8b5add040807119dc60eac9081b924bb852a43adbd18fd1656c8"
+      }
+    },
+    "metabolm_mcqa": {
+      "attempts": 22,
+      "raw_captures": 22,
+      "terminal_records": 22,
+      "event_chain_tip": "34b52e890f4c3db9a99f1125b64f12f50013b67fb21f41e6a18fc34fe1f35c14",
+      "database_sha256": "c80616c4f340a2ac997b86133d53ae5b7afdc1d38d9f67bd63e80f3b0a66ee5e",
+      "identity": {
+        "configuration_sha256": "3606e4e517e6c18e4ba19c97b7e5127efa6c8595ccb71e12d64aaae3524a2197",
+        "finalized_production_commit": "2ca3097f2871e03b8c29a9c33b3c0fab522061b1",
+        "model": "metabolm_mcqa",
+        "model_request_file": "2e58ac84f1b83ff5c6b6fe9ae8559f2ec908542f801384338cfb84b789dcb5b0",
+        "runtime_manifest_sha256": "be7d708e118632615f8daa86629a80ab1b37578496c4abb6fad76084422c8db0",
+        "shared_evidence_sha256": "0451e4657aff8b5add040807119dc60eac9081b924bb852a43adbd18fd1656c8"
+      }
+    }
+  },
+  "total_attempts": 44,
+  "provider_calls": 0,
+  "raw_sha256": "eb58665b9292a81c91f5d1d541f2123b07a0f114cbeef63d13652a675942c11f"
+}

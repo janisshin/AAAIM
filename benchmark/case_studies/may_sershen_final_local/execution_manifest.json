@@ -1,0 +1,32 @@
+{
+  "commit": "2ca3097f2871e03b8c29a9c33b3c0fab522061b1",
+  "total_local_attempts": 44,
+  "provider_calls": 0,
+  "request_plan_sha256": "478702752559dbdb7642f3921bfe630573fe344c87274be153b579b071906b24",
+  "runner_sha256": "55b5dbfc4516123dc7c0523bdd80695945ecb27f2917ecf4e7c1e1d70b45f623",
+  "reporter_sha256": "8d8965d41269190886ebc1bb1aec7377e869dc9e3c9a4878ae2b39df766ca672",
+  "inference_seal_sha256": "b8a736f772b0885c9c4e7b951c0de1782e388c3d45f50261eeea418ac1270032",
+  "evaluation_references_sha256": "3fe8117e7ebd5004ae304c47952a156c1ec1adf60e8ad56818abef2d0d09cdf4",
+  "timing": {
+    "qwen_constrained_json": {
+      "prepare_and_load_seconds": 18.756385300002876,
+      "terminal_seconds": 897.5362220999959
+    },
+    "metabolm_mcqa": {
+      "prepare_and_load_seconds": 13.941563600004883,
+      "terminal_seconds": 57.00625350000337
+    }
+  },
+  "annotated_sbml": [
+    {
+      "path": "MaySershenTBME2016_qwen_predicted.xml",
+      "valid_predictions_written": 22,
+      "sha256": "5902e4e374cbf3eb2e4528039a77674c14892d0551b60d3f9a6ad85e4fa230f9"
+    },
+    {
+      "path": "MaySershenTBME2016_metabollm_predicted.xml",
+      "valid_predictions_written": 20,
+      "sha256": "24c9fa2beb8b8b0ad1faef1c5c4f74b94f9b55508456f6dd8fb57097b2df622f"
+    }
+  ]
+}

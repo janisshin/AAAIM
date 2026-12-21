@@ -1,0 +1,6 @@
+{
+  "benchmark/case_studies/may_sershen_retrieval_ablation/inputs/MaySershenTBME2016.xml": "af6d605c2c4e03a67b3257fdb35a466e1439414ec6b0478233a7bb5826e3b242",
+  "benchmark/case_studies/may_sershen_retrieval_ablation/inputs/MaySershenTBME2016_reaction_assessment.xml": "75f0e189668d343e22b695977f7ecd3c0bb0aab317b93d61496024f5def3301a",
+  "benchmark/case_studies/may_sershen_retrieval_ablation/inputs/final_species.csv": "5162a13931b6275b83d34d435a390585d248bf8a0417e916cc6bdacf02400309",
+  "benchmark/case_studies/may_sershen_retrieval_ablation/reaction_level_results.csv": "5ad90922838c8e6552eb661a58f6b3e52846a2a91685b2e5b1c2bb8f5e8b79cd"
+}
