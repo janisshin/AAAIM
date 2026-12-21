@@ -17,7 +17,9 @@ Other listed refs and worktrees include manuscript analyses, May–Sershen, Phas
 
 ## Proposed cleanup after separate approval
 
-No branch deletion is proposed. After manuscript work, the only Cook-specific removal candidate is its dedicated worktree. Before approving removal, verify the publication commit against GitHub, repeat the private archive checksum check, establish a second private copy in an approved location, and test restoration of the frozen scientific files in a supported checkout. Resolve any additional locally generated files and retain validated copies. Do not discard ignored or untracked files to make removal succeed.
+The dedicated Cook–Antotate worktree is the removal candidate. Before approving removal, verify the publication commit against GitHub, check the private archive, test restoration in a supported checkout, and confirm preservation of local files. Retain any ignored or untracked files Git reports.
+
+The owner waived the second private copy after the primary archive passed checksum verification. The relocated copy reproduced published evaluation results. Historical entry points still fail their path, inventory or branch checks, and several ignored directories could not be enumerated. The archival tag and removal remain pending. Both the dedicated worktree and the detached restoration checkout are retained. [Archival verification](FINAL_ARCHIVAL_VERIFICATION.md)
 
 From the primary checkout, verify the exact worktree and remote tip first:
 
