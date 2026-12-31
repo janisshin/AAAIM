@@ -11,6 +11,7 @@ import requests
 from typing import Callable, Dict, List, Tuple, Any, Optional
 from openai import OpenAI, RateLimitError, APIError, APIConnectionError
 import logging
+from core.local_llm import LocalLLM
 from utils.constants import (
     EntityType,
     DEFAULT_MAX_RETRIES,
@@ -427,7 +428,7 @@ def query_llm(prompt: str, developer_prompt: str = None, model=GPT_MINI_MODEL, e
 
 def query_llm_message_with_history(
     messages: list,
-    model: str = GPT_MINI_MODEL,
+    model: str | LocalLLM = GPT_MINI_MODEL,
     max_retries: int = DEFAULT_MAX_RETRIES,
     initial_delay: float = DEFAULT_INITIAL_DELAY,
     max_completion_tokens: Optional[int] = None,
@@ -435,6 +436,11 @@ def query_llm_message_with_history(
     usage_callback: Optional[Callable[[Dict[str, Any]], None]] = None,
 ) -> Dict[str, Any]:
     """Query the LLM with full history and return the assistant message dict."""
+    if isinstance(model, LocalLLM):
+        return model.complete(
+            messages, max_completion_tokens=max_completion_tokens,
+            response_format=response_format, usage_callback=usage_callback,
+        )
     response = None
     if model.startswith("gpt"):
         client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
@@ -459,13 +465,14 @@ def query_llm_message_with_history(
     else:
         raise ValueError(
             f"Model {model} not supported. Use an OpenAI model starting with "
-            "'gpt' or an OpenRouter model starting with 'meta-llama' or 'openrouter/'."
+            "'gpt', an OpenRouter model starting with 'meta-llama' or 'openrouter/', "
+            "or a LocalLLM instance."
         )
 
     return _extract_assistant_message(response) or {}
 
 
-def query_llm_with_history(messages: list, model: str = GPT_MINI_MODEL,
+def query_llm_with_history(messages: list, model: str | LocalLLM = GPT_MINI_MODEL,
                            max_retries: int = DEFAULT_MAX_RETRIES,
                            initial_delay: float = DEFAULT_INITIAL_DELAY,
                            max_completion_tokens: Optional[int] = None,

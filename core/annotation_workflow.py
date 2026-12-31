@@ -36,6 +36,7 @@ from core.database_search import (
 from core.feedback import AnnotationResult, build_initial_conversation
 from core.identity_support import assess_species_identity_support
 from core.qualifier_workflow import predict_species_qualifiers
+from core.local_llm import LocalLLM
 from core.llm_interface import (
     format_component_curated_name,
     get_system_prompt,
@@ -361,7 +362,7 @@ def _query_structured_normalization(
     system_prompt: str,
     expected_ids: Sequence[str],
     entity_type: EntityType,
-    llm_model: str,
+    llm_model: str | LocalLLM,
     max_completion_tokens: Optional[int],
     usage_callback: Optional[Callable[[Dict[str, Any]], None]],
     validation_events: Optional[List[Dict[str, Any]]] = None,
@@ -1508,7 +1509,7 @@ def _species_ranking_context(species_id: str, sub_df: pd.DataFrame) -> str:
 def rank_species_annotations_with_llm(
     model_file: str,
     recommendations_df: pd.DataFrame,
-    llm_model: str = "gpt-4o-mini",
+    llm_model: str | LocalLLM = "gpt-4o-mini",
     n_return: int = 3,
     model_notes: str = "",
     max_completion_tokens: Optional[int] = None,
@@ -1751,7 +1752,7 @@ def _output_csv(save_to: Optional[str], model_file: str, kind: str) -> str:
 
 def annotate_single_model(
     model_file: str,
-    llm_model: Optional[str] = None,
+    llm_model: str | LocalLLM | None = None,
     method: str = "direct",
     top_k: int = 3,
     n_return: int = 3,
@@ -1798,7 +1799,7 @@ def annotate_single_model(
 
     Args:
         model_file: Path to SBML model file
-        llm_model: LLM model to use ("gpt-4o-mini" or an OpenRouter "meta-llama/..." model)
+        llm_model: Hosted model ID or a LocalLLM session for direct species annotation.
         method: Method to use for species database search ("direct", "rag").
             Reactions are selected separately by ``reaction_method``. The
             legacy value ``"rulebased"`` selects deprecated rule-based reaction
@@ -1884,6 +1885,8 @@ def annotate_single_model(
     explicit_reaction_method = reaction_method is not None
     reaction_method = _resolve_reaction_method(reaction_method, method)
     selected_mode = _resolve_annotate(annotate, _normalize_entity_type(entity_type), method)
+    if isinstance(llm_model, LocalLLM) and (selected_mode != "species" or method != "direct"):
+        raise ValueError("LocalLLM requires species-only annotation with method='direct'")
     if (reaction_method == "rulebased" and selected_mode in {"reactions", "both"}
             and not _RULEBASED_WARNING_ISSUED.get()):
         warn_rulebased_deprecated(via_method_alias=not explicit_reaction_method)
@@ -3008,6 +3011,7 @@ def annotate_model(model_file: str, **kwargs) -> Tuple[pd.DataFrame, Dict[str, A
     Annotate species, reactions, or both in an SBML model.
 
     Pass ``annotate="species"`` (default), ``"reactions"``, or ``"both"``.
+    Pass a :class:`LocalLLM` as ``llm_model`` to run direct species annotation locally.
     Reactions use ``reaction_method="rrf_grounded"`` unless another method is
     passed; it needs explicit local ``reaction_resources``.
     ``reaction_method="rulebased"`` is deprecated but still supported.

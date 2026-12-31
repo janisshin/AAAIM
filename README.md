@@ -91,6 +91,12 @@ print(f"Accuracy: {result.metrics['accuracy']:.1%}")
 
 ---
 
+## Local species annotation
+
+Pass a `LocalLLM` session as `llm_model` to use an existing local Transformers
+checkpoint. See the [local inference guide](docs/local_llm.md) for installation,
+device settings, and an offline example.
+
 ## Reaction annotation
 
 `annotate="reactions"` or `"both"` maps SBML reactions to KEGG reaction IDs.
