@@ -146,3 +146,31 @@ invariants passed.
 Phase 1 integrates evaluation code from `upstream/test/no-rule-evals`, including
 the KEGG URI slash-form fix that `main` lacks, KEGG-compound species support, SSX
 detection, and the ontology/cofactor ablation toggles.
+
+## Historical rule-based reproduction
+
+Use published revision [c23afd8ebe5d](https://github.com/janisshin/AAAIM/tree/c23afd8ebe5dc967989ce966f10c2ff39f220f9b)
+in a separate checkout. It contains the original rule-based matcher, ranking,
+curation, and the following historical entry points.
+
+| Scope | Command from the pinned checkout |
+| --- | --- |
+| Phase 2 candidate generation | `python benchmark/scripts/generate_candidates.py --limit 3 --workers 1`. See [the full Phase 2 protocol](PHASE2.md) for the production run and cache assembly. |
+| Benchmark construction with rule-based candidates | `python benchmark/scripts/build_benchmark.py --with-candidates --output-dir OUT` |
+| Phase 5 strict-rule comparator | `python -m benchmark.scripts.phase5_robustness prepare --source-root SOURCE_ROOT --out OUT`. See [the historical protocol](phase5/superseded/ea241ea/REPRODUCE.md) for dense retrieval and analysis. |
+| Legacy reaction evaluation | `python tests/evaluate_reaction_annotation.py --skip-llm-ranking` |
+
+Use the dependencies recorded in that revision's `requirements.txt` with its
+Python 3.12-era environment. Phase 5 dense retrieval also uses the historical
+Phase 3B encoder environment. Tracked inputs include the benchmark manifests,
+reference tables, and KEGG/ChEBI resources shipped in the checkout. Downloaded
+BioModels SBML, local response and candidate caches, and the encoder snapshot
+must be supplied separately where required. The legacy evaluation's default
+LLM-ranking option requires separately authorized provider access. Source
+presence was verified; external artifacts and full reproducibility were not
+reverified for this retirement.
+
+Current benchmark construction without `--with-candidates`, Phase 2 cache
+assembly, and Phase 5 dense retrieval and analysis from compatible inputs are
+still available. The historical execution tests live at the same pinned
+revision. Frozen scientific records retain their original method and results.

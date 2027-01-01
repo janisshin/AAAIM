@@ -118,98 +118,8 @@ def input_records(source):
     return records, sbml_hashes
 
 
-class StrictRules:
-    """Existing strict filter/scorer; all participant mappings rebuilt from identifiers."""
-    def __init__(self, source, mapping):
-        from core import database_search as db
-        from core.reaction.amendment_config import CofactorConfig
-        self.db, self.mapping, self.cofactors = db, mapping, CofactorConfig().kegg_ids
-        db.get_data_dir = lambda: source / "data"
-        db._KEGG_REACTION_FEATURES_DICT = pickle_load(source / "data/kegg/kegg_reaction_features.lzma")
-        db._KEGG_PARSED_REACTIONS_DICT = pickle_load(source / "data/kegg/parsed_kegg_reactions.lzma")
-        self.cache = {}
-
-    def rank(self, record):
-        import pandas as pd
-        from core.reaction.matching import map_reactions_to_kegg
-        key = digest({k: record[k] for k in ("participants", "reactants", "products")})
-        if key in self.cache:
-            return self.cache[key], True
-        compound_rows = []
-        for p in record["participants"]:
-            compounds = set(p["kegg"])
-            for term in p["chebi"]:
-                compounds.update(self.mapping.get(term, []))
-            compound_rows.extend({"id": p["species_id"], "KEGG_ID": c, "match_score": 1.0} for c in sorted(compounds))
-        if not compound_rows:
-            self.cache[key] = []
-            return [], False
-        equation = " => ".join(" + ".join(f"{coeff:g} {sid}" for sid, coeff in record[side].items()) for side in ("reactants", "products"))
-        normalized = map_reactions_to_kegg([equation], ["P5LOCAL"], pd.DataFrame(compound_rows), spectators=False)
-        matched = self.db._get_kegg_recommendations_rulebased(normalized, cofactors_to_ignore=self.cofactors,
-            spectators=False, evaluate_candidates=True, include_exchange_reactions=False, strict_errors=True)
-        scores = {}
-        for rec in matched:
-            if not (rec.metadata or {}).get("filtered_species_count", 0):
-                continue
-            for candidate, score in zip(rec.candidates, rec.match_score):
-                scores[candidate] = max(scores.get(candidate, -1), float(score))
-        ranked = sorted(scores, key=lambda c: (-scores[c], c))
-        self.cache[key] = ranked
-        return ranked, False
-
-
 def prepare(source, out):
-    if out.exists():
-        raise ValueError("choose a new output directory")
-    config = load(CONFIG)
-    catalog, docs = assets(source)
-    mapping = pickle_load(source / "data/kegg/chebi_to_kegg_map.lzma")
-    mapping = {k: [v] if isinstance(v, str) else v for k, v in mapping.items()}
-    ontology = Ontology(parent_map(source / "data/chebi/chebi_parent_map.json.gz"), mapping)
-    records, sbml_hashes = input_records(source)
-    variants, accounting = [], []
-    for condition, kind, level, seed in conditions(config):
-        for record in records:
-            changed, stats = perturb(record, kind, level, seed, ontology)
-            variants.append({**changed, "condition": condition, "kind": kind, "level": level, "seed": seed,
-                             "query": render(changed), "query_digest": digest(render(changed))})
-            accounting.append({"condition": condition, "sample_id": record["sample_id"], **stats})
-    if len(variants) != config["max_query_conditions"]:
-        raise ValueError("prespecified query count mismatch")
-    out.mkdir(parents=True)
-    write_rows(out / "derived_inputs.jsonl", variants)
-    write_rows(out / "perturbation_manifest.jsonl", accounting)
-    write(out / "sbml_source_checksums.json", sbml_hashes)
-    source_files = ["data/kegg/kegg_reaction_features.lzma", "data/kegg/parsed_kegg_reactions.lzma",
-                    "data/kegg/chebi_to_kegg_map.lzma", "data/chebi/chebi_parent_map.json.gz",
-                    "benchmark/phase3/retrieval_baselines/queries.jsonl", "benchmark/phase3/phase3c_validation/sample_ids.jsonl",
-                    "benchmark/phase3/phase3b_full/_checkpoints/best.pt"]
-    write(out / "source_checksums.json", {p: sha256_portable(source / p) for p in source_files})
-    bm25, strict = retrieval.BM25(docs), StrictRules(source, mapping)
-    start = time.monotonic()
-    ranked_rows, query_cache = [], {}
-    for i, variant in enumerate(variants):
-        if time.monotonic()-start > config["cpu_time_limit_seconds"]:
-            raise RuntimeError("CPU preprocessing retrieval resource limit reached")
-        t = time.perf_counter()
-        qkey = variant["query_digest"]
-        hit = qkey in query_cache
-        lexical = query_cache[qkey] if hit else bm25.rank(variant["query"], topn=100)
-        query_cache[qkey] = lexical
-        lexical_seconds = time.perf_counter()-t
-        t = time.perf_counter()
-        rules, rule_hit = strict.rank(variant)
-        ranked_rows.append({"condition": variant["condition"], "sample_id": variant["sample_id"], "query_digest": qkey,
-                            "bm25": lexical, "rule_strict": rules, "bm25_seconds": lexical_seconds,
-                            "rule_seconds": time.perf_counter()-t, "bm25_exact_query_cache_hit": hit,
-                            "rule_exact_mapping_cache_hit": rule_hit})
-        if i % 163 == 0:
-            print(f"CPU {i}/{len(variants)} {variant['condition']}", flush=True)
-    write_rows(out / "local_rankings.jsonl", ranked_rows)
-    write(out / "local_runtime.json", {"seconds": time.monotonic()-start, "unique_text_queries": len(query_cache),
-                                      "unique_rule_mapping_inputs": len(strict.cache), "query_conditions": len(variants)})
-    print("CPU retrieval complete", flush=True)
+    raise NotImplementedError("Phase 5 preparation with the strict rule-based comparison requires the pinned historical revision c23afd8ebe5dc967989ce966f10c2ff39f220f9b (see benchmark/README.md).")
 
 
 def dense(source, out):
@@ -428,6 +338,8 @@ def main(argv=None):
     parser.add_argument("--source-root", type=Path, required=True)
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args(argv)
+    if args.stage == "prepare":
+        parser.error("Phase 5 strict-rule preparation requires the pinned historical revision c23afd8ebe5dc967989ce966f10c2ff39f220f9b (see benchmark/README.md).")
     source, out = args.source_root.resolve(), args.out.resolve()
     out.relative_to((ROOT / "benchmark/phase5").resolve())
     {"prepare": prepare, "dense": dense, "analyze": analyze}[args.stage](source, out)

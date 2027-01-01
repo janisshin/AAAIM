@@ -16,7 +16,6 @@ import warnings
 from utils.constants import DatabaseID, EntityType
 from core.model_info import (
     find_species_with_annotations_and_qualifiers,
-    find_reactions_with_kegg_annotations,
     extract_model_info,
     format_prompt,
 )
@@ -52,8 +51,7 @@ def curate_single_model(model_file: str,
                   verbose: bool = False,
                   message: str = "",
                   *,
-                  evaluate_candidates: bool = False,
-                  include_exchange_reactions: bool = False,
+                  annotate: str = "species",
                   ) -> Tuple[pd.DataFrame, Dict[str, Any]]:
     """
     This is the main function users will call to get curation recommendations
@@ -75,16 +73,18 @@ def curate_single_model(model_file: str,
             ``<save_to>_species.csv``. Default is the model filename.
         verbose: If True, print a short progress summary. Default False.
         message: Optional user note included in LLM prompts.
-        evaluate_candidates: For KEGG reaction curation, compute similarity
-            scores and objective ranking. Default False.
-        include_exchange_reactions: For KEGG reaction curation, include
-            source/sink/exchange reactions in candidate generation. Default False.
-        
+        annotate: Curation supports the "species" scope.
+
     Returns:
         Tuple of (recommendations_df, metrics_dict)
         - recommendations_df: AMAS-compatible DataFrame with annotation recommendations
         - metrics_dict: Dictionary with evaluation metrics and timing information
     """
+    scope = (annotate or "species").strip().lower()
+    if entity_type in (EntityType.REACTION, EntityType.REACTION.value) or scope in {"reaction", "reactions", "both"}:
+        raise ValueError("Reaction curation has been retired. Only species curation is supported.")
+    if scope != "species":
+        raise ValueError("Curation annotate must be 'species'")
     start_time = time.time()
     _silence_internal_logs()
     
@@ -118,9 +118,6 @@ def curate_single_model(model_file: str,
     elif entity_type == EntityType.PROTEIN and database == DatabaseID.UNIPROT:
         existing_annotations, qualifier_annotations = find_species_with_annotations_and_qualifiers(model_file, DatabaseID.UNIPROT.value)
         logger.info(f"Found {len(existing_annotations)} entities with existing annotations")
-    elif entity_type == EntityType.REACTION and database == DatabaseID.KEGG:
-        existing_annotations, qualifier_annotations = find_reactions_with_kegg_annotations(model_file)
-        logger.info(f"Found {len(existing_annotations)} reactions with existing annotations")
     else:
         # Future: support other entity types and databases
         logger.warning(f"Entity type {entity_type.value} with database {database.value} not yet supported")
@@ -139,28 +136,6 @@ def curate_single_model(model_file: str,
         specs_to_evaluate = list(existing_annotations.keys())
         logger.info(f"Curation all {len(specs_to_evaluate)} entities")
 
-    # Special-case: curate reaction->KEGG using the rulebased workflow.
-    # This path is LLM-free; it uses existing species annotations (ChEBI, or
-    # KEGG-compound as a fallback) as the metabolite evidence for KEGG
-    # reaction matching. See :func:`curate_reactions_kegg_rulebased` for the
-    # full logic.
-    if entity_type == EntityType.REACTION and database == DatabaseID.KEGG:
-        from core.reaction.annotation_workflow import curate_reactions_kegg_rulebased
-
-        return curate_reactions_kegg_rulebased(
-            model_file,
-            existing_annotations,
-            qualifier_annotations,
-            specs_to_evaluate,
-            evaluate_candidates=bool(evaluate_candidates),
-            include_exchange_reactions=bool(include_exchange_reactions),
-            llm_model=llm_model,
-            top_k=top_k,
-            tax_id=tax_id,
-            save_to=save_to,
-            start_time=start_time,
-        )
-    
     # Extract model context
     logger.info(">>>Step 2: Extracting model context...<<<")
     model_info = extract_model_info(model_file, specs_to_evaluate, entity_type)

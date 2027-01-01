@@ -2,15 +2,12 @@
 
 AAAIM is an LLM-powered tool that annotates biosimulation models (SBML) with standardized ontology terms from ChEBI, NCBI Gene, UniProt, and KEGG. You can annotate **species**, **reactions**, or **both**.
 
-Reaction annotation now defaults to `reaction_method="rrf_grounded"`: the
-selected full-catalog BM25 + trained bi-encoder RRF retrieval. BM25 uses
-local compound and EC evidence, and the bi-encoder uses compact canonical
-chemical names. The fused candidates feed grounded selection or abstention.
-It requires explicit local
-resources (see [Reaction annotation](#reaction-annotation)). The rule-based
-reaction method is deprecated but still available with
-`reaction_method="rulebased"`. See [the public grounded API, local resources, dry-run example and migration notes](docs/rrf_grounded_api.md)
-and [local verification/compatibility evidence](docs/rrf_grounded_verification.md).
+Reaction annotation uses ``reaction_method="rrf_grounded"``, the supported
+full-catalog BM25 and trained bi-encoder RRF path for grounded selection or
+abstention. It requires explicit [local reaction resources](docs/rrf_grounded_api.md).
+Chemical, gene, and protein species curation remain available.
+[Historical rule-based experiments](benchmark/README.md#historical-rule-based-reproduction)
+use a pinned revision.
 
 ![AAAIM Workflow](docs/AAAIM%20workflow.png)
 
@@ -131,12 +128,9 @@ Without valid `reaction_resources`, each reaction is reported as
 matching. A live run makes up to one provider request per reaction and the
 public API has no spending cap, purchase ledger or response cache.
 
-**Migrating:** calls that requested reactions without `reaction_method`
-previously used rule-based matching and now use the grounded method (and, when
-`llm_model` is omitted, `gpt-6.1-terra` instead of `gpt-4o-mini`). To keep the
-old behavior pass `reaction_method="rulebased"`; it still works but is
-deprecated and emits a `DeprecationWarning`. No removal date is set. See the
-[migration notes](docs/rrf_grounded_api.md#migration-from-the-rule-based-default).
+Rule-based reaction annotation and reaction curation have been retired.
+Explicit requests raise an error. For current annotation, omit the method or
+use ``reaction_method="rrf_grounded"`` and provide local resources.
 
 ---
 
@@ -213,7 +207,7 @@ Then pass `method="rag"` to `annotate_model()` or `curate_model()`.
 | **UniProt**  | Proteins                          | `protein`                       |
 | **KEGG**     | Metabolic reactions               | `annotate="reactions"` or `"both"` |
 
-Use `entity_type="auto"` with a `database` list (for example `["chebi", "uniprot"]`) to assign each species to the matching database. Reaction annotation uses species evidence from a prior species run, a CSV, or annotations already in the model; the default grounded method also uses participant names when identifiers are missing, while the deprecated rule-based method requires species ChEBI terms.
+Use `entity_type="auto"` with a `database` list (for example `["chebi", "uniprot"]`) to assign each species to the matching database. Reaction annotation uses species evidence from a prior species run, a CSV, or annotations already in the model; the default grounded method also uses participant names when identifiers are missing.
 
 ---
 

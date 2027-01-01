@@ -8,20 +8,16 @@ from unittest.mock import patch
 
 from core.annotation_workflow import (
     _apply_reason_comments,
-    _chebi_rows,
     _extract_reason_comments,
-    _load_species_recommendations,
     _output_csv,
     _parse_ranked_id_lines,
     _resolve_annotate,
-    _species_recommendations_from_model,
     rank_species_annotations_with_llm,
 )
 from utils.constants import EntityType
 
 ROOT = Path(__file__).resolve().parents[2]
 MODEL_190 = ROOT / "tests" / "test_models" / "BIOMD0000000190.xml"
-SPECIES_CSV = ROOT / "examples" / "glycolysis_part1-recommendations.csv"
 
 
 def test_output_csv_prefix():
@@ -31,36 +27,12 @@ def test_output_csv_prefix():
 
 
 def test_resolve_annotate():
-    assert _resolve_annotate("species", EntityType.CHEMICAL, "direct") == "species"
-    assert _resolve_annotate("reactions", EntityType.CHEMICAL, "direct") == "reactions"
-    assert _resolve_annotate("reaction", EntityType.CHEMICAL, "direct") == "reactions"
-    assert _resolve_annotate("both", EntityType.CHEMICAL, "direct") == "both"
-    assert _resolve_annotate("species", EntityType.REACTION, "direct") == "reactions"
-    assert _resolve_annotate("species", EntityType.CHEMICAL, "rulebased") == "reactions"
-    assert _resolve_annotate("both", EntityType.REACTION, "rulebased") == "both"
-
-
-def test_chebi_rows_filters_reason_and_non_chebi():
-    df = pd.DataFrame([
-        {"id": "Reason:", "annotation": "CHEBI:1"},
-        {"id": "s1", "annotation": "CHEBI:4167"},
-        {"id": "s2", "annotation": "UNIPROT:P12345"},
-        {"id": "s3", "annotation": ""},
-    ])
-    out = _chebi_rows(df)
-    assert list(out["id"]) == ["s1"]
-    assert list(out["annotation"]) == ["CHEBI:4167"]
-
-
-def test_species_recommendations_from_model_and_csv():
-    from_model = _species_recommendations_from_model(str(MODEL_190))
-    assert not from_model.empty
-    assert {"id", "annotation"}.issubset(from_model.columns)
-    assert from_model["annotation"].str.upper().str.startswith("CHEBI:").all()
-
-    from_csv = _load_species_recommendations(str(MODEL_190), str(SPECIES_CSV))
-    assert not from_csv.empty
-    assert from_csv["annotation"].str.upper().str.startswith("CHEBI:").all()
+    assert _resolve_annotate("species", EntityType.CHEMICAL) == "species"
+    assert _resolve_annotate("reactions", EntityType.CHEMICAL) == "reactions"
+    assert _resolve_annotate("reaction", EntityType.CHEMICAL) == "reactions"
+    assert _resolve_annotate("both", EntityType.CHEMICAL) == "both"
+    assert _resolve_annotate("species", EntityType.REACTION) == "reactions"
+    assert _resolve_annotate("both", EntityType.REACTION) == "both"
 
 
 def test_rank_species_annotations_keeps_n_return_in_llm_order():
@@ -237,8 +209,6 @@ def test_fixed_gene_prompt_requires_typed_complex_components():
 if __name__ == "__main__":
     test_output_csv_prefix()
     test_resolve_annotate()
-    test_chebi_rows_filters_reason_and_non_chebi()
-    test_species_recommendations_from_model_and_csv()
     test_parse_ranked_id_lines()
     test_context_ranking_puts_reaction_lines_in_prompt()
     test_rank_species_annotations_keeps_n_return_in_llm_order()

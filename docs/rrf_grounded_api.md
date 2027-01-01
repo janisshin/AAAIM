@@ -8,13 +8,9 @@ annotation scope is unchanged (`annotate="species"`), and species-only calls
 neither load reaction resources nor emit reaction warnings.
 `method="direct"`/`"rag"` continues to control species retrieval only; the
 species `"rag"` embedding search is unrelated to this reaction method.
-The rule-based reaction method is deprecated but remains available with an
-explicit `reaction_method="rulebased"`; see [migration](#migration-from-the-rule-based-default).
-
-An omitted `llm_model` means `gpt-4o-mini` for species-only and rule-based
-paths; it means `gpt-6.1-terra` whenever the grounded path runs, including the
-species stage of `annotate="both"`. Pass the model explicitly in saved
-examples and execution plans.
+Species-only calls default to `gpt-4o-mini`. The grounded path defaults to
+`gpt-6.1-terra`, including the species stage of ``annotate="both"``. Pass the
+model explicitly in saved examples and execution plans.
 
 ## Local resources
 
@@ -195,47 +191,16 @@ was removed. Drop it from calls. Historical Phase 3D.6 and Phase 3D.7a
 experiments can be replayed from their pinned source commits. Their
 frozen candidate lists apply to those historical queries.
 
-## Migration from the rule-based default
+## Migrating retired requests
 
-Earlier versions used rule-based KEGG matching plus LLM ranking whenever
-reactions were requested without `reaction_method`. Those calls now enter the
-grounded path:
+Explicit ``reaction_method="rulebased"`` and the legacy ``method="rulebased"``
+alias raise an error. For current reaction annotation, use ``rrf_grounded``
+and pass local reaction resources. Chemical, gene, and protein curation
+remain available through ``curate_model`` and ``curate_single_model``.
+Requests that include reaction curation fail before either stage starts.
 
-| Call | Before | Now |
-| --- | --- | --- |
-| `annotate="species"` (default) | species only | unchanged |
-| `annotate="reactions"`/`"both"` or `entity_type="reaction"`, no `reaction_method` | rule-based | `rrf_grounded` |
-| `reaction_method="rrf_grounded"` | grounded | unchanged |
-| `reaction_method="rulebased"` | rule-based | rule-based + `DeprecationWarning` |
-| `method="rulebased"`, no `reaction_method` (legacy alias) | rule-based | rule-based + `DeprecationWarning` |
-
-If you previously omitted `reaction_method`:
-
-- Install the local resources above and pass `reaction_resources`. Without
-  them each reaction returns `resource_error`; nothing falls back silently.
-- An omitted `llm_model` now means `gpt-6.1-terra` for reactions and for the
-  species stage of `annotate="both"` (previously `gpt-4o-mini`). Without
-  `dry_run`, up to one provider request is made per SBML reaction, with no
-  cross-invocation spending cap, ledger or response cache (see above). Pass
-  `llm_model`, `max_completion_tokens` and `dry_run=True` explicitly to preview
-  before any live run.
-- The output contract differs: one selection or abstention per reaction with
-  `status`, sidecar evidence/metrics files, and `.revise()` disabled;
-  `n_return`, EM and ontology options do not apply to grounded reactions.
-  Use `write_reaction_annotations` to write reviewed selections.
-- To keep the previous behavior, pass `reaction_method="rulebased"`.
-
-The rule-based reaction method is deprecated, not removed. No removal date or
-version is set. Selecting it emits a standard `DeprecationWarning` attributed
-to the calling line; nested public wrappers warn once per call, and imports,
-species-only calls and species `method` settings do not warn. Python shows
-`DeprecationWarning` by default for code run as `__main__` (scripts and
-notebooks); for library code or test runs enable it with
-`python -W default::DeprecationWarning` or `warnings.simplefilter("default", DeprecationWarning)`.
-The direct entry point `core.reaction.annotation_workflow.run_kegg_annotation_workflow_rulebased`
-warns the same way. Rule-based reaction **curation** (`curate_model` with
-`entity_type="reaction"`) has no grounded replacement and is not deprecated;
-the lower-level matching/scoring helpers it shares also do not warn.
+See [historical reproduction](../benchmark/README.md#historical-rule-based-reproduction)
+for pinned source and artifact requirements.
 
 ## Evidence and response contract
 

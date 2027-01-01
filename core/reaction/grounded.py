@@ -10,7 +10,6 @@ from typing import Optional
 import pandas as pd
 from pydantic import BaseModel, ConfigDict, Field
 
-from .deprecation import RESOURCE_HELP
 from .retrieval import CONFIG, load_retriever, sha256
 from .species_evidence import CONTRACT_VERSION, build_queries
 from .query_enrichment import DENSE_QUERY_VERSION, LEXICAL_QUERY_VERSION, TARGET_VERSION
@@ -48,6 +47,14 @@ class GroundedAnnotation(BaseModel):
     confidence: float = Field(ge=0, le=1)
     reasoning_summary: str
     abstention_reason: Optional[str]
+
+
+RESOURCE_HELP = (
+    "Install the verified encoder archive with "
+    "core.reaction.retrieval.install_resources(archive, encoder_dir) and pass "
+    "reaction_resources=RetrievalResources(catalog_path='data/kegg/kegg_reaction_features.lzma', "
+    "encoder_dir=encoder_dir); see docs/rrf_grounded_api.md."
+)
 
 
 def canonical(value):

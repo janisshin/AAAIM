@@ -286,36 +286,7 @@ def extract_species_annotations(model_file: Path) -> Tuple[pd.DataFrame, str]:
 # ---------------------------------------------------------------------------
 
 def run_candidates(model_file: Path, species_df: pd.DataFrame, work_dir: Path) -> pd.DataFrame:
-    from core import annotate_model  # heavy import; only when requested
-
-    if species_df.empty:
-        return pd.DataFrame()
-
-    rec = species_df.rename(columns={"species_id": "id"}).assign(match_score=1.0)[
-        ["id", "annotation", "match_score"]
-    ]
-    work_dir.mkdir(parents=True, exist_ok=True)
-    species_csv = work_dir / f"{model_file.stem}__species.csv"
-    rec.to_csv(species_csv, index=False)
-    reloaded = pd.read_csv(species_csv, encoding="utf-8-sig")
-
-    import os
-
-    cwd = Path.cwd()
-    try:
-        os.chdir(work_dir)
-        df, _ = annotate_model(
-            model_file=str(model_file),
-            method="rulebased",
-            entity_type="reaction",
-            database="kegg",
-            species_recommendations_df=reloaded,
-            evaluate_candidates=False,
-            include_exchange_reactions=False,
-        )
-    finally:
-        os.chdir(cwd)
-    return df if df is not None else pd.DataFrame()
+    raise NotImplementedError("Rule-based candidate generation requires the pinned historical revision c23afd8ebe5dc967989ce966f10c2ff39f220f9b (see benchmark/README.md).")
 
 
 # ---------------------------------------------------------------------------
@@ -908,6 +879,8 @@ def main() -> int:
     )
     parser.add_argument("--limit", type=int, default=None)
     args = parser.parse_args()
+    if args.with_candidates:
+        parser.error("Rule-based candidate generation requires the pinned historical revision c23afd8ebe5dc967989ce966f10c2ff39f220f9b (see benchmark/README.md).")
 
     manifest_ids = load_model_ids(args.manifest)
     registry = load_registry(args.registry)

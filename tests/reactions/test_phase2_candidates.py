@@ -149,45 +149,6 @@ def test_backward_compatible_wrapper_matches(align_model):
     assert related == related2
 
 
-# ----------------------------------------------------------------------------------
-# Strict error propagation: an exception must never become an empty candidate list
-
-
-def test_strict_errors_propagates_instead_of_returning_empty():
-    from core.database_search import _get_kegg_recommendations_rulebased
-
-    # A malformed normalized reaction record triggers an internal failure.
-    broken = [{"id": "R1", "reaction_string": None, "substrates": None, "products": None}]
-
-    with pytest.raises(Exception):
-        _get_kegg_recommendations_rulebased(broken, evaluate_candidates=True, strict_errors=True)
-
-
-def test_default_behaviour_still_swallows_errors():
-    """The permissive default is preserved for existing callers."""
-    from core.database_search import _get_kegg_recommendations_rulebased
-
-    broken = [{"id": "R1", "reaction_string": None, "substrates": None, "products": None}]
-    assert _get_kegg_recommendations_rulebased(broken, evaluate_candidates=True) == []
-
-
-# ----------------------------------------------------------------------------------
-# Unconstrained candidate sets
-#
-# filter_kegg_reactions tests `model_keys.issubset(kegg_keys)`, and the empty set is a
-# subset of everything, so a reaction with no mapped participants "matches" all of KEGG.
-
-
-def test_empty_constraints_match_everything_upstream():
-    from core.database_search import filter_kegg_reactions
-
-    everything = filter_kegg_reactions(set(), set())
-    constrained = filter_kegg_reactions({"C00002"}, {"C00008"})
-    assert len(everything) > len(constrained)
-    # Confirms the degenerate case really is "the whole database".
-    assert len(everything) > 10000
-
-
 def test_unconstrained_reactions_are_recorded_not_stored():
     """A zero-constraint reaction is a retrieval failure, not a candidate set."""
     from benchmark.scripts.generate_candidates import (
