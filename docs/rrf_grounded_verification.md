@@ -103,10 +103,10 @@ handoff/serialization tests account for the larger latest targeted count.
 
 ```powershell
 $env:AAAIM_TEST_ENCODER_DIR=(Resolve-Path _rrf_grounded_work/encoder).Path
-python -m pytest tests/test_public_rrf_grounded.py -q -k 'not full_catalog_cpu'
+python -m pytest tests/reactions/test_public_rrf_grounded.py -q -k 'not full_catalog_cpu'
 # Explicit, slower full-catalog CPU smoke check on synthetic unseen SBML:
 $env:AAAIM_TEST_FULL_CATALOG='1'
-python -m pytest tests/test_public_rrf_grounded.py -q -k full_catalog_cpu
+python -m pytest tests/reactions/test_public_rrf_grounded.py -q -k full_catalog_cpu
 ```
 
 The targeted existing suite covers identity support, qualifiers, annotation

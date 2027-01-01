@@ -5,7 +5,7 @@ from pathlib import Path
 from core.model_info import extract_model_info, get_all_species_ids, get_species_display_names
 
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 QUAL_MODEL = ROOT / "tests" / "useCase" / "MODEL2506050001.xml"
 
 

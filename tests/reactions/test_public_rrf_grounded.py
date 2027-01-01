@@ -1001,7 +1001,7 @@ def test_full_catalog_cpu_public_dry_run_when_requested(enriched_model):
     threads = torch.get_num_threads()
     torch.set_num_threads(4)
     try:
-        catalog = str(Path(__file__).resolve().parents[1] / "data/kegg/kegg_reaction_features.lzma")
+        catalog = str(Path(__file__).resolve().parents[2] / "data/kegg/kegg_reaction_features.lzma")
         resources = retrieval.RetrievalResources(catalog, directory)
         result = annotate_model(str(enriched_model), annotate="reactions", reaction_method="rrf_grounded",
                                 reaction_resources=resources, dry_run=True)
@@ -1021,7 +1021,7 @@ def test_full_catalog_cpu_public_dry_run_when_requested(enriched_model):
 
 # --- Grounded reaction default and rule-based deprecation ----------------------------------
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 LEGACY_NOTICE = "Rule-based KEGG reaction annotation"
 SPECIES_TABLE = pd.DataFrame([{"id": "a", "annotation": "CHEBI:15422", "match_score": 1.0}])
 

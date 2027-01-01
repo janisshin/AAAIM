@@ -13,7 +13,7 @@ These lock down the behaviours that silently broke the historical evaluation:
 
 Run with::
 
-    python -m pytest tests/test_benchmark_build.py -v
+    python -m pytest tests/data_integrity/test_benchmark_build.py -v
 """
 
 from __future__ import annotations
@@ -27,7 +27,7 @@ from typing import Dict, List, Optional
 
 import pytest
 
-REPO_ROOT = Path(__file__).resolve().parent.parent
+REPO_ROOT = Path(__file__).resolve().parents[2]
 if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 

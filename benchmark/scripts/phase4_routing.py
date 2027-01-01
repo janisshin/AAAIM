@@ -286,7 +286,7 @@ def run(out):
         raise ValueError(f"prior manifest failure: {verification}")
     base = PHASE3 / "phase3c_validation"
     files = [base / n for n in ("sample_ids.jsonl", "frozen_evidence.jsonl", "frozen_responses.jsonl", "requests.jsonl", "answer_key_join.jsonl", "config.json", "artifact_manifest.json")]
-    files += [CONFIG, ROOT / "benchmark/PHASE4.md", Path(__file__), ROOT / "benchmark/scripts/phase4_freeze.py", ROOT / "tests/test_phase4_routing.py", ROOT / "tests/test_phase4_freeze.py",
+    files += [CONFIG, ROOT / "benchmark/PHASE4.md", Path(__file__), ROOT / "benchmark/scripts/phase4_freeze.py", ROOT / "tests/scientific_methodology/test_phase4_routing.py", ROOT / "tests/data_integrity/test_phase4_freeze.py",
               ROOT / "benchmark/scripts/phase3c_grounded.py", ROOT / "benchmark/scripts/phase3c_validation.py", ROOT / "benchmark/scripts/phase3_biencoder.py", ROOT / "benchmark/scripts/phase3_retrieval.py",
               PHASE3 / "phase3b_full/selected_checkpoint.json", PHASE3 / "phase3b_full/full_training_config.json", PHASE3 / "phase3b_fusion/config.json", PHASE3 / "pricing.openai.gpt-5.6-terra.json"]
     before = {p.relative_to(ROOT).as_posix(): {"sha256_bytes": sha(p), "sha256_portable": sha256_portable(p)} for p in files}

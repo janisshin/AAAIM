@@ -19,7 +19,7 @@ from core.annotation_workflow import (
 )
 from utils.constants import EntityType
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 MODEL_190 = ROOT / "tests" / "test_models" / "BIOMD0000000190.xml"
 SPECIES_CSV = ROOT / "examples" / "glycolysis_part1-recommendations.csv"
 

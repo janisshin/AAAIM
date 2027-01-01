@@ -57,7 +57,7 @@ def test_missing_reference_override_fails_loudly(tmp_path):
 
 
 def test_frozen_human_reference_has_only_alias_additions():
-    base = Path(__file__).resolve().parents[1] / "data" / "uniprot"
+    base = Path(__file__).resolve().parents[2] / "data" / "uniprot"
     enriched = base / "human_alias_enriched"
     with lzma.open(base / "names2uniprot_tax9606.lzma", "rb") as handle:
         original_names = pickle.load(handle)

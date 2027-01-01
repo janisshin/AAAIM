@@ -184,7 +184,7 @@ constraints and still disappeared without explanation — a genuine software fau
 ## Bugs found while building Phase 2
 
 Four upstream defects were found that each corrupted results silently. All are fixed, and
-each is pinned by a test in `tests/test_phase2_candidates.py`.
+each is pinned by a test in `tests/reactions/test_phase2_candidates.py`.
 
 ### 1. Reaction ids were misattributed (most serious)
 
