@@ -10,7 +10,7 @@ from core.qualifier_workflow import predict_species_qualifiers
 from core.update_model import update_annotation
 
 
-MODEL = Path(__file__).parent / "useCase" / "MODEL2503190002.xml"
+MODEL = Path(__file__).resolve().parents[1] / "useCase" / "MODEL2503190002.xml"
 
 
 def _author_cases():

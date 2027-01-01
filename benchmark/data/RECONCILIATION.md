@@ -173,7 +173,7 @@ definition is preferred later.
 ```bash
 python benchmark/scripts/download_biomodels.py   # 75/75 checksum-verified
 python benchmark/scripts/build_benchmark.py      # deterministic artifacts
-python -m pytest tests/test_benchmark_build.py   # 21 regression tests
+python -m pytest tests/data_integrity/test_benchmark_build.py   # 21 regression tests
 ```
 
 Two consecutive builds produced byte-identical output across all 11 artifacts.

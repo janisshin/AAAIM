@@ -18,6 +18,13 @@ install CPU PyTorch and then `requirements-ci.txt` before running the tests.
 The workflow specifies the Python and PyTorch versions. Installation has a
 separate timing in the job summary.
 
+Test modules are organized by purpose under `tests/`: `species`, `reactions`,
+`identifiers`, `integration`, `data_integrity`, `scientific_methodology`,
+`execution_safety`, and `studies`. Mixed-purpose modules stay together.
+Directory names do not determine execution groups. Group A cases in `tests/studies/`
+still run automatically, and Group D cases require the explicit study selector.
+Historical verification records retain the test paths at their recorded revisions.
+
 ## Adding tests
 
 - Put ordinary `test_*.py` or `*_test.py` files in `tests/`, or next to covered

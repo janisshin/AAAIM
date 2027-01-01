@@ -988,7 +988,7 @@ def write_deterministic_rebuild(
             "verify_phase3b_archive": "python -m benchmark.scripts.phase3b_release verify-archive",
             "verify_phase3b_fusion": "python -m benchmark.scripts.phase3b_release verify-fusion",
             "verify_phase3c_smoke": "python -m benchmark.scripts.phase3c_grounded --verify",
-            "focused_tests": "python -m pytest tests/test_phase3c_validation.py tests/test_phase3c_grounded.py -q --basetemp benchmark/data/_pytest_phase3c -p no:cacheprovider",
+            "focused_tests": "python -m pytest tests/studies/test_phase3c_validation.py tests/studies/test_phase3c_grounded.py -q --basetemp benchmark/data/_pytest_phase3c -p no:cacheprovider",
             "full_tests": "python -m pytest -q --basetemp benchmark/data/_pytest_all -p no:cacheprovider",
             "diff_check": "git diff --check",
         },

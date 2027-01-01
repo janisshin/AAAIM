@@ -27,7 +27,7 @@ benchmark/
 ```bash
 python benchmark/scripts/download_biomodels.py   # resolve, download, verify
 python benchmark/scripts/build_benchmark.py      # build frozen tables
-python -m pytest tests/test_benchmark_build.py   # regression tests
+python -m pytest tests/data_integrity/test_benchmark_build.py   # regression tests
 ```
 
 Add `--with-candidates` to attach rule-based candidates and heuristic scores.

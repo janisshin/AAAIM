@@ -6,7 +6,7 @@ and that would otherwise corrupt a long run silently.
 
 Run with::
 
-    python -m pytest tests/test_phase2_candidates.py -q
+    python -m pytest tests/reactions/test_phase2_candidates.py -q
 """
 
 from __future__ import annotations
@@ -19,7 +19,7 @@ from pathlib import Path
 import pandas as pd
 import pytest
 
-REPO_ROOT = Path(__file__).resolve().parents[1]
+REPO_ROOT = Path(__file__).resolve().parents[2]
 if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 

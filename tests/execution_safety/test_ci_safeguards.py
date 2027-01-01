@@ -33,7 +33,7 @@ def test_loopback_connections_are_available():
 
 
 def test_frozen_artifact_cannot_be_opened_for_writing():
-    manifest = Path(__file__).resolve().parents[1] / "benchmark" / "PHASE2_MANIFEST.json"
+    manifest = Path(__file__).resolve().parents[2] / "benchmark" / "PHASE2_MANIFEST.json"
     assert manifest.is_file()
     with pytest.raises(RuntimeError, match="AAAIM tests protect scientific artifacts"):
         fd = os.open(manifest, os.O_WRONLY)

@@ -644,7 +644,7 @@ python -m benchmark.scripts.phase3_retrieval fuse
 python -m benchmark.scripts.phase3_retrieval evaluate
 python -m benchmark.scripts.phase3_retrieval evaluate
 python -m benchmark.scripts.phase3_retrieval verify
-python -m pytest tests/test_phase3_retrieval.py -q --basetemp benchmark/phase3/_pytest_retrieval
+python -m pytest tests/reactions/test_phase3_retrieval.py -q --basetemp benchmark/phase3/_pytest_retrieval
 python -m pytest -q --basetemp benchmark/phase3/_pytest_all
 python benchmark/scripts/freeze_phase2.py --verify
 python benchmark/scripts/phase3_openai_eval.py --verify-manifest
@@ -769,7 +769,7 @@ retriever selection; no Phase 3C or LangChain workflow was started.
 ```powershell
 python -m benchmark.scripts.phase3b_release fusion
 python -m benchmark.scripts.phase3b_release verify-fusion
-python -m pytest tests/test_phase3b_release.py -q --basetemp benchmark/phase3/_pytest_phase3b_release
+python -m pytest tests/data_integrity/test_phase3b_release.py -q --basetemp benchmark/phase3/_pytest_phase3b_release
 ```
 
 All scientific outputs, complete metrics, strata, overlaps/transitions, bootstrap

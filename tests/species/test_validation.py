@@ -18,7 +18,7 @@ from core.model_info import get_species_chemical_properties
 from utils.constants import EntityType
 
 
-USE_CASE = Path(__file__).parent / "useCase" / "MODEL2507280001.xml"
+USE_CASE = Path(__file__).resolve().parents[1] / "useCase" / "MODEL2507280001.xml"
 
 
 def test_source_name_variants_preserve_stereo_and_expand_acp():

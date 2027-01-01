@@ -22,7 +22,7 @@ document matrix.
 
 ```text
 <AAAIM python> benchmark/phase3d/integration/replay.py <reviewed checkout>
-<AAAIM python> -m pytest tests/test_public_rrf_grounded.py -q
+<AAAIM python> -m pytest tests/reactions/test_public_rrf_grounded.py -q
 ```
 
 Set `AAAIM_TEST_ENCODER_DIR` to the verified encoder directory to run the
