@@ -891,7 +891,7 @@ def extract_reactions_with_ids_from_sbml(
     which reaction each string came from. Reactions that mention none of
     ``species_ids`` are filtered out, so the returned strings are *not* positionally
     aligned with :func:`get_all_reaction_ids`; consumers such as
-    :func:`~core.reaction.matching.map_reactions_to_kegg` label results by position and
+    historical candidate generators label results by position and
     would otherwise attribute a reaction's candidates to a different reaction entirely.
 
     Args:

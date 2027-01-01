@@ -18,7 +18,6 @@ from .database_search import (
     get_species_recommendations_direct,
     load_chebi2kegg_dict,
     load_kegg_reaction_features_dict,
-    score_model_against_kegg_reaction,
     search_database,
 )
 from .llm_interface import (
@@ -45,32 +44,13 @@ from .model_info import (
 )
 from .reaction.deduplication import Reaction, deduplicate_reactions
 from .reaction.hierarchy_relaxation import (
-    compute_relaxation_penalty,
-    detect_problematic_metabolites,
-    detect_unmapped_metabolites,
-    detect_unmapped_species_ids,
     expand_chebi_with_metadata,
     get_ancestors,
     iter_chebi_for_species,
     load_chebi_child_map,
     load_chebi_parent_map,
     merge_chebi_to_kegg_mapping,
-    normalize_chebi,
-    normalize_reaction,
     parse_chebi_obo,
-    progressive_normalization,
-    select_metabolites_to_relax,
-)
-from .reaction.scoring import (
-    unified_reaction_objective,
-    unified_reaction_objective_weighted,
-)
-from .reaction.relaxation_workflow import (
-    map_reactions_to_kegg_with_relaxation,
-    should_continue_iteration,
-)
-from .reaction.matching import (
-    normalize_reactions,
 )
 from .update_model import update_annotation
 
@@ -113,32 +93,18 @@ __all__ = [
     "get_species_recommendations_direct",
     "load_chebi2kegg_dict",
     "load_kegg_reaction_features_dict",
-    "score_model_against_kegg_reaction",
     "search_database",
 
-    # Reaction ↔ KEGG matching
-    "map_reactions_to_kegg_with_relaxation",
-    "normalize_reactions",
+    # Reaction deduplication
     "Reaction",
     "deduplicate_reactions",
     
-    # ChEBI hierarchy / relaxation
-    "compute_relaxation_penalty",
+    # Shared ChEBI ontology and KEGG mapping
     "expand_chebi_with_metadata",
     "iter_chebi_for_species",
     "load_chebi_parent_map",
     "load_chebi_child_map",
     "merge_chebi_to_kegg_mapping",
-    "normalize_chebi",
-    "normalize_reaction",
     "parse_chebi_obo",
-    "progressive_normalization",
     "get_ancestors",
-    "detect_unmapped_metabolites",
-    "detect_unmapped_species_ids",
-    "detect_problematic_metabolites",
-    "select_metabolites_to_relax",
-    "should_continue_iteration",
-    "unified_reaction_objective",
-    "unified_reaction_objective_weighted",
 ]

@@ -51,10 +51,7 @@ if str(REPO_ROOT) not in sys.path:
 # API keys (OPENAI_API_KEY, OPENROUTER_API_KEY, etc.) for LLM ranking.
 load_dotenv(REPO_ROOT / ".env")
 
-from core import annotate_model  # noqa: E402
 from core.database_search import load_kegg_reaction_features_dict  # noqa: E402
-from core.reaction.amendment_config import CofactorConfig  # noqa: E402
-from core.reaction.annotation_workflow import rank_kegg_annotations_with_llm  # noqa: E402
 from core.model_info import (  # noqa: E402
     exchange_constraint_skipped_reaction_ids,
     find_reactions_with_kegg_annotations,
@@ -214,82 +211,7 @@ def run_annotation(
     llm_top_k: int = DEFAULT_LLM_TOP_K,
     kegg_features_file: Optional[str] = None,
 ) -> pd.DataFrame:
-    """Run ``annotate_model``, optionally LLM-re-rank candidates, return recommendations.
-
-    ``annotate_model`` writes ``<model_basename>_recommendations.csv`` under
-    ``work_dir`` (cwd is switched there during the call).
-
-    When ``rank_with_llm`` is True, ``rank_kegg_annotations_with_llm`` reads that
-    CSV (enriched with definitions), queries the LLM per reaction, and writes
-    ``<same_stem>_llm_ranked.csv`` next to it — evaluation uses the ranked table.
-
-    When ``disable_cofactors`` is True, an empty ``CofactorConfig`` is passed so
-    H2O, ATP, NAD+, etc. are **not** excluded from reaction matching.
-
-    When ``disable_ontology_relaxation`` is True, ChEBI ancestor traversal is
-    skipped entirely (``max_relax_level=0``).
-    """
-    species_csv = work_dir / f"{model_file.stem}__species.csv"
-    species_df.to_csv(species_csv, index=False)
-
-    # Round-trip through read_csv to satisfy the CSV-compatible contract.
-    # utf-8-sig strips a UTF-8 BOM so the first column stays ``id``, not ``\ufeffid``.
-    reloaded = pd.read_csv(species_csv, encoding="utf-8-sig")
-
-    recommendations_csv = work_dir / f"{model_file.name}_recommendations.csv"
-
-    cofactor_cfg = CofactorConfig(cofactors_dict={}) if disable_cofactors else None
-
-    cwd = Path.cwd()
-    try:
-        import os
-
-        os.chdir(work_dir)
-        result = annotate_model(
-            model_file=str(model_file),
-            llm_model=llm_model,
-            method="rulebased",
-            entity_type="reaction",
-            database="kegg",
-            species_recommendations_df=reloaded,
-            evaluate_candidates=EVALUATE_CANDIDATES,
-            include_exchange_reactions=INCLUDE_EXCHANGE_REACTIONS,
-            cofactor_config=cofactor_cfg,
-            disable_ontology_relaxation=disable_ontology_relaxation,
-        )
-    finally:
-        import os
-
-        os.chdir(cwd)
-
-    # ``result`` supports ``df, metrics = result`` unpacking.
-    df, _metrics = result
-    if df is None or df.empty:
-        return pd.DataFrame(columns=["id", "annotation"])
-
-    kff = kegg_features_file or DEFAULT_KEGG_FEATURES_FILE
-
-    if rank_with_llm:
-        try:
-            df = rank_kegg_annotations_with_llm(
-                model_file=str(model_file),
-                recommendations_df=df,
-                llm_model=llm_model,
-                kegg_features_file=kff,
-                top_k=llm_top_k,
-                csv_path=str(recommendations_csv),
-            )
-            ranked_path = recommendations_csv.with_name(
-                recommendations_csv.stem + "_llm_ranked.csv"
-            )
-            logger.info("LLM-ranked table: %s", ranked_path)
-        except Exception as exc:
-            logger.warning(
-                "LLM ranking failed (%s); evaluating with rule-based candidate order.",
-                exc,
-            )
-
-    return df
+    raise NotImplementedError("Legacy reaction evaluation requires the pinned historical revision c23afd8ebe5dc967989ce966f10c2ff39f220f9b (see benchmark/README.md).")
 
 
 # ---------------------------------------------------------------------------
@@ -692,134 +614,7 @@ def main() -> int:
         ),
     )
     args = parser.parse_args()
-
-    def _safe_slug(s: str) -> str:
-        # Windows-safe-ish: avoid characters that break paths.
-        return (
-            str(s)
-            .strip()
-            .replace(" ", "_")
-            .replace("/", "-")
-            .replace("\\", "-")
-            .replace(":", "-")
-            .replace("|", "-")
-            .replace("*", "-")
-            .replace("?", "")
-            .replace("\"", "")
-            .replace("<", "(")
-            .replace(">", ")")
-        )
-
-    model_paths = load_model_paths(args.model_list)
-    if args.limit is not None:
-        model_paths = model_paths[: args.limit]
-    logger.info("Evaluating %d models", len(model_paths))
-
-    rank_with_llm = not bool(args.skip_llm_ranking)
-    disable_cofactors = bool(args.skip_cofactor_removal)
-    disable_ontology_relaxation = bool(args.skip_ontology_relaxation)
-    normalize_brite = not bool(args.skip_brite_normalization)
-
-    timestamp = time.strftime("%Y%m%d_%H%M%S")
-    _run_suffixes = (
-        ("-no-cofactors" if disable_cofactors else "")
-        + ("-no-relaxation" if disable_ontology_relaxation else "")
-        + ("-no-brite" if not normalize_brite else "")
-    )
-    run_id = args.run_id or f"{_safe_slug(LLM_MODEL)}-{timestamp}{_run_suffixes}"
-    run_dir = args.results_dir / run_id
-    run_dir.mkdir(parents=True, exist_ok=True)
-
-    per_reaction_out = run_dir / "per_reaction_results.csv"
-    summary_out = run_dir / "results_summary.csv"
-    normalized_ranks_out = run_dir / "normalized_candidate_ranks.csv"
-    per_model_timing_out = run_dir / "per_model_timing.csv"
-
-    work_dir = args.work_dir or (run_dir / "_work")
-    work_dir.mkdir(parents=True, exist_ok=True)
-
-    logger.info("Run directory: %s", run_dir)
-
-    logger.info("Loading KEGG reaction features (for BRITE/orthology grouping)...")
-    features = load_kegg_reaction_features_dict()
-    if not rank_with_llm:
-        logger.info("LLM re-ranking disabled (--skip-llm-ranking).")
-    if disable_cofactors:
-        logger.info("Cofactor removal disabled (--skip-cofactor-removal).")
-    if disable_ontology_relaxation:
-        logger.info("Ontology relaxation disabled (--skip-ontology-relaxation).")
-    if not normalize_brite:
-        logger.info("BRITE normalization disabled (--skip-brite-normalization).")
-
-    all_rows: List[Dict] = []
-    all_rank_rows: List[Dict] = []
-    timing_rows: List[Dict[str, object]] = []
-    for i, model_file in enumerate(model_paths, start=1):
-        t0 = time.time()
-        try:
-            rows = process_model(
-                model_file,
-                features,
-                work_dir,
-                rank_with_llm=rank_with_llm,
-                disable_cofactors=disable_cofactors,
-                disable_ontology_relaxation=disable_ontology_relaxation,
-                normalize_brite=normalize_brite,
-                llm_top_k=int(args.llm_top_k),
-                kegg_features_file=args.kegg_features_file,
-            )
-        except Exception as exc:  # pragma: no cover
-            logger.exception("  model %s failed: %s", model_file, exc)
-            rows = []
-        elapsed = time.time() - t0
-        n_eval = len(rows)
-        spd = (elapsed / n_eval) if n_eval else float("nan")
-        timing_rows.append(
-            {
-                "model_id": model_file.stem,
-                "model_path": str(model_file),
-                "wall_seconds": round(elapsed, 3),
-                "num_evaluated_reactions": int(n_eval),
-                "seconds_per_reaction": spd if n_eval else float("nan"),
-            }
-        )
-        pd.DataFrame(timing_rows).to_csv(per_model_timing_out, index=False)
-        all_rows.extend(rows)
-        # Collected inside process_model via evaluate_model.
-        all_rank_rows.extend(getattr(process_model, "_last_rank_rows", []) or [])
-        # Incremental checkpoint so long runs don't lose progress.
-        pd.DataFrame(all_rows).to_csv(per_reaction_out, index=False)
-        spd_msg = f"{spd:.3f}s/rxn" if n_eval else "n/a"
-        logger.info(
-            "  [%d/%d] %s -> %d rows (%.1fs, %s)",
-            i, len(model_paths), model_file.name, len(rows), elapsed, spd_msg,
-        )
-
-    per_reaction_df = pd.DataFrame(all_rows)
-    per_reaction_df.to_csv(per_reaction_out, index=False)
-    logger.info("Per-reaction results written to %s (%d rows)",
-                per_reaction_out, len(per_reaction_df))
-
-    timing_df = pd.DataFrame(timing_rows)
-    timing_df.to_csv(per_model_timing_out, index=False)
-    logger.info("Per-model timing written to %s (%d models)", per_model_timing_out, len(timing_df))
-
-    rank_df = pd.DataFrame(all_rank_rows)
-    rank_df.to_csv(normalized_ranks_out, index=False)
-    logger.info(
-        "Normalized candidate ranks written to %s (%d rows)",
-        normalized_ranks_out,
-        len(rank_df),
-    )
-
-    summary_df = summarize(per_reaction_df)
-    summary_df.to_csv(summary_out, index=False)
-    logger.info("Summary written to %s", summary_out)
-
-    total_s = time.time() - wall_start
-    logger.info("Total runtime: %.1fs", total_s)
-
-    return 0
+    parser.error("Legacy reaction evaluation requires the pinned historical revision c23afd8ebe5dc967989ce966f10c2ff39f220f9b (see benchmark/README.md).")
 
 
 if __name__ == "__main__":

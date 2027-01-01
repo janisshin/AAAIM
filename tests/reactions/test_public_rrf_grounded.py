@@ -2,9 +2,7 @@
 import ast
 import importlib.util
 import json
-import subprocess
 import sys
-import textwrap
 import warnings
 from pathlib import Path
 
@@ -15,8 +13,7 @@ import pytest
 import httpx
 
 import core.annotation_workflow as workflow
-from core import AnnotationResult, annotate_model, write_reaction_annotations
-from core.reaction import annotation_workflow as reaction_workflow
+from core import AnnotationResult, annotate_model, curate_model, curate_single_model, write_reaction_annotations
 from core.reaction import grounded, retrieval
 from core.reaction.species_evidence import build_queries, compound_id, load_model, species_evidence
 
@@ -553,19 +550,6 @@ def test_resource_and_input_failure_accounting(model_file):
     assert result.metrics["provider_attempts"] == 0
 
 
-def test_explicit_rulebased_option_keeps_existing_dispatch(model_file, monkeypatch):
-    calls = []
-    def old_loader(model, species):
-        calls.append(model)
-        return pd.DataFrame()
-    monkeypatch.setattr(workflow, "_load_species_recommendations", old_loader)
-    monkeypatch.setattr(grounded, "annotate_grounded", lambda *a, **k: pytest.fail("grounded path entered for baseline"))
-    with pytest.warns(DeprecationWarning, match="reaction_method='rulebased'"):
-        frame, metrics = annotate_model(str(model_file), annotate="reactions", reaction_method="rulebased")
-    assert frame.empty and "No species ChEBI annotations" in metrics["error"]
-    assert len(calls) == 1
-
-
 def test_payload_identity_includes_every_provider_input_excludes_sidecar():
     evidence = TinyRetriever().retrieve("ATP")
     body = grounded.provider_payload("ATP", evidence)
@@ -1023,7 +1007,6 @@ def test_full_catalog_cpu_public_dry_run_when_requested(enriched_model):
 
 ROOT = Path(__file__).resolve().parents[2]
 LEGACY_NOTICE = "Rule-based KEGG reaction annotation"
-SPECIES_TABLE = pd.DataFrame([{"id": "a", "annotation": "CHEBI:15422", "match_score": 1.0}])
 
 
 def forbidden(*args, **kwargs):
@@ -1039,23 +1022,6 @@ def recorded(call, *args, **kwargs):
         warnings.simplefilter("always")
         result = call(*args, **kwargs)
     return result, reaction_deprecations(record)
-
-
-@pytest.fixture
-def no_legacy(monkeypatch):
-    monkeypatch.setattr(reaction_workflow, "_run_kegg_annotation_workflow_rulebased", forbidden)
-    monkeypatch.setattr(workflow, "_load_species_recommendations", forbidden)
-
-
-@pytest.fixture
-def legacy_calls(monkeypatch):
-    calls = []
-    def legacy(model_file, recommendations_df, **kwargs):
-        calls.append({"model_file": model_file, "species": recommendations_df, **kwargs})
-        return None
-    monkeypatch.setattr(reaction_workflow, "_run_kegg_annotation_workflow_rulebased", legacy)
-    monkeypatch.setattr(grounded, "annotate_grounded", forbidden)
-    return calls
 
 
 def species_stage_stub(monkeypatch, model_file, frame):
@@ -1076,19 +1042,15 @@ def species_stage_stub(monkeypatch, model_file, frame):
 
 
 def test_reaction_method_resolution_is_separate_from_species_method():
-    resolve = workflow._resolve_reaction_method
-    assert resolve(None, "direct") == resolve(None, "rag") == "rrf_grounded"
-    assert resolve(None, "rulebased") == "rulebased"
-    assert resolve("rrf_grounded", "rulebased") == "rrf_grounded"
-    assert resolve("rulebased", "rag") == "rulebased"
-    with pytest.raises(ValueError, match="'rrf_grounded' \\(default\\) or 'rulebased' \\(deprecated\\)"):
-        resolve("rag", "direct")
+    workflow._validate_reaction_method(None, "direct")
+    workflow._validate_reaction_method("rrf_grounded", "rag")
+    with pytest.raises(ValueError, match="reaction_method must be 'rrf_grounded'"):
+        workflow._validate_reaction_method("rag", "direct")
 
 
 @pytest.mark.parametrize("scope", [{"annotate": "reactions"}, {"annotate": "both"}, {"entity_type": "reaction"},
-                                   {"annotate": "reactions", "reaction_method": "rrf_grounded"},
-                                   {"annotate": "both", "reaction_method": "rrf_grounded", "method": "rulebased"}])
-def test_omitted_or_explicit_grounded_selects_grounded_dry_run(model_file, monkeypatch, no_legacy, scope):
+                                   {"annotate": "reactions", "reaction_method": "rrf_grounded"}])
+def test_omitted_or_explicit_grounded_selects_grounded_dry_run(model_file, monkeypatch, scope):
     monkeypatch.setattr(workflow, "get_species_recommendations_direct", forbidden)
     result, warned = recorded(annotate_model, str(model_file), reaction_retriever=TinyRetriever(),
                               reaction_transport=forbidden, dry_run=True, **scope)
@@ -1101,7 +1063,7 @@ def test_omitted_or_explicit_grounded_selects_grounded_dry_run(model_file, monke
         assert result.metrics["species_stage"]["status"] == "skipped_dry_run"
 
 
-def test_omitted_method_reactions_live_mocked_transport(model_file, no_legacy):
+def test_omitted_method_reactions_live_mocked_transport(model_file):
     bodies = []
     result, warned = recorded(annotate_model, str(model_file), annotate="reactions",
         reaction_retriever=TinyRetriever(), reaction_transport=lambda body: bodies.append(body) or response())
@@ -1110,7 +1072,7 @@ def test_omitted_method_reactions_live_mocked_transport(model_file, no_legacy):
     assert result.metrics["coverage"] == {"total_reactions": 3, "status_counts": {"exchange_skipped": 2, "selected": 1}}
 
 
-def test_omitted_method_combined_runs_species_then_grounded(model_file, monkeypatch, no_legacy):
+def test_omitted_method_combined_runs_species_then_grounded(model_file, monkeypatch):
     frame = pd.DataFrame([{"id": "a", "annotation": "KEGG:C00001", "identity_status": "supported"}])
     real, species_calls = species_stage_stub(monkeypatch, model_file, frame)
     result, warned = recorded(real, str(model_file), annotate="both", predict_qualifiers=True,
@@ -1125,41 +1087,9 @@ def test_omitted_method_combined_runs_species_then_grounded(model_file, monkeypa
     assert "KEGG-compound=C00001" in result.reaction_evidence[1]["query"]
 
 
-@pytest.mark.parametrize("entry", ["annotate_model", "annotate_single_model"])
-@pytest.mark.parametrize("options,alias", [({"reaction_method": "rulebased"}, False),
-                                           ({"method": "rulebased"}, True),
-                                           ({"method": "rulebased", "reaction_method": "rulebased"}, False)])
-def test_explicit_rulebased_reaches_legacy_and_warns_once(model_file, legacy_calls, entry, options, alias):
-    call = annotate_model if entry == "annotate_model" else workflow.annotate_single_model
-    (frame, metrics), warned = recorded(call, str(model_file), annotate="reactions",
-        species_recommendations_df=SPECIES_TABLE, em_max_iterations=0, **options)
-    assert frame.empty and metrics == {"error": "KEGG reaction annotation failed"}
-    assert len(legacy_calls) == 1
-    assert legacy_calls[0]["species"]["annotation"].tolist() == ["CHEBI:15422"]
-    assert len(warned) == 1
-    assert Path(warned[0].filename).resolve() == Path(__file__).resolve()
-    message = str(warned[0].message)
-    for text in ["reaction_method='rrf_grounded'", "reaction_resources=RetrievalResources",
-                 "install_resources", "docs/rrf_grounded_api.md", "remains available on explicit request"]:
-        assert text in message
-    assert ("legacy alias" in message) == alias
-    assert "removed in" not in message and "will be removed" not in message
-
-
-def test_legacy_combined_warns_once_and_keeps_its_model_default(model_file, monkeypatch, legacy_calls):
-    real, species_calls = species_stage_stub(monkeypatch, model_file, SPECIES_TABLE)
-    result, warned = recorded(real, str(model_file), annotate="both", reaction_method="rulebased", em_max_iterations=0)
-    assert len(warned) == 1
-    assert len(species_calls) == 1 and species_calls[0]["llm_model"] == "gpt-4o-mini"
-    assert len(legacy_calls) == 1
-    assert result.metrics["reaction"] == {"error": "KEGG reaction annotation failed"}
-    assert workflow._RULEBASED_WARNING_ISSUED.get() is False
-
-
-@pytest.mark.parametrize("options", [{}, {"reaction_method": "rulebased"}, {"reaction_method": "rrf_grounded"}])
+@pytest.mark.parametrize("options", [{}, {"reaction_method": "rrf_grounded"}], ids=["options0", "options2"])
 def test_species_only_unchanged_needs_no_reaction_resources_or_warning(model_file, monkeypatch, tmp_path, options):
     monkeypatch.setattr(grounded, "annotate_grounded", forbidden)
-    monkeypatch.setattr(reaction_workflow, "_run_kegg_annotation_workflow_rulebased", forbidden)
     monkeypatch.setattr(retrieval, "load_retriever", forbidden)
     models = []
     def normalization(prompt, system_prompt, model=None, **kwargs):
@@ -1177,21 +1107,21 @@ def test_species_only_unchanged_needs_no_reaction_resources_or_warning(model_fil
     assert (tmp_path / "species_species.csv").exists()
 
 
-def test_default_missing_resources_is_actionable_without_fallback(model_file, no_legacy, caplog):
+def test_default_missing_resources_is_actionable_without_fallback(model_file, caplog):
     result, warned = recorded(annotate_model, str(model_file), annotate="reactions")
     assert not warned
     rows = result.recommendations_df
     assert result.metrics["coverage"]["status_counts"] == {"exchange_skipped": 2, "resource_error": 1}
     message = rows.loc[rows.status == "resource_error", "error"].item()
     for text in ["reaction_resources is required", "install_resources", "RetrievalResources(",
-                 "docs/rrf_grounded_api.md", "never used as a fallback", "reaction_method='rulebased'"]:
+                 "docs/rrf_grounded_api.md"]:
         assert text in message
     assert result.metrics["provider_attempts"] == 0
     assert "Grounded reaction annotation could not start" in caplog.text
 
 
 @pytest.mark.parametrize("catalog_bytes", [None, b"tampered catalog"])
-def test_default_combined_invalid_resources_block_species_spending(model_file, monkeypatch, no_legacy, tmp_path, catalog_bytes):
+def test_default_combined_invalid_resources_block_species_spending(model_file, monkeypatch, tmp_path, catalog_bytes):
     monkeypatch.setattr(workflow, "get_species_recommendations_direct", forbidden)
     monkeypatch.setattr(workflow, "query_llm_message", forbidden)
     catalog = tmp_path / "catalog.lzma"
@@ -1207,43 +1137,6 @@ def test_default_combined_invalid_resources_block_species_spending(model_file, m
     assert errors.loc["exchange_skipped"].isna().all()
     assert result.metrics["species_stage"]["status"] == "skipped_resource_error"
     assert result.metrics["provider_attempts"] == 0
-
-
-def test_direct_legacy_workflow_entry_point_warns_once_and_delegates(monkeypatch):
-    calls = []
-    monkeypatch.setattr(reaction_workflow, "_run_kegg_annotation_workflow_rulebased",
-                        lambda *a, **k: calls.append((a, k)) or "legacy result")
-    result, warned = recorded(reaction_workflow.run_kegg_annotation_workflow_rulebased, "m.xml", "table", em=1)
-    assert result == "legacy result" and calls == [(("m.xml", "table"), {"em": 1})]
-    assert len(warned) == 1 and "legacy alias" not in str(warned[0].message)
-
-
-def test_reaction_curation_uses_legacy_implementation_without_annotation_warning(model_file, monkeypatch):
-    doc = load_model(model_file)
-    term = libsbml.CVTerm(libsbml.BIOLOGICAL_QUALIFIER)
-    term.setBiologicalQualifierType(libsbml.BQB_IS)
-    term.addResource("http://identifiers.org/chebi/CHEBI:15422")
-    doc.getModel().getSpecies("a").addCVTerm(term)
-    libsbml.writeSBMLToFile(doc, str(model_file))
-    calls = []
-    monkeypatch.setattr(reaction_workflow, "_run_kegg_annotation_workflow_rulebased", lambda **k: calls.append(k))
-    (frame, metrics), warned = recorded(reaction_workflow.curate_reactions_kegg_rulebased, str(model_file), {}, {}, [])
-    assert frame.empty and metrics == {"error": "Rulebased KEGG reaction curation failed"}
-    assert len(calls) == 1 and not warned
-
-
-def test_importing_public_and_legacy_modules_does_not_warn():
-    code = textwrap.dedent(f"""
-        import warnings
-        with warnings.catch_warnings(record=True) as record:
-            warnings.simplefilter("always")
-            import core
-            from core import annotate_model, annotate_single_model, curate_model
-            from core.reaction.annotation_workflow import run_kegg_annotation_workflow_rulebased
-        print(sum({LEGACY_NOTICE!r} in str(w.message) for w in record))
-    """)
-    out = subprocess.run([sys.executable, "-c", code], cwd=ROOT, capture_output=True, text=True, check=True)
-    assert out.stdout.strip().splitlines()[-1] == "0"
 
 
 def test_grounded_cli_example_forwards_method_and_always_dry_runs(monkeypatch):
@@ -1265,9 +1158,37 @@ def test_grounded_cli_example_forwards_method_and_always_dry_runs(monkeypatch):
             "data/kegg/kegg_reaction_features.lzma", "enc", device="cpu")
 
 
-def test_legacy_example_opts_in_explicitly():
-    tree = ast.parse((ROOT / "examples" / "kegg_rulebased_annotation_example.py").read_text(encoding="utf-8"))
-    calls = [node for node in ast.walk(tree) if isinstance(node, ast.Call)
-             and getattr(node.func, "id", None) == "annotate_model"]
-    assert calls and all(any(k.arg == "reaction_method" and k.value.value == "rulebased" for k in call.keywords)
-                         for call in calls)
+@pytest.mark.parametrize(
+    "options",
+    [
+        {"annotate": "reactions", "reaction_method": "rulebased"},
+        {"annotate": "both", "method": "rulebased"},
+        {"method": "rulebased", "reaction_method": "rrf_grounded"},
+    ],
+)
+def test_retired_annotation_rejected_before_processing(model_file, monkeypatch, tmp_path, options):
+    monkeypatch.setattr(grounded, "annotate_grounded", forbidden)
+    monkeypatch.setattr(workflow, "get_all_species_ids", forbidden)
+    original = model_file.read_bytes()
+    with pytest.raises(ValueError, match="Rule-based reaction annotation has been retired"):
+        annotate_model(str(model_file), save_to=str(tmp_path / "retired"), **options)
+    assert model_file.read_bytes() == original
+    assert not list(tmp_path.glob("retired*"))
+
+
+@pytest.mark.parametrize(
+    "entry, options",
+    [
+        (curate_single_model, {"entity_type": "reaction", "database": "kegg"}),
+        (curate_model, {"annotate": "both"}),
+    ],
+)
+def test_retired_curation_rejected_before_processing(model_file, monkeypatch, tmp_path, entry, options):
+    import core.curation_workflow as curation
+
+    monkeypatch.setattr(curation, "find_species_with_annotations_and_qualifiers", forbidden)
+    original = model_file.read_bytes()
+    with pytest.raises(ValueError, match="Reaction curation has been retired"):
+        entry(str(model_file), save_to=str(tmp_path / "retired"), **options)
+    assert model_file.read_bytes() == original
+    assert not list(tmp_path.glob("retired*"))

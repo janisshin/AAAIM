@@ -193,63 +193,7 @@ def _run_generator(
     reaction_ids: List[str],
     restrict_to: Optional[Set[str]] = None,
 ) -> Tuple[List[Any], bool, Set[str]]:
-    """Invoke the rule-based generator in strict mode.
-
-    Returns ``(match_results, had_species_evidence, constrained_reaction_ids)``.
-
-    An empty result with ``had_species_evidence=False`` means the generator could not
-    run for lack of usable species evidence, which is a retrieval limitation rather
-    than a crash.
-
-    ``constrained_reaction_ids`` are the reactions the generator's own species filter
-    kept, i.e. those mentioning at least one mapped species. A reaction outside this
-    set has zero mapped participants, so it cannot constrain the KEGG candidate set;
-    reporting it as a missing generator output would be wrong. Deriving the set from
-    the same filtering pass keeps the diagnostic from disagreeing with the generator.
-
-    ``restrict_to`` limits generation to specific reaction ids, used to isolate which
-    reaction caused a batch failure.
-    """
-    from core.model_info import extract_reactions_with_ids_from_sbml
-    from core.reaction.amendment_config import CofactorConfig
-    from core.reaction.relaxation_workflow import map_reactions_to_kegg_with_relaxation
-    from core.reaction.utils import map_chebi_to_kegg
-
-    _, high_score = map_chebi_to_kegg(recs)
-    if high_score.empty or "id" not in high_score.columns:
-        return [], False, set()
-
-    mapped_species_ids = list(high_score["id"].astype(str).unique())
-    # Reactions mentioning none of the mapped species are filtered out, so the ids must
-    # come from the same pass; indexing the full id list would mislabel every reaction
-    # after the first omission.
-    aligned_ids, reactions, _ = extract_reactions_with_ids_from_sbml(
-        str(model_file), mapped_species_ids
-    )
-    # Captured before --scope/isolation narrowing, so it reflects only the species
-    # filter and not which reactions we chose to generate for.
-    constrained_ids = {rid for rid in aligned_ids if rid}
-    if restrict_to is not None:
-        keep = [i for i, rid in enumerate(aligned_ids) if rid in restrict_to]
-        aligned_ids = [aligned_ids[i] for i in keep]
-        reactions = [reactions[i] for i in keep]
-
-    _, match_results, _ = map_reactions_to_kegg_with_relaxation(
-        reactions,
-        aligned_ids,
-        high_score,
-        spectators=bool(GENERATION_CONFIG["spectators"]),
-        cofactors_to_ignore=CofactorConfig().kegg_ids,
-        top_k=GENERATION_CONFIG["top_k"],
-        evaluate_candidates=bool(GENERATION_CONFIG["evaluate_candidates"]),
-        include_exchange_reactions=bool(GENERATION_CONFIG["include_exchange_reactions"]),
-        max_relax_level=int(GENERATION_CONFIG["max_relax_level"]),
-        max_ancestor_depth=int(GENERATION_CONFIG["max_ancestor_depth"]),
-        max_descendant_depth=int(GENERATION_CONFIG["max_descendant_depth"]),
-        penalty_lam=float(GENERATION_CONFIG["penalty_lam"]),
-        strict_errors=True,
-    )
-    return match_results, True, constrained_ids
+    raise NotImplementedError("Rule-based candidate generation requires the pinned historical revision c23afd8ebe5dc967989ce966f10c2ff39f220f9b (see benchmark/README.md).")
 
 
 def _collapse_match_results(match_results: List[Any]) -> Dict[str, Dict[str, Any]]:
@@ -359,6 +303,8 @@ def process_model(model_id: str, scope: Optional[str] = None) -> Dict[str, Any]:
             model_file, recs, reaction_ids, restrict_to=restrict
         )
         grouped = _collapse_match_results(match_results)
+    except NotImplementedError:
+        raise
     except Exception as exc:  # noqa: BLE001 - recorded as an explicit pipeline failure
         outcome.failures.append({
             "model_id": model_id,
@@ -694,7 +640,10 @@ def main() -> int:
             if args.workers <= 1:
                 for m in todo:
                     started = time.time()
-                    _worker(m, args.scope)
+                    try:
+                        _worker(m, args.scope)
+                    except NotImplementedError as exc:
+                        parser.error(str(exc))
                     done += 1
                     payload = _load_cached(m) or {}
                     logger.info(
@@ -716,6 +665,8 @@ def main() -> int:
                                 done, len(todo), m, payload.get("elapsed_s", 0.0),
                                 len(payload.get("candidates", [])),
                             )
+                        except NotImplementedError as exc:
+                            parser.error(str(exc))
                         except Exception as exc:  # noqa: BLE001
                             logger.error("[%d/%d] %s WORKER CRASH: %s", done, len(todo), m, exc)
 

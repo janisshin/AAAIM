@@ -45,26 +45,3 @@ def test_condition_grid_is_bounded_and_complete():
 def test_difference_in_changes_bootstrap_keeps_methods_paired():
     # A and B are equally correct clean; only B loses all hits under corruption.
     assert study.paired_interval([0, 0], [[1, 1], [1, 1]], ["SYN-C1", "SYN-C2"], 1, 50) == [1, 1]
-
-
-def test_strict_adapter_recomputes_changed_mappings_and_only_reuses_identical_inputs(monkeypatch):
-    from types import SimpleNamespace
-    from core.reaction import matching
-    calls = []
-    def normalize(equations, ids, frame, spectators):
-        compounds = frame.KEGG_ID.tolist()
-        calls.append(compounds)
-        return compounds
-    def recommend(compounds, **kwargs):
-        return [SimpleNamespace(metadata={"filtered_species_count": 1}, candidates=["R99991" if "C00001" in compounds else "R99992"], match_score=[1])]
-    monkeypatch.setattr(matching, "map_reactions_to_kegg", normalize)
-    adapter = object.__new__(study.StrictRules)
-    adapter.mapping = {"CHEBI:1": ["C00001"], "CHEBI:2": ["C00002"]}
-    adapter.db = SimpleNamespace(_get_kegg_recommendations_rulebased=recommend)
-    adapter.cofactors, adapter.cache = set(), {}
-    record = {"participants": [{"species_id": "s1", "chebi": ["CHEBI:1"], "kegg": []}], "reactants": {"s1": 1}, "products": {}}
-    assert adapter.rank(record) == (["R99991"], False)
-    record["participants"][0]["chebi"] = ["CHEBI:2"]
-    assert adapter.rank(record) == (["R99992"], False)
-    assert adapter.rank(record) == (["R99992"], True)
-    assert calls == [["C00001"], ["C00002"]]

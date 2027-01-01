@@ -2,12 +2,9 @@
 
 AAAIM is a LLM-powered system for annotating biosimulation models with standardized ontology terms. It supports chemical, gene, and protein annotation for species, and KEGG annotation for reactions. You can annotate species only, reactions only, or both in one call.
 
-Reaction annotation defaults to full-catalog learned retrieval and
-evidence-constrained selection, the [grounded reaction API](rrf_grounded_api.md)
-(`reaction_method="rrf_grounded"`), which requires explicit local
-`reaction_resources`. `reaction_method="rulebased"` is deprecated but remains
-available on explicit request; see the
-[migration notes](rrf_grounded_api.md#migration-from-the-rule-based-default).
+Reaction annotation uses the [grounded reaction API](rrf_grounded_api.md)
+(``reaction_method="rrf_grounded"``), which requires explicit local
+``reaction_resources``. Rule-based reaction annotation and reaction curation are retired.
 The species `method` parameter is separate. Review the
 [species evidence contract](reaction_species_contract.md) before handing off
 identity-support and qualifier outputs. The new path supports a zero-call
@@ -314,37 +311,7 @@ result = annotate_model(
 )
 ```
 
-`entity_type="reaction"` also requests reactions. Calls that requested
-reactions without `reaction_method` used the rule-based method before this
-default changed; they now need `reaction_resources`.
-
-##### Deprecated: rule-based reaction matching
-
-The rule-based method below is deprecated, not removed, and has no set
-removal date. Select it explicitly; it emits a `DeprecationWarning`:
-
-```python
-# Rule-based matching needs species ChEBI terms (model, table or CSV)
-result = annotate_model(
-    model_file="path/to/model.xml",
-    annotate="reactions",
-    reaction_method="rulebased",
-    species_recommendations_df="model.xml_species.csv",
-    n_return=3,
-)
-```
-
-The legacy `method="rulebased"` alias (without `reaction_method`) still selects
-this path and warns the same way.
-
-**How it works:**
-
-1. Map species ChEBI IDs to KEGG compound IDs (ontology walk when there is no direct map)
-2. Match each model reaction to KEGG reactions by participant sets, with staged ChEBI relaxation and optional cofactor filtering
-3. Collapse near-redundant candidates and score them
-4. Re-rank remaining candidates with an LLM using the model reaction equation and KEGG DEFINITION text, keeping `n_return` IDs
-
-The rule-based output CSV lists candidate KEGG reaction IDs per model reaction, ordered by rank. Use the same `update_annotation` column (`add` / `delete` / `ignore`) as for species, then `update_annotation()` to write them into the SBML. Grounded results are written with the explicit `write_reaction_annotations` helper instead.
+``entity_type="reaction"`` also requests grounded reaction annotation.
 
 #### Combined species and reaction annotation
 
@@ -371,11 +338,9 @@ Species recommendations are saved to `<save_to>_species.csv`. Reaction recommend
 
 The grounded path hands the complete species table to reaction retrieval. With
 `dry_run=True` it skips species inference and previews existing evidence only.
-With the deprecated `reaction_method="rulebased"`, results keep the legacy
-layout (`metrics["reaction"]`), and if the species step produces no ChEBI rows,
-reaction annotation is skipped and `reaction_recommendations_df` is empty.
+### 2. Species Curation (for models with existing annotations)
 
-### 2. Curation Workflow (for models with existing annotations)
+Requests for reaction curation, including a combined species/reaction request, raise an error before processing.
 
 - **Purpose**: Evaluate and improve existing annotations
 - **Input**: Only species that already have annotations
@@ -521,7 +486,7 @@ result = annotate_model(
     entity_type = "gene",				 # type of entities to annotate ("chemical", "gene", "protein", "auto", "reaction")
     database = "ncbigene",				 # database to use ("chebi", "ncbigene", "uniprot", "kegg") or list for auto mode
     method = "direct",					 # species search only: "direct" or "rag"
-    reaction_method = None,				 # reactions: None/"rrf_grounded" (default, needs reaction_resources) or "rulebased" (deprecated)
+    reaction_method = None,				 # reactions: None/"rrf_grounded" (default, needs reaction_resources)
     reaction_resources = None,			 # RetrievalResources(catalog_path, encoder_dir) for grounded reactions
     top_k = 3,						 # identity pool per species or complex component
     n_return = 1,					 # final identities kept per species/component
@@ -530,7 +495,6 @@ result = annotate_model(
     species_recommendations_df = None,			 # species table or CSV; used when annotate="reactions"
     save_to = None,					 # output prefix; writes <save_to>_species.csv / <save_to>_reactions.csv
     verbose = False,					 # True for a short progress summary
-    em_max_iterations = 5,				 # reaction EM rematch rounds; 0 skips EM
     message = "This is a model for human metabolism", # optional user message to the LLM
     tax_id = ["9606", "10090"],		 # gene/protein organisms; omit for human and mouse
 )
@@ -638,11 +602,6 @@ Used when `annotate="reactions"` or `annotate="both"` without another
 `reaction_method`. See the [grounded reaction API](rrf_grounded_api.md) for
 the retrieval, evidence and response contract.
 
-### Rule-based reaction matching + LLM ranking (deprecated)
-
-Used only with an explicit `reaction_method="rulebased"` (or the legacy
-`method="rulebased"` alias); selecting it emits a `DeprecationWarning`. After species ChEBI IDs are mapped to KEGG compounds, candidate KEGG reactions are retrieved by aligning substrate and product sets (the model participants must be a subset of the KEGG reaction). ChEBI ontology relaxation reconciles differences in chemical granularity (for example glucose vs hexose). Common cofactors can be excluded from matching. By default, the workflow first makes a model-level meaningfulness query, then the LLM ranks candidate KEGG DEFINITION strings against each candidate-bearing reaction's equation, using `n_return` and model notes in the prompt, and keeps at most `n_return` IDs. **Current implementation still makes a ranking request for a reaction with one candidate (including when `n_return=1`); this differs from the prior skip-call description.** The `max_completion_tokens` argument bounds generated tokens for both the model-level and ranking requests. The LLM does not invent IDs that were not generated as candidates.
-
 ### Retrival augmented generation (RAG)
 
 After LLM name normalization, RAG finds similar ontology terms by cosine similarity. Multi-taxon NCBI Gene and UniProt hits use the same identity grouping and component-aware ranking as direct matching; `top_k` and `n_return` therefore limit identities rather than raw taxon accessions.
@@ -680,7 +639,6 @@ python load_data.py --database kegg --model default
 - **KEGG**: Reaction annotation
   - **Entity Type**: `reaction` (via `annotate="reactions"` or `annotate="both"`)
   - Default: Top-10 full-catalog RRF evidence per reaction, then one grounded LLM selection or abstention (needs `reaction_resources`).
-  - Deprecated `reaction_method="rulebased"`: candidates generated from species ChEBI/KEGG compound annotations, then ranked by an LLM.
   - Used for: metabolic reactions in SBML models
 
 ### Entity Type to Database Mapping
@@ -763,7 +721,6 @@ aaaim/
 ├── examples/
 │   ├── simple_example.py        # Species annotation / curation demo
 │   ├── grounded_reactions.py    # Default grounded reaction dry-run CLI
-│   └── kegg_rulebased_annotation_example.py  # Deprecated rule-based reaction demo
 ├── data/
 │   ├── chebi/                   # ChEBI compressed dictionaries
 │   ├── ncbigene/                # NCBIgene compressed dictionaries

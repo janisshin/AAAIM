@@ -168,7 +168,6 @@ REF_CHEBI2KEGG_COMPOUND = "chebi_to_kegg_map.lzma"
 REF_KEGG_REACTION2NAME = "reactionnames2kegg.lzma"
 REF_KEGG2EC = "kegg2ec.lzma"
 REF_KEGG_REACTION_FEATURES = "kegg_reaction_features.lzma"
-REF_KEGG_PARSED_REACTIONS = "parsed_kegg_reactions.lzma"
 
 # Model Format Detection
 MODEL_FORMAT_PLUGINS = {
@@ -365,46 +364,4 @@ unit_id: ID[, ID...]
 Example:
 s_glc: CHEBI:17234, CHEBI:4167
 s_atp: CHEBI:15422
-"""
-
-
-REACTION_ANNOTATION_RANKING_PROMPT = """Task: For each reaction, select up to {n_return} best matching KEGG reaction ID(s).
-
-{model_notes}{entities}
-
-Instructions:
-- Choose only from the KEGG IDs listed under that reaction.
-- Return at most {n_return} ID(s) per reaction.
-- If none match for a reaction, return UNK for that reaction.
-- Do NOT explain your reasoning. Do NOT include any other text.
-- If multiple candidates differ only in specificity, rank the most general reaction highest (e.g., fructose > D-fructose > beta-D-fructose).
-- Consider biochemical equivalence (e.g., isomers, implicit conversions like DHAP ↔ G3P).
-
-Output format (one reaction per line):
-reaction_id: ID[, ID...]
-
-Example:
-J4: R01068, R01070
-"""
-
-REACTION_ANNOTATION_SINGLE_RANKING_PROMPT = """Task: Select the best matching KEGG reaction ID(s).
-Instructions:
-- Choose only from the provided KEGG IDs.
-- Return the ID(s) only. Do NOT explain your reasoning. Do NOT include any other text.
-- Order multiple IDs from best to worst match.
-- If none match, return: UNK
-- Interpret the reaction within the full model context when context is provided.
-- If multiple candidates differ only in specificity, rank the most specific reaction highest.
-- Consider biochemical equivalence, including isomers and implicit conversions.
-
-Model context:
-{model_context}
-
-Model reaction:
-{model_reaction}
-
-Candidate KEGG reactions:
-{reaction_annotation_choices}
-
-Return the ID(s) only, one per line.
 """

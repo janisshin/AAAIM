@@ -2,7 +2,6 @@
 
 from dataclasses import dataclass, field
 from typing import List, Optional, Dict, Any
-from collections import Counter
 
 @dataclass
 class Recommendation:
@@ -25,14 +24,3 @@ class Recommendation:
     component_types: List[str] = field(default_factory=list)
     candidate_ranks: List[int] = field(default_factory=list)
     unmatched_components: List[Dict[str, Any]] = field(default_factory=list)
-
-@dataclass
-class ReactionRecommendation(Recommendation):
-    """
-    Extended Recommendation class specifically for reaction annotations.
-    Includes additional fields for reaction-specific information.
-    """
-    substrates: List[Counter] = field(default_factory=list)  # Substrate Counters
-    products: List[Counter] = field(default_factory=list)  # Product Counters
-    equation: str = ""  # Original reaction equation string
-    metadata: Optional[Dict[str, Any]] = None  # Additional metadata about the reaction 

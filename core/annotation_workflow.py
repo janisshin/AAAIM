@@ -6,7 +6,6 @@ Provides the primary function that users will call to get recommendation tables
 for all species in a model.
 """
 
-import contextvars
 import json
 import logging
 import re
@@ -21,7 +20,6 @@ import pandas as pd
 
 from core.data_types import Recommendation
 from core.database_search import (
-    extract_classifications,
     get_species_recommendations_direct,
     get_species_recommendations_rag,
     load_chebi_cleannames_dict,
@@ -53,18 +51,11 @@ from utils.constants import (
 from core.model_info import (
     build_antimony_reaction_index,
     extract_model_info,
-    find_reactions_with_kegg_annotations,
     find_species_with_annotations_and_qualifiers,
     format_prompt,
-    get_all_reaction_ids,
     get_all_species_ids,
     get_species_display_names,
     get_species_chemical_properties,
-)
-from core.reaction.deprecation import (
-    DEFAULT_REACTION_METHOD,
-    REACTION_METHODS,
-    warn_rulebased_deprecated,
 )
 
 
@@ -73,14 +64,10 @@ logger = logging.getLogger(__name__)
 # Suppress pandas FutureWarning noise (e.g., concat dtype changes)
 warnings.filterwarnings("ignore", category=FutureWarning)
 
-# Set while a nested call runs on behalf of an outer call that already warned.
-_RULEBASED_WARNING_ISSUED = contextvars.ContextVar("rulebased_warning_issued", default=False)
-
 SUPPORTED_SEARCH_DATABASES = {
     DatabaseID.CHEBI.value,
     DatabaseID.NCBIGENE.value,
     DatabaseID.UNIPROT.value,
-    DatabaseID.KEGG.value,
 }
 
 DATABASE_ENTITY_TYPES = {
@@ -495,11 +482,6 @@ def _search_one_database(
         kwargs: Dict[str, Any] = {"database": database, "tax_id": tax_id, "top_k": top_k}
         if model_type:
             kwargs["model_type"] = model_type
-        if database == DatabaseID.KEGG.value and model_info:
-            reaction_definitions = [i.split(":")[1] for i in model_info.get("reactions", [])]
-            kwargs["reaction_participants"] = [
-                extract_classifications(i, "definition") for i in reaction_definitions
-            ]
         return get_species_recommendations_rag(species_list, synonyms_dict, **kwargs)
 
     logger.error(f"Invalid method: {method}")
@@ -1117,7 +1099,6 @@ def _collect_existing_annotations(
                 (entity_type == EntityType.CHEMICAL and db == DatabaseID.CHEBI)
                 or (entity_type == EntityType.GENE and db == DatabaseID.NCBIGENE)
                 or (entity_type == EntityType.PROTEIN and db == DatabaseID.UNIPROT)
-                or (entity_type == EntityType.REACTION and db == DatabaseID.KEGG)
             )
             if not supported:
                 logger.warning(
@@ -1125,9 +1106,7 @@ def _collect_existing_annotations(
                 )
                 continue
 
-        if db == DatabaseID.KEGG:
-            anns, quals = find_reactions_with_kegg_annotations(model_file)
-        elif db in (DatabaseID.CHEBI, DatabaseID.NCBIGENE, DatabaseID.UNIPROT):
+        if db in (DatabaseID.CHEBI, DatabaseID.NCBIGENE, DatabaseID.UNIPROT):
             anns, quals = find_species_with_annotations_and_qualifiers(model_file, db.value)
         else:
             logger.warning(f"Database {db.value} not yet supported for existing annotation lookup")
@@ -1145,10 +1124,10 @@ def _collect_existing_annotations(
     return existing_annotations, qualifier_annotations, existing_annotation_databases
 
 
-def _resolve_annotate(annotate: str, entity_type: EntityType, method: str) -> str:
+def _resolve_annotate(annotate: str, entity_type: EntityType) -> str:
     """Return ``species``, ``reactions``, or ``both``.
 
-    ``entity_type="reaction"`` or ``method="rulebased"`` still selects reactions
+    ``entity_type="reaction"`` selects reactions
     when the caller leaves ``annotate`` at the default (``"species"``).
     """
     value = (annotate or "species").strip().lower()
@@ -1158,52 +1137,20 @@ def _resolve_annotate(annotate: str, entity_type: EntityType, method: str) -> st
         return "both"
     if value != "species":
         logger.warning("Unknown annotate=%r, using species", annotate)
-    if entity_type == EntityType.REACTION or method == "rulebased":
+    if entity_type == EntityType.REACTION:
         return "reactions"
     return "species"
 
 
-def _resolve_reaction_method(reaction_method: Optional[str], method: str) -> str:
-    """Return the reaction method; omitted means grounded unless legacy ``method="rulebased"``."""
-    if reaction_method is None:
-        return "rulebased" if method == "rulebased" else DEFAULT_REACTION_METHOD
-    if reaction_method not in REACTION_METHODS:
+def _validate_reaction_method(reaction_method: Optional[str], method: str) -> None:
+    if method == "rulebased" or reaction_method == "rulebased":
         raise ValueError(
-            "reaction_method must be 'rrf_grounded' (default) or 'rulebased' (deprecated)"
+            "Rule-based reaction annotation has been retired. "
+            "Use reaction_method='rrf_grounded' with local reaction resources. "
+            "See benchmark/README.md for historical reproduction."
         )
-    return reaction_method
-
-
-def _chebi_rows(df: Optional[pd.DataFrame]) -> pd.DataFrame:
-    """Keep recommendation rows whose annotation is a ChEBI identifier."""
-    if df is None or df.empty or "annotation" not in df.columns:
-        return pd.DataFrame(columns=["id", "annotation"])
-    out = df.copy()
-    if "id" in out.columns:
-        out = out[out["id"].astype(str) != "Reason:"]
-    mask = out["annotation"].astype(str).str.upper().str.startswith("CHEBI:")
-    return out.loc[mask].reset_index(drop=True)
-
-
-def _species_recommendations_from_model(model_file: str) -> pd.DataFrame:
-    """Build a species recommendation table from ChEBI annotations already in the SBML."""
-    annotations, _ = find_species_with_annotations_and_qualifiers(model_file, DatabaseID.CHEBI.value)
-    names = get_species_display_names(model_file)
-    rows = []
-    for species_id, ids in annotations.items():
-        for ann in ids:
-            s = str(ann).strip()
-            if not s:
-                continue
-            if not s.upper().startswith("CHEBI:"):
-                s = f"CHEBI:{s}"
-            rows.append({
-                "id": species_id,
-                "display_name": names.get(species_id, species_id),
-                "annotation": s,
-                "match_score": 1.0,
-            })
-    return pd.DataFrame(rows)
+    if reaction_method not in (None, "rrf_grounded"):
+        raise ValueError("reaction_method must be 'rrf_grounded'")
 
 
 def _silence_internal_logs() -> None:
@@ -1734,17 +1681,6 @@ def rank_species_annotations_with_llm(
     return _refresh_update_actions(ranked_df)
 
 
-def _load_species_recommendations(model_file: str, species_recommendations_df) -> pd.DataFrame:
-    """Resolve species ChEBI rows from a DataFrame, CSV path, or the model itself."""
-    if species_recommendations_df is None:
-        df = _species_recommendations_from_model(model_file)
-    elif isinstance(species_recommendations_df, (str, Path)):
-        df = pd.read_csv(species_recommendations_df)
-    else:
-        df = species_recommendations_df
-    return _chebi_rows(df)
-
-
 def _output_csv(save_to: Optional[str], model_file: str, kind: str) -> str:
     return f"{save_to or Path(model_file).name}_{kind}.csv"
 
@@ -1764,7 +1700,6 @@ def annotate_single_model(
     annotate: str = "species",
     save_to: Optional[str] = None,
     verbose: bool = False,
-    em_max_iterations: int = 5,
     message: str = "",
     max_completion_tokens: Optional[int] = None,
     validation: bool = False,
@@ -1777,10 +1712,7 @@ def annotate_single_model(
     ranking_chunk_size: Optional[int] = None,
     predict_qualifiers: bool = False,
     effort: str = "low",
-    evaluate_candidates: bool = False,
     include_exchange_reactions: bool = False,
-    cofactor_config=None,
-    disable_ontology_relaxation: bool = False,
     reaction_method: Optional[str] = None,
     reaction_resources=None,
     reaction_retriever=None,
@@ -1800,9 +1732,6 @@ def annotate_single_model(
         model_file: Path to SBML model file
         llm_model: LLM model to use ("gpt-4o-mini" or an OpenRouter "meta-llama/..." model)
         method: Method to use for species database search ("direct", "rag").
-            Reactions are selected separately by ``reaction_method``. The
-            legacy value ``"rulebased"`` selects deprecated rule-based reaction
-            annotation when ``reaction_method`` is omitted.
         top_k: Number of biological identities to retrieve per ordinary species
             or parsed complex component (direct/RAG). Taxon accessions belonging
             to one identity do not consume extra slots. Synonym generation is
@@ -1827,8 +1756,6 @@ def annotate_single_model(
             and reactions to ``<save_to>_reactions.csv``. Default is the
             model filename (e.g. ``model.xml_species.csv``).
         verbose: If True, print a short progress summary. Default False.
-        em_max_iterations: Reaction EM rematch rounds (default 5). Use 0 to skip
-            EM, or 1–2 for a faster run.
         message: Optional user note included in LLM prompts.
         max_completion_tokens: Optional per-request output-token ceiling passed
             to the LLM provider. Token usage is recorded in ``metrics['llm_usage']``.
@@ -1857,17 +1784,10 @@ def annotate_single_model(
             notes/reaction roles only for ambiguous identities; ``"high"``
             supplies that context to all identity-support decisions and the
             qualifier task.
-        reaction_method: ``"rrf_grounded"`` (default when omitted) or
-            ``"rulebased"`` (deprecated; emits ``DeprecationWarning``). Only
-            consulted when reactions are annotated; it does not change the
-            ``annotate`` scope. ``"rrf_grounded"`` searches the full frozen
-            catalog, independent of species ``method``, with local compound
-            and EC evidence for BM25 and compact canonical names for the
-            bi-encoder. It requires explicit
-            local ``reaction_resources``; missing or invalid resources yield
-            ``resource_error`` rows, never a rule-based fallback. See
-            docs/rrf_grounded_api.md. Defaults to GPT-6.1 Terra when llm_model
-            is omitted and uses a 2,048 total output-token budget by default.
+        reaction_method: The supported reaction method, "rrf_grounded" (also
+            used when omitted). It requires local reaction_resources and
+            defaults to GPT-6.1 Terra and 2,048 output tokens. See
+            docs/rrf_grounded_api.md for details.
         dry_run: For grounded reactions/both, prepare requests with no provider
             calls. Combined dry-run skips species inference and uses supplied
             species recommendations or source SBML evidence.
@@ -1881,15 +1801,11 @@ def annotate_single_model(
     start_time = time.time()
     _silence_internal_logs()
 
-    explicit_reaction_method = reaction_method is not None
-    reaction_method = _resolve_reaction_method(reaction_method, method)
-    selected_mode = _resolve_annotate(annotate, _normalize_entity_type(entity_type), method)
-    if (reaction_method == "rulebased" and selected_mode in {"reactions", "both"}
-            and not _RULEBASED_WARNING_ISSUED.get()):
-        warn_rulebased_deprecated(via_method_alias=not explicit_reaction_method)
+    _validate_reaction_method(reaction_method, method)
+    selected_mode = _resolve_annotate(annotate, _normalize_entity_type(entity_type))
     if llm_model is None:
-        llm_model = "gpt-6.1-terra" if reaction_method == "rrf_grounded" and selected_mode in {"reactions", "both"} else "gpt-4o-mini"
-    if reaction_method == "rrf_grounded" and selected_mode in {"reactions", "both"}:
+        llm_model = "gpt-6.1-terra" if selected_mode in {"reactions", "both"} else "gpt-4o-mini"
+    if selected_mode in {"reactions", "both"}:
         from core.reaction.grounded import annotate_grounded
         species_result = None
         species_df = species_recommendations_df
@@ -1904,7 +1820,7 @@ def annotate_single_model(
                 skip_species_resource_error = True
         if selected_mode == "both" and not dry_run and not skip_species_resource_error:
             species_result = annotate_single_model(
-                model_file, llm_model=llm_model, method="direct" if method == "rulebased" else method,
+                model_file, llm_model=llm_model, method=method,
                 top_k=top_k, n_return=n_return, max_entities=max_entities,
                 entity_type=EntityType.CHEMICAL if _normalize_entity_type(entity_type) == EntityType.REACTION else entity_type,
                 database=DatabaseID.CHEBI if _normalize_entity_type(entity_type) == EntityType.REACTION else database,
@@ -1931,7 +1847,6 @@ def annotate_single_model(
     if dry_run:
         raise ValueError("dry_run is supported only for reaction_method='rrf_grounded' with reactions/both")
 
-    # Ensure these locals always exist (rulebased path doesn't query the LLM).
     all_prompts: List[str] = []
     all_responses: List[str] = []
     assistant_messages: List[Dict[str, Any]] = []
@@ -1959,125 +1874,15 @@ def annotate_single_model(
     if tax_id:
         logger.info(f"Using organism-specific search for tax_id: {tax_id}")
 
-    annotate = _resolve_annotate(annotate, entity_type, method)
-    csv_path = _output_csv(
-        save_to, model_file, "reactions" if annotate == "reactions" else "species"
-    )
-
-    if annotate == "both":
-        _vprint(verbose, f"Annotating species and reactions: {Path(model_file).name}")
-        species_entity_type = (
-            EntityType.CHEMICAL if entity_type == EntityType.REACTION else entity_type
-        )
-        species_method = "direct" if method == "rulebased" else method
-        species_database: str | DatabaseID | Sequence[str | DatabaseID] = database
-        if entity_type == EntityType.REACTION:
-            species_database = DatabaseID.CHEBI
-            species_method = "direct"
-        species_result = annotate_single_model(
-            model_file,
-            llm_model=llm_model,
-            method=species_method,
-            top_k=top_k,
-            n_return=n_return,
-            max_entities=max_entities,
-            entity_type=species_entity_type,
-            database=species_database,
-            tax_id=tax_id,
-            chunk_size=chunk_size,
-            annotate="species",
-            save_to=save_to,
-            verbose=verbose,
-            message=message,
-            max_completion_tokens=max_completion_tokens,
-            validation=validation,
-            predict_qualifiers=predict_qualifiers,
-            effort=effort,
-            source_fidelity=source_fidelity,
-            audit_to=audit_to,
-            species_ids=species_ids,
-            context=context,
-        )
-        if not hasattr(species_result, "species_recommendations_df"):
-            return species_result
-        species_df = species_result.species_recommendations_df
-        chebi_df = _chebi_rows(species_df)
-        if chebi_df.empty:
-            logger.warning("No ChEBI species annotations to drive reaction annotation")
-            species_result.reaction_recommendations_df = pd.DataFrame()
-            return species_result
-        warned = _RULEBASED_WARNING_ISSUED.set(True)
-        try:
-            reaction_result = annotate_single_model(
-                model_file,
-                llm_model=llm_model,
-                method="rulebased",
-                top_k=top_k,
-                n_return=n_return,
-                max_entities=max_entities,
-                entity_type=EntityType.REACTION,
-                database=DatabaseID.KEGG,
-                tax_id=tax_id,
-                chunk_size=chunk_size,
-                species_recommendations_df=chebi_df,
-                annotate="reactions",
-                save_to=save_to,
-                verbose=verbose,
-                em_max_iterations=em_max_iterations,
-                message=message,
-                max_completion_tokens=max_completion_tokens,
-                validation=validation,
-                reaction_method="rulebased",
-            )
-        finally:
-            _RULEBASED_WARNING_ISSUED.reset(warned)
-        if hasattr(reaction_result, "recommendations_df"):
-            reaction_result.species_recommendations_df = species_df
-            reaction_result.metrics = {**species_result.metrics, "reaction": reaction_result.metrics}
-            return reaction_result
-        species_result.reaction_recommendations_df = pd.DataFrame()
-        species_result.metrics = {**species_result.metrics, "reaction": reaction_result[1]}
-        return species_result
-
-    if annotate == "reactions":
-        entity_type = EntityType.REACTION
-        databases = [DatabaseID.KEGG]
-        method = "rulebased"
-        species_recommendations_df = _load_species_recommendations(
-            model_file, species_recommendations_df
-        )
-        if species_recommendations_df.empty:
-            logger.error(
-                "No species ChEBI annotations available for reaction annotation. "
-                "Run annotate='species' first or pass species_recommendations_df."
-            )
-            return pd.DataFrame(), {
-                "error": "No species ChEBI annotations available for reaction annotation"
-            }
-
-    # Always define a system prompt so conversation history construction can't fail.
+    csv_path = _output_csv(save_to, model_file, "species")
     system_prompt = get_system_prompt(entity_type)
 
-    if entity_type == EntityType.REACTION:
-        # Step 1: Get reactions from model
-        logger.info(">>>Step 1: Getting reactions from model...<<<")
-        all_entity_ids = get_all_reaction_ids(model_file)
-
-        if not all_entity_ids:
-            logger.warning("No reactions found in model")
-            return pd.DataFrame(), {"error": "No reactions found in model"}
-
-        logger.info(f"Found {len(all_entity_ids)} reactions in model")
-    else:
-        # Step 1: Get species from model
-        logger.info(">>>Step 1: Getting species from model...<<<")
-        all_entity_ids = get_all_species_ids(model_file, entity_type.value)
-
-        if not all_entity_ids:
-            logger.warning("No species found in model")
-            return pd.DataFrame(), {"error": "No species found in model"}
-
-        logger.info(f"Found {len(all_entity_ids)} species in model")
+    logger.info(">>>Step 1: Getting species from model...<<<")
+    all_entity_ids = get_all_species_ids(model_file, entity_type.value)
+    if not all_entity_ids:
+        logger.warning("No species found in model")
+        return pd.DataFrame(), {"error": "No species found in model"}
+    logger.info(f"Found {len(all_entity_ids)} species in model")
 
     # Check for existing annotations (for metrics calculation)
     existing_annotations, qualifier_annotations, existing_annotation_databases = (
@@ -2115,10 +1920,7 @@ def annotate_single_model(
         entities_to_evaluate = all_entity_ids
         logger.info(f"Annotate all {len(entities_to_evaluate)} entities")
 
-    if annotate == "reactions":
-        _vprint(verbose, f"Reactions: {len(entities_to_evaluate)} in model, ranking with {llm_model}")
-    else:
-        _vprint(verbose, f"Species: {len(entities_to_evaluate)} entities, {llm_model}")
+    _vprint(verbose, f"Species: {len(entities_to_evaluate)} entities, {llm_model}")
 
     # Step 2: Extract model context
     logger.info(">>>Step 2: Extracting model context...<<<")
@@ -2133,170 +1935,40 @@ def annotate_single_model(
 
     reason: str | Dict[str, str] = ""
 
-    # Step 3
-    if method == 'rulebased':
-        logger.info(f">>>Step 3: Rule-based search of KEGG Reaction Annotations...<<<")
-        from core.reaction.annotation_workflow import (
-            _run_kegg_annotation_workflow_rulebased,
-            rank_kegg_annotations_with_llm,
-        )
-        search_start = time.time()
-        from core.reaction.amendment_config import ConvergenceConfig
-        kegg_annotation_workflow_result = _run_kegg_annotation_workflow_rulebased(
-            model_file,
-            species_recommendations_df,
-            existing_annotations=existing_annotations,
-            convergence_config=ConvergenceConfig(max_iterations=em_max_iterations),
-            evaluate_candidates=bool(evaluate_candidates),
-            include_exchange_reactions=bool(include_exchange_reactions),
-            cofactor_config=cofactor_config,
-            disable_ontology_relaxation=bool(disable_ontology_relaxation),
-        )
-        search_time = time.time() - search_start
-        logger.info(f"Rule-based search completed in {search_time:.2f}s")
+    # Format prompt for LLM
+    logger.info(f">>>Step 3: Querying LLM ({llm_model})...<<<")
 
-        if kegg_annotation_workflow_result is None:
-            return pd.DataFrame(), {"error": "KEGG reaction annotation failed"}
+    # Track conversation context for potential feedback rounds
+    all_prompts = []
+    all_responses = []
+    assistant_messages = []
+    system_prompt = get_system_prompt(entity_type)
+    entity_type_dict: Dict[str, str] = {}
+    component_dict: Dict[str, List[Tuple[str, List[str]]]] = {}
 
-        kegg_df = kegg_annotation_workflow_result.kegg_recommendations
-        if kegg_df.empty:
-            _vprint(verbose, "No KEGG reaction candidates found; skipping LLM ranking.")
-            llm_time = 0.0
-            recommendations_df = kegg_df
-        else:
-            llm_start = time.time()
-            ranked_df = rank_kegg_annotations_with_llm(
-                model_file,
-                kegg_df,
-                llm_model=llm_model,
-                n_return=n_return,
-                csv_path=csv_path,
-                model_notes=_notes_plus_message(
-                    (model_info or {}).get("model_notes", ""), message
-                ),
-                max_completion_tokens=max_completion_tokens,
-            )
-            llm_time = time.time() - llm_start
-            recommendations_df = ranked_df if not ranked_df.empty else kegg_df
+    if chunk_size and len(entities_to_evaluate) > chunk_size:
+        logger.info(f"Breaking {len(entities_to_evaluate)} entities into chunks of {chunk_size}")
 
-    else:
-        # Format prompt for LLM
-        logger.info(f">>>Step 3: Querying LLM ({llm_model})...<<<")
+        # Break down large models into chunks
+        species_chunks = []
+        for i in range(0, len(entities_to_evaluate), chunk_size):
+            chunk = entities_to_evaluate[i:i + chunk_size]
+            species_chunks.append(chunk)
 
-        # Track conversation context for potential feedback rounds
-        all_prompts = []
-        all_responses = []
-        assistant_messages = []
-        system_prompt = get_system_prompt(entity_type)
-        entity_type_dict: Dict[str, str] = {}
-        component_dict: Dict[str, List[Tuple[str, List[str]]]] = {}
+        # Process each chunk and accumulate results
+        all_synonyms_dict = {}
+        all_entity_type_dict = {}
+        all_component_dict: Dict[str, List[Tuple[str, List[str]]]] = {}
+        reason_by_id: Dict[str, str] = {}
+        total_llm_time = 0
 
-        if chunk_size and len(entities_to_evaluate) > chunk_size:
-            logger.info(f"Breaking {len(entities_to_evaluate)} entities into chunks of {chunk_size}")
+        for chunk_idx, chunk in enumerate(species_chunks):
+            logger.info(f"Processing chunk {chunk_idx + 1}/{len(species_chunks)} ({len(chunk)} entities)")
 
-            # Break down large models into chunks
-            species_chunks = []
-            for i in range(0, len(entities_to_evaluate), chunk_size):
-                chunk = entities_to_evaluate[i:i + chunk_size]
-                species_chunks.append(chunk)
-
-            # Process each chunk and accumulate results
-            all_synonyms_dict = {}
-            all_entity_type_dict = {}
-            all_component_dict: Dict[str, List[Tuple[str, List[str]]]] = {}
-            reason_by_id: Dict[str, str] = {}
-            total_llm_time = 0
-
-            for chunk_idx, chunk in enumerate(species_chunks):
-                logger.info(f"Processing chunk {chunk_idx + 1}/{len(species_chunks)} ({len(chunk)} entities)")
-
-                # Format prompt for this chunk
-                prompt = format_prompt(
-                    model_file,
-                    chunk,
-                    entity_type,
-                    message=message,
-                    structured_output=validation,
-                    context=context,
-                )
-
-                if not prompt:
-                    logger.error(f"Failed to format prompt for chunk {chunk_idx + 1}")
-                    continue
-
-                all_prompts.append(prompt)
-
-                llm_start = time.time()
-                try:
-                    if validation:
-                        assistant_message, parsed_chunk = _query_structured_normalization(
-                            prompt,
-                            system_prompt,
-                            chunk,
-                            entity_type,
-                            llm_model,
-                            max_completion_tokens,
-                            llm_usage_records.append,
-                            validation_events,
-                        )
-                    else:
-                        assistant_message = query_llm_message(
-                            prompt,
-                            system_prompt,
-                            model=llm_model,
-                            entity_type=entity_type,
-                            max_completion_tokens=max_completion_tokens,
-                            usage_callback=llm_usage_records.append,
-                        )
-                    result = assistant_message.get("content") if assistant_message else ""
-                    chunk_llm_time = time.time() - llm_start
-                    total_llm_time += chunk_llm_time
-
-                    if not result:
-                        logger.error(f"No response from LLM for chunk {chunk_idx + 1}")
-                        continue
-
-                    all_responses.append(result)
-                    assistant_messages.append(assistant_message)
-                    logger.info(f"Chunk {chunk_idx + 1} LLM response received in {chunk_llm_time:.2f}s")
-
-                except Exception as e:
-                    logger.error(f"LLM query failed for chunk {chunk_idx + 1}: {e}")
-                    continue
-
-                # Parse LLM response
-                if validation:
-                    (
-                        chunk_synonyms_dict,
-                        chunk_entity_type_dict,
-                        chunk_reason,
-                        chunk_component_dict,
-                    ) = parsed_chunk
-                else:
-                    chunk_synonyms_dict, chunk_entity_type_dict, chunk_reason, chunk_component_dict = parse_llm_response(result, entity_type)
-
-                # Accumulate synonyms and detected entity types
-                all_synonyms_dict.update(chunk_synonyms_dict)
-                all_entity_type_dict.update(chunk_entity_type_dict)
-                all_component_dict.update(chunk_component_dict)
-
-                if chunk_reason and chunk:
-                    prefix = f"Chunk {chunk_idx + 1}: " if len(species_chunks) > 1 else ""
-                    reason_by_id[chunk[0]] = f"{prefix}{chunk_reason}"
-
-            reason = reason_by_id
-
-            # Use accumulated synonyms
-            synonyms_dict = all_synonyms_dict
-            entity_type_dict = all_entity_type_dict
-            component_dict = all_component_dict
-            llm_time = total_llm_time
-
-        else:
-            # Single prompt for all entities
+            # Format prompt for this chunk
             prompt = format_prompt(
                 model_file,
-                entities_to_evaluate,
+                chunk,
                 entity_type,
                 message=message,
                 structured_output=validation,
@@ -2304,18 +1976,18 @@ def annotate_single_model(
             )
 
             if not prompt:
-                logger.error("Failed to format prompt")
-                return pd.DataFrame(), {"error": "Failed to format prompt"}
+                logger.error(f"Failed to format prompt for chunk {chunk_idx + 1}")
+                continue
 
             all_prompts.append(prompt)
 
             llm_start = time.time()
             try:
                 if validation:
-                    assistant_message, parsed_single = _query_structured_normalization(
+                    assistant_message, parsed_chunk = _query_structured_normalization(
                         prompt,
                         system_prompt,
-                        entities_to_evaluate,
+                        chunk,
                         entity_type,
                         llm_model,
                         max_completion_tokens,
@@ -2332,179 +2004,262 @@ def annotate_single_model(
                         usage_callback=llm_usage_records.append,
                     )
                 result = assistant_message.get("content") if assistant_message else ""
-                llm_time = time.time() - llm_start
+                chunk_llm_time = time.time() - llm_start
+                total_llm_time += chunk_llm_time
 
                 if not result:
-                    logger.error("No response from LLM")
-                    return pd.DataFrame(), {"error": "No response from LLM"}
+                    logger.error(f"No response from LLM for chunk {chunk_idx + 1}")
+                    continue
 
                 all_responses.append(result)
                 assistant_messages.append(assistant_message)
-                logger.info(f"LLM response received in {llm_time:.2f}s")
+                logger.info(f"Chunk {chunk_idx + 1} LLM response received in {chunk_llm_time:.2f}s")
 
             except Exception as e:
-                logger.error(f"LLM query failed: {e}")
-                return pd.DataFrame(), {"error": f"LLM query failed: {e}"}
+                logger.error(f"LLM query failed for chunk {chunk_idx + 1}: {e}")
+                continue
 
             # Parse LLM response
             if validation:
-                synonyms_dict, entity_type_dict, reason, component_dict = parsed_single
+                (
+                    chunk_synonyms_dict,
+                    chunk_entity_type_dict,
+                    chunk_reason,
+                    chunk_component_dict,
+                ) = parsed_chunk
             else:
-                synonyms_dict, entity_type_dict, reason, component_dict = parse_llm_response(result, entity_type)
+                chunk_synonyms_dict, chunk_entity_type_dict, chunk_reason, chunk_component_dict = parse_llm_response(result, entity_type)
 
-        if not synonyms_dict:
-            logger.error("Failed to parse LLM response")
-            return pd.DataFrame(), {"error": "Failed to parse LLM response"}
+            # Accumulate synonyms and detected entity types
+            all_synonyms_dict.update(chunk_synonyms_dict)
+            all_entity_type_dict.update(chunk_entity_type_dict)
+            all_component_dict.update(chunk_component_dict)
 
-        if source_fidelity:
-            chemical_ids = [
-                sid for sid in entities_to_evaluate
-                if not component_dict.get(sid)
-                and (entity_type == EntityType.CHEMICAL
-                     or (entity_type == EntityType.AUTO
-                         and entity_type_dict.get(sid) == EntityType.CHEMICAL.value))
-            ]
-            _preserve_source_names(
-                synonyms_dict,
-                get_species_display_names(model_file, EntityType.CHEMICAL),
-                chemical_ids,
-                validation_events,
-            )
+            if chunk_reason and chunk:
+                prefix = f"Chunk {chunk_idx + 1}: " if len(species_chunks) > 1 else ""
+                reason_by_id[chunk[0]] = f"{prefix}{chunk_reason}"
 
-        if audit_to:
-            audit_trace["normalization"] = {
-                sid: {
-                    "names": synonyms_dict.get(sid, []),
-                    "entity_type": entity_type_dict.get(sid, entity_type.value),
-                    "components": component_dict.get(sid, []),
-                }
-                for sid in entities_to_evaluate
-            }
+        reason = reason_by_id
 
-        logger.info(f"Parsed synonyms for {len(synonyms_dict)} entities")
+        # Use accumulated synonyms
+        synonyms_dict = all_synonyms_dict
+        entity_type_dict = all_entity_type_dict
+        component_dict = all_component_dict
+        llm_time = total_llm_time
 
-        # Step 4: Search database
-        if method not in ("direct", "rag"):
-            logger.error(f"Invalid method: {method}")
-            return pd.DataFrame(), {"error": f"Invalid method: {method}"}
-        if entity_type != EntityType.AUTO and databases[0].value not in SUPPORTED_SEARCH_DATABASES:
-            logger.error(f"Database {databases[0].value} not yet supported")
-            return pd.DataFrame(), {"error": f"Database {databases[0].value} not yet supported"}
-
-        search_start = time.time()
-        recommendations, species_database, candidate_databases = _search_databases(
+    else:
+        # Single prompt for all entities
+        prompt = format_prompt(
+            model_file,
             entities_to_evaluate,
-            synonyms_dict,
-            entity_type=entity_type,
-            databases=databases,
-            method=method,
-            top_k=top_k,
-            tax_id=tax_id,
-            entity_type_dict=entity_type_dict,
-            model_info=model_info,
-            component_dict=component_dict,
-            validation=validation,
-            model_file=model_file,
-            validation_events=validation_events,
-            source_fidelity=source_fidelity,
+            entity_type,
+            message=message,
+            structured_output=validation,
+            context=context,
         )
-        search_time = time.time() - search_start
-        logger.info(f"Database search completed in {search_time:.2f}s")
 
-        # Generate recommendation table
-        logger.info(">>>Step 5: Generating recommendation table...<<<")
-        recommendations_df = _generate_recommendation_table(
-            model_file, recommendations, existing_annotations, model_info,
-            entity_type.value, [db.value for db in databases], qualifier_annotations,
-            synonyms_dict=synonyms_dict, reason=reason,
-            entity_type_dict=entity_type_dict,
-            species_database=species_database,
-            candidate_databases=candidate_databases,
-            existing_annotation_databases=existing_annotation_databases,
-            component_dict=component_dict,
-        )
-        if audit_to:
-            audit_columns = [
-                column for column in (
-                    "id", "type", "display_name", "component_id", "component_name",
-                    "component_type", "annotation", "annotation_label", "identity",
-                    "tax_id", "candidate_rank", "match_score",
-                ) if column in recommendations_df.columns
-            ]
-            audit_trace["retrieval_rows"] = (
-                recommendations_df[audit_columns].fillna("").to_dict("records")
-            )
+        if not prompt:
+            logger.error("Failed to format prompt")
+            return pd.DataFrame(), {"error": "Failed to format prompt"}
 
-        if top_k > n_return or force_ranking:
-            logger.info(">>>Step 6: Ranking species candidates with LLM...<<<")
-            rank_start = time.time()
-            if ranking_chunk_size is not None and ranking_chunk_size < 1:
-                raise ValueError("ranking_chunk_size must be positive")
-            ranking_ids = [
-                sid for sid in recommendations_df["id"].drop_duplicates().tolist()
-                if sid != "Reason:"
-            ]
-            ranking_batches = (
-                [ranking_ids[i:i + ranking_chunk_size]
-                 for i in range(0, len(ranking_ids), ranking_chunk_size)]
-                if ranking_chunk_size else [ranking_ids]
-            )
-            ranked_parts = []
-            for batch_number, batch_ids in enumerate(ranking_batches):
-                batch_df = recommendations_df[
-                    recommendations_df["id"].isin(batch_ids)
-                    | ((recommendations_df["id"] == "Reason:") & (batch_number == 0))
-                ]
-                ranked_parts.append(rank_species_annotations_with_llm(
-                    model_file,
-                    batch_df,
-                    llm_model=llm_model,
-                    n_return=n_return,
-                    model_notes=_notes_plus_message(
-                        (model_info or {}).get("model_notes", ""), message
-                    ),
+        all_prompts.append(prompt)
+
+        llm_start = time.time()
+        try:
+            if validation:
+                assistant_message, parsed_single = _query_structured_normalization(
+                    prompt,
+                    system_prompt,
+                    entities_to_evaluate,
+                    entity_type,
+                    llm_model,
+                    max_completion_tokens,
+                    llm_usage_records.append,
+                    validation_events,
+                )
+            else:
+                assistant_message = query_llm_message(
+                    prompt,
+                    system_prompt,
+                    model=llm_model,
+                    entity_type=entity_type,
                     max_completion_tokens=max_completion_tokens,
                     usage_callback=llm_usage_records.append,
-                    validation=validation,
-                    validation_events=validation_events,
-                    source_fidelity=source_fidelity,
-                    context_ranking=context_ranking,
-                    force_ranking=force_ranking,
-                ))
-            ranked_df = (
-                pd.concat(ranked_parts, ignore_index=True)
-                if ranked_parts else recommendations_df.iloc[0:0].copy()
-            )
-            llm_time += time.time() - rank_start
-            if not ranked_df.empty:
-                recommendations_df = ranked_df
+                )
+            result = assistant_message.get("content") if assistant_message else ""
+            llm_time = time.time() - llm_start
+
+            if not result:
+                logger.error("No response from LLM")
+                return pd.DataFrame(), {"error": "No response from LLM"}
+
+            all_responses.append(result)
+            assistant_messages.append(assistant_message)
+            logger.info(f"LLM response received in {llm_time:.2f}s")
+
+        except Exception as e:
+            logger.error(f"LLM query failed: {e}")
+            return pd.DataFrame(), {"error": f"LLM query failed: {e}"}
+
+        # Parse LLM response
+        if validation:
+            synonyms_dict, entity_type_dict, reason, component_dict = parsed_single
         else:
-            logger.info("Skipping species LLM ranking (top_k <= n_return)")
+            synonyms_dict, entity_type_dict, reason, component_dict = parse_llm_response(result, entity_type)
 
-        if predict_qualifiers:
-            logger.info(">>>Step 7: Assessing identity support...<<<")
-            qualifier_start = time.time()
-            recommendations_df = assess_species_identity_support(
-                recommendations_df,
-                model_file=model_file,
+    if not synonyms_dict:
+        logger.error("Failed to parse LLM response")
+        return pd.DataFrame(), {"error": "Failed to parse LLM response"}
+
+    if source_fidelity:
+        chemical_ids = [
+            sid for sid in entities_to_evaluate
+            if not component_dict.get(sid)
+            and (entity_type == EntityType.CHEMICAL
+                 or (entity_type == EntityType.AUTO
+                     and entity_type_dict.get(sid) == EntityType.CHEMICAL.value))
+        ]
+        _preserve_source_names(
+            synonyms_dict,
+            get_species_display_names(model_file, EntityType.CHEMICAL),
+            chemical_ids,
+            validation_events,
+        )
+
+    if audit_to:
+        audit_trace["normalization"] = {
+            sid: {
+                "names": synonyms_dict.get(sid, []),
+                "entity_type": entity_type_dict.get(sid, entity_type.value),
+                "components": component_dict.get(sid, []),
+            }
+            for sid in entities_to_evaluate
+        }
+
+    logger.info(f"Parsed synonyms for {len(synonyms_dict)} entities")
+
+    # Step 4: Search database
+    if method not in ("direct", "rag"):
+        logger.error(f"Invalid method: {method}")
+        return pd.DataFrame(), {"error": f"Invalid method: {method}"}
+    if entity_type != EntityType.AUTO and databases[0].value not in SUPPORTED_SEARCH_DATABASES:
+        logger.error(f"Database {databases[0].value} not yet supported")
+        return pd.DataFrame(), {"error": f"Database {databases[0].value} not yet supported"}
+
+    search_start = time.time()
+    recommendations, species_database, candidate_databases = _search_databases(
+        entities_to_evaluate,
+        synonyms_dict,
+        entity_type=entity_type,
+        databases=databases,
+        method=method,
+        top_k=top_k,
+        tax_id=tax_id,
+        entity_type_dict=entity_type_dict,
+        model_info=model_info,
+        component_dict=component_dict,
+        validation=validation,
+        model_file=model_file,
+        validation_events=validation_events,
+        source_fidelity=source_fidelity,
+    )
+    search_time = time.time() - search_start
+    logger.info(f"Database search completed in {search_time:.2f}s")
+
+    # Generate recommendation table
+    logger.info(">>>Step 5: Generating recommendation table...<<<")
+    recommendations_df = _generate_recommendation_table(
+        model_file, recommendations, existing_annotations, model_info,
+        entity_type.value, [db.value for db in databases], qualifier_annotations,
+        synonyms_dict=synonyms_dict, reason=reason,
+        entity_type_dict=entity_type_dict,
+        species_database=species_database,
+        candidate_databases=candidate_databases,
+        existing_annotation_databases=existing_annotation_databases,
+        component_dict=component_dict,
+    )
+    if audit_to:
+        audit_columns = [
+            column for column in (
+                "id", "type", "display_name", "component_id", "component_name",
+                "component_type", "annotation", "annotation_label", "identity",
+                "tax_id", "candidate_rank", "match_score",
+            ) if column in recommendations_df.columns
+        ]
+        audit_trace["retrieval_rows"] = (
+            recommendations_df[audit_columns].fillna("").to_dict("records")
+        )
+
+    if top_k > n_return or force_ranking:
+        logger.info(">>>Step 6: Ranking species candidates with LLM...<<<")
+        rank_start = time.time()
+        if ranking_chunk_size is not None and ranking_chunk_size < 1:
+            raise ValueError("ranking_chunk_size must be positive")
+        ranking_ids = [
+            sid for sid in recommendations_df["id"].drop_duplicates().tolist()
+            if sid != "Reason:"
+        ]
+        ranking_batches = (
+            [ranking_ids[i:i + ranking_chunk_size]
+             for i in range(0, len(ranking_ids), ranking_chunk_size)]
+            if ranking_chunk_size else [ranking_ids]
+        )
+        ranked_parts = []
+        for batch_number, batch_ids in enumerate(ranking_batches):
+            batch_df = recommendations_df[
+                recommendations_df["id"].isin(batch_ids)
+                | ((recommendations_df["id"] == "Reason:") & (batch_number == 0))
+            ]
+            ranked_parts.append(rank_species_annotations_with_llm(
+                model_file,
+                batch_df,
                 llm_model=llm_model,
-                effort=effort,
+                n_return=n_return,
+                model_notes=_notes_plus_message(
+                    (model_info or {}).get("model_notes", ""), message
+                ),
                 max_completion_tokens=max_completion_tokens,
                 usage_callback=llm_usage_records.append,
-            )
-            logger.info(">>>Step 8: Predicting species qualifiers...<<<")
-            recommendations_df = predict_species_qualifiers(
-                recommendations_df,
-                model_file=model_file,
-                llm_model=llm_model,
-                effort=effort,
-                model_info=model_info if effort == "high" else None,
-                max_completion_tokens=max_completion_tokens,
-                usage_callback=llm_usage_records.append,
-            )
-            llm_time += time.time() - qualifier_start
+                validation=validation,
+                validation_events=validation_events,
+                source_fidelity=source_fidelity,
+                context_ranking=context_ranking,
+                force_ranking=force_ranking,
+            ))
+        ranked_df = (
+            pd.concat(ranked_parts, ignore_index=True)
+            if ranked_parts else recommendations_df.iloc[0:0].copy()
+        )
+        llm_time += time.time() - rank_start
+        if not ranked_df.empty:
+            recommendations_df = ranked_df
+    else:
+        logger.info("Skipping species LLM ranking (top_k <= n_return)")
 
-    # Step 10: Calculate metrics
+    if predict_qualifiers:
+        logger.info(">>>Step 7: Assessing identity support...<<<")
+        qualifier_start = time.time()
+        recommendations_df = assess_species_identity_support(
+            recommendations_df,
+            model_file=model_file,
+            llm_model=llm_model,
+            effort=effort,
+            max_completion_tokens=max_completion_tokens,
+            usage_callback=llm_usage_records.append,
+        )
+        logger.info(">>>Step 8: Predicting species qualifiers...<<<")
+        recommendations_df = predict_species_qualifiers(
+            recommendations_df,
+            model_file=model_file,
+            llm_model=llm_model,
+            effort=effort,
+            model_info=model_info if effort == "high" else None,
+            max_completion_tokens=max_completion_tokens,
+            usage_callback=llm_usage_records.append,
+        )
+        llm_time += time.time() - qualifier_start
+
+# Step 10: Calculate metrics
     total_time = time.time() - start_time
 
     metrics = _calculate_metrics(
@@ -2532,7 +2287,7 @@ def annotate_single_model(
     print(f"Saved {len(recommendations_df)} recommendations to {csv_path}")
     _print_run_summary(
         recommendations_df,
-        entity_word="reactions" if annotate == "reactions" else "species",
+        entity_word="species",
         reason=reason,
     )
     _vprint(verbose, f"Finished in {total_time:.1f}s")
@@ -2566,12 +2321,8 @@ def annotate_single_model(
         validation=validation,
         source_fidelity=source_fidelity,
     )
-    if annotate == "reactions":
-        result.reaction_recommendations_df = recommendations_df
-        result.species_recommendations_df = species_recommendations_df
-    else:
-        result.species_recommendations_df = recommendations_df
-        result.reaction_recommendations_df = None
+    result.species_recommendations_df = recommendations_df
+    result.reaction_recommendations_df = None
     return result
 
 
@@ -2650,7 +2401,7 @@ def _generate_recommendation_table(model_file: str,
 
     Args:
         model_file: Path to model file
-        recommendations: List of Recommendation or ReactionRecommendation objects
+        recommendations: List of Recommendation objects
         existing_annotations: Dictionary of existing annotations (may be empty)
         model_info: Model information dictionary
         entity_type: Type of entity being annotated ("auto" or a specific type)
@@ -3008,9 +2759,7 @@ def annotate_model(model_file: str, **kwargs) -> Tuple[pd.DataFrame, Dict[str, A
     Annotate species, reactions, or both in an SBML model.
 
     Pass ``annotate="species"`` (default), ``"reactions"``, or ``"both"``.
-    Reactions use ``reaction_method="rrf_grounded"`` unless another method is
-    passed; it needs explicit local ``reaction_resources``.
-    ``reaction_method="rulebased"`` is deprecated but still supported.
+    Reactions use grounded RRF with explicit local reaction_resources.
     Set ``verbose=True`` for a short progress summary.
     ``top_k`` is the species retrieval pool; ``n_return`` (default 3) is
     how many biological identity ranks the final LLM ranking keeps; equal-score
