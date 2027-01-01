@@ -84,6 +84,6 @@ recommendations, metrics = result
   failures are reported through the workflow's existing error or logging paths.
 
 The offline tests exercise the species workflow and verify loading options,
-response handling, and hosted-provider routing with mocked inference. A separate
-real-model check is pending for Qwen3-4B-Instruct-2507 NF4, including runtime
-compatibility, numerical execution, memory headroom, and response quality.
+response handling, and hosted-provider routing with mocked inference. Phase
+4B.4B recorded a bounded real-model check for Qwen3-4B-Instruct-2507 NF4 in
+[phase_4b_4b_real_model_verification.md](phase_4b_4b_real_model_verification.md).

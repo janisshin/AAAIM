@@ -1,0 +1,233 @@
+{
+  "started_unix": 1798763924.415501,
+  "checkpoint": "c:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\benchmark\\phase3\\metabolm_grounded_comparison\\_hf_cache\\hub\\models--Qwen--Qwen3-4B-Instruct-2507\\snapshots\\cdbee75f17c01a7cc42f958dc650907174af0554",
+  "fixture": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\_worktree_native_local_llm\\docs\\phase_4b_4b_glucose_species.xml",
+  "llguidance_path": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\Cook-Antotate-private-archive-0567e46\\payload\\case-study-worktree\\benchmark\\cook_antotate\\staged\\_local_deps",
+  "network_attempts": [],
+  "checks": {
+    "plain_text": {
+      "seconds": 15.0,
+      "content": "pong",
+      "usage": {
+        "model": "local/cdbee75f17c01a7cc42f958dc650907174af0554",
+        "input_tokens": 15,
+        "output_tokens": 2,
+        "total_tokens": 17
+      },
+      "nonempty": true,
+      "gpu": {
+        "allocated_mib": 2562.5,
+        "reserved_mib": 2646.0,
+        "max_allocated_mib": 2614.7,
+        "free_mib": 4426.0,
+        "total_mib": 8191.5
+      }
+    },
+    "structured": {
+      "seconds": 1.72,
+      "content": "{\"status\": \"ok\", \"value\": 7}",
+      "parsed": {
+        "status": "ok",
+        "value": 7
+      },
+      "schema_valid": true,
+      "usage": {
+        "model": "local/cdbee75f17c01a7cc42f958dc650907174af0554",
+        "input_tokens": 21,
+        "output_tokens": 13,
+        "total_tokens": 34
+      },
+      "logits_processor_used": true,
+      "real_cuda_tensors": true,
+      "mask_steps": 13,
+      "generate_trace_head": [
+        {
+          "prefill_chunk_size": 512,
+          "max_new_tokens": 1024,
+          "do_sample": false,
+          "logits_processor_count": 1
+        },
+        {
+          "input_ids_type": "Tensor",
+          "input_ids_device": "cuda:0",
+          "scores_type": "Tensor",
+          "scores_device": "cuda:0",
+          "scores_is_tensor": true,
+          "scores_dtype": "torch.float32"
+        },
+        {
+          "input_ids_type": "Tensor",
+          "input_ids_device": "cuda:0",
+          "scores_type": "Tensor",
+          "scores_device": "cuda:0",
+          "scores_is_tensor": true,
+          "scores_dtype": "torch.float32"
+        }
+      ],
+      "gpu": {
+        "allocated_mib": 2562.5,
+        "reserved_mib": 2650.0,
+        "max_allocated_mib": 2615.8,
+        "free_mib": 4422.0,
+        "total_mib": 8191.5
+      }
+    },
+    "species_annotation": {
+      "seconds": 5.58,
+      "rows": [
+        {
+          "file": "phase_4b_4b_glucose_species.xml",
+          "type": "chemical",
+          "id": "glucose",
+          "display_name": "glucose",
+          "curated_name": "glucose, D-glucose, glucopyranose",
+          "component_id": "",
+          "component_name": "",
+          "component_type": "",
+          "annotation": "CHEBI:4167",
+          "annotation_label": "D-glucopyranose",
+          "identity": "CHEBI:4167",
+          "identity_rank": 1,
+          "retrieval_identity_rank": 1,
+          "candidate_rank": 1,
+          "tax_id": "",
+          "match_score": 0.6666666666666666,
+          "status": "predicted only",
+          "update_annotation": "add",
+          "qualifier": "is",
+          "comment": "Glucose is a well-characterized monosaccharide and small molecule. It is not a gene, protein, or complex; it is a standard biochemical entity. The synonyms reflect common chemical names used in metabolic pathways and biochemical literature."
+        },
+        {
+          "file": "phase_4b_4b_glucose_species.xml",
+          "type": "chemical",
+          "id": "glucose",
+          "display_name": "glucose",
+          "curated_name": "glucose, D-glucose, glucopyranose",
+          "component_id": "",
+          "component_name": "",
+          "component_type": "",
+          "annotation": "CHEBI:42758",
+          "annotation_label": "aldehydo-D-glucose",
+          "identity": "CHEBI:42758",
+          "identity_rank": 2,
+          "retrieval_identity_rank": 2,
+          "candidate_rank": 2,
+          "tax_id": "",
+          "match_score": 0.6666666666666666,
+          "status": "predicted only",
+          "update_annotation": "ignore",
+          "qualifier": "is",
+          "comment": ""
+        },
+        {
+          "file": "phase_4b_4b_glucose_species.xml",
+          "type": "chemical",
+          "id": "glucose",
+          "display_name": "glucose",
+          "curated_name": "glucose, D-glucose, glucopyranose",
+          "component_id": "",
+          "component_name": "",
+          "component_type": "",
+          "annotation": "CHEBI:17234",
+          "annotation_label": "glucose",
+          "identity": "CHEBI:17234",
+          "identity_rank": 3,
+          "retrieval_identity_rank": 3,
+          "candidate_rank": 3,
+          "tax_id": "",
+          "match_score": 0.3333333333333333,
+          "status": "predicted only",
+          "update_annotation": "ignore",
+          "qualifier": "is",
+          "comment": ""
+        }
+      ],
+      "annotations": [
+        "CHEBI:4167",
+        "CHEBI:42758",
+        "CHEBI:17234"
+      ],
+      "grounded_expected": [
+        "CHEBI:4167",
+        "CHEBI:42758",
+        "CHEBI:17234"
+      ],
+      "primary_expected": "CHEBI:17234",
+      "metrics_error": null,
+      "llm_usage": {
+        "input_tokens": 717,
+        "output_tokens": 73,
+        "total_tokens": 790,
+        "reasoning_tokens": 0,
+        "cached_input_tokens": 0,
+        "requests": 1,
+        "models": [
+          "local/cdbee75f17c01a7cc42f958dc650907174af0554"
+        ]
+      },
+      "gpu": {
+        "allocated_mib": 2562.5,
+        "reserved_mib": 2830.0,
+        "max_allocated_mib": 2755.8,
+        "free_mib": 4240.0,
+        "total_mib": 8191.5
+      },
+      "same_session_loaded": true
+    }
+  },
+  "runtime": {
+    "python": "3.12.10",
+    "executable": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\AAAIM\\aaaim\\Scripts\\python.exe",
+    "torch": "2.7.1+cu128",
+    "cuda_available": true,
+    "device_name": "NVIDIA GeForce RTX 3070",
+    "bf16": true,
+    "llguidance_file": "C:\\Users\\janis\\Documents\\software_projects\\janisshin\\Cook-Antotate-private-archive-0567e46\\payload\\case-study-worktree\\benchmark\\cook_antotate\\staged\\_local_deps\\llguidance\\__init__.py",
+    "llguidance_version": "1.9.1"
+  },
+  "gpu_before_load": {
+    "allocated_mib": 0.0,
+    "reserved_mib": 0.0,
+    "max_allocated_mib": 0.0,
+    "free_mib": 7114.0,
+    "total_mib": 8191.5
+  },
+  "gpu_after_load": {
+    "allocated_mib": 2562.5,
+    "reserved_mib": 2646.0,
+    "max_allocated_mib": 2614.7,
+    "free_mib": 4426.0,
+    "total_mib": 8191.5
+  },
+  "model_class": "Qwen3ForCausalLM",
+  "model_device": "cuda:0",
+  "quantization_config": "bitsandbytes",
+  "usage_records": [
+    {
+      "model": "local/cdbee75f17c01a7cc42f958dc650907174af0554",
+      "input_tokens": 15,
+      "output_tokens": 2,
+      "total_tokens": 17
+    },
+    {
+      "model": "local/cdbee75f17c01a7cc42f958dc650907174af0554",
+      "input_tokens": 21,
+      "output_tokens": 13,
+      "total_tokens": 34
+    }
+  ],
+  "gpu_end": {
+    "allocated_mib": 2562.5,
+    "reserved_mib": 2830.0,
+    "max_allocated_mib": 2755.8,
+    "free_mib": 4240.0,
+    "total_mib": 8191.5
+  },
+  "elapsed_seconds": 25.76,
+  "pass": {
+    "plain_text": true,
+    "structured": true,
+    "species_annotation": true,
+    "offline": true
+  }
+}
