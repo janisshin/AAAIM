@@ -46,6 +46,8 @@ For other models like OpenAI models, just pass the model name, e.g. "gpt-5-mini"
 
 ## Quick Start
 
+See [Examples](examples/README.md) for runnable scripts and bundled SBML models.
+
 ```python
 from core import annotate_model
 
