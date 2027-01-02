@@ -91,6 +91,57 @@ print(f"Accuracy: {result.metrics['accuracy']:.1%}")
 
 ---
 
+## Species annotation progress
+
+Pass an optional `progress_callback(event)` to `annotate_model()` with
+`method="direct"` or `method="rag"`.
+
+```python
+from core import annotate_model
+
+def on_progress(event):
+    if event["stage"] == "candidate_retrieval" and event["unit"] == "species":
+        print(f"{event['completed']}/{event['total']} species processed "
+              f"({event['skipped']} skipped)")
+
+result = annotate_model("path/to/model.xml", method="direct", progress_callback=on_progress)
+```
+
+Each call receives a fresh dictionary, for example
+`{"stage": "candidate_retrieval", "state": "running", "method": "direct",
+"unit": "species", "completed": 42, "total": 150, "skipped": 0, "failed": 0}`.
+Counts are cumulative per `stage` and `unit`. `total` is the planned workload
+for that stream. `completed` counts units that finished processing, including
+units with no match or an explicit abstention. `skipped` counts known bypassed
+units. `failed` counts units with a known unsuccessful outcome where the
+workflow can attribute it. Unknown counts are `None` (JSON `null`).
+
+| Stage | Unit | What advances the count |
+| --- | --- | --- |
+| `workflow` | `stage_pass` | Species results have been built and their output files written. |
+| `normalization` | `species`, `batch` | Each parsed batch contributes its requested IDs with parsed entries. Missing IDs count as failed. A batch with any parsed requested IDs counts as completed. Retries stay within the batch. |
+| `candidate_retrieval` | `species`, `component` | After a database group returns or a species finishes its full search route, including multiple databases when applicable. A typed component has its own counter. Unknown auto-detected species and units with no database route count as skipped. |
+| `validation` | `stage_pass` | The optional post-retrieval chemistry and source-fidelity pass returns. Structured response validation and entity-type routing occur within normalization, retrieval, or ranking. |
+| `ranking` | `species`, `batch` | A ranking batch returns with all of its input species processed. Its components are handled within their parent species. Ranking may retain candidates without inference or apply the existing fallback. |
+| `qualifiers` | `stage_pass` | Optional identity-support assessment and qualifier prediction both return. |
+| `result_preparation` | `stage_pass` | Final metrics, CSV, optional audit output, and the result object are ready. |
+
+`running` marks a stage's start and subsequent updates. Terminal states are
+`completed`, `skipped`, `partial` (some counts completed and some failed), and
+`failed`. A failed stage keeps the last known counts, so interrupted units can
+remain unaccounted for. Later stages may be absent after an error. A skipped
+normalization stream with zero species can accompany AAAIM's existing empty-model
+error. When a species filter selects zero IDs, the existing workflow can still
+attempt an empty normalization prompt. Retrieval and ranking report the results
+of their existing processing boundaries, which may include handled backend errors
+or fallbacks. Use the resulting recommendation table to assess identification.
+
+The callback runs synchronously. Exceptions derived from `Exception` are
+logged and ignored, so a callback failure preserves the annotation outcome.
+Callback time can contribute to recorded elapsed times. In `annotate="both"`,
+`workflow` describes the species portion. Grounded dry runs and missing grounded
+resources can skip that portion entirely. Reaction-only runs emit no events.
+
 ## Reaction annotation
 
 `annotate="reactions"` or `"both"` maps SBML reactions to KEGG reaction IDs.

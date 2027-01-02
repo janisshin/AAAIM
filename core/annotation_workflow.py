@@ -36,6 +36,7 @@ from core.database_search import (
 from core.feedback import AnnotationResult, build_initial_conversation
 from core.identity_support import assess_species_identity_support
 from core.qualifier_workflow import predict_species_qualifiers
+from core.species_progress import ProgressCallback, SpeciesProgress
 from core.llm_interface import (
     format_component_curated_name,
     get_system_prompt,
@@ -820,6 +821,7 @@ def _search_complex_species(
     model_type: str = None,
     validation: bool = False,
     validation_events: Optional[List[Dict[str, Any]]] = None,
+    progress: Optional[SpeciesProgress] = None,
 ) -> Tuple[Recommendation, Dict[Tuple[str, str], str]]:
     """Search a complex: per-component DB if typed, else every allowed database."""
     candidate_databases: Dict[Tuple[str, str], str] = {}
@@ -850,6 +852,8 @@ def _search_complex_species(
                     "component_name": component_name,
                     "component_type": comp_type,
                 })
+                if progress:
+                    progress.advance("candidate_retrieval", "component", skipped=1)
                 continue
             selected_type = comp_type
             if validation and len(allowed_names) > 1:
@@ -893,6 +897,8 @@ def _search_complex_species(
                     "component_name": component_name,
                     "component_type": comp_type,
                 })
+            if progress:
+                progress.advance("candidate_retrieval", "component", completed=1)
     else:
         for db in allowed_names:
             recs = _search_one_database(
@@ -943,6 +949,7 @@ def _search_databases(
     model_file: Optional[str] = None,
     validation_events: Optional[List[Dict[str, Any]]] = None,
     source_fidelity: bool = False,
+    progress: Optional[SpeciesProgress] = None,
 ) -> Tuple[List[Recommendation], Dict[str, str], Dict[Tuple[str, str], str]]:
     """Search the appropriate database(s) for each entity.
 
@@ -974,6 +981,8 @@ def _search_databases(
                 )
                 for species_id in species_list:
                     all_recommendations.append(_empty_recommendation(species_id, synonyms_dict))
+                if progress:
+                    progress.advance("candidate_retrieval", "species", skipped=len(species_list))
                 continue
 
             if detected_type == "complex":
@@ -988,9 +997,12 @@ def _search_databases(
                         tax_id, model_info, component_dict.get(species_id),
                         validation=validation,
                         validation_events=validation_events,
+                        progress=progress,
                     )
                     candidate_databases.update(cand_dbs)
                     all_recommendations.append(rec)
+                    if progress:
+                        progress.advance("candidate_retrieval", "species", completed=1)
                 continue
 
             target_database = get_database_for_entity_type(detected_type, allowed_names)
@@ -1001,6 +1013,8 @@ def _search_databases(
                 )
                 for species_id in species_list:
                     all_recommendations.append(_empty_recommendation(species_id, synonyms_dict))
+                if progress:
+                    progress.advance("candidate_retrieval", "species", skipped=len(species_list))
                 continue
 
             logger.info(
@@ -1022,6 +1036,8 @@ def _search_databases(
                     entity_type_dict[species_id] = selected_type
                     species_database[species_id] = selected_database
                     all_recommendations.extend(recs)
+                    if progress:
+                        progress.advance("candidate_retrieval", "species", completed=1)
             else:
                 group_recs = _search_one_database(
                     species_list, synonyms_dict, target_database, method, top_k, tax_id, model_info
@@ -1029,56 +1045,56 @@ def _search_databases(
                 for rec in group_recs:
                     species_database[rec.id] = target_database
                 all_recommendations.extend(group_recs)
-
-        if source_fidelity and model_file:
-            _prioritize_source_chebi_candidates(
-                all_recommendations, species_database,
-                get_species_display_names(model_file, EntityType.CHEMICAL),
-                top_k, validation_events,
+                if progress:
+                    progress.advance("candidate_retrieval", "species", completed=len(species_list))
+        recommendations = all_recommendations
+    else:
+        if len(databases) > 1:
+            logger.warning(
+                f"Multiple databases provided but entity_type is not 'auto'. "
+                f"Using first database: {databases[0].value}"
             )
-        if validation and model_file:
-            all_recommendations = _filter_recommendations_by_chemistry(
-                all_recommendations,
-                species_database,
-                candidate_databases,
-                get_species_chemical_properties(model_file, entities),
-                validation_events,
+
+        database_name = databases[0].value
+        logger.info(f">>>Step 4: Searching {database_name} database...<<<")
+        structured_ids = [species_id for species_id in entities if component_dict.get(species_id)]
+        ordinary_ids = [species_id for species_id in entities if species_id not in structured_ids]
+        recommendations = []
+        if ordinary_ids:
+            ordinary_recommendations = _search_one_database(
+                ordinary_ids, synonyms_dict, database_name, method, top_k, tax_id, model_info
             )
-        return all_recommendations, species_database, candidate_databases
+            for rec in ordinary_recommendations:
+                species_database[rec.id] = database_name
+            recommendations.extend(ordinary_recommendations)
+            if progress:
+                progress.advance("candidate_retrieval", "species", completed=len(ordinary_ids))
+        for species_id in structured_ids:
+            rec, candidate_dbs = _search_complex_species(
+                species_id,
+                synonyms_dict,
+                allowed_names,
+                method,
+                top_k,
+                tax_id,
+                model_info,
+                component_dict.get(species_id),
+                validation=validation,
+                validation_events=validation_events,
+                progress=progress,
+            )
+            candidate_databases.update(cand_dbs)
+            recommendations.append(rec)
+            if progress:
+                progress.advance("candidate_retrieval", "species", completed=1)
 
-    if len(databases) > 1:
-        logger.warning(
-            f"Multiple databases provided but entity_type is not 'auto'. "
-            f"Using first database: {databases[0].value}"
-        )
-
-    database_name = databases[0].value
-    logger.info(f">>>Step 4: Searching {database_name} database...<<<")
-    structured_ids = [species_id for species_id in entities if component_dict.get(species_id)]
-    ordinary_ids = [species_id for species_id in entities if species_id not in structured_ids]
-    recommendations: List[Recommendation] = []
-    if ordinary_ids:
-        ordinary_recommendations = _search_one_database(
-            ordinary_ids, synonyms_dict, database_name, method, top_k, tax_id, model_info
-        )
-        for rec in ordinary_recommendations:
-            species_database[rec.id] = database_name
-        recommendations.extend(ordinary_recommendations)
-    for species_id in structured_ids:
-        rec, candidate_dbs = _search_complex_species(
-            species_id,
-            synonyms_dict,
-            allowed_names,
-            method,
-            top_k,
-            tax_id,
-            model_info,
-            component_dict.get(species_id),
-            validation=validation,
-            validation_events=validation_events,
-        )
-        candidate_databases.update(candidate_dbs)
-        recommendations.append(rec)
+    validate_candidates = bool((validation or source_fidelity) and model_file and entities)
+    if progress:
+        progress.end("candidate_retrieval")
+        if validate_candidates:
+            progress.start("validation", stage_pass=1)
+        else:
+            progress.skip("validation", "stage_pass", 0)
     if source_fidelity and model_file:
         _prioritize_source_chebi_candidates(
             recommendations, species_database,
@@ -1093,6 +1109,8 @@ def _search_databases(
             get_species_chemical_properties(model_file, entities),
             validation_events,
         )
+    if progress and validate_candidates:
+        progress.finish("validation", "stage_pass")
     return recommendations, species_database, candidate_databases
 
 
@@ -1787,6 +1805,7 @@ def annotate_single_model(
     reaction_transport=None,
     reaction_reasoning_effort: str = "low",
     dry_run: bool = False,
+    _species_progress: Optional[SpeciesProgress] = None,
 ) -> Tuple[pd.DataFrame, Dict[str, Any]]:
     """
     Annotate a single model that has no or limited existing annotations.
@@ -1884,6 +1903,10 @@ def annotate_single_model(
     explicit_reaction_method = reaction_method is not None
     reaction_method = _resolve_reaction_method(reaction_method, method)
     selected_mode = _resolve_annotate(annotate, _normalize_entity_type(entity_type), method)
+    progress = _species_progress if selected_mode == "species" else None
+    if progress:
+        progress.method = method
+        progress.start("workflow", stage_pass=1)
     if (reaction_method == "rulebased" and selected_mode in {"reactions", "both"}
             and not _RULEBASED_WARNING_ISSUED.get()):
         warn_rulebased_deprecated(via_method_alias=not explicit_reaction_method)
@@ -1912,12 +1935,16 @@ def annotate_single_model(
                 save_to=save_to, verbose=verbose, message=message,
                 max_completion_tokens=max_completion_tokens, validation=validation,
                 source_fidelity=source_fidelity, audit_to=audit_to, species_ids=species_ids,
-                context=context, predict_qualifiers=predict_qualifiers, effort=effort)
+                context=context, predict_qualifiers=predict_qualifiers, effort=effort,
+                _species_progress=_species_progress)
             if not isinstance(species_result, AnnotationResult):
                 raise RuntimeError("Species stage failed; grounded reaction stage was not attempted")
             species_df = species_result.species_recommendations_df
         species_stage = None
         if selected_mode == "both":
+            if _species_progress and (dry_run or skip_species_resource_error):
+                _species_progress.method = "direct" if method == "rulebased" else method
+                _species_progress.skip("workflow", "stage_pass", 1)
             species_stage = (species_result.metrics if species_result else
                 {"status": "skipped_resource_error" if skip_species_resource_error else "skipped_dry_run",
                  "note": "No species inference; supplied table or SBML evidence only"})
@@ -1997,6 +2024,7 @@ def annotate_single_model(
             audit_to=audit_to,
             species_ids=species_ids,
             context=context,
+            _species_progress=_species_progress,
         )
         if not hasattr(species_result, "species_recommendations_df"):
             return species_result
@@ -2075,6 +2103,9 @@ def annotate_single_model(
 
         if not all_entity_ids:
             logger.warning("No species found in model")
+            if progress:
+                progress.skip("normalization", "species", 0)
+                progress.skip("normalization", "batch", 0)
             return pd.DataFrame(), {"error": "No species found in model"}
 
         logger.info(f"Found {len(all_entity_ids)} species in model")
@@ -2190,6 +2221,10 @@ def annotate_single_model(
         system_prompt = get_system_prompt(entity_type)
         entity_type_dict: Dict[str, str] = {}
         component_dict: Dict[str, List[Tuple[str, List[str]]]] = {}
+        if progress:
+            count = len(entities_to_evaluate)
+            batch_count = len(range(0, count, chunk_size)) if chunk_size and count > chunk_size else 1
+            progress.start("normalization", species=count, batch=batch_count)
 
         if chunk_size and len(entities_to_evaluate) > chunk_size:
             logger.info(f"Breaking {len(entities_to_evaluate)} entities into chunks of {chunk_size}")
@@ -2222,6 +2257,8 @@ def annotate_single_model(
 
                 if not prompt:
                     logger.error(f"Failed to format prompt for chunk {chunk_idx + 1}")
+                    if progress:
+                        progress.normalized(chunk, {})
                     continue
 
                 all_prompts.append(prompt)
@@ -2254,6 +2291,8 @@ def annotate_single_model(
 
                     if not result:
                         logger.error(f"No response from LLM for chunk {chunk_idx + 1}")
+                        if progress:
+                            progress.normalized(chunk, {})
                         continue
 
                     all_responses.append(result)
@@ -2262,6 +2301,8 @@ def annotate_single_model(
 
                 except Exception as e:
                     logger.error(f"LLM query failed for chunk {chunk_idx + 1}: {e}")
+                    if progress:
+                        progress.normalized(chunk, {})
                     continue
 
                 # Parse LLM response
@@ -2283,6 +2324,8 @@ def annotate_single_model(
                 if chunk_reason and chunk:
                     prefix = f"Chunk {chunk_idx + 1}: " if len(species_chunks) > 1 else ""
                     reason_by_id[chunk[0]] = f"{prefix}{chunk_reason}"
+                if progress:
+                    progress.normalized(chunk, chunk_synonyms_dict)
 
             reason = reason_by_id
 
@@ -2305,6 +2348,8 @@ def annotate_single_model(
 
             if not prompt:
                 logger.error("Failed to format prompt")
+                if progress:
+                    progress.normalized(entities_to_evaluate, {})
                 return pd.DataFrame(), {"error": "Failed to format prompt"}
 
             all_prompts.append(prompt)
@@ -2336,6 +2381,8 @@ def annotate_single_model(
 
                 if not result:
                     logger.error("No response from LLM")
+                    if progress:
+                        progress.normalized(entities_to_evaluate, {})
                     return pd.DataFrame(), {"error": "No response from LLM"}
 
                 all_responses.append(result)
@@ -2344,6 +2391,8 @@ def annotate_single_model(
 
             except Exception as e:
                 logger.error(f"LLM query failed: {e}")
+                if progress:
+                    progress.normalized(entities_to_evaluate, {})
                 return pd.DataFrame(), {"error": f"LLM query failed: {e}"}
 
             # Parse LLM response
@@ -2351,6 +2400,8 @@ def annotate_single_model(
                 synonyms_dict, entity_type_dict, reason, component_dict = parsed_single
             else:
                 synonyms_dict, entity_type_dict, reason, component_dict = parse_llm_response(result, entity_type)
+            if progress:
+                progress.normalized(entities_to_evaluate, synonyms_dict)
 
         if not synonyms_dict:
             logger.error("Failed to parse LLM response")
@@ -2382,8 +2433,17 @@ def annotate_single_model(
             }
 
         logger.info(f"Parsed synonyms for {len(synonyms_dict)} entities")
+        if progress:
+            progress.end("normalization")
 
         # Step 4: Search database
+        if progress:
+            component_count = sum(
+                len(component_dict.get(sid, ())) for sid in entities_to_evaluate
+                if entity_type != EntityType.AUTO or entity_type_dict.get(sid) == "complex"
+            )
+            progress.start("candidate_retrieval",
+                           species=len(entities_to_evaluate), component=component_count)
         if method not in ("direct", "rag"):
             logger.error(f"Invalid method: {method}")
             return pd.DataFrame(), {"error": f"Invalid method: {method}"}
@@ -2407,6 +2467,7 @@ def annotate_single_model(
             model_file=model_file,
             validation_events=validation_events,
             source_fidelity=source_fidelity,
+            progress=progress,
         )
         search_time = time.time() - search_start
         logger.info(f"Database search completed in {search_time:.2f}s")
@@ -2449,6 +2510,10 @@ def annotate_single_model(
                  for i in range(0, len(ranking_ids), ranking_chunk_size)]
                 if ranking_chunk_size else [ranking_ids]
             )
+            if progress:
+                progress.start("ranking", species=len(ranking_ids), batch=(
+                    len(ranking_batches) if ranking_ids else 0
+                ))
             ranked_parts = []
             for batch_number, batch_ids in enumerate(ranking_batches):
                 batch_df = recommendations_df[
@@ -2471,6 +2536,9 @@ def annotate_single_model(
                     context_ranking=context_ranking,
                     force_ranking=force_ranking,
                 ))
+                if progress and batch_ids:
+                    progress.advance("ranking", "species", completed=len(batch_ids))
+                    progress.advance("ranking", "batch", completed=1)
             ranked_df = (
                 pd.concat(ranked_parts, ignore_index=True)
                 if ranked_parts else recommendations_df.iloc[0:0].copy()
@@ -2478,10 +2546,17 @@ def annotate_single_model(
             llm_time += time.time() - rank_start
             if not ranked_df.empty:
                 recommendations_df = ranked_df
+            if progress:
+                progress.end("ranking")
         else:
             logger.info("Skipping species LLM ranking (top_k <= n_return)")
+            if progress:
+                progress.skip("ranking", "batch", 0)
+                progress.skip("ranking", "species", None)
 
         if predict_qualifiers:
+            if progress:
+                progress.start("qualifiers", stage_pass=1)
             logger.info(">>>Step 7: Assessing identity support...<<<")
             qualifier_start = time.time()
             recommendations_df = assess_species_identity_support(
@@ -2503,8 +2578,14 @@ def annotate_single_model(
                 usage_callback=llm_usage_records.append,
             )
             llm_time += time.time() - qualifier_start
+            if progress:
+                progress.finish("qualifiers", "stage_pass")
+        elif progress:
+            progress.skip("qualifiers", "stage_pass", 0)
 
     # Step 10: Calculate metrics
+    if progress:
+        progress.start("result_preparation", stage_pass=1)
     total_time = time.time() - start_time
 
     metrics = _calculate_metrics(
@@ -2572,6 +2653,9 @@ def annotate_single_model(
     else:
         result.species_recommendations_df = recommendations_df
         result.reaction_recommendations_df = None
+    if progress:
+        progress.finish("result_preparation", "stage_pass")
+        progress.finish("workflow", "stage_pass")
     return result
 
 
@@ -3003,7 +3087,9 @@ def print_results(results_df: pd.DataFrame):
 
 
 # Main interface function for users
-def annotate_model(model_file: str, **kwargs) -> Tuple[pd.DataFrame, Dict[str, Any]]:
+def annotate_model(
+    model_file: str, *, progress_callback: Optional[ProgressCallback] = None, **kwargs
+) -> Tuple[pd.DataFrame, Dict[str, Any]]:
     """
     Annotate species, reactions, or both in an SBML model.
 
@@ -3012,6 +3098,8 @@ def annotate_model(model_file: str, **kwargs) -> Tuple[pd.DataFrame, Dict[str, A
     passed; it needs explicit local ``reaction_resources``.
     ``reaction_method="rulebased"`` is deprecated but still supported.
     Set ``verbose=True`` for a short progress summary.
+    Pass ``progress_callback(event)`` to receive synchronous species progress
+    events. Callback exceptions derived from Exception are logged and ignored.
     ``top_k`` is the species retrieval pool; ``n_return`` (default 3) is
     how many biological identity ranks the final LLM ranking keeps; equal-score
     accessions for a selected identity can produce multiple rows.
@@ -3022,4 +3110,14 @@ def annotate_model(model_file: str, **kwargs) -> Tuple[pd.DataFrame, Dict[str, A
     Other keyword arguments are forwarded to :func:`annotate_single_model`
     (including ``message`` for extra LLM prompt text).
     """
-    return annotate_single_model(model_file, **kwargs)
+    if progress_callback is None:
+        return annotate_single_model(model_file, **kwargs)
+    progress = SpeciesProgress(progress_callback)
+    try:
+        result = annotate_single_model(model_file, _species_progress=progress, **kwargs)
+    except Exception:
+        progress.fail()
+        raise
+    # Legacy error returns also leave stages open.
+    progress.fail()
+    return result
